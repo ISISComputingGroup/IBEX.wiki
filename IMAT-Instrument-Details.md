@@ -18,7 +18,11 @@ Discussions regarding IMAT data collection requirements are documented in ?Minut
 The equipment listed below is used on IMAT. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
------------- | ------------- | ------------- | ------------- | ------------- | -------------
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 [SKF](http://www.skf.com/group/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html) | Double Disc Chopper | CHOPPER | Ethernet/Modbus | #617, #622 |First of three choppers. <br>All three SKF choppers use the same control system: see [SKF Modbus/TCP interface](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/892-0117%20Rev%20B%20modbus%20(Updated%202014-10-17).pdf) for details.
+[SKF](http://www.skf.com/group/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html) | T0 Chopper | CHOPPER | Ethernet/Modbus | #617, #622 | Second of three choppers.
+[SKF](http://www.skf.com/group/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html) | Double Disc Chopper | CHOPPER | Ethernet/Modbus | #617, #622 | Third of three choppers.  Instrument scientists would like to control choppers as 5 independent disks.  There is also a need to "park" the choppers in the open position (to allow white beam imaging).
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
+OMRON PLC | | | TCP/FINS | #215 | Controlling gate valves and instrument vacuum.  Also control pneumatic actuator for [#SampleAttenuator Sample Attenuator].
 
 
