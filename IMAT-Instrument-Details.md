@@ -29,6 +29,6 @@ ISIS | Pin Hole Selector | | | #265 | 6 apertures - set positions for each.  Sin
 ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
 
 <a name="noteJaws"></a>
-##### Jaws #####
+###### Jaws ######
 5 x beam-collimating jaw-sets, controlled by Galil. <br>See attachment: [IMAT Jaws & Collimating Slits](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.  See also: [IMAT Jaws/Slits Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Jaws-Slits_computing_minutes_17Nov2014.docx)
 
