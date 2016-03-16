@@ -23,7 +23,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 [SKF](http://www.skf.com/group/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html) | T0 Chopper | CHOPPER | Ethernet/Modbus | #617, #622 | [see SKF Choppers note](#noteSKFChoppers) 
 [SKF](http://www.skf.com/group/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html) | Double Disc Chopper | CHOPPER | Ethernet/Modbus | #617, #622 | [see SKF Choppers note](#noteSKFChoppers) 
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
-OMRON PLC | | | TCP/FINS | #215 | Controlling gate valves and instrument vacuum.  Also control pneumatic actuator for SampleAttenuator.
+OMRON PLC | | | TCP/FINS | #215 | [see OMRON PLC note](#noteOMRONplc) 
 ISIS | Sample Attenuator | Pneumatic Actuator | | | [see Beam Attenuator note](#noteBeamAttenuator)
 ISIS | Pin Hole Selector | | | #265 | 6 apertures - set positions for each.  Single axis motion control (stepper motor). Controlled by Galil.<br>See attachment: [IMAT Pin Hole Selector](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_PinHoleSelector.pptx) for a diagram.  See also: [IMAT Pin Hole Selector Details](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/PinholeSelector_2014.pdf) and [IMAT Pin Hole Selector Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_PinholeSelector_Computing_minutes_28Nov2014.docx).
 ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
@@ -35,6 +35,10 @@ IMAT will have three sets of choppers: a double-disk chopper, a T0 chopper and a
 <a name="noteBeamAttenuator"></a>
 ##### Note: Beam Attenuator #####
 The purpose of beam attenuator is to protect the sample & camera while either is being positioned.  The time taken to open/close the beam attenuator is about 1s.  Driven by pneumatic actuator between limits (2 limit switches).  Position is In/Out. Must communicate with sample positioner - needs both automatic operation and manual control.  Also communicate with data acqusition (c.f. Pause/resume on SANS2D) and camera system.  See attachment: [IMAT Fast Shutter](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_FastShutter.pptx) for a diagram. **Note:** the beam attenuator was originally known as the "fast shutter", but this name is now deprecated.<br>See also: [IMAT Sample Attenuator Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_SampleAttenuator_M5_computing_minutes_29Oct2014.docx).
+
+<a name="noteOMRONplc"></a>
+##### Note: OMRON PLC#####
+The OMRON PLC will be used to control gate valves and instrument vacuum.  It will also be used for control of the pneumatic actuator for the Beam Attenuator.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
