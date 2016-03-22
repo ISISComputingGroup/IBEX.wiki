@@ -21,13 +21,12 @@ Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Le
 Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
- | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
-ISIS |  | Sample Environment | Various |  | [see Sample Environment note](#noteSampleEnvironment)
-| TBD | TBD | Camera Positioning Robot | TBD | | [see Camera Positioning Robot note](#noteCameraRobot)
-| UC(Berkeley) | Camera1 | Med. Res. CCD Imaging Camera | Specific to camera | | [see Berkeley Camera note](#noteBerkeleyCamera)
-| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera2 | | | | [see Messina Camera note](#noteMessinaCamera)
-| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera Focussing | | | | [see Messina Camera note](#noteMessinaCamera)
-| Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
+ILL?|  | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
+ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#noteFurnace)
+Eurotherm | Temperature Controller| All models at ISIS | RS-232 | EPICS | [see Eurotherm  note](#noteEurotherm )
+[CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera2 | | | | [see Messina Camera note](#noteMessinaCamera)
+[CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera Focussing | | | | [see Messina Camera note](#noteMessinaCamera)
+Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -45,9 +44,16 @@ Controls Rotating centre-stick, McLennan-Newport Rotation Stage
 ##### Note: Sumitomo #####
 [CCR-64](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled 
 
-
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
 
 1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
 2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+
+<a name="noteOrangeCryostat"></a>
+##### Note: Orange Cryostat #####
+Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Eurotherm controlled.
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
