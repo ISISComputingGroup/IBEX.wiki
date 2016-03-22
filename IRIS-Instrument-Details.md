@@ -65,7 +65,7 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 
-1. 340: _Empty_
+1. 340: _no comment (as yet)_
 2. 218: Monitors temperature of Analyser Banks
 
 <a name="noteMKS"></a>
@@ -78,11 +78,11 @@ Consists of ACM1000 Gauge controller, ACT200H Pump Controller, Neocera LTC-21 Te
 
 <a name="noteHeLevelGauge"></a>
 ##### Note: He Level Gauge #####
-_Empty_
+_no comment (as yet)_
 
 <a name="noteExchangeGas"></a>
 ##### Note: Exchange Gas Controller #####
-_Empty_
+_no comment (as yet)_
 
 <a name="noteCryovalve"></a>
 ##### Note: CryoValve Controller #####
