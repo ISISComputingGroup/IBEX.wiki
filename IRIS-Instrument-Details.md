@@ -7,14 +7,14 @@ IRIS shares a port with [OSIRIS](http://www.isis.stfc.ac.uk/instruments/osiris/o
 IRIS will migrate from the SECI control system to the IBEX control system.
 
 ## IRIS Equipment ##
-The equipment listed below is used on IMAT. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+The equipment listed below is used on IRIS. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS | | 
-[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | 
-[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | [see Pfeiffer note](#notePfeiffer)
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold)
@@ -35,6 +35,12 @@ ISIS | CryoValve Controller | All models at ISIS | RS-232 | EPICS | [see CryoVal
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+
+1. Model TPG 26x
+2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
@@ -65,8 +71,8 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 
-1. 340: _no comment (as yet)_
-2. 218: Monitors temperature of Analyser Banks
+1. Model 340: _no comment (as yet)_
+2. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
 
 <a name="noteMKS"></a>
 ##### Note: MKS PDR2000 Pressure Transducer #####
