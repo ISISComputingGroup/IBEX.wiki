@@ -12,4 +12,4 @@ Instrument | Instrument | Instrument
 ALF | LARMOR | TBD
 CHIPIR | OSIRIS | TBD
 [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details) | WISH | TBD
-IRIS | ZOOM | TBD
+[IRIS](https://github.com/ISISComputingGroup/IBEX/wiki/IRIS-Instrument-Details)| ZOOM | TBD
