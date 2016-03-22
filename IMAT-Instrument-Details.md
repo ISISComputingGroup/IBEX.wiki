@@ -31,14 +31,14 @@ ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slit
 ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
  | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
 ISIS |  | Sample Environment | Various |  | [see Sample Environment note](#noteSampleEnvironment)
-| TBD | TBD | Camera Positioning Robot | TBD | | 
-| UC(Berkeley)  |  Camera1  |  Med. Res. CCD Imaging Camera  | Specific to camera | 
-| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) |  Camera2  | 
-| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html)  | Camera Focussing |    |    | 
-| ISIS | DAE 2 or 3? | Detector Electronics | Ethernet |   |  
-| Mantracourt | ADW15 | Load cell meter | RS232 or RS485 |   |  
+| TBD | TBD | Camera Positioning Robot | TBD | | [see Camera Positioning Robot note](#noteCameraRobot)
+| UC(Berkeley)  |  Camera1  |  Med. Res. CCD Imaging Camera  | Specific to camera | [see Berkeley Camera note](#noteBerkeleyCamera)
+| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) |  Camera2  |  |  | [see Messina Camera note](#noteMessinaCamera)
+| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html)  | Camera Focussing |  |  | [see Messina Camera note](#noteMessinaCamera)
+| ISIS | DAE 2 or 3? | Detector Electronics | Ethernet |   |  [see DAE note](#noteDAE)
+| Mantracourt | ADW15 | Load cell meter | RS232 or RS485 |   |  [see Mantracourt note](#noteMantracourt)
 | GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS |   | 
-| Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | 
+| Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
 
 <a name="noteSKFChoppers"></a>
 ##### Note: SKF Choppers #####
@@ -87,3 +87,30 @@ See attachment: [IMAT Sample Positioning System](https://trac.isis.rl.ac.uk/ICP/
 <a name="noteSampleEnvironment"></a>
 ##### Note: Sample Environment #####
 For information about the IMAT sample environment see: ​IMAT Sample Environment and IMAT Sample Environment Minutes. 
+
+<a name="noteCameraRobot"></a>
+##### Note: Camera Positioning Robot #####
+Details of robot positioning system are yet to be decided.  In practice, control of the camera positioning robot may be handled separately from the instrument control system.  See attachment: IMAT Camera for a illustration of the concept. 
+
+<a name="noteBerkeleyCamera"></a>
+##### Note: Berkeley Camera #####
+Medium resolution CCD Imaging Camera.  The camera is being manufactured by UC(Berkeley). Assumption is that this camera will have its own control PC. 
+
+<a name="noteMessinaCamera"></a>
+##### Note: Messina Camera #####
+High resolution CCD Imaging Camera.  The camera is being manufactured by CNR (University of Messina). Camera is being manufactured by CNR. Control of Andor i334T is via USB 2.0 connector. Camera will have its own control PC. See attachment:IMAT Camera Autofocussing System​ for more details.<br>
+Focussing of camera is performed using a 1 x linear motor, controlled by Newport. See attachment:IMAT Camera Autofocussing System​ for more details.  2 x motors to control mirror tilt.  Further details in the ​camera handbook and ​camera electronics handbook.
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+12+ racks for 20K detector elements.
+
+<a name="noteMantracourt"></a>
+##### Note: Mantracourt #####
+Used to measure load on IMAT sample stack .
+
+<a name="noteNewportMotor"></a>
+##### Note: Newport Motor #####
+Newport Linear Stepper Motor. 50mm linear travel. Used to focus CNR camera.
+Does this motor have its own controller h/w, or does it need a separate controller?
+Further details in the ​camera handbook and ​camera electronics handbook.
