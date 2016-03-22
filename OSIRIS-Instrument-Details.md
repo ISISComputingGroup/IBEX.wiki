@@ -18,9 +18,9 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Blue Cryostat | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat | Cryogenic System | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#noteOxfordInstruments)
-LakeShore | 218 | | RS-232 | EPICS | [see LakeShore note](#noteLakeshore )
+LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | EPICS | [see Neocera note](#noteNeocera )
 Thurlby-Thandar | TSX-1820P | PSU | RS-232 | EPICS | [see Thurlby note](#noteThurlby)
 
