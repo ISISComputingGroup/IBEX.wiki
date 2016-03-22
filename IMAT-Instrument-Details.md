@@ -27,6 +27,8 @@ OMRON PLC | | | TCP/FINS | #215 | [see OMRON PLC note](#noteOMRONplc)
 ISIS | Sample Attenuator | Pneumatic Actuator | | | [see Beam Attenuator note](#noteBeamAttenuator)
 ISIS | Pin Hole Selector | | | #265 | [see Pinhole Selector note](#notePinhole)
 ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
+ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slits note](#noteSlits)
+ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
 
 <a name="noteSKFChoppers"></a>
 ##### Note: SKF Choppers #####
@@ -48,3 +50,17 @@ The Pinhole Selector is a wheel containing mounts for 6 pinhole apertures - set 
 ##### Note: Jaws #####
 5 x beam-collimating jaw-sets, controlled by Galil. <br>See attachment: [IMAT Jaws & Collimating Slits](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.  See also: [IMAT Jaws/Slits Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Jaws-Slits_computing_minutes_17Nov2014.docx)
 
+<a name="noteSlits"></a>
+##### Note: Slits #####
+X-Y slits (2 linear translations), controlled by Galil. <br>See attachment: [IMAT Jaws & Collimating Slits](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.
+
+<a name="noteMonitors"></a>
+##### Note: Monitors #####
+6 monitors, controlled by Galil. In/Out set positions.
+
+1. M1 is positioned immediately upstream of the first double-disk chopper.
+2. M2 is positioned immediately upstream of the second double-disk chopper.
+3. M3 is positioned immediately downstream of the second double-disk chopper.
+4. M4 is positioned immediately downstream of the pin-hole selector.
+5. M5 is positioned immediately downstream of the beam attenuator.  See attachment: IMAT M5 Monitor for a diagram of the M5 monitor.
+6. M6 position - to be communicated. 
