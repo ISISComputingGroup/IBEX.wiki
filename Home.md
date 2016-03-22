@@ -10,6 +10,6 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument | Instrument | Instrument
 ------------ | ------------- | -------------
 ALF | LARMOR | TBD
-CHIPIR | OSIRIS | TBD
+CHIPIR | [OSIRIS](https://github.com/ISISComputingGroup/IBEX/wiki/OSIRIS-Instrument-Details)| TBD
 [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details) | WISH | TBD
 [IRIS](https://github.com/ISISComputingGroup/IBEX/wiki/IRIS-Instrument-Details)| ZOOM | TBD
