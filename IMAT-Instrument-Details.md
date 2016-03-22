@@ -30,6 +30,15 @@ ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
 ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slits note](#noteSlits)
 ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
  | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
+ISIS |  | Sample Environment | Various |  | [see Sample Environment note](#noteSampleEnvironment)
+| TBD | TBD | Camera Positioning Robot | TBD | | 
+| UC(Berkeley)  |  Camera1  |  Med. Res. CCD Imaging Camera  | Specific to camera | 
+| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) |  Camera2  | 
+| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html)  | Camera Focussing |    |    | 
+| ISIS | DAE 2 or 3? | Detector Electronics | Ethernet |   |  
+| Mantracourt | ADW15 | Load cell meter | RS232 or RS485 |   |  
+| GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS |   | 
+| Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | 
 
 <a name="noteSKFChoppers"></a>
 ##### Note: SKF Choppers #####
@@ -74,3 +83,7 @@ Upper stack will be an "off-the-shelf" tomography stack (3 rotational degrees of
 Some axes motors will be controlled by a Beckhoff system (further details required).<br>
 Sample stack needs to communicate with fast shutter.<br>
 See attachment: [IMAT Sample Positioning System](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_SamplePositioning.pptx) for a diagram. 
+
+<a name="noteSampleEnvironment"></a>
+##### Note: Sample Environment #####
+For information about the IMAT sample environment see: ​IMAT Sample Environment and IMAT Sample Environment Minutes. 
