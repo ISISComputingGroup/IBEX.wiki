@@ -1,0 +1,39 @@
+This page collects information that will be useful for the implementation of the new control system on IRIS.
+## Background & Timeline ##
+IRIS is a long etsablished intrument at ISIS, on TS1. The [IRIS](http://www.isis.stfc.ac.uk/instruments/iris/iris4691.html) web page describes the background to the instrument.  A schematic layout of IRIS is shown in ​[this diagram](http://www.isis.stfc.ac.uk/images/instruments/iris-/iris-schematic4923.jpg).<br>
+IRIS shares a port with [OSIRIS](http://www.isis.stfc.ac.uk/instruments/osiris/osiris4667.html). We may need to have a way of sharing information between the IRIS and OSIRIS control systems. It might also be worth migrating IRIS and ​OSIRIS to IBEX at the same time. 
+
+## Control System ##
+IRIS will migrate from the SECI control system to the IBEX control system.
+
+## IRIS Equipment ##
+The equipment listed below is used on IMAT. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS | | 
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | 
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
+ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+ISIS | Pin Hole Selector | | | #265 | [see Pinhole Selector note](#notePinhole)
+ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
+ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slits note](#noteSlits)
+ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
+ | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
+ISIS |  | Sample Environment | Various |  | [see Sample Environment note](#noteSampleEnvironment)
+| TBD | TBD | Camera Positioning Robot | TBD | | [see Camera Positioning Robot note](#noteCameraRobot)
+| UC(Berkeley) | Camera1 | Med. Res. CCD Imaging Camera | Specific to camera | | [see Berkeley Camera note](#noteBerkeleyCamera)
+| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera2 | | | | [see Messina Camera note](#noteMessinaCamera)
+| [CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera Focussing | | | | [see Messina Camera note](#noteMessinaCamera)
+| Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+Main Detector banks + 2-3 monitors.
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+Controls Rotating centre-stick, McLennan?-Newport Rotation Stage 
+
