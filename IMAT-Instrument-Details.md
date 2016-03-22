@@ -29,6 +29,7 @@ ISIS | Pin Hole Selector | | | #265 | [see Pinhole Selector note](#notePinhole)
 ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
 ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slits note](#noteSlits)
 ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
+ | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
 
 <a name="noteSKFChoppers"></a>
 ##### Note: SKF Choppers #####
@@ -64,3 +65,12 @@ X-Y slits (2 linear translations), controlled by Galil. <br>See attachment: [IMA
 4. M4 is positioned immediately downstream of the pin-hole selector.
 5. M5 is positioned immediately downstream of the beam attenuator.  See attachment: IMAT M5 Monitor for a diagram of the M5 monitor.
 6. M6 position - to be communicated. 
+
+<a name="noteSampleStack"></a>
+##### Note: Sample Positioning System #####
+Comprises upper and lower stacks.<br>
+Lower stack has X, Y & Z translational degrees of freedom, plus rotational degree of freedom about the Z-axis. Z range = 0-1000mm, X & Y ranges = +/-500mm. Rotation is 0-370 degrees.<br>
+Upper stack will be an "off-the-shelf" tomography stack (3 rotational degrees of freedom). Most axes motors will be controlled by Galil (using Galil 4400 firmware).<br>
+Some axes motors will be controlled by a Beckhoff system (further details required).<br>
+Sample stack needs to communicate with fast shutter.<br>
+See attachment: [IMAT Sample Positioning System](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_SamplePositioning.pptx) for a diagram. 
