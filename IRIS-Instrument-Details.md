@@ -18,9 +18,9 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold )
-Sumitomo | | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | [see Sumitomo note](#noteSumitomo)
-ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slits note](#noteSlits)
-ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
+Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
+Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
  | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
 ISIS |  | Sample Environment | Various |  | [see Sample Environment note](#noteSampleEnvironment)
 | TBD | TBD | Camera Positioning Robot | TBD | | [see Camera Positioning Robot note](#noteCameraRobot)
@@ -44,3 +44,10 @@ Controls Rotating centre-stick, McLennan-Newport Rotation Stage
 <a name="noteSumitomo"></a>
 ##### Note: Sumitomo #####
 [CCR-64](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled 
+
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
