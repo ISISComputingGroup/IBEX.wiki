@@ -17,16 +17,20 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold )
+Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold)
 Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 ILL?|  | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#noteFurnace)
-Eurotherm | Temperature Controller| All models at ISIS | RS-232 | EPICS | [see Eurotherm  note](#noteEurotherm )
-[CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera2 | | | | [see Messina Camera note](#noteMessinaCamera)
-[CNR](http://tom.its.me.cnr.it/~aliotta/index.html) | Camera Focussing | | | | [see Messina Camera note](#noteMessinaCamera)
-Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | EPICS | [see Eurotherm  note](#noteEurotherm)
+LakeShore | 340 | | RS-232 | EPICS | [see LakeShore note](#noteLakeshore )
+LakeShore | 218 | | RS-232 | EPICS | [see LakeShore note](#noteLakeshore )
+MKS | PDR2000 | Pressure Transducer | RS-232 | EPICS | [see MKS  note](#noteMKS )
+ISIS | Helium 3 Controller | All models at ISIS | RS-232 | EPICS | [see He3 Controller note](#noteHe3Controller)
+ISIS | Helium Level Gauge | All models at ISIS | RS-232 | EPICS | [see He Level Gauge  note](#noteHeLevelGauge)
+ISIS | Exchange Gas Controller | All models at ISIS | RS-232 | EPICS | [see Exchange Gas Controller note](#noteExchangeGas)
+ISIS | CryoValve Controller | All models at ISIS | RS-232 | EPICS | [see CryoValve Controller note](#noteCryovalve)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -57,3 +61,29 @@ Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temp
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
+
+<a name="noteLakeshore"></a>
+##### Note: LakeShore #####
+
+1. 340: _Empty_
+2. 218: Monitors temperature of Analyser Banks
+
+<a name="noteMKS"></a>
+##### Note: MKS PDR2000 Pressure Transducer #####
+Reads Baratron pressure.
+
+<a name="noteHe3Controller"></a>
+##### Note: He3 Controller #####
+Consists of ACM1000 Gauge controller, ACT200H Pump Controller, Neocera LTC-21 Temperature Controller
+
+<a name="noteHeLevelGauge"></a>
+##### Note: He Level Gauge #####
+_Empty_
+
+<a name="noteExchangeGas"></a>
+##### Note: Exchange Gas Controller #####
+_Empty_
+
+<a name="noteCryovalve"></a>
+##### Note: CryoValve Controller #####
+Due to be superseded by the Exchange Gas Controller.
