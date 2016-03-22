@@ -17,8 +17,8 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-ISIS | Pin Hole Selector | | | #265 | [see Pinhole Selector note](#notePinhole)
-ISIS | JAWS | GALIL-based | Ethernet | #178, #179 | [see Jaws note](#noteJaws)
+Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold )
+Sumitomo | | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | [see Sumitomo note](#noteSumitomo)
 ISIS | Incident Slits | GALIL-based | Ethernet | #178, #179 | [see Incident Slits note](#noteSlits)
 ISIS | Monitors |  | | #265 | [see Incident Slits note](#noteMonitors)
  | 7-axis Sample Positioning System | | | #435 | [see Sample Positioning System note](#noteSampleStack)
@@ -35,5 +35,12 @@ Main Detector banks + 2-3 monitors.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-Controls Rotating centre-stick, McLennan?-Newport Rotation Stage 
+Controls Rotating centre-stick, McLennan-Newport Rotation Stage 
 
+<a name="noteLeybold"></a>
+##### Note: Leybold #####
+[CCR-11](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled 
+
+<a name="noteSumitomo"></a>
+##### Note: Sumitomo #####
+[CCR-64](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled 
