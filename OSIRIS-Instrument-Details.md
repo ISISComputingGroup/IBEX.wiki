@@ -30,7 +30,7 @@ Main Detector banks + 2-3 monitors.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-Controls Rotating centre-stick, McLennan-Newport Rotation Stage 
+Controls Rotating centre-stick, McLennan-Newport Rotation Stage, Rotating Polarizer 
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
