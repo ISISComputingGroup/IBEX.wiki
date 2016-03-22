@@ -13,8 +13,8 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS | | 
-[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | 
-[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | 
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | [see Pfeiffer note](#notePfeiffer)
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 [McLennan](http://www.mclennan.co.uk/) | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -27,6 +27,12 @@ Thurlby-Thandar | TSX-1820P | PSU | RS-232 | EPICS | [see Thurlby note](#noteThu
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+
+1. Model TPG 26x
+2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
