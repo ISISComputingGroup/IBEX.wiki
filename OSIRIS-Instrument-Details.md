@@ -49,10 +49,10 @@ Controls Rotating centre-stick, McLennan-Newport Rotation Stage, Rotating Polari
 ##### Note: LakeShore #####
 [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
 
-<a name="noteNeocera "></a>
+<a name="noteNeocera"></a>
 ##### Note: Neocera #####
 _no comment (as yet)_
 
-<a name="noteThurlby  "></a>
+<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 Model number is assumed (need to check and then update this comment).
