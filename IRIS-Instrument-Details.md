@@ -71,7 +71,7 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 
-1. Model 340: _no comment (as yet)_
+1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx):
 2. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
 
 <a name="noteMKS"></a>
