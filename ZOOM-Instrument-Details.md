@@ -15,7 +15,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes
 ISIS | Fast Shutter |  | OMRON |  | Front End 
 ISIS | ISIS Double Disc Chopper | CHOPPER | Ethernet/.NET | ticket:170 | Front End 
  |  | JAWS | | ticket:179, ticket:180 | Front End Vacuum Tank 
- |  | Polariser, guide & collimation unit (PGC) | |  | Front End Vacuum Tank 
+ |  | Polariser, guide & collimation unit (PGC) | |  | Front End Vacuum Tank.  1 horizontal motion axis controlling four 4m evacuated tubes.
  |  | JAWS | | ticket:179, ticket:180 | Front End Vacuum Tank 
  |  | Spin Flipper | |  | Fixed Collimation 
 Delft | Spin Echo control system: [Delft RF Flipper Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/Delft_RF_Flipper_Manual.pdf) | SPIN ECHO | TBD | TBD | Fixed Collimation 
