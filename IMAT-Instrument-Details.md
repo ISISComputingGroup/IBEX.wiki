@@ -46,7 +46,7 @@ IMAT will have three sets of choppers: a double-disk chopper, a T0 chopper and a
 
 <a name="noteBeamAttenuator"></a>
 ##### Note: Beam Attenuator #####
-The purpose of beam attenuator is to protect the sample & camera while either is being positioned.  The time taken to open/close the beam attenuator is about 1s.  Driven by pneumatic actuator between limits (2 limit switches).  Position is In/Out. Must communicate with sample positioner - needs both automatic operation and manual control.  Also communicate with data acqusition (c.f. Pause/resume on SANS2D) and camera system.  See attachment: [IMAT Fast Shutter](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_FastShutter.pptx) for a diagram. **Note:** the beam attenuator was originally known as the "fast shutter", but this name is now deprecated. See also: [IMAT Sample Attenuator Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_SampleAttenuator_M5_computing_minutes_29Oct2014.docx).
+The purpose of beam attenuator is to protect the sample & camera while either is being positioned.  The time taken to open/close the beam attenuator is about 1s.  Driven by pneumatic actuator between limits (2 limit switches).  Position is In/Out. Must communicate with sample positioner - needs both automatic operation and manual control.  Also communicate with data acqusition (c.f. Pause/resume on SANS2D) and camera system.  See [IMAT Fast Shutter](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_FastShutter.pptx) for a diagram. **Note:** the beam attenuator was originally known as the "fast shutter", but this name is now deprecated. See also: [IMAT Sample Attenuator Minutes](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_SampleAttenuator_M5_computing_minutes_29Oct2014.docx).
 
 <a name="noteOMRONplc"></a>
 ##### Note: OMRON PLC #####
@@ -54,15 +54,15 @@ The OMRON PLC will be used to control gate valves and instrument vacuum.  It wil
 
 <a name="notePinhole"></a>
 ##### Note: Pinhole Selector #####
-The Pinhole Selector is a wheel containing mounts for 6 pinhole apertures - set positions for each.  Single axis motion control (stepper motor). Controlled by Galil.  See attachment: [IMAT Pin Hole Selector](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_PinHoleSelector.pptx) for a diagram.  See also: [IMAT Pin Hole Selector Details](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/PinholeSelector_2014.pdf) and [IMAT Pin Hole Selector Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_PinholeSelector_Computing_minutes_28Nov2014.docx).
+The Pinhole Selector is a wheel containing mounts for 6 pinhole apertures - set positions for each.  Single axis motion control (stepper motor). Controlled by Galil.  See [IMAT Pin Hole Selector](hhttp://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_PinHoleSelector.pptx) for a diagram.  See also: [IMAT Pin Hole Selector Details](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/PinholeSelector_2014.pdf) and [IMAT Pin Hole Selector Minutes](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_PinholeSelector_Computing_minutes_28Nov2014.docx).
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-5 x beam-collimating jaw-sets, controlled by Galil. <br>See attachment: [IMAT Jaws & Collimating Slits](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.  See also: [IMAT Jaws/Slits Minutes](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Jaws-Slits_computing_minutes_17Nov2014.docx)
+5 x beam-collimating jaw-sets, controlled by Galil. <br>See [IMAT Jaws & Collimating Slits](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.  See also: [IMAT Jaws/Slits Minutes](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Jaws-Slits_computing_minutes_17Nov2014.docx)
 
 <a name="noteSlits"></a>
 ##### Note: Slits #####
-X-Y slits (2 linear translations), controlled by Galil. <br>See attachment: [IMAT Jaws & Collimating Slits](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.
+X-Y slits (2 linear translations), controlled by Galil. <br>See [IMAT Jaws & Collimating Slits](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_Jaws_Collimating_Slits.pptx) for a diagram.
 
 <a name="noteMonitors"></a>
 ##### Note: Monitors #####
@@ -72,7 +72,7 @@ X-Y slits (2 linear translations), controlled by Galil. <br>See attachment: [IMA
 2. M2 is positioned immediately upstream of the second double-disk chopper.
 3. M3 is positioned immediately downstream of the second double-disk chopper.
 4. M4 is positioned immediately downstream of the pin-hole selector.
-5. M5 is positioned immediately downstream of the beam attenuator.  See attachment: IMAT M5 Monitor for a diagram of the M5 monitor.
+5. M5 is positioned immediately downstream of the beam attenuator.  See [IMAT M5 Monitor](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_M5Monitor.pptx) for a diagram of the M5 monitor.
 6. M6 position - to be communicated. 
 
 <a name="noteSampleStack"></a>
@@ -82,15 +82,15 @@ Lower stack has X, Y & Z translational degrees of freedom, plus rotational degre
 Upper stack will be an "off-the-shelf" tomography stack (3 rotational degrees of freedom). Most axes motors will be controlled by Galil (using Galil 4400 firmware).<br>
 Some axes motors will be controlled by a Beckhoff system (further details required).<br>
 Sample stack needs to communicate with fast shutter.<br>
-See attachment: [IMAT Sample Positioning System](https://trac.isis.rl.ac.uk/ICP/attachment/wiki/IMAT/IMAT_Computing_SamplePositioning.pptx) for a diagram. 
+See [IMAT Sample Positioning System](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_SamplePositioning.pptx) for a diagram. 
 
 <a name="noteSampleEnvironment"></a>
 ##### Note: Sample Environment #####
-For information about the IMAT sample environment see: ​IMAT Sample Environment and IMAT Sample Environment Minutes. 
+For information about the IMAT sample environment see: [​IMAT Sample Environment](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_SampleEnvironment_Dec2014.pdf) and [IMAT Sample Environment Minutes](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_SampleEnvironment_Minutes_17Dec2014.docx). 
 
 <a name="noteCameraRobot"></a>
 ##### Note: Camera Positioning Robot #####
-Details of robot positioning system are yet to be decided.  In practice, control of the camera positioning robot may be handled separately from the instrument control system.  See attachment: IMAT Camera for a illustration of the concept. 
+Details of robot positioning system are yet to be decided.  In practice, control of the camera positioning robot may be handled separately from the instrument control system.  See [IMAT Camera](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_Camera.pptx) for a illustration of the concept. 
 
 <a name="noteBerkeleyCamera"></a>
 ##### Note: Berkeley Camera #####
@@ -98,8 +98,8 @@ Medium resolution CCD Imaging Camera.  The camera is being manufactured by UC(Be
 
 <a name="noteMessinaCamera"></a>
 ##### Note: Messina Camera #####
-High resolution CCD Imaging Camera.  The camera is being manufactured by CNR (University of Messina). Camera is being manufactured by CNR. Control of Andor i334T is via USB 2.0 connector. Camera will have its own control PC. See attachment:IMAT Camera Autofocussing System​ for more details.<br>
-Focussing of camera is performed using a 1 x linear motor, controlled by Newport. See attachment:IMAT Camera Autofocussing System​ for more details.  2 x motors to control mirror tilt.  Further details in the ​camera handbook and ​camera electronics handbook.
+High resolution CCD Imaging Camera.  The camera is being manufactured by CNR (University of Messina). Camera is being manufactured by CNR. Control of Andor i334T is via USB 2.0 connector. Camera will have its own control PC. See [IMAT Camera Autofocussing System​](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/RevSciInstrum_84_093701_IMAT%20Camera.pdf) for more details.<br>
+Focussing of camera is performed using a 1 x linear motor, controlled by Newport. See [IMAT Camera Autofocussing System​](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/RevSciInstrum_84_093701_IMAT%20Camera.pdf)​ for more details.  2 x motors to control mirror tilt.  Further details in the ​[camera handbook](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_CCD_camera_handbook.pdf) and [​camera electronics](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_CCD_camera_electronics_handbook.pdf) handbook.
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -113,4 +113,4 @@ Used to measure load on IMAT sample stack .
 ##### Note: Newport Motor #####
 Newport Linear Stepper Motor. 50mm linear travel. Used to focus CNR camera.
 Does this motor have its own controller h/w, or does it need a separate controller?
-Further details in the ​camera handbook and ​camera electronics handbook.
+Further details in the [camera handbook](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_CCD_camera_handbook.pdf) and [​camera electronics](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_CCD_camera_electronics_handbook.pdf) handbook.
