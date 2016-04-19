@@ -2,11 +2,9 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 The [IMAT](http://www.isis.stfc.ac.uk/instruments/imat/imat8259.html) web page describes the background to the instrument.  Additional material is also available on the [IMAT sharepoint](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/IMAT/Forms/AllItems.aspx).
 
-Slides sets from IMAT operational review of 21st May 2014 are available: ?Intro, ?Science, ?Engineering.
+Slides sets from IMAT operational review of 21st May 2014 are available: [Intro](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/IMAT/Reviews/IMAT%20Operational%20Review%20intro.pdf), [Science](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/IMAT/Reviews/IMAT%20Operational%20Review%20-Science.pdf), [Engineering](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/IMAT/Reviews/IMAT%20Operational%20Review%20-%20Main.pdf).
 
-The attachment IMAT Overview provides an overview of the IMAT system from a computing/control perspective.
-
-First neutrons on IMAT are due in August 2015 (see ?Phase II Delivery Report 03 09 14).
+The presentation [IMAT Overview](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_Computing_Overview.pptx) provides an overview of the IMAT system from a computing/control perspective.
 
 ## Control System ##
 IMAT will use the IBEX control system.
