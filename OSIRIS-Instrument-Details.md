@@ -57,8 +57,8 @@ _no comment (as yet)_
 ##### Note: Thurlby #####
 Model number is assumed (need to check and then update this comment).
 
-## OSIRIS Configs ##
-Over the years, OSIRIS has built up a significant collection of configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  The current list of OSIRIS configs is listed on [trac](https://trac.isis.rl.ac.uk/ICP/wiki/OSIRIS).
+## OSIRIS SECI Configs ##
+Over the years, OSIRIS has built up a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  The config files are located in the folder `SECI\Configurations\` on the control server and have the extension `.conf`.  Sub-configuration files have the extension `.comp` (component).  The files with numbers as extensions (`.1`,`.2`,`.3`,etc.) are backups of the configuration and sub-configuration files.  The current list of OSIRIS configs is listed on [trac](https://trac.isis.rl.ac.uk/ICP/wiki/OSIRIS).
 
 
 ## OSIRIS Genie Scripts ##
