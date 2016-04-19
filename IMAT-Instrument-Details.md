@@ -10,7 +10,7 @@ The presentation [IMAT Overview](http://www.facilities.rl.ac.uk/isis/computing/I
 IMAT will use the IBEX control system.
 
 ## Data Collection ##
-Discussions regarding IMAT data collection requirements are documented in ?Minutes (15/10/2014) and ?Minutes (28/04/2015). The ?proposed file formats are also documented.
+Discussions regarding IMAT data collection requirements are documented in [Minutes (15/10/2014)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_DataCollection_Storage_Minutes_15Oct2014.pdf) and [Minutes (28/04/2015)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_DataCollection_CCDcamera_28April2015_Notes.docx). The [proposed file formats](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_DataCollection_Format_proposal_v2.docx) are also documented.
 
 ## IMAT Equipment ##
 The equipment listed below is used on IMAT. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
