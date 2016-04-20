@@ -23,9 +23,9 @@ Delft | Spin Echo| Spin Echo control system| TBD | TBD |[see Spin Echo System no
  |  | Alignment Laser | |  |[see Alignment Laser note](#noteLaser)
  |  | JAWS | | #179, #180 |
 [JJ XRAY](http://www.jjxray.dk/) | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf) | Sample Stack | | #304 |[see JJ X-Ray note](#noteJJXray)
- | Sample Stack Translation (across beam) |  | |  |[see SampleStack note](#noteSampleStack)
-ISIS | Sample Stack Translation (along beam) |  ||  |Driven by [Beckhoff](#noteBeckhoff)?
-ISIS | [TwoTierSampleChanger](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger) - possibly | Sample Changer || |[see SampleChanger note](#noteSampleChanger)
+ | Translation (across beam) | Sample Stack | |  |[see SampleStack note](#noteSampleStack)
+ISIS | Translation (along beam) | Sample Stack ||  |Driven by [Beckhoff](#noteBeckhoff)?
+ISIS | [Two Tier](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger) - possibly | Sample Changer || |[see SampleChanger note](#noteSampleChanger)
  |  | Pneumatic Shutter | OMRON |  |[see Pneumatic Shutter note](#notePneumaticShutter)
 ISIS | Tank Translation |  ||  |[see Tank Translation note](#noteTankTranslate)<br>Driven by [Beckhoff](#noteBeckhoff)?
  |  | In/Out Monitor | | #267 |[see Monitor note](#noteMonitor)
