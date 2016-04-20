@@ -26,7 +26,7 @@ The current state of the sample changer, i.e. which rack type is loaded into eac
 Putting to the PV `SAMPCHNG:RECALC` will cause these files to be read and a new sample position lookup file to be generated and loaded. This can be done by pressing recalculate in the Sample Changer OPI.
 
 ### Limiting an axis range of travel
-Please see the following page for guidance: Limits
+Please see the following page for guidance: [Limits](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control-Limits)
 
 ### Defining a Home Position for an axis
-Please see the following page for guidance: Home 
+Please see the following page for guidance: [Home](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control-Home)
