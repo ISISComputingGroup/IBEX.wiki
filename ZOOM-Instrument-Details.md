@@ -12,59 +12,59 @@ The equipment listed below is to be used on ZOOM. Please add new information (e.
 
 Manufacturer | Model | Type | Connection | Driver | Notes
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | Fast Shutter |  | OMRON |  | Front End 
-ISIS | ISIS Double Disc Chopper | CHOPPER | Ethernet/.NET | #170 | Front End 
- |  | JAWS | | #179, #180 | Front End Vacuum Tank 
- |  | Polariser, guide & collimation unit (PGC) | |  | Front End Vacuum Tank.  1 horizontal motion axis controlling four 4m evacuated tubes.
- |  | JAWS | | #179, #180 | Front End Vacuum Tank 
- |  | Spin Flipper | |  | Fixed Collimation 
-Delft | Spin Echo control system: [Delft RF Flipper Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/Delft_RF_Flipper_Manual.pdf) | SPIN ECHO | TBD | TBD | Fixed Collimation 
- |  | JAWS | | #179, #180 | Fixed Collimation 
- |  | Alignment Laser | |  | Blockhouse 
- |  | JAWS | | #179, #180 | Blockhouse 
-[JJ XRAY](http://www.jjxray.dk/) | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf) | Sample Stack | | #304 | Blockhouse 
- | Sample Stack Translation (across beam) |  | |  | Blockhouse 
-ISIS | Sample Stack Translation (along beam) |  | [#Beckhoff Beckhoff] |  | Blockhouse 
- |  | Pneumatic Shutter | OMRON |  | Blockhouse 
-ISIS | Tank Translation |  | [#Beckhoff Beckhoff] |  | Blockhouse 
- |  | In/Out Monitor | | #267 | Tank 
- |  | JAWS | | #179, #180 | Tank 
- |  | Detector Motion System (DMS) | |  | Tank 
-ISIS | DAE (2 or 3?) | Detector Electronics | Ethernet | #219 | Screened Room 
-[CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | ticket:214 | Screened Room 
-OMRON |  | PLC | Ethernet | FINS, #217 | TBC 
-[GALIL](http://www.galilmc.com/) | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS | Blockhouse x 1, Mezzanine x 4 
-[BECKHOFF](http://www.beckhoff.co.uk/) |  | Motion Controller | TBC |  | TBC 
-[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS VACUUM SYSTEM | RS232 | ticket:218 | TBC - alongside PLCs 
-[JULABO](http://www.julabo.com/us?p=1) | TBC | Water Bath | RS232 | #187, #188 | TBC 
- |  | PSU | TBC |  | TBC 
-[OXFORD INSTRUMENTS](http://www.oxford-instruments.com/products) | ITC503 | Temp Controller | RS232 |  | TBC 
-[OXFORD INSTRUMENTS](http://www.oxford-instruments.com/products) | ILM200 series | Helium Level Meter | RS232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) |  
-[EUROTHERM](http://www.eurotherm.co.uk/) | All models at ISIS | Temp Controller | RS232 | [ EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | TBC 
-[THURLBY](http://www.tti-test.com/) | [EX355P](http://www.tti-test.com/products-tti/text-pages/psu-ex355p.htm) | DC Power Supply | RS232 | #156 | TBC 
-[KEPCO](http://www.kepcopower.com/bop.htm) | TBC | Bi-Polar Power Supply | RS232 | #189 | TBC 
-[TEKTRONIX](http://www.tek.com/oscilloscope#all) | [MSO 4104B](http://www.tek.com/oscilloscope/mso4000-dpo4000) | Oscilloscope | Ethernet | #234 | TBC 
-[TEKTRONIX](http://www.tek.com/function-generator) | [AFG 3022B](http://www.tek.com/datasheet/signal-generator/afg3000-function-generator-arbitrary-function-generators) | Function Generator | Ethernet | #237 | TBC 
- |  | Sample Changer | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) | [[wiki:TwoTierSampleChanger]] - possibly | Sample Area 
-[PI](http://www.physikinstrumente.com/en/index.php) | Rotation Stage | Nano-positioning Rotation Stage | RS232 | [AFG 3022B](http://www.physikinstrumente.com/en/products/prdetail.php?sortnr=1100018) [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Physik%20Instrumente) | TBC 
-[BIO-LOGIC](http://www.bio-logic.info/) |  | Stopped Flow Cell | RS232 |  | TBC 
- | 17T Cryomag | Super conducting magnet | RS232 |  | TBC 
-[Scientific Magnetics](http://www.scientificmagnetics.co.uk/) |  | 3 Axis Super conducting magnet & VTI | RS232 |  | TBC 
-[LAKESHORE](http://www.lakeshore.com/Pages/Home.aspx) | All models at ISIS |  | TBC |  | TBC 
-SYRINGE PUMPS |  |  | RS232 |  | TBC 
-[HITACHI](http://www.hitachi-hightech.com/global/about/corporate/group/hhs/)] | L-7100 | HPLC Pump | RS232 |  | TBC 
-[Thermo Scientific (Haake)](http://www.thermoscientific.com/en/products/baths.html) |  | Water Bath | RS232 |  | TBC 
-[HUBER](http://www.xhuber.de/en/home/) |  | Sample Stack | RS232 |  | TBC 
-Thar |  | Pressure Cell | TBC |  | TBC 
-[Goudsmit](http://www.goudsmit-magnetics.nl/NL/) | 1T Magnet | Magnet | TBC |  | TBC 
-[Anton Paar](http://www.anton-paar.com/uk-en/products/group/rheometer/) |  | Rheometer |  |  | TBC 
-ISIS |  | Couette Cell | [#MCLENNAN MCLENNAN] |  | TBC 
-[MCLENNAN](http://www.mclennan.co.uk/) |  | Motion Controller | RS232 |  | TBC 
- |  | T-Jump Cell | RS232 |  | TBC 
- | Dynamic Light Scattering | DLS | TBC |  | TBC 
- |  | Raman Spectroscopy | TBC |  | TBC 
-[LINKAM](http://www.linkam.co.uk/) |  |  | RS232 |  | TBC 
-[KEITHLEY](http://www.keithley.co.uk/) | All models in use at ISIS |  | RS232, USB |  | TBC 
+ISIS | Fast Shutter |  | OMRON |  |[see Fast Shutter note](#noteFastShutter)
+ISIS |Double Disc Chopper | CHOPPER | Ethernet/.NET | #170 |[see ISIS Double Disk Chopper note](#noteDDChopper)
+ |  | JAWS | | #179, #180 |[see Jaws note](#noteJaws)
+ |  | Polariser, guide & collimation unit (PGC) | |  |[see Polariser, Guide & Collimator note](#notePGC)
+ |  | JAWS | | #179, #180 |
+ |  | Spin Flipper | |  |[see SpinFlipper note](#noteSpinFlipper)
+Delft | Spin Echo| Spin Echo control system| TBD | TBD |[see Spin Echo System note](#noteSpinEcho)
+ |  | JAWS | | #179, #180 |
+ |  | Alignment Laser | |  |[see Alignment Laser note](#noteLaser)
+ |  | JAWS | | #179, #180 |
+[JJ XRAY](http://www.jjxray.dk/) | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf) | Sample Stack | | #304 |[see JJ X-Ray note](#noteJJXray)
+ | Sample Stack Translation (across beam) |  | |  |[see SampleStack note](#noteSampleStack)
+ISIS | Sample Stack Translation (along beam) |  ||  |Driven by [Beckhoff](#noteBeckhoff)?
+ISIS |  | Sample Changer || [[wiki:TwoTierSampleChanger]] - possibly |[see SampleChanger note](#noteSampleChanger)
+ |  | Pneumatic Shutter | OMRON |  |[see Pneumatic Shutter note](#notePneumaticShutter)
+ISIS | Tank Translation |  ||  |[see Tank Translation note](#noteTankTranslate)<br>Driven by [Beckhoff](#noteBeckhoff)?
+ |  | In/Out Monitor | | #267 |[see Monitor note](#noteMonitor)
+ |  | JAWS | | #179, #180 |
+ |  | Detector Motion System (DMS) | |  |[see Detector Motion System (DMS) note](#noteDMS)
+ISIS | DAE (2 or 3?) | Detector Electronics | Ethernet | #219 |[see DAE note](#noteDAE)
+[CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | #214 |[see CAEN HT note](#noteCAEN)
+OMRON |  | PLC | Ethernet | FINS, #217 |[see OMRON PLC note](#noteOMRON)
+[GALIL](http://www.galilmc.com/) | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS |[see Galil note](#noteGalil)
+[BECKHOFF](http://www.beckhoff.co.uk/) |  | Motion Controller | TBC |  |[see Beckhoff note](#noteBeckhoff)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS VACUUM SYSTEM | RS232 | #218 |[see Pfeiffer note](#notePfeiffer)
+[JULABO](http://www.julabo.com/us?p=1) | TBC | Water Bath | RS232 | #187, #188 |[see Julabo note](#noteJulabo)
+ |  | PSU | TBC |  |[see Power Supply Unit note](#notePSU)
+[OXFORD INSTRUMENTS](http://www.oxford-instruments.com/products) | ITC503 | Temp Controller | RS232 |  |[see Oxford Instruments Temperature Controller note](#noteOI_ITC503)
+[OXFORD INSTRUMENTS](http://www.oxford-instruments.com/products) | ILM200 series | Helium Level Meter | RS232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) |[see Oxford Instruments Helium Level Meter note](#noteOI_ILM200)
+[EUROTHERM](http://www.eurotherm.co.uk/) | All models at ISIS | Temp Controller | RS232 | [ EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) |[see Eurotherm note](#noteEurotherm)
+[THURLBY](http://www.tti-test.com/) | [EX355P](http://www.tti-test.com/products-tti/text-pages/psu-ex355p.htm) | DC Power Supply | RS232 | #156 |[see Thurlby note](#noteThurlby)
+[KEPCO](http://www.kepcopower.com/bop.htm) | TBC | Bi-Polar Power Supply | RS232 | #189 |[see Pfeiffer note](#notePfeiffer)
+[TEKTRONIX](http://www.tek.com/oscilloscope#all) | [MSO 4104B](http://www.tek.com/oscilloscope/mso4000-dpo4000) | Oscilloscope | Ethernet | #234 |[see KEPCO note](#noteKEPCO)
+[TEKTRONIX](http://www.tek.com/function-generator) | [AFG 3022B](http://www.tek.com/datasheet/signal-generator/afg3000-function-generator-arbitrary-function-generators) | Function Generator | Ethernet | #237 |[see Tektronix note](#noteTektronix)
+[PI](http://www.physikinstrumente.com/en/index.php) | Rotation Stage | Nano-positioning Rotation Stage | RS232 |  |[see Physik Instrument note](#notePI_Nano)
+[BIO-LOGIC](http://www.bio-logic.info/) |  | Stopped Flow Cell | RS232 |  |[see BioLogic note](#noteBioLogic)
+ | 17T Cryomag | Super conducting magnet | RS232 |  |
+[Scientific Magnetics](http://www.scientificmagnetics.co.uk/) |  | 3 Axis Super conducting magnet & VTI | RS232 |  |[see Scientific Magnetics note](#noteSciMag)
+[LAKESHORE](http://www.lakeshore.com/Pages/Home.aspx) | All models at ISIS |  | TBC |  |[see Lakeshore note](#noteLakeshore)
+SYRINGE PUMPS |  |  | RS232 |  |[see Pfeiffer note](#noteSyringePumps)
+[HITACHI](http://www.hitachi-hightech.com/global/about/corporate/group/hhs/)] | L-7100 | HPLC Pump | RS232 |  |[see Hitachi note](#noteHitachi)
+[Thermo Scientific (Haake)](http://www.thermoscientific.com/en/products/baths.html) |  | Water Bath | RS232 |  |[see Thermo Scientific (Haake) note](#noteHaake)
+[HUBER](http://www.xhuber.de/en/home/) |  | Sample Stack | RS232 |  |[see HUBER note](#noteHuber)
+Thar |  | Pressure Cell | TBC |  |[see Thar note](#noteThar)
+[Goudsmit](http://www.goudsmit-magnetics.nl/NL/) | 1T Magnet | Magnet | TBC |  |[see Goudsmit note](#noteGoudsmit)
+[Anton Paar](http://www.anton-paar.com/uk-en/products/group/rheometer/) |  | Rheometer |  |  |[see Pfeiffer note](#noteAntonPaar)
+ISIS |  | Couette Cell ||  |[see ISIS Couette Cell note](#noteCouette)
+[MCLENNAN](http://www.mclennan.co.uk/) |  | Motion Controller | RS232 |  |[see McLennan note](#noteMcLennan)
+ |  | T-Jump Cell | RS232 |  |[see T-JumpCell note](#noteTJumpCell)
+ | Dynamic Light Scattering | DLS | TBC |  |[see Dynamic Light Scattering (DLS) note](#noteDLS)
+ |  | Raman Spectroscopy | TBC |  |[see Raman Spectroscopy  note](#noteRaman)
+[LINKAM](http://www.linkam.co.uk/) |  |  | RS232 |  |[see Linkam note](#noteLinkam)
+[KEITHLEY](http://www.keithley.co.uk/) | All models in use at ISIS |  | RS232, USB |  |[see Keithley note](#noteKeithley)
 
 <a name="noteFastShutter"></a>
 ##### Note: Fast Shutter #####
@@ -101,6 +101,7 @@ Due: Day 1<br>
 ##### Note: Spin Echo System #####
 Location: Fixed Collimation<br>
 [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+[Delft RF Flipper Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/Delft_RF_Flipper_Manual.pdf)<br>
 This is reliant on the test on LARMOR being successful, otherwise will be a new design<br>
 
 <a name="noteLaser"></a>
@@ -354,5 +355,3 @@ There are VIs for this<br>
 Model: all models in use at ISIS<br>
 Location: TBC<br>
 There are VIs for this<br>
-
-
