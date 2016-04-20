@@ -16,7 +16,7 @@ ISIS |Mk3 Chopper | CHOPPER | Ethernet/.NET | #170 |[see ISIS Mk3 Chopper note](
  |  | Spin Flipper | |  |[see SpinFlipper note](#noteSpinFlipper)
 Delft | Spin Echo| Spin Echo control system| TBD | TBD |[see Spin Echo System note](#noteSpinEcho)
 [JJ XRAY](http://www.jjxray.dk/) | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf) | Sample Stack | | #304 |[see JJ X-Ray note](#noteJJXray)
-ISIS | [Two Tier](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger) - possibly | Sample Changer || |[see SampleChanger note](#noteSampleChanger)
+ISIS | [Two Tier](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger) | Sample Changer || |[see SampleChanger note](#noteSampleChanger)
  |  | In/Out Monitor | | #267 |[see Monitor note](#noteMonitor)
 ISIS | DAE 3 | Detector Electronics | Ethernet | #219 |[see DAE note](#noteDAE)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | #214 |[see CAEN HT note](#noteCAEN)
