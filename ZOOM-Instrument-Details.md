@@ -66,3 +66,286 @@ ISIS |  | Couette Cell | [#MCLENNAN MCLENNAN] |  | TBC
 [LINKAM](http://www.linkam.co.uk/) |  |  | RS232 |  | TBC 
 [KEITHLEY](http://www.keithley.co.uk/) | All models in use at ISIS |  | RS232, USB |  | TBC 
 
+<a name="noteFastShutter"></a>
+##### Note: Fast Shutter #####
+Location: Front End
+As used on: SANS2D
+Due: Day 1
+
+<a name="noteDDChopper"></a>
+##### Note: ISIS Double Disk Chopper #####
+Location: Front End
+As used on: SANS2D
+Due: Day 1
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Location: Front End Vacuum Tank
+As used on: Many instruments
+Due: Day 1
+Testing Summer 2015
+
+<a name="notePGC"></a>
+##### Note: Polariser, Guide & Collimator #####
+Location: Front End Vacuum Tank
+Due: Day 1
+1 horizontal motion axis controlling four 4m evacuated tubes
+
+<a name="noteSpinFlipper"></a>
+##### Note: SpinFlipper #####
+Location: Fixed Collimation
+Due: Day 1
+4m evacuated tube & Spin-flipper unit
+
+<a name="noteSpinEcho"></a>
+##### Note: Spin Echo System #####
+Location: Fixed Collimation
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+This is reliant on the test on LARMOR being successful, otherwise will be a new design
+
+<a name="noteLaser"></a>
+##### Note: Alignment Laser #####
+Location: Blockhouse
+Due: Day 1
+Single in/out axis
+
+<a name="noteJJXray"></a>
+##### Note: JJ X-Ray #####
+Location: Blockhouse
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+Due: Day 1
+
+<a name="noteSampleStack"></a>
+##### Note: SampleStack #####
+Location: Blockhouse
+Due: Day 1
+1. Across beam: Alignement stage for reproducability
+2. Along beam: Monitoring only, no control required
+
+<a name="notePneumaticShutter"></a>
+##### Note: Pneumatic Shutter #####
+Location: Blockhouse
+As used on: SANS2D
+Due: Day 1
+
+<a name="noteTankTranslate"></a>
+##### Note: Tank Translation #####
+Location: Blockhouse
+Due: Day 1
+Monitoring only, no control required
+
+<a name="noteMonitor"></a>
+##### Note: Monitor #####
+Tank
+In/Out positioning.  [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details),others
+Due: Day 1
+
+<a name="noteDMS"></a>
+##### Note: Detector Motion System (DMS) #####
+Tank
+Due: Day 1
+7 axes consisting of:
+1. Baffle
+1. Detector translation
+1. Strip Beam Stop
+1. 2x Disk Beam stop - x and y movement (total: 4 axes)
+Testing Summer 2015 without computing control, but webcam support required.
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+Screened Room
+As used on: Many instruments
+Due: Day 1
+<a name="noteCAEN"></a>
+##### Note: CAEN HT #####
+Screened Room
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteOMRON"></a>
+##### Note: OMRON PLC #####
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)
+There are up to three functions for the PLC(s) - exactly which are to be included in the computing control is TBC
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+Location: Blockhouse x 1, Mezzanine x 4
+As used on: Many instruments
+Due: Day 1
+There are at present 39 axes to be controlled via Galil
+
+<a name="noteBeckhoff"></a>
+##### Note: Beckhoff #####
+Location: TBC
+[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)
+Control of the 2 axis is NOT required via the Beckhoff system, monitoring of the locations is - a read only driver will be required
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+Location: TBC - alongside PLCs
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)
+Due: Day 1
+
+<a name="noteJulabo"></a>
+##### Note: Julabo #####
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+Due: Day 1
+
+<a name="notePSU"></a>
+##### Note: Power Supply Unit #####
+Location: TBC
+Due: Day 1
+This is to control a magnet which will be linked to the interlocks, but there are no details at present
+
+<a name="noteOI_ITC503"></a>
+##### Note: Oxford Instruments Temperature Controller #####
+Model: ITC503
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteOI_ILM200"></a>
+##### Note: Oxford Instruments Helium Level Meter #####
+Model: ILM200 series
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Model: all models at ISIS
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+Due: Day 1
+
+<a name="noteThurlby"></a>
+##### Note: Thurlby #####
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteKEPCO"></a>
+##### Note: KEPCO #####
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteTektronix"></a>
+##### Note: Pfeiffer #####
+1. Model: Oscilloscope
+1. Model: Function Generator
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteSampleChanger"></a>
+##### Note: SampleChanger #####
+Sample Area
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+Due: Day 1
+Same as As used on: SANS2D/LARMOR, translations done via sample stack
+
+<a name="notePI_Nano"></a>
+##### Note: Physik Instrument #####
+Model: Nano-positioning Rotation Stage
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteBioLogic"></a>
+##### Note: BioLogic #####
+Model: Stopped Flow Cell 
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteSciMag"></a>
+##### Note: Scientific Magnetics #####
+Model: 3 Axis Super conducting magnet & VTI
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteLakeshore"></a>
+##### Note: Lakeshore #####
+Model: all models at ISIS
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteSyringePumps"></a>
+##### Note: Pfeiffer #####
+Model: all models at ISIS
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteHitachi"></a>
+##### Note: Hitachi #####
+Model: L-7100, HPLC pump
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteHaake"></a>
+##### Note: Thermo Scientific (Haake) #####
+Model: Water bath
+Location: TBC
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)
+
+<a name="noteHuber"></a>
+##### Note: HUBER #####
+Model: Sample Stack
+As used on: SANS2D
+Location: TBC
+
+<a name="noteThar"></a>
+##### Note: Thar #####
+Model: Pressure Cell
+Location: TBC
+As used on: SANS2D, LOQ
+
+<a name="noteGoudsmit"></a>
+##### Note: Goudsmit #####
+Model: 1T Magnet
+Location: TBC
+As used on: SANS2D, LOQ
+
+<a name="noteAntonPaar"></a>
+##### Note: Pfeiffer #####
+Model: Rheometer
+Location: TBC
+As used on: SANS2D
+Currently controlled from a seperate PC
+
+<a name="noteCouette"></a>
+##### Note: ISIS Couette Cell #####
+Location: TBC
+LOQ
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+Location: TBC
+As used on: Many instruments
+
+<a name="noteTJumpCell"></a>
+##### Note: T-JumpCell #####
+Location: TBC
+LOQ
+
+<a name="noteDLS"></a>
+##### Note: Dynamic Light Scattering (DLS) #####
+Location: TBC
+As used on: SANS2D
+There is an interaction with a LabVIEW function that ought to be reproduced.
+
+<a name="noteRaman"></a>
+##### Note: Raman Spectroscopy  #####
+Location: TBC
+INTER
+This may not have an existing interface, and may not need one
+
+<a name="noteLinkam"></a>
+##### Note: Linkam #####
+Location: TBC
+There are VIs for this
+
+<a name="noteKeithley"></a>
+##### Note: Keithley #####
+Model: all models in use at ISIS
+Location: TBC
+There are VIs for this
