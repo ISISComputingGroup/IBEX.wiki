@@ -252,6 +252,7 @@ Same as As used on: SANS2D/LARMOR, translations done via sample stack<br>
 <a name="notePI_Nano"></a>
 ##### Note: Physik Instrument #####
 Model: Nano-positioning Rotation Stage<br>
+[PI Software](http://www.physikinstrumente.com/en/products/prdetail.php?sortnr=1100018), [EPICS driver](http://www.aps.anl.gov/epics/modules/manufacturer.php#Physik%20Instrumente)<br>
 Location: TBC<br>
 [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
