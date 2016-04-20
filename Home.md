@@ -9,11 +9,12 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument | Instrument | Instrument
 ------------ | ------------- | -------------
-ALF | [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details| TBD
+ALF | [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details) | TBD
 CHIPIR | [OSIRIS](https://github.com/ISISComputingGroup/IBEX/wiki/OSIRIS-Instrument-Details)| TBD
 [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details) | WISH | TBD
 [IRIS](https://github.com/ISISComputingGroup/IBEX/wiki/IRIS-Instrument-Details)| [ZOOM](https://github.com/ISISComputingGroup/IBEX/wiki/ZOOM-Instrument-Details) | TBD
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
+
 1. [Two Tier Sample Changer](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger)
