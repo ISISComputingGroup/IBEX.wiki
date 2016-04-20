@@ -7,7 +7,7 @@
 
 To limit a range of motion for a particular axis, follow the steps outlined below:
 
-1. Click on the relevant piece of hardware in the synoptic display to bring up the ![Sample Stack Details][Sample_Stack_Details] page showing the individual axes of the sample stack.
+1. Click on the relevant piece of hardware in the synoptic display to bring up the ![alt text](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/Motion_Control_Sample_Stack_Details.png "Sample Stack") OPI showing the individual axes of the sample stack.
 1. Click on the "View Motors" button to bring up the screen showing more ![All Axis Details][All_Axis_Details].
 1. Click on the "More Details..." button for the relevant axis ![Axis Details][Axis_Details] to go to its configuration page.
 1. On the screen that appears, enter the desired maximum limit in the "Hi Limit" box in the "User" column, and the minimum limit in the corresponding "Lo Limit" box.
