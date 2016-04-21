@@ -26,6 +26,8 @@ OMRON |  | PLC | TCP/FINS | #217 |[see OMRON PLC note](#noteOMRON)
 [Julabo](http://www.julabo.com/us?p=1) | [FL300](http://www.julabo.de/en/products/recirculating-coolers/fl300-recirculating-cooler) | Water Bath | RS232 | #187 |[see Julabo note](#noteJulabo)
 [Julabo](http://www.julabo.com/us?p=1) | [FP50](http://www.julabo.de/en/products/refrigerated-circulators/refrigerated-heating-circulators) | Water Bath | RS232 | #188 |[see Julabo note](#noteJulabo)
 [Eurotherm](http://www.eurotherm.co.uk/) | All models at ISIS | Temp Controller | RS232 | [ EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) |[see Eurotherm note](#noteEurotherm)
+[Oxford Instruments](http://www.oxford-instruments.com/products) | ITC503 | Temp Controller | RS232 |  |[see Oxford Instruments Temperature Controller note](#noteOI_ITC503)
+[Oxford Instruments](http://www.oxford-instruments.com/products) | ILM200 series | Helium Level Meter | RS232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) |[see Oxford Instruments Helium Level Meter note](#noteOI_ILM200)
 [Thurlby](http://www.tti-test.com/) | [EX355P](http://www.tti-test.com/products-tti/text-pages/psu-ex355p.htm) | DC Power Supply | RS232 | #156 |[see Thurlby note](#noteThurlby)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #189 |[see Kepco note](#noteKepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 50M | Bi-Polar Power Supply | RS232 | #189 |[see Kepco note](#noteKepco)
@@ -97,6 +99,17 @@ Due: Day 1<br>
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
 Model: all models at ISIS<br>
+
+<a name="noteOI_ITC503"></a>
+##### Note: Oxford Instruments Temperature Controller #####
+Model: ITC503<br>
+Location: TBC<br>
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+
+<a name="noteOI_ILM200"></a>
+##### Note: Oxford Instruments Helium Level Meter #####
+Model: ILM200 series<br>
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
