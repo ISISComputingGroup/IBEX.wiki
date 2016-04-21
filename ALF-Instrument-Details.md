@@ -10,3 +10,30 @@ ALF will use the IBEX control system.
 
 ### ALF Equipment
 The equipment listed below is used on ALF. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table). 
+
+Manufacturer | Model | Type | Connection | Driver | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | #219 |[see DAE note](#noteDAE)
+[Galil](http://www.galilmc.com/) | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS |[see Galil note](#noteGalil)
+ |  | JAWS | | #179, #180 |[see Jaws note](#noteJaws)
+unknown | 6-axis | Goniometer |  |  |[see Goniometer note](#noteGoniometer)
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+Location: Screened Room<br>
+DAE-2
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+Model: [DMC2280](http://www.galilmc.com/products/dmc-22x0.php)
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Location: various<br>
+Driven by [Galils](#noteGalil)
+
+<a name="noteGoniometer"></a>
+##### Note: Goniometer #####
+Model: 6-axis Goniometer, unknown model & manufacturer.<br>
+Driven by [Galils](#noteGalil)<br>
+See [ALF Goniometer Axes](https://github.com/ISISComputingGroup/IBEX/wiki/ALF-Goniometer-Axes) for details of how the Goniometer is set up and configured.
