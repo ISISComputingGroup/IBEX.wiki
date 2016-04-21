@@ -19,8 +19,8 @@ For example, if setting the home position for the first axis on the first contro
 
 Still in the terminal, check the value has been set by typing:
 
-   caget machinename:username:MOT:MTRxxyy_HOMEVAL_MON
+    caget machinename:username:MOT:MTRxxyy_HOMEVAL_MON
 
 substituting the appropriate values as before.
 
-N.B. There is currently no method to set the home position graphically, on the "motor details" screen for example, although this facility is planned for the near future.
+**N.B.** There is currently no method to set the home position graphically, on the "motor details" screen for example, although this facility is planned for the near future.
