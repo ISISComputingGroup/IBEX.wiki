@@ -104,12 +104,10 @@ Model: all models at ISIS<br>
 ##### Note: Oxford Instruments Temperature Controller #####
 Model: ITC503<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteOI_ILM200"></a>
 ##### Note: Oxford Instruments Helium Level Meter #####
 Model: ILM200 series<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
