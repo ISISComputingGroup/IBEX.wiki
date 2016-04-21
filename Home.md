@@ -18,4 +18,4 @@ CHIPIR | [OSIRIS](https://github.com/ISISComputingGroup/IBEX/wiki/OSIRIS-Instrum
 In this section we document information about specific devices attached to individual instruments.
 
 1. [Two Tier Sample Changer](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger)
-1. [Motion Control: Set Points & Limits](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control-Limits)
+1. [Motion Control: Set Points & Limits](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control)
