@@ -23,11 +23,11 @@ Acceleration | 4000 | 4000 | 4000 | 4000 | 8192 | 2048
 Deceleration | 4000 | 4000 | 4000 | 4000 | 8192 | 2048
 Speed | 700 | 2000 | 2000 | 2000 | 2048 | 4096
 LabVIEW Motor Steps per Unit | 1358 | 1719 | 640 | 640 | 756 | 641
-Motor Type | Reverse Active High | Reverse Active High | Reverse Active High | Forward Active High | Forward Active High | Forward Active High
+Motor Type | Reverse<br>Active<br>High | Reverse<br>Active<br>High | Reverse<br>Active<br>High | Forward<br>Active<br>High | Forward<br>Active<br>High | Forward<br>Active<br>High
 Encoder Present | Yes | Yes | Yes | Yes | Yes | Yes
 LabVIEW Encoder Steps per Unit | 842 | 1074 | 400 | 400 | 472 | 400
 Encoder Type | Normal Quadrature | Normal Quadrature | Normal Quadrature | Reverse Quadrature | Normal Quadrature | Reverse Quadrature
-Home Method | Forward Limit | Forward Limit | Forward Limit | Forward Limit | None Available | Reverse Limit
+Home Method | Forward<br>Limit | Forward<br>Limit | Forward<br>Limit | Forward<br>Limit | None<br>Available | Reverse<br>Limit
 Home Value | 25.4 | 27.6 | 55.6 | 57.922 | N/A | 0
 Max from Home | 25.4 | 27.6 | 55.6 | 57.5 | N/A | 200
 Min from Home | -25.4 | -27.6 | -55.6 | -57.5 | N/A | 0
