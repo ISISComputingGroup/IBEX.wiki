@@ -12,7 +12,7 @@ The equipment listed below is used on CHIPIR. Please add new information (e.g. n
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#noteGalil)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)
 [HAMEG](https://www.rohde-schwarz.com/general_information/hameg/rohde-schwarz-company_230166.html) | HM8123 | Gated Counter |  |  | [see HAMEG note](#noteHAMEG)
 [AGILENT](http://www.home.agilent.com/agilent/home.jspx?cc=GB&lc=eng) | E3613A | PSU |  |  | [see Agilent note](#noteAgilent)
 [AGILENT](http://www.home.agilent.com/agilent/home.jspx?cc=GB&lc=eng) | 33220A | Function Generator |  |  | [see Agilent note](#noteAgilent)
