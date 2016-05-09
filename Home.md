@@ -1,4 +1,5 @@
-Welcome to the IBEX/ICP wiki!  
+> [Wiki](Home) ▸ [Project Overview](Project-Overview) ▸ **High 
+
 These pages are used to document information about the IBEX project (formerly known as the Instrument Control Project) at ISIS.  If you are looking for information about developing for or with IBEX, please consult the [IBEX Developer's Manual](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki).
 
 ## Project Vision ##
