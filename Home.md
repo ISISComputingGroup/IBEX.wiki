@@ -17,8 +17,8 @@ Instrument Details | Currently Running ([[Build Number|Releases]]) | Notes
 [[IMAT|IMAT-Instrument-Details]] | b1d0762 | None |
  WISH | Unknown | None |
 [[IRIS|IRIS-Instrument-Details]] | Unknown | None |
-[[ZOOM|ZOOM-Instrument-Details]] | d74f349 | None |
- MUONFE | 277383f | None |
+[[ZOOM|ZOOM-Instrument-Details]] | [[d74f349|Releases#d74f349]] | None |
+ MUONFE | [[277383f|Releases#277383f]] | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
