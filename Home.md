@@ -10,7 +10,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]]) | Notes
 ------------ | ------------- | -------------
-[[ALF|ALF-Instrument-Details]] | Unknown | None |
+[[ALF|ALF-Instrument-Details]] | [[201|Releases#201]] | None |
 [[LARMOR|LARMOR-Instrument-Details]] | Unknown | None |
 [[CHIPIR|CHIPIR-Instrument-Details]] | Unknown | None |
 [[OSIRIS|OSIRIS-Instrument-Details]] | Unknown | None |
