@@ -18,6 +18,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]]) | Notes
  WISH | Unknown | None |
 [[IRIS|IRIS-Instrument-Details]] | Unknown | None |
 [[ZOOM|ZOOM-Instrument-Details]] | Unknown | None |
+ MUONFE | Unknown | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
