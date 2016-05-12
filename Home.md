@@ -8,12 +8,16 @@ The objective of the IBEX/ICP project is to create a new control system for the 
 ## Instrument Information ##
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
-Instrument | Instrument | Instrument
+Instrument Details | Currently Running ([[Build Number|Releases]]) | Notes
 ------------ | ------------- | -------------
-[ALF](https://github.com/ISISComputingGroup/IBEX/wiki/ALF-Instrument-Details) | [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details) | TBD
-[CHIPIR](https://github.com/ISISComputingGroup/IBEX/wiki/CHIPIR-Instrument-Details)| [OSIRIS](https://github.com/ISISComputingGroup/IBEX/wiki/OSIRIS-Instrument-Details)| TBD
-[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details) | WISH | TBD
-[IRIS](https://github.com/ISISComputingGroup/IBEX/wiki/IRIS-Instrument-Details)| [ZOOM](https://github.com/ISISComputingGroup/IBEX/wiki/ZOOM-Instrument-Details) | TBD
+[[ALF|ALF-Instrument-Details]] | Unknown | None |
+[[LARMOR|LARMOR-Instrument-Details]] | Unknown | None |
+[[CHIPIR|CHIPIR-Instrument-Details]] | Unknown | None |
+[[OSIRIS|OSIRIS-Instrument-Details]] | Unknown | None |
+[[IMAT|IMAT-Instrument-Details]] | Unknown | None |
+ WISH | Unknown | None |
+[[IRIS|IRIS-Instrument-Details]] | Unknown | None |
+[[ZOOM|ZOOM-Instrument-Details]] | Unknown | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
