@@ -11,14 +11,14 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running ([[Build Number|Releases]]) | Notes
 ------------ | ------------- | -------------
 [[ALF|ALF-Instrument-Details]] | [[201|Releases#201]] | None |
-[[LARMOR|LARMOR-Instrument-Details]] | Unknown | None |
+[[LARMOR|LARMOR-Instrument-Details]] | 47afcda | None |
 [[CHIPIR|CHIPIR-Instrument-Details]] | Unknown | None |
 [[OSIRIS|OSIRIS-Instrument-Details]] | Unknown | None |
-[[IMAT|IMAT-Instrument-Details]] | Unknown | None |
+[[IMAT|IMAT-Instrument-Details]] | b1d0762 | None |
  WISH | Unknown | None |
 [[IRIS|IRIS-Instrument-Details]] | Unknown | None |
-[[ZOOM|ZOOM-Instrument-Details]] | Unknown | None |
- MUONFE | Unknown | None |
+[[ZOOM|ZOOM-Instrument-Details]] | d74f349 | None |
+ MUONFE | 277383f | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
