@@ -8,17 +8,17 @@ The objective of the IBEX/ICP project is to create a new control system for the 
 ## Instrument Information ##
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
-Instrument Details | Currently Running ([[Build Number|Releases]]) | Notes
------------- | ------------- | -------------
-[[ALF|ALF-Instrument-Details]] | [[201|Releases#201]] | None |
-[[LARMOR|LARMOR-Instrument-Details]] | 47afcda | None |
-[[CHIPIR|CHIPIR-Instrument-Details]] | Unknown | None |
-[[OSIRIS|OSIRIS-Instrument-Details]] | Unknown | None |
-[[IMAT|IMAT-Instrument-Details]] | b1d0762 | None |
- WISH | Unknown | None |
-[[IRIS|IRIS-Instrument-Details]] | Unknown | None |
-[[ZOOM|ZOOM-Instrument-Details]] | [[d74f349|Releases#d74f349]] | None |
- MUONFE | [[277383f|Releases#277383f]] | None |
+Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
+------------------ | ---------------------------------------------- | -------------
+[[ALF|ALF-Instrument-Details]]       | *unknown*                    | None |
+[[LARMOR|LARMOR-Instrument-Details]] | [[47afcda|Releases#47afcda]] | None |
+[[CHIPIR|CHIPIR-Instrument-Details]] | *unknown*                    | None |
+[[OSIRIS|OSIRIS-Instrument-Details]] | *unknown*                    | None |
+[[IMAT|IMAT-Instrument-Details]]     | [[b1d0762|Releases#b1d0762]] | None |
+                     WISH            | *unknown*                    | None |
+[[IRIS|IRIS-Instrument-Details]]     | *unknown*                    | None |
+[[ZOOM|ZOOM-Instrument-Details]]     | [[d74f349|Releases#d74f349]] | None |
+ MUONFE                              | [[277383f|Releases#277383f]] | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
