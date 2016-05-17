@@ -10,7 +10,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO            | *unknown*                    | None |
+                     DEMO            | [[883af43|Releases#883af43]] | None |
 [[ALF|ALF-Instrument-Details]]       | *unknown*                    | None |
 [[LARMOR|LARMOR-Instrument-Details]] | [[47afcda|Releases#47afcda]] | None |
 [[CHIPIR|CHIPIR-Instrument-Details]] | *not currently running IBEX* | None |
