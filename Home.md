@@ -12,11 +12,11 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]       | *unknown*                    | None |
 [[LARMOR|LARMOR-Instrument-Details]] | [[47afcda|Releases#47afcda]] | None |
-[[CHIPIR|CHIPIR-Instrument-Details]] | *unknown*                    | None |
-[[OSIRIS|OSIRIS-Instrument-Details]] | *unknown*                    | None |
+[[CHIPIR|CHIPIR-Instrument-Details]] | *not currently running IBEX* | None |
+[[OSIRIS|OSIRIS-Instrument-Details]] | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]     | [[b1d0762|Releases#b1d0762]] | None |
-                     WISH            | *unknown*                    | None |
-[[IRIS|IRIS-Instrument-Details]]     | *unknown*                    | None |
+                     WISH            | *not currently running IBEX* | None |
+[[IRIS|IRIS-Instrument-Details]]     | *not currently running IBEX* | None |
 [[ZOOM|ZOOM-Instrument-Details]]     | [[d74f349|Releases#d74f349]] | None |
  MUONFE                              | [[277383f|Releases#277383f]] | None |
 
