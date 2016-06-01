@@ -1,8 +1,8 @@
 This page collects information that will be useful for the implementation of the new control system on ZOOM.
 ## Background & Timeline ##
-The [​ZOOM](http://www.isis.stfc.ac.uk/instruments/zoom/zoom8060.html) web page describes the background to the instrument. Additional material is also available on the ​[ZOOM sharepoint](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/ZOOM/Forms/AllItems.aspx).  ZOOM is expected to have 36 motion axes.
+The [?ZOOM](http://www.isis.stfc.ac.uk/instruments/zoom/zoom8060.html) web page describes the background to the instrument. Additional material is also available on the ?[ZOOM sharepoint](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/ZOOM/Forms/AllItems.aspx).  ZOOM is expected to have 36 motion axes.
 
-The ZOOM shutter is due to open in September/October 2016 (see ​Phase II Delivery Report 03 09 14). 
+The ZOOM shutter is due to open in November 2016 (see Zoom plan 28th May 2016). 
 
 ## Control System ##
 ZOOM will use the IBEX control system.
@@ -15,22 +15,21 @@ Manufacturer | Model | Type | Connection | Driver | Notes
 ISIS | Fast Shutter |  | OMRON |  |[see Fast Shutter note](#noteFastShutter)
 ISIS |Double Disc Chopper | CHOPPER | Ethernet/.NET | #170 |[see ISIS Double Disk Chopper note](#noteDDChopper)
  |  | JAWS | | #179, #180 |[see Jaws note](#noteJaws)
- | Polariser, guide & collimation unit (PGC) | | |  |[see Polariser, Guide & Collimator note](#notePGC)
+ | Polariser, guide & collimation unit (PGC) | | | #1233 |[see Polariser, Guide & Collimator note](#notePGC)
  |  | JAWS | | #179, #180 |
- |  | Spin Flipper | |  |[see SpinFlipper note](#noteSpinFlipper)
-Delft | Spin Echo| Spin Echo control system| TBD | TBD |[see Spin Echo System note](#noteSpinEcho)
+ISIS |  | Spin Flipper | | #1234 |[see SpinFlipper note](#noteSpinFlipper)
  |  | JAWS | | #179, #180 |
  |  | Alignment Laser | |  |[see Alignment Laser note](#noteLaser)
  |  | JAWS | | #179, #180 |
-[JJ XRAY](http://www.jjxray.dk/) | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf) | Sample Stack | | #304 |[see JJ X-Ray note](#noteJJXray)
- | Translation (across beam) | Sample Stack | |  |[see SampleStack note](#noteSampleStack)
-ISIS | Translation (along beam) | Sample Stack ||  |Driven by [Beckhoff](#noteBeckhoff)?
+[JJ XRAY](http://www.jjxray.dk/) | [7-axis Sample Stack](http://www.jjxray.dk/products/positioning/multi-axis-stages/sample-stacks) [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf) | Sample Stack | | #304, #1238 |[see JJ X-Ray note](#noteJJXray)
+ | Translation (across beam) | Sample Stack | | #1238 |[see SampleStack note](#noteSampleStack)
+ISIS | Translation (along beam) | Sample Stack || #1238 |Driven by [Beckhoff](#noteBeckhoff)
 ISIS | [Two Tier](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger) - possibly | Sample Changer || |[see SampleChanger note](#noteSampleChanger)
  |  | Pneumatic Shutter | OMRON |  |[see Pneumatic Shutter note](#notePneumaticShutter)
-ISIS | Tank Translation |  ||  |[see Tank Translation note](#noteTankTranslate)<br>Driven by [Beckhoff](#noteBeckhoff)?
+ISIS | Tank Translation |  ||  |[see Tank Translation note](#noteTankTranslate)<br>Driven by [Beckhoff](#noteBeckhoff)
  |  | In/Out Monitor | | #267 |[see Monitor note](#noteMonitor)
  |  | JAWS | | #179, #180 |
- |  | Detector Motion System (DMS) | |  |[see Detector Motion System (DMS) note](#noteDMS)
+ |  | Detector Motion System (DMS) | | #1236 |[see Detector Motion System (DMS) note](#noteDMS)
 ISIS | DAE (2 or 3?) | Detector Electronics | Ethernet | #219 |[see DAE note](#noteDAE)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | #214 |[see CAEN HT note](#noteCAEN)
 OMRON |  | PLC | Ethernet | FINS, #217 |[see OMRON PLC note](#noteOMRON)
@@ -43,8 +42,8 @@ OMRON |  | PLC | Ethernet | FINS, #217 |[see OMRON PLC note](#noteOMRON)
 [Oxford Instruments](http://www.oxford-instruments.com/products) | ILM200 series | Helium Level Meter | RS232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) |[see Oxford Instruments Helium Level Meter note](#noteOI_ILM200)
 [Eurotherm](http://www.eurotherm.co.uk/) | All models at ISIS | Temp Controller | RS232 | [ EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) |[see Eurotherm note](#noteEurotherm)
 [Thurlby](http://www.tti-test.com/) | [EX355P](http://www.tti-test.com/products-tti/text-pages/psu-ex355p.htm) | DC Power Supply | RS232 | #156 |[see Thurlby note](#noteThurlby)
-[KEPCO](http://www.kepcopower.com/bop.htm) | TBC | Bi-Polar Power Supply | RS232 | #189 |[see Pfeiffer note](#notePfeiffer)
-[Tektronix](http://www.tek.com/oscilloscope#all) | [MSO 4104B](http://www.tek.com/oscilloscope/mso4000-dpo4000) | Oscilloscope | Ethernet | #234 |[see KEPCO note](#noteKEPCO)
+[KEPCO](http://www.kepcopower.com/bop.htm) | TBC | Bi-Polar Power Supply | RS232 | #189 |[see KEPCO note](#noteKEPCO)
+[Tektronix](http://www.tek.com/oscilloscope#all) | [MSO 4104B](http://www.tek.com/oscilloscope/mso4000-dpo4000) | Oscilloscope | Ethernet | #234 |[see Tektronix note](#noteTektronix)
 [Tektronix](http://www.tek.com/function-generator) | [AFG 3022B](http://www.tek.com/datasheet/signal-generator/afg3000-function-generator-arbitrary-function-generators) | Function Generator | Ethernet | #237 |[see Tektronix note](#noteTektronix)
 [PI](http://www.physikinstrumente.com/en/index.php) | Rotation Stage | Nano-positioning Rotation Stage | RS232 |  |[see Physik Instrument note](#notePI_Nano)
 [Bio-Logic](http://www.bio-logic.info/) |  | Stopped Flow Cell | RS232 |  |[see BioLogic note](#noteBioLogic)
@@ -65,6 +64,7 @@ ISIS |  | Couette Cell ||  |[see ISIS Couette Cell note](#noteCouette)
  |  | Raman Spectroscopy | TBC |  |[see Raman Spectroscopy  note](#noteRaman)
 [Linkam](http://www.linkam.co.uk/) |  |  | RS232 |  |[see Linkam note](#noteLinkam)
 [Keithley](http://www.keithley.co.uk/) | All models in use at ISIS |  | RS232, USB |  |[see Keithley note](#noteKeithley)
+|||CCR|CCR|||[see CCR note](#noteCCR)
 
 <a name="noteFastShutter"></a>
 ##### Note: Fast Shutter #####
@@ -95,14 +95,8 @@ Due: Day 1<br>
 ##### Note: SpinFlipper #####
 Location: Fixed Collimation<br>
 Due: Day 1<br>
-4m evacuated tube & Spin-flipper unit<br>
-
-<a name="noteSpinEcho"></a>
-##### Note: Spin Echo System #####
-Location: Fixed Collimation<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
-[Delft RF Flipper Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/Delft_RF_Flipper_Manual.pdf)<br>
-This is reliant on the test on LARMOR being successful, otherwise will be a new design<br>
+4m evacuated tube & Spin-flipper unit
+Spin-flipper will be controlled by 2 Kepco Power Supplies<br>
 
 <a name="noteLaser"></a>
 ##### Note: Alignment Laser #####
@@ -137,38 +131,35 @@ Monitoring only, no control required<br>
 
 <a name="noteMonitor"></a>
 ##### Note: Monitor #####
-Tank<br>
-In/Out positioning - c.f. [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details),others<br>
+Location: Tank<br>
 Due: Day 1<br>
+In/Out positioning - c.f. [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details),others<br>
 
 <a name="noteDMS"></a>
 ##### Note: Detector Motion System (DMS) #####
-Tank<br>
+Location: Tank<br>
 Due: Day 1<br>
 7 axes consisting of:
-
 1. Baffle
 1. Detector translation
 1. Strip Beam Stop
 1. 2x Disk Beam stop - x and y movement (total: 4 axes)
 
-Testing Summer 2015 without computing control, but webcam support required.
-
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-Screened Room<br>
+Location: Screened Room<br>
 As used on: Many instruments<br>
 Due: Day 1<br>
 
 <a name="noteCAEN"></a>
 ##### Note: CAEN HT #####
-Screened Room<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+Location: Screened Room<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteOMRON"></a>
 ##### Note: OMRON PLC #####
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details), [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 There are up to three functions for the PLC(s) - exactly which are to be included in the computing control is TBC<br>
 
 <a name="noteGalil"></a>
@@ -181,19 +172,19 @@ There are at present 39 axes to be controlled via Galil<br>
 <a name="noteBeckhoff"></a>
 ##### Note: Beckhoff #####
 Location: TBC<br>
-[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
+As used on: [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 Control of the 2 axis is NOT required via the Beckhoff system, monitoring of the locations is - a read only driver will be required<br>
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 Location: TBC - alongside PLCs<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 Due: Day 1<br>
 
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 Due: Day 1<br>
 
 <a name="notePSU"></a>
@@ -206,34 +197,34 @@ This is to control a magnet which will be linked to the interlocks, but there ar
 ##### Note: Oxford Instruments Temperature Controller #####
 Model: ITC503<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteOI_ILM200"></a>
 ##### Note: Oxford Instruments Helium Level Meter #####
 Model: ILM200 series<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Model: all models at ISIS<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 Due: Day 1<br>
 
 <a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteKEPCO"></a>
 ##### Note: KEPCO #####
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteTektronix"></a>
 ##### Note: Tektronix #####
@@ -241,57 +232,56 @@ Location: TBC<br>
 1. Model: Function Generator
 
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteSampleChanger"></a>
 ##### Note: SampleChanger #####
-Sample Area<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+Location: Sample Area<br>
 Due: Day 1<br>
-Same as As used on: SANS2D/LARMOR, translations done via sample stack<br>
+Same as used on: SANS2D/[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details), translations done via sample stack<br>
 
 <a name="notePI_Nano"></a>
 ##### Note: Physik Instrument #####
 Model: Nano-positioning Rotation Stage<br>
 [PI Software](http://www.physikinstrumente.com/en/products/prdetail.php?sortnr=1100018), [EPICS driver](http://www.aps.anl.gov/epics/modules/manufacturer.php#Physik%20Instrumente)<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteBioLogic"></a>
 ##### Note: BioLogic #####
 Model: Stopped Flow Cell<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteSciMag"></a>
 ##### Note: Scientific Magnetics #####
 Model: 3 Axis Super conducting magnet & VTI<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteLakeshore"></a>
 ##### Note: Lakeshore #####
 Model: all models at ISIS<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteSyringePumps"></a>
 ##### Note: Pfeiffer #####
 Model: all models at ISIS<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteHitachi"></a>
 ##### Note: Hitachi #####
 Model: L-7100, HPLC pump<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteHaake"></a>
 ##### Note: Thermo Scientific (Haake) #####
 Model: Water bath<br>
 Location: TBC<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteHuber"></a>
 ##### Note: HUBER #####
@@ -327,11 +317,12 @@ LOQ<br>
 ##### Note: McLennan #####
 Location: TBC<br>
 As used on: Many instruments<br>
+Due: Day 1<br>
 
 <a name="noteTJumpCell"></a>
 ##### Note: T-JumpCell #####
 Location: TBC<br>
-LOQ<br>
+As used on: LOQ<br>
 
 <a name="noteDLS"></a>
 ##### Note: Dynamic Light Scattering (DLS) #####
@@ -342,7 +333,7 @@ There is an interaction with a LabVIEW function that ought to be reproduced.<br>
 <a name="noteRaman"></a>
 ##### Note: Raman Spectroscopy  #####
 Location: TBC<br>
-INTER<br>
+As used on: INTER<br>
 This may not have an existing interface, and may not need one<br>
 
 <a name="noteLinkam"></a>
@@ -355,3 +346,8 @@ There are VIs for this<br>
 Model: all models in use at ISIS<br>
 Location: TBC<br>
 There are VIs for this<br>
+
+<a name="noteCCR"></a>
+##### Note: CCR #####
+Model: TBC<br>
+Location: TBC<br>
