@@ -1,6 +1,13 @@
 # Development Version Release Notes
 
-Changes made in this version of the software.
+## Changes in software but still on a branch
+
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+|        |       |  |
+
+
+## Changes merged into master
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
