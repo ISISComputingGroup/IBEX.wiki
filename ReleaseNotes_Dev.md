@@ -1,5 +1,3 @@
-# Development Version Release Notes
-
 ## Changes in software but still on a branch
 
 | Ticket | Type  | Change |
