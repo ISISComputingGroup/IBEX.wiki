@@ -9,14 +9,14 @@ Whilst the Front End control will be undertaken under IBEX, it must integrate wi
 ## Equipment ##
 | Manufacturer | Model | Type | Connection | Driver | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Danfysik | 8000 | PSU | RS232 | danfysikMps8000 & DFKPS | Created, some outstanding changes needed |
-| Danfysik | 9100 | PSU | RS232 | danfysikMps8000 & DFKPS | Created, some outstanding changes needed |
-| Danfysik | 8800 | PSU | RS232 | danfysikMps8000 & DFKPS | Created, some outstanding changes needed |
-| TDK | Lambda Genesys | PSU | RS232 | TDKLambdaGenesys & TDK_LAMBDA_GENESYS | Created, setup required |
+| Danfysik | 8000 | PSU | RS232 | DFKPS | Created, some outstanding changes needed |
+| Danfysik | 9100 | PSU | RS232 | DFKPS | Created, some outstanding changes needed |
+| Danfysik | 8800 | PSU | RS232 | DFKPS | Created, some outstanding changes needed |
+| TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | Created, setup required |
 | Glassman | PG200P2.5 | PSU | via PLC | | |
 | | | Kicker | via PLC | | This is monitoring of a relay state |
 | | | Momentum Slits | via Galil | Galil | This is a seperate project, and the same Galil controls the individual beamline jaws |
-| Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 & TPG300 | |
+| Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 | |
 | | | Valve Control | via PLC | | This is the monitoring of various valves |
-| Galil | DMC2280 | Motor Controller | Ethernet | via Motor Record | |
+| Galil | DMC2280 | Motor Controller | Ethernet | EPICS | |
 | | | PLC | | | This will be a modbus connection, as it is an existing PLC. The details are still unconfirmed |
