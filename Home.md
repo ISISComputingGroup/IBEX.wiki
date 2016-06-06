@@ -19,7 +19,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
                      WISH            | *not currently running IBEX* | None |
 [[IRIS|IRIS-Instrument-Details]]     | *not currently running IBEX* | None |
 [[ZOOM|ZOOM-Instrument-Details]]     | [[d74f349|Releases#d74f349]] | None |
- MUONFE                              | [[277383f|Releases#277383f]] | None |
+[[MUONFE|MUONFE-Instrument-Details]] | [[277383f|Releases#277383f]] | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
