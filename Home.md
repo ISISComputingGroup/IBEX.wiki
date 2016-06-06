@@ -10,16 +10,17 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO            | [[883af43|Releases#883af43]] | None |
-[[ALF|ALF-Instrument-Details]]       | *unknown*                    | None |
-[[LARMOR|LARMOR-Instrument-Details]] | [[47afcda|Releases#47afcda]] | None |
-[[CHIPIR|CHIPIR-Instrument-Details]] | *not currently running IBEX* | None |
-[[OSIRIS|OSIRIS-Instrument-Details]] | *not currently running IBEX* | None |
-[[IMAT|IMAT-Instrument-Details]]     | [[b1d0762|Releases#b1d0762]] | None |
-                     WISH            | *not currently running IBEX* | None |
-[[IRIS|IRIS-Instrument-Details]]     | *not currently running IBEX* | None |
-[[ZOOM|ZOOM-Instrument-Details]]     | [[d74f349|Releases#d74f349]] | None |
-[[MUONFE|MUONFE-Instrument-Details]] | [[277383f|Releases#277383f]] | None |
+                     DEMO                        | [[883af43|Releases#883af43]] | None |
+[[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
+[[LARMOR|LARMOR-Instrument-Details]]             | [[47afcda|Releases#47afcda]] | None |
+[[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
+[[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
+[[IMAT|IMAT-Instrument-Details]]                 | [[b1d0762|Releases#b1d0762]] | None |
+                     WISH                        | *not currently running IBEX* | None |
+[[IRIS|IRIS-Instrument-Details]]                 | *not currently running IBEX* | None |
+[[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
+[[MUONFE|MUONFE-Instrument-Details]]             | [[277383f|Releases#277383f]] | None |
+[[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* | None |
 
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
