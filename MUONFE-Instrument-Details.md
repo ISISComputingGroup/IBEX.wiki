@@ -7,7 +7,7 @@ The system is due on line September 2016.
 Whilst the Front End control will be undertaken under IBEX, it must integrate with SECI as well as part of the system is to be used on existing instruments. Some of the IOCs will only be controlled from instrument PCs, whilst in some situations only monitoring will be required.
 
 ## Equipment ##
-| Manufacturer | Model | Type | Connection | Support code & IOC code| Notes |
+| Manufacturer | Model | Type | Connection | Driver | Notes |
 | --- | --- | --- | --- | --- | --- |
 | Danfysik | 8000 | PSU | RS232 | danfysikMps8000 & DFKPS | Created, some outstanding changes needed |
 | Danfysik | 9100 | PSU | RS232 | danfysikMps8000 & DFKPS | Created, some outstanding changes needed |
