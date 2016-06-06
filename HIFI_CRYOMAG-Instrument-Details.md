@@ -7,7 +7,7 @@ A control system was supplied on a separate PC for use with the HIFI cryomagnet.
 The control will be undertaken via EPICS and the IOCs. Some GUI interaction is likely to be required using IBEX for local control of the system, and via LabVIEW for the control from the instrument,
 
 ## Equipment ##
-Note that the order listed below is the most logical order for replacing the code within the system.
+Note that the order listed below is the most logical order for replacing the code within the system. Some items are required for multiple devices, e.g. the simple PSU controller is needed for X, Y and Z magnets.
 
 | Manufacturer | Model | Type | Connection | Driver | Notes |
 | --- | --- | --- | --- | --- | --- |
