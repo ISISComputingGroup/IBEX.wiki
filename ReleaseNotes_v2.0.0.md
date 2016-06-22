@@ -19,8 +19,10 @@ In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_
 |  [#1002](https://github.com/ISISComputingGroup/IBEX/issues/1002) | Minor | Added IOCs for GALIL 09 and 10 |
 |  [#1007](https://github.com/ISISComputingGroup/IBEX/issues/1007) | Minor | genie_python command `waitfor_move` flags soft limit violations; also new genie_python command `check_limit_violations` |
 |  [#1093](https://github.com/ISISComputingGroup/IBEX/issues/1093) | Minor | User can type instrument name |
+|  [#1278](https://github.com/ISISComputingGroup/IBEX/issues/1278) | Patch | Added extra homing routines to the Galils |
 |  [#1193](https://github.com/ISISComputingGroup/IBEX/issues/1193) | Patch | DAE tabs can be viewed while instrument is running |
 |  [#1223](https://github.com/ISISComputingGroup/IBEX/issues/1223) | Patch | Fix memory leak in IOC Log Server |
+
 
 Change Types: 
 
