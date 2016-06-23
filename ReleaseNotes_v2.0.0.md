@@ -1,6 +1,6 @@
 # TODO as part of this release
 
-1. Update Java to latest java 8
+1. Update Java to java Version 8 Update 91 (https://java.com/en/download/)
 
 ## LARMOR
 * For ticket #1002 (add GALIL IOCs 09 and 10):
