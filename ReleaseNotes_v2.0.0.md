@@ -1,5 +1,7 @@
 # TODO as part of this release
 
+1. Update Java to latest java 8
+
 ## LARMOR
 * For ticket #1002 (add GALIL IOCs 09 and 10):
 In the LARMOR `globals.txt` file, there was a line setting the `MTRCTRL` macro of CONEXAGP to 09 (this would conflict with GALIL 09), but this line was commented out. The macro value has changed to something higher, with a note in a comment.
