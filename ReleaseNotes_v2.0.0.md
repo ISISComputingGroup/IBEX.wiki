@@ -10,10 +10,12 @@ There are two other Settings files in LARMOR that refer to `MTR09`, which presum
       NDXLARMOR\Python\LSS\Setup_CONEXAGP.py (multiple lines)
 * For ticket #1248 (configure the Danfysik):
 The Baud rate will need to be updated to match the device (this is not currently a macro, but it will be in a future release), so in the st.cmd set the Baud Rate to 115200
+* For ticket #1053 Make sure that synoptic names are less than 30 characters. If any are changed make any references are updated e.g. as the default synoptic for a configuration
 
 ## IMAT
 * For ticket #1002 (add GALIL IOCs 09 and 10):
 In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_01 to 09 (this would conflict with GALIL 09), and needs to be changed to something higher than 10. There doesn't seem to be any other files in the IMAT Settings folder which refer to MTR09 or MTR10.
+* For ticket #1053 Make sure that synoptic names are less than 30 characters. If any are changed make any references are updated e.g. as the default synoptic for a configuration
 
 # Changes since previous version
 
