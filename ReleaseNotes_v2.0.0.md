@@ -30,6 +30,7 @@ In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_
 |  [#1223](https://github.com/ISISComputingGroup/IBEX/issues/1223) | Patch | Fix memory leak in IOC Log Server |
 |  [#1281](https://github.com/ISISComputingGroup/IBEX/issues/1281) | Patch | MACROs set in the GUI are actioned on IOC startup |
 |  [#1170](https://github.com/ISISComputingGroup/IBEX/issues/1170) | Patch | Post testing fixes for Lambda Genesys and Danfysik |
+|  [#1220](https://github.com/ISISComputingGroup/IBEX/issues/1220) | Patch | The COM port is available as a macro and can be set via the GUI for appropriate hardware |
 
 Change Types: 
 
