@@ -6,6 +6,8 @@ In the LARMOR `globals.txt` file, there was a line setting the `MTRCTRL` macro o
 There are two other Settings files in LARMOR that refer to `MTR09`, which presumably would need updating:
       NDXLARMOR\configurations\configurations\larmor_SEMSANS\blocks.xml (lines 53 and 65)
       NDXLARMOR\Python\LSS\Setup_CONEXAGP.py (multiple lines)
+* For ticket #1248 (configure the Danfysik):
+The Baud rate will need to be updated to match the device (this is not currently a macro, but it will be in a future release), so in the st.cmd set the Baud Rate to 115200
 
 ## IMAT
 * For ticket #1002 (add GALIL IOCs 09 and 10):
@@ -22,7 +24,8 @@ In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_
 |  [#1278](https://github.com/ISISComputingGroup/IBEX/issues/1278) | Patch | Added extra homing routines to the Galils |
 |  [#1193](https://github.com/ISISComputingGroup/IBEX/issues/1193) | Patch | DAE tabs can be viewed while instrument is running |
 |  [#1223](https://github.com/ISISComputingGroup/IBEX/issues/1223) | Patch | Fix memory leak in IOC Log Server |
-
+|  [#1281](https://github.com/ISISComputingGroup/IBEX/issues/1281) | Patch | MACROs set in the GUI are actioned on IOC startup |
+|  [#1170](https://github.com/ISISComputingGroup/IBEX/issues/1170) | Patch | Post testing fixes for Lambda Genesys and Danfysik |
 
 Change Types: 
 
