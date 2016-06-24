@@ -23,9 +23,8 @@ In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_
 | ------ | ----  | ------------- |
 |  [#1053](https://github.com/ISISComputingGroup/IBEX/issues/1053) | Major | Changed synoptic PVs namespace (From ..CS:BLOCKSEVER:SYNOPTICS to ..CS:SYNOPTICS); max synoptic name length is 30 characters |
 |  [#1002](https://github.com/ISISComputingGroup/IBEX/issues/1002) | Minor | Added IOCs for GALIL 09 and 10 |
-|  [#1007](https://github.com/ISISComputingGroup/IBEX/issues/1007) | Minor | genie_python command `waitfor_move` flags soft limit violations; also new genie_python command `check_limit_violations` |
+|  [#1007](https://github.com/ISISComputingGroup/IBEX/issues/1007) | Minor | genie_python command `waitfor_move` flags soft limit violations; also new genie_python command `check_limit_violations` ||  [#1061](https://github.com/ISISComputingGroup/IBEX/issues/1061) | Minor | A graph of the recent beam current has been added to the Beam Status view |
 |  [#1093](https://github.com/ISISComputingGroup/IBEX/issues/1093) | Minor | User can type instrument name |
-|  [#106](https://github.com/ISISComputingGroup/IBEX/issues/106) | Minor | A graph of the recent beam current has been added to the Beam Status view |
 |  [#1161](https://github.com/ISISComputingGroup/IBEX/issues/1161) | Minor | Default synoptic automatically selected in edit config |
 |  [#1162](https://github.com/ISISComputingGroup/IBEX/issues/1162) | Patch | More informative error if MCR news is unavailable |
 |  [#1163](https://github.com/ISISComputingGroup/IBEX/issues/1163) | Patch | Fixed an initialisation error for the web links view |
