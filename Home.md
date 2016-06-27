@@ -10,7 +10,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO                        | [[2.0.0|https://github.com/ISISComputingGroup/IBEX/wiki/ReleaseNotes_v2.0.0]] | None |
+                     DEMO                        | [[2.0.0|https://github.com/ISISComputingGroup/IBEX/wiki/ReleaseNotes_v2.0.0]] | Needed to reinstall Genie Python as part of release |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [[47afcda|Releases#47afcda]] | None |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
