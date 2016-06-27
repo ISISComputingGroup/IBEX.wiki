@@ -11,6 +11,7 @@ There are two other Settings files in LARMOR that refer to `MTR09`, which presum
 * For ticket #1248 (configure the Danfysik):
 The Baud rate will need to be updated to match the device (this is not currently a macro, but it will be in a future release), so in the st.cmd set the Baud Rate to 115200
 * For ticket #1053 Make sure that synoptic names are less than 30 characters. If any are changed make any references are updated e.g. as the default synoptic for a configuration
+* For ticker #1199 Ensure that the IOC can contact and interact with the labview VI for the ISISstat.
 
 ## IMAT
 * For ticket #1002 (add GALIL IOCs 09 and 10):
@@ -27,6 +28,8 @@ In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_
 |  [#1061](https://github.com/ISISComputingGroup/IBEX/issues/1061) | Minor | A graph of the recent beam current has been added to the Beam Status view |
 |  [#1093](https://github.com/ISISComputingGroup/IBEX/issues/1093) | Minor | User can type instrument name |
 |  [#1161](https://github.com/ISISComputingGroup/IBEX/issues/1161) | Minor | Default synoptic automatically selected in edit config |
+|  [#1199](https://github.com/ISISComputingGroup/IBEX/issues/1199) | Minor | Add Mercury IOC |
+
 |  [#1162](https://github.com/ISISComputingGroup/IBEX/issues/1162) | Patch | More informative error if MCR news is unavailable |
 |  [#1163](https://github.com/ISISComputingGroup/IBEX/issues/1163) | Patch | Fixed an initialisation error for the web links view |
 |  [#1278](https://github.com/ISISComputingGroup/IBEX/issues/1278) | Patch | Added extra homing routines to the Galils |
