@@ -10,9 +10,9 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO                        | [[2.0.0|https://github.com/ISISComputingGroup/IBEX/wiki/ReleaseNotes_v2.0.0]] | Needed to reinstall Genie Python as part of release |
+                     DEMO                        | [[2.0.0|Releases#2.0.0]]| Needed to reinstall Genie Python as part of release |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
-[[LARMOR|LARMOR-Instrument-Details]]             | [[2.0.0.f5ca968|https://github.com/ISISComputingGroup/IBEX/wiki/ReleaseNotes_v2.0.0]] | With  |
+[[LARMOR|LARMOR-Instrument-Details]]             | [[2.0.0.f5ca968|Releases#2.0.0]] | With 3 changes DFK baudrate set to 1125000, Mercury Labview config set to 6 |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [[b1d0762|Releases#b1d0762]] | None |
