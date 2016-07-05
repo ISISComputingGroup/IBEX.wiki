@@ -14,7 +14,7 @@ Change Types:
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#1243](https://github.com/ISISComputingGroup/IBEX/issues/1243) | ?? | PV selector does not remember previous filters |
+| [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
 
 
 
