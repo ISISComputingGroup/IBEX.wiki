@@ -2,7 +2,7 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1223](https://github.com/ISISComputingGroup/IBEX/issues/1223) | Patch | Fix memory leak in IOC Log Server |
+|  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 
 Change Types: 
 
