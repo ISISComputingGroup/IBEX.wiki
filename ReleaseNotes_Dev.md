@@ -15,6 +15,7 @@ Change Types:
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
+| [#1376](https://github.com/ISISComputingGroup/IBEX/issues/1376) | Patch | Install script bug fixed |
 
 
 
