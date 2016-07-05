@@ -74,6 +74,11 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx):
 2. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
 
+
+<a name="noteFurnace"></a>
+##### Note: ISIS High temperature furnace #####
+Need to know which make/model.
+
 <a name="noteMKS"></a>
 ##### Note: MKS PDR2000 Pressure Transducer #####
 Reads Baratron pressure.
