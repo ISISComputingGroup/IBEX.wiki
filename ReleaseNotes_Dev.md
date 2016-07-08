@@ -3,6 +3,7 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
+|  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message |
 
 Change Types: 
 
