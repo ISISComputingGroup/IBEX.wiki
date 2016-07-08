@@ -3,7 +3,7 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
-|  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message |
+|  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 
 Change Types: 
 
@@ -17,7 +17,8 @@ Change Types:
 | ------ | ------| ------------- |
 | [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
 | [#1376](https://github.com/ISISComputingGroup/IBEX/issues/1376) | Patch | Install script bug fixed |
-
+| [#1122](https://github.com/ISISComputingGroup/IBEX/issues/1122) | Patch (will not be available to users) | Device screens write xml to blockserver |
+| [#1123](https://github.com/ISISComputingGroup/IBEX/issues/1123) | Patch (will not be available to users) | Factor out OPI display code from synoptics and device screens |
 
 
 Change Types: 
