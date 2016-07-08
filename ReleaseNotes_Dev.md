@@ -4,6 +4,7 @@
 | ------ | ----  | ------------- |
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
+|  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 
 Change Types: 
 
