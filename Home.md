@@ -10,9 +10,9 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO                        | [[v2.0.0|Releases#2.0.0]]| Needed to reinstall Genie Python as part of release |
+                     DEMO                        | [[ba4a835 ]]| testing |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
-[[LARMOR|LARMOR-Instrument-Details]]             | [[v2.0.0.f5ca968|Releases#2.0.0]] | Changes: 1. DFK baudrate set to 112500, 2. Mercury Labview config set to 6, 3. Edit chopper start, uncomment choopers so they start |
+[[LARMOR|LARMOR-Instrument-Details]]             | [[f5ca968]] | Changes: 1. DFK baudrate set to 112500, 2. Mercury Labview config set to 6, 3. Edit chopper start, uncomment choopers so they start |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [[b1d0762|Releases#b1d0762]] | None |
