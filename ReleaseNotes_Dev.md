@@ -21,7 +21,7 @@ Change Types:
 | [#1376](https://github.com/ISISComputingGroup/IBEX/issues/1376) | Patch | Install script bug fixed |
 | [#1122](https://github.com/ISISComputingGroup/IBEX/issues/1122) | Patch (will not be available to users) | Device screens write xml to blockserver |
 | [#1123](https://github.com/ISISComputingGroup/IBEX/issues/1123) | Patch (will not be available to users) | Factor out OPI display code from synoptics and device screens |
-
+| [#1374](https://github.com/ISISComputingGroup/IBEX/issues/1374) | Minor | Added functionality to show/hide experiment title on external displays (for future applications) |
 
 Change Types: 
 
