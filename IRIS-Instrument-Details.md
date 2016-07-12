@@ -24,8 +24,9 @@ Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford In
 ILL?| Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#noteFurnace)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
+LakeShore | 336| | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
+LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 MKS | PDR2000 | Pressure Transducer | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS  note](#noteMKS )
 ISIS | Helium 3 Controller | All models at ISIS | RS-232 | | [see He3 Controller note](#noteHe3Controller)
 ISIS | Helium Level Gauge | All models at ISIS | RS-232 | | [see He Level Gauge  note](#noteHeLevelGauge)
@@ -71,9 +72,9 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 
-1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx):
-2. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
-
+1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
+2. [Model 336](http://www.lakeshore.com/products/cryogenic-temperature-controllers/model-336/Pages/Overview.aspx):
+3. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
 
 <a name="noteFurnace"></a>
 ##### Note: ISIS High temperature furnace #####
