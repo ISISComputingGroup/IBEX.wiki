@@ -82,7 +82,7 @@ Need to know which make/model.
 
 <a name="noteMKS"></a>
 ##### Note: MKS PDR2000 Pressure Transducer #####
-Reads Baratron pressure.
+The [MKS PDR2000A](http://www.mksinst.com/product/Product.aspx?ProductID=175) provides power and readout up to two (2) Baratron® pressure transducers.
 
 <a name="noteHe3Controller"></a>
 ##### Note: He3 Controller #####
