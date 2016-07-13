@@ -75,6 +75,7 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
 2. [Model 336](http://www.lakeshore.com/products/cryogenic-temperature-controllers/model-336/Pages/Overview.aspx):
 3. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
+
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
 <a name="noteFurnace"></a>
@@ -84,6 +85,8 @@ Need to know which make/model.
 <a name="noteMKS"></a>
 ##### Note: MKS PDR2000 Pressure Transducer #####
 The [MKS PDR2000A](http://www.mksinst.com/product/Product.aspx?ProductID=175) provides power and readout up to two (2) Baratron® pressure transducers.
+
+There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS%20Instruments) for a variety of MKS devices (although there is a driver for a PDR4000 pressure transducer, there does not appear to be one for a PDR2000).
 
 <a name="noteHe3Controller"></a>
 ##### Note: He3 Controller #####
