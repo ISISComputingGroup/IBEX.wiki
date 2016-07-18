@@ -24,6 +24,7 @@ Change Types:
 | [#1123](https://github.com/ISISComputingGroup/IBEX/issues/1123) | Patch (will not be available to users) | Factor out OPI display code from synoptics and device screens |
 | [#1374](https://github.com/ISISComputingGroup/IBEX/issues/1374) | Minor | Added functionality to show/hide experiment title on external displays (for future applications) |
 |  [#1285](https://github.com/ISISComputingGroup/IBEX/issues/1285) | Minor | Add SIM records and OPI for Mercury iTC |
+|  [#1362](https://github.com/ISISComputingGroup/IBEX/issues/1362) | Minor | NICOS Script Server starts as part of the instrument on development machines. It does not start on real instruments, but a message is displayed. |
 
 Change Types: 
 
