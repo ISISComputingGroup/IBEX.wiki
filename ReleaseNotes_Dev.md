@@ -8,7 +8,9 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Patch | Muon front end: Barndoors and momentum slits |
+|  [#1124](https://github.com/ISISComputingGroup/IBEX/issues/1124) | Minor | Device screens list in the GUI |
+|  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Minor | Muon front end: Barndoors and momentum slits 
+|
 |  [#1218](https://github.com/ISISComputingGroup/IBEX/issues/1218) | Minor | Custom instrument name must start with ND instead of NDW  |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
