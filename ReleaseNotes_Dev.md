@@ -1,7 +1,14 @@
-## Changes in software but still on a branch
+# Changes in software but still on a branch
+
+## Muon Front End 
+
+* For ticket 1138: 
+    1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDW1407\configurations\galil`.
+    1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+|  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Patch | Muon front end: Barndoors and momentum slits |
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 |  [#1218](https://github.com/ISISComputingGroup/IBEX/issues/1218) | Minor | Custom instrument name must start with ND instead of NDW  |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
@@ -15,7 +22,7 @@ Change Types:
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
 
-## Changes merged into master
+# Changes merged into master
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
