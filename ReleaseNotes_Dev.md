@@ -5,7 +5,7 @@
 * For ticket 1138: 
     1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDW1407\configurations\galil`.
     1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
-    1. Run the motor configuration script `release/MUONFE%20Galil%20Config.txt`
+    1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
