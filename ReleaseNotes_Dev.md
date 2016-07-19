@@ -36,6 +36,7 @@ Change Types:
 |  [#1285](https://github.com/ISISComputingGroup/IBEX/issues/1285) | Minor | Add SIM records and OPI for Mercury iTC |
 |  [#1362](https://github.com/ISISComputingGroup/IBEX/issues/1362) | Minor | NICOS Script Server starts as part of the instrument on development machines. It does not start on real instruments, but a message is displayed. |
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
+|  [#1345](https://github.com/ISISComputingGroup/IBEX/issues/1345) | Patch | Turn off Genie python script checking |
 
 Change Types: 
 
