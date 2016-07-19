@@ -9,7 +9,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Patch | Muon front end: Barndoors and momentum slits |
-|  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 |  [#1218](https://github.com/ISISComputingGroup/IBEX/issues/1218) | Minor | Custom instrument name must start with ND instead of NDW  |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
@@ -33,6 +32,7 @@ Change Types:
 | [#1374](https://github.com/ISISComputingGroup/IBEX/issues/1374) | Minor | Added functionality to show/hide experiment title on external displays (for future applications) |
 |  [#1285](https://github.com/ISISComputingGroup/IBEX/issues/1285) | Minor | Add SIM records and OPI for Mercury iTC |
 |  [#1362](https://github.com/ISISComputingGroup/IBEX/issues/1362) | Minor | NICOS Script Server starts as part of the instrument on development machines. It does not start on real instruments, but a message is displayed. |
+|  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 
 Change Types: 
 
