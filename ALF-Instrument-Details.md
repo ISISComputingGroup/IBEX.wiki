@@ -25,18 +25,18 @@ DAE-2
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
-Model: [DMC2280](http://www.galilmc.com/products/dmc-22x0.php)
+Model: [DMC2280](http://www.galilmc.com/products/dmc-22x0.php).<br>
 Photograph of [ALF Galil Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ALF/ALF_Galil_Crate.jpg).
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 Location: various<br>
-Driven by [Galils](#noteGalil)
+Driven by [Galils](#noteGalil).<br>
 Photograph of [ALF Slits/Jaws](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ALF/ALF_Slits.jpg).
 
 <a name="noteGoniometer"></a>
 ##### Note: Goniometer #####
 Model: 6-axis Goniometer, unknown model & manufacturer.<br>
-Driven by [Galils](#noteGalil)<br>
+Driven by [Galils](#noteGalil).<br>
 See [ALF Goniometer Axes](https://github.com/ISISComputingGroup/IBEX/wiki/ALF-Goniometer-Axes) for details of how the Goniometer is set up and configured.
 Photographs of [ALF Goniometer (1)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ALF/ALF_Goniometer_1.jpg) and [ALF Goniometer (2)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ALF/ALF_Goniometer_2.jpg).
