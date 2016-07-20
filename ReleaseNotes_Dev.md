@@ -37,7 +37,7 @@ Change Types:
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 |  [#1345](https://github.com/ISISComputingGroup/IBEX/issues/1345) | Patch | Turn off Genie python script checking |
 |  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Minor | Muon front end: Barndoors and momentum slits |
-
+|  [#1064](https://github.com/ISISComputingGroup/IBEX/issues/1064) | Patch | Factor out run control and synoptic manager |
 
 Change Types: 
 
