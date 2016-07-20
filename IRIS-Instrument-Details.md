@@ -17,6 +17,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+ISIS | | Sample Changer| via McLennan | | | [see Sample Changer note](#noteSampleChanger)
 Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold)
 Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -45,7 +46,12 @@ Main Detector banks + 2-3 monitors.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-Controls Rotating centre-stick, McLennan-Newport Rotation Stage 
+1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
+2. One McLennan is used to control the Sample Changer.
+
+<a name="noteSampleChanger"></a>
+##### Note: Sample Changer #####
+The Sample Changer is driven by the McLennan motor (i.e. it raises/lowers sample cans attached to the sample changer).  There is a photograph of the [Sample Changer](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Sample_Changer.jpg), which shows the sample cans attached to the bottom of the sample changer.
 
 <a name="noteLeybold"></a>
 ##### Note: Leybold #####
@@ -67,7 +73,8 @@ Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temp
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
+Used to control temperature of top-loading CCRs, Be Filter, Furnace, Orange Cryostat devices.
+There are at least 6 Eurotherm devices on IRIS, arranged in two crates of 3, as illustrated in the photograph of the [Eurotherm Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Eurotherm_Triple_Crate.jpg).
 
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
@@ -77,6 +84,8 @@ Used to control temperature of Be Filter, Furnace, Orange Cryostat devices.
 3. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
+
+The Lakeshore 336 on IRIS is shown in the linked [photograph](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Lakeshore_336.jpg).
 
 <a name="noteFurnace"></a>
 ##### Note: ISIS High temperature furnace #####
