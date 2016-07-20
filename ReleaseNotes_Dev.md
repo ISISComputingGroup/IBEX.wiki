@@ -1,16 +1,8 @@
 # Changes in software but still on a branch
 
-## Muon Front End 
-
-* For ticket 1138: 
-    1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDW1407\configurations\galil`.
-    1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
-    1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
-
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1124](https://github.com/ISISComputingGroup/IBEX/issues/1124) | Minor | Device screens list in the GUI |
-|  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Minor | Muon front end: Barndoors and momentum slits |
 |  [#1218](https://github.com/ISISComputingGroup/IBEX/issues/1218) | Minor | Custom instrument name must start with ND instead of NDW  |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
@@ -25,6 +17,13 @@ Change Types:
 
 # Changes merged into master
 
+## Muon Front End 
+
+* For ticket 1138: 
+    1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDW1407\configurations\galil`.
+    1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
+    1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
+
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
@@ -37,6 +36,8 @@ Change Types:
 |  [#1362](https://github.com/ISISComputingGroup/IBEX/issues/1362) | Minor | NICOS Script Server starts as part of the instrument on development machines. It does not start on real instruments, but a message is displayed. |
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 |  [#1345](https://github.com/ISISComputingGroup/IBEX/issues/1345) | Patch | Turn off Genie python script checking |
+|  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Minor | Muon front end: Barndoors and momentum slits |
+
 
 Change Types: 
 
