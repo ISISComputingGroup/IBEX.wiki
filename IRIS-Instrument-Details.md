@@ -17,7 +17,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-ISIS | | Sample Changer| via McLennan | | | [see Sample Changer note](#noteSampleChanger)
+ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
 Leybold | 1040 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Leybold note](#noteLeybold)
 Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
