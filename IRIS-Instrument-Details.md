@@ -51,7 +51,7 @@ Main Detector banks + 2-3 monitors.
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
-The Sample Changer is driven by the McLennan motor (i.e. it raises/lowers sample cans attached to the sample changer).  There is a photograph of the [Sample Changer](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Sample_Changer.jpg), which shows the sample cans attached to the bottom of the sample changer.
+The Sample Changer is driven by the McLennan motor (i.e. it raises/lowers sample cans attached to the sample changer).  There is a photograph of the [Sample Changer](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Sample_Changer.jpg), which shows the sample cans attached to the bottom of the sample changer.  There is also a [diagram](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Sample_Changer_Diagram(log%20book).JPG) showing the dimensions of the Sample Changer (the diagram is taken from the instrument scientist's notebook - it is not an engineering drawing).
 
 <a name="noteLeybold"></a>
 ##### Note: Leybold #####
