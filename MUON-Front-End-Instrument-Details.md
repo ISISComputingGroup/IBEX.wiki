@@ -9,9 +9,9 @@ Whilst the Front End control will be undertaken under IBEX, it must integrate wi
 ## Equipment ##
 | Manufacturer | Model | Type | Connection | Driver | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Danfysik | 8000 | PSU | RS232 | DFKPS | Created, some outstanding changes needed |
-| Danfysik | 9100 | PSU | RS232 | DFKPS | Created, some outstanding changes needed |
-| Danfysik | 8800 | PSU | RS232 | DFKPS | Created, some outstanding changes needed |
+| Danfysik | 8000 | PSU | RS232 | DFKPS | Created, some outstanding changes needed.  See #1208 for comms settings. |
+| Danfysik | 9100 | PSU | RS232 | DFKPS | Created, some outstanding changes needed.  See #1208 for comms settings. |
+| Danfysik | 8800 | PSU | RS232 | DFKPS | Created, some outstanding changes needed.  See #1208 for comms settings. |
 | TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | Created, setup required |
 | Glassman | PG200P2.5 | PSU | via PLC | | |
 | | | Kicker | via PLC | | This is monitoring of a relay state |
