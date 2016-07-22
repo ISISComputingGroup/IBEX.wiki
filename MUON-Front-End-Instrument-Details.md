@@ -15,11 +15,12 @@ Whilst the Front End control will be undertaken under IBEX, it must integrate wi
 | TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | Created, setup required |
 | Glassman | PG200P2.5 | PSU | via PLC | | |
 | | | Kicker | via PLC | | This is monitoring of a relay state |
-| | | Momentum Slits | via Galil | Galil | This is a seperate project, and the same Galil controls the individual beamline jaws |
+| | | Momentum Slits | via Galil | Galil | This is a seperate project, and the same Galil controls the individual beamline jaws. See [see Barndoors and Momentum Slits note](#noteMomentumSlits) |
 | Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 | |
 | | | Valve Control | via PLC | | This is the monitoring of various valves |
 | Galil | DMC2280 | Motor Controller | Ethernet | EPICS | |
 | | | PLC | | | This will be a modbus connection, as it is an existing PLC. The details are still unconfirmed |
 
+<a name="noteMomentumSlits"></a>
 ## Barndoors and Momentum Slits ##
 The barn doors and momentum slits control the muon beam delivered to the 3 muon instruments: HIFI, muSR and EMU.  The control of these devices is described on the [Barndoors & Momentum-Slits](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Barndoors-and-Momentum-Slits-on-MUON-Front-End) page
