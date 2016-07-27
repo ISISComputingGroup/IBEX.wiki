@@ -1,0 +1,46 @@
+# always use WRITE,TRAPWRITE to allow gateway put logging and IOC CaPutLog to work 
+
+# This file will need to be copied to MFE settings, and renamed as gwext.acf
+
+# comma separated machine lists
+HAG(mfeinst) { localhost, NDXHIFI, NDXEMU, NDXMUSR }
+HAG(hifiinst) { NDXHIFI }
+HAG(emuinst) { NDXEMU }
+HAG(musrinst) { NDXMUSR }
+
+# Security Group settings for use by pvlist
+
+# For MFE, need to be able to limit access easily, this can be done by setting the PV in INPA to 1 or 0
+ASG(MFE) {
+    INPA("$(MYPVPREFIX)CS:EXCLUSIVE$(EXCLUSIVE1=)")
+    RULE(1, READ)
+    RULE(1, WRITE, TRAPWRITE)
+    {
+        HAG(mfeinst)
+        CALC("A=0")
+    }
+}
+
+ASG(HIFI) {
+    RULE(1, READ)
+    RULE(1, WRITE, TRAPWRITE)
+    {
+        HAG(hifiinst)
+    }
+}
+
+ASG(EMU) {
+    RULE(1, READ)
+    RULE(1, WRITE, TRAPWRITE)
+    {
+        HAG(emuinst)
+    }
+}
+
+ASG(MUSR) {
+    RULE(1, READ)
+    RULE(1, WRITE, TRAPWRITE)
+    {
+        HAG(musrinst)
+    }
+}

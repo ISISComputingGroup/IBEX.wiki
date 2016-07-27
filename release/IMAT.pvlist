@@ -1,0 +1,9 @@
+## These are to control access to motors from messina pc
+## it excludes all access to motors other than MTR010[234] from that PC
+## it then restricts write access to  MTR010[234]  to only certain fields 
+IN:IMAT:MOT:MTR010[234].+								ALLOW 		READONLY 	1
+IN:IMAT:MOT:MTR010[234]\.\(HOMR\|HOMF\|STOP\|VAL\)		ALLOW 		GWEXT 		1
+IN:IMAT:MOT:MTR010[234]									ALLOW 		GWEXT 		1
+IN:IMAT:MOT:MTR010[^234].*								DENY FROM IMAT-MESSINA-DETECT
+IN:IMAT:MOT:MTR0[^1].*									DENY FROM IMAT-MESSINA-DETECT
+IN:IMAT:MOT:MTR[^0].*									DENY FROM IMAT-MESSINA-DETECT

@@ -1,0 +1,15 @@
+## DENY rules overrule ALLOW rules, from default settings
+## Allowing access to underlying PVs gives access to ALIASED values, access through ALIASED values has no limitations
+
+# This file will need to be copied to MFE settings, and renamed as gwext.pvlist
+
+# Set by naming convention, assumes IOCs have these names included
+.*MFE.*         ALLOW   MFE     1
+.*HIFI.*        ALLOW   HIFI    1
+.*EMU.*         ALLOW   EMU     1
+.*MUSR.*        ALLOW   MUSR    1
+
+# Set by specific PV or naming convention for IOC name if not covered above
+
+# Aliases if required
+
