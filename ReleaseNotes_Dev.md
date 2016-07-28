@@ -1,11 +1,31 @@
 # Changes in software but still on a branch
 
+## Muon Front End 
+* For ticket 1210:
+    1. Add EXCLUSIVE1=:MFE to globals.txt
+    1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
+* For ticket 1208:
+    1. Support for Danfysik Model 8800
+    1. st.cmd in Danfysik IOC split into common, IOC-specific and model-specific startup files.
+    1. Database split into common, calibration-related, polarity-related, slew-related and device specific status records which are loaded as appropriate based on macros.
+    1. Protocol files split into common and device-specific commands, loaded as appropriate.
+    1. Added functionality to change calibration at runtime (by writing to CFILE / CPATH PVs)
+
+## IMAT
+* For ticket 1210:
+   1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
+
+## DEMO
+* For ticket 1210:
+    1. Add ACF_PV=ANYBODY to globals.txt
+
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1218](https://github.com/ISISComputingGroup/IBEX/issues/1218) | Minor | Custom instrument name must start with ND instead of NDW  |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
 |  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
+|  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 
 Change Types: 
 
@@ -18,7 +38,7 @@ Change Types:
 ## Muon Front End 
 
 * For ticket 1138: 
-    1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDW1407\configurations\galil`.
+    1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDEMUONFE\configurations\galil`.
     1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
     1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
 
