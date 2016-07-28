@@ -1,23 +1,21 @@
 # Changes in software but still on a branch
 
-## Muon Front End 
+## Changes to make on specific instruments when releasing
+
+### Muon Front End 
 * For ticket 1210:
     1. Add EXCLUSIVE1=:MFE to globals.txt
     1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
-* For ticket 1208:
-    1. Support for Danfysik Model 8800
-    1. st.cmd in Danfysik IOC split into common, IOC-specific and model-specific startup files.
-    1. Database split into common, calibration-related, polarity-related, slew-related and device specific status records which are loaded as appropriate based on macros.
-    1. Protocol files split into common and device-specific commands, loaded as appropriate.
-    1. Added functionality to change calibration at runtime (by writing to CFILE / CPATH PVs)
 
-## IMAT
+### IMAT
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
 
-## DEMO
+### DEMO
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
+
+## Summary of all changes
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
@@ -35,12 +33,26 @@ Change Types:
 
 # Changes merged into master
 
-## Muon Front End 
+## Changes to make on specific instruments when releasing
+
+### Muon Front End 
 
 * For ticket 1138: 
     1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDEMUONFE\configurations\galil`.
     1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
     1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
+
+### LARMOR
+
+* For ticket 1208:
+    1. Set the Macro DFKPS_01__BAUD to 115200
+
+### ALL INSTRUMENTS
+
+* For ticket 1208 (note that changes for ticket 1425 may supersede this):
+    1. Copy [default_calib.dat](release/default_calib.dat) to Instrument/Settings/calib/danfysik/
+
+## Summary of all changes
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
@@ -59,6 +71,7 @@ Change Types:
 |  [#1124](https://github.com/ISISComputingGroup/IBEX/issues/1124) | Minor | Device screens list in the GUI |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 |  [#1396](https://github.com/ISISComputingGroup/IBEX/issues/1396) | Patch | Fixed NoneType error when calling get_sample_pars and get_beamline_pars in genie_python |
+|  [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) | Minor | Improvements to the Danfysik IOC, including support for different models |
 
 
 Change Types: 
