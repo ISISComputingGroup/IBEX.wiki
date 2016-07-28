@@ -4,6 +4,12 @@
 * For ticket 1210:
     1. Add EXCLUSIVE1=:MFE to globals.txt
     1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
+* For ticket 1208:
+    1. Support for Danfysik Model 8800
+    1. st.cmd in Danfysik IOC split into common, IOC-specific and model-specific startup files.
+    1. Database split into common, calibration-related, polarity-related, slew-related and device specific status records which are loaded as appropriate based on macros.
+    1. Protocol files split into common and device-specific commands, loaded as appropriate.
+    1. Added functionality to change calibration at runtime (by writing to CFILE / CPATH PVs)
 
 ## IMAT
 * For ticket 1210:
