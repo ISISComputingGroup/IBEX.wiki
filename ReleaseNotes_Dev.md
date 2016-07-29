@@ -24,6 +24,7 @@
 |  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
 |  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
+|  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 
 Change Types: 
 
