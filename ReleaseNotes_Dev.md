@@ -46,6 +46,7 @@ Change Types:
 
 * For ticket 1208:
     1. Set the Macro DFKPS_01__BAUD to 115200
+    1. Remove the block for SETIRAW in blocks.xml in configurations\components\ISISSTAT
 
 ### ALL INSTRUMENTS
 
