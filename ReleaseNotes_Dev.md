@@ -26,6 +26,7 @@
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
+|  [#1438](https://github.com/ISISComputingGroup/IBEX/issues/1438) | Patch | Synoptic macro values can be edited even if OPI resources definition changes |
 
 Change Types: 
 
