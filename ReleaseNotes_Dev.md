@@ -25,7 +25,7 @@
 |  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
-|  [#1428](https://github.com/ISISComputingGroup/IBEX/issues/1428) | Minor | Log plotter window gives sensible message when no plot is displayed |
+|  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 
 Change Types: 
 
@@ -79,7 +79,7 @@ Change Types:
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 |  [#1396](https://github.com/ISISComputingGroup/IBEX/issues/1396) | Patch | Fixed NoneType error when calling get_sample_pars and get_beamline_pars in genie_python |
 |  [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) | Minor | Improvements to the Danfysik IOC, including support for different models |
-
+|  [#1428](https://github.com/ISISComputingGroup/IBEX/issues/1428) | Patch | Empty log plotter view now works with plots from OPIs |
 
 Change Types: 
 
