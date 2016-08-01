@@ -10,10 +10,12 @@
 ### IMAT
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
+* For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 
 ### DEMO
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
+* For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 
 ## Summary of all changes
 
