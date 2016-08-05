@@ -22,7 +22,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
-|  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
@@ -89,6 +88,7 @@ Change Types:
 |  [#1428](https://github.com/ISISComputingGroup/IBEX/issues/1428) | Patch | Empty log plotter view now works with plots from OPIs |
 |  [#1438](https://github.com/ISISComputingGroup/IBEX/issues/1438) | Patch | Synoptic macro values can be edited even if OPI resources definition changes |
 |  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
+|  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
 
 Change Types: 
 
