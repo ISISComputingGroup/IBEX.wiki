@@ -5,6 +5,7 @@
 ### Larmor
 * For ticket 1455:
     1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
+
 ### Muon Front End 
 * For ticket 1210:
     1. Add EXCLUSIVE1=:MFE to globals.txt
