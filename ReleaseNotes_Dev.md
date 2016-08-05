@@ -2,6 +2,9 @@
 
 ## Changes to make on specific instruments when releasing
 
+### Larmor
+* For ticket 1455:
+    1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
 ### Muon Front End 
 * For ticket 1210:
     1. Add EXCLUSIVE1=:MFE to globals.txt
@@ -10,6 +13,8 @@
 ### IMAT
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
+* For ticket 1455:
+   1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
 
 ### DEMO
 * For ticket 1210:
@@ -26,6 +31,7 @@
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1407](https://github.com/ISISComputingGroup/IBEX/issues/1407) | Minor | Modify sample changer to support Iris 1D version |
+|  [#1455](https://github.com/ISISComputingGroup/IBEX/issues/1455) | Major | Correct spelling of Danfysik in synoptic view. Update Danfysik and TPG300 macros to use full PV names. This may require updates to Danfysik and TPG300 synoptic components currently in use |
 
 
 
