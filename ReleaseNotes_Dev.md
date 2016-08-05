@@ -10,12 +10,11 @@
 ### IMAT
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
-* For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 
 ### DEMO
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
-* For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
+
 
 ## Summary of all changes
 
@@ -26,7 +25,6 @@
 |  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1414](https://github.com/ISISComputingGroup/IBEX/issues/1414) | Minor | Renamed LAKESHORE218 IOC to LKSH218 |
 |  [#1407](https://github.com/ISISComputingGroup/IBEX/issues/1407) | Minor | Modify sample changer to support Iris 1D version |
 
 
@@ -53,6 +51,10 @@ Change Types:
 * For ticket 1208:
     1. Set the Macro DFKPS_01__BAUD to 115200
     1. Remove the block for SETIRAW in blocks.xml in configurations\components\ISISSTAT
+* For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
+
+### IMAT
+* For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 
 ### ALL INSTRUMENTS
 
@@ -89,6 +91,7 @@ Change Types:
 |  [#1438](https://github.com/ISISComputingGroup/IBEX/issues/1438) | Patch | Synoptic macro values can be edited even if OPI resources definition changes |
 |  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
 |  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
+|  [#1414](https://github.com/ISISComputingGroup/IBEX/issues/1414) | Minor | Renamed LAKESHORE218 IOC to LKSH218 |
 
 Change Types: 
 
