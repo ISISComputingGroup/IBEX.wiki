@@ -21,13 +21,6 @@
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
 
-### ALL INSTRUMENTS
-
-* For ticket 1421 - the _base component does not match the schema for IOCS, Blocks, Groups etc.:
-    1. Check out _base from master and copy it to the appropriate instrument directory on all the instrument machines (NDX)
-    1. These changes then need to be checked back into the instrument branches
-
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -40,7 +33,6 @@
 |  [#1407](https://github.com/ISISComputingGroup/IBEX/issues/1407) | Minor | Modify sample changer to support Iris 1D version |
 |  [#1455](https://github.com/ISISComputingGroup/IBEX/issues/1455) | Minor | Correct spelling of Danfysik in synoptic view. Update Danfysik and TPG300 macros to use full PV names. This may require updates to Danfysik and TPG300 synoptic components currently in use |
 |  [#1406](https://github.com/ISISComputingGroup/IBEX/issues/1406) | Minor | Add MKS PDR 2000 pressure transducer |
-|  [#1421](https://github.com/ISISComputingGroup/IBEX/issues/1421)  | Minor | IDE unit tests |
 
 
 
@@ -107,6 +99,8 @@ Change Types:
 |  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
 |  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
 |  [#1414](https://github.com/ISISComputingGroup/IBEX/issues/1414) | Minor | Renamed LAKESHORE218 IOC to LKSH218 |
+|  [#1421](https://github.com/ISISComputingGroup/IBEX/issues/1421)  | Minor | IDE unit tests |
+
 
 Change Types: 
 
