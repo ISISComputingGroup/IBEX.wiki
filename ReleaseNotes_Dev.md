@@ -2,10 +2,6 @@
 
 ## Changes to make on specific instruments when releasing
 
-### Larmor
-* For ticket 1455:
-    1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
-
 ### Muon Front End 
 * For ticket 1210:
     1. Add EXCLUSIVE1=:MFE to globals.txt
@@ -14,8 +10,7 @@
 ### IMAT
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
-* For ticket 1455:
-   1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
+
 
 ### DEMO
 * For ticket 1210:
@@ -57,9 +52,13 @@ Change Types:
     1. Set the Macro DFKPS_01__BAUD to 115200
     1. Remove the block for SETIRAW in blocks.xml in configurations\components\ISISSTAT
 * For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
+* For ticket 1455:
+    1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
 
 ### IMAT
 * For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
+* For ticket 1455:
+   1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
 
 ### ALL INSTRUMENTS
 
