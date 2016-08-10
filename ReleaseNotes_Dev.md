@@ -101,6 +101,7 @@ Change Types:
 |  [#1414](https://github.com/ISISComputingGroup/IBEX/issues/1414) | Minor | Renamed LAKESHORE218 IOC to LKSH218 |
 |  [#1421](https://github.com/ISISComputingGroup/IBEX/issues/1421)  | Minor | IDE unit tests |
 |  [#1462](https://github.com/ISISComputingGroup/IBEX/issues/1462)  | Patch | Fixed historic bug whereby the simlevel was saved as "None" instead of "none" in configurations. Currently blockserver patched to accept both versions on load |
+| [#1394] (https://github.com/ISISComputingGroup/IBEX/issues/1394) | Patch | Fixed long config names not being visible on remote systems |
 
 
 Change Types: 
