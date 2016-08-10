@@ -68,9 +68,10 @@ Change Types:
 * For ticket 1208 (note that changes for ticket 1425 may supersede this):
     1. Copy [default_calib.dat](release/default_calib.dat) to Instrument/Settings/calib/danfysik/
 
-* For ticket 1421 - the _base component does not match the schema for IOCS, Blocks, Groups etc.:
+* For ticket 1421 - the _base component in Settings/config/NDXXX/configurations/components/_base/  does not match the schema for IOCS, Blocks, Groups etc.:
     1. Check out _base from master and copy it to the appropriate instrument directory on all the instrument machines (NDX)
     1. These changes then need to be checked back into the instrument branches
+(Alternatively you can clone the config repository from scratch in a temporary directory somewhere outside the instrument, and then just copy the relevant files from there. Don't forget to commit. Instructions on what to clone are in the Backend Getting Started page, section "Setting up a configurations directory")
 
 ## Summary of all changes
 
