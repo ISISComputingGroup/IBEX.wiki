@@ -16,6 +16,14 @@
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
 
+### All Instruments
+* For ticket 1425:
+    1. Clone the common calibrations git repository to settings
+        1. `cd /c/Instrument/Settings/config`
+        1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
+    1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
+
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -27,7 +35,10 @@
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1253](https://github.com/ISISComputingGroup/IBEX/issues/1253) | Minor | Changed banner to display items from blockserver BANNER_DESCRIPTION PV (previously hardcoded) |
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
-|  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
+|  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
+
+|  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors 
+perspective has been corrected in the 8-16 and 17-24 tabs |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 
 
