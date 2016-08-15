@@ -22,6 +22,7 @@
         1. `cd /c/Instrument/Settings/config`
         1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
     1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
+    1. If any configurations have eurotherms in them then edit them and add the eurotherm addresses and port to the a macros. The macros `ADDR_1` should be set to 1, `ADDR_2` = 2 and `ADDR_3` = 3.
 
 
 ## Summary of all changes
