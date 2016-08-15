@@ -117,6 +117,7 @@ Change Types:
 |  [#1455](https://github.com/ISISComputingGroup/IBEX/issues/1455) | Minor | Correct spelling of Danfysik in synoptic view. Update Danfysik and TPG300 macros to use full PV names. This may require updates to Danfysik and TPG300 synoptic components currently in use |
 |  [#1407](https://github.com/ISISComputingGroup/IBEX/issues/1407) | Minor | Modify sample changer to support Iris 1D version |
 |  [#1253](https://github.com/ISISComputingGroup/IBEX/issues/1253) | Minor | Changed banner to display items from blockserver BANNER_DESCRIPTION PV (previously hardcoded) |
+|  [#1485](https://github.com/ISISComputingGroup/IBEX/issues/1485) | Minor | Update build to explicitly make iocs (no wildcard) and tidy support makefile |
 
 Change Types: 
 
