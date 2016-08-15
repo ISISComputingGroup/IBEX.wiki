@@ -39,7 +39,7 @@
 |  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
-
+|  [#1467](https://github.com/ISISComputingGroup/IBEX/issues/1467) | Patch | Fixed a bug where changes made to IOCs in the edit config dialog would persist after cancelling |
 
 
 Change Types: 
