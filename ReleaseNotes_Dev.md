@@ -41,6 +41,7 @@
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
 |  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
+|  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
 
 Change Types: 
 
