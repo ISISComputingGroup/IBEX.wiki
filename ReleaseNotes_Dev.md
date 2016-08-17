@@ -32,7 +32,6 @@
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
-|  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
@@ -121,6 +120,7 @@ Change Types:
 |  [#1485](https://github.com/ISISComputingGroup/IBEX/issues/1485) | Minor | Update build to explicitly make iocs (no wildcard) and tidy support makefile |
 |  [#1467](https://github.com/ISISComputingGroup/IBEX/issues/1467) | Patch | Fixed a bug where changes made to IOCs in the edit config dialog would persist after cancelling |
 |  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
+|  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 
 Change Types: 
 
