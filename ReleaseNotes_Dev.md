@@ -31,7 +31,6 @@
 | ------ | ----  | ------------- |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
-|  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
@@ -122,6 +121,7 @@ Change Types:
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
 |  [#1463](https://github.com/ISISComputingGroup/IBEX/issues/1463) | Patch | Fixed spelling mistake in spectra drop-down |
+|  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 
 
 Change Types: 
