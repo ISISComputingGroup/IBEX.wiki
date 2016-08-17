@@ -40,7 +40,6 @@
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
-|  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
 |  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
 
 Change Types: 
@@ -121,6 +120,7 @@ Change Types:
 |  [#1253](https://github.com/ISISComputingGroup/IBEX/issues/1253) | Minor | Changed banner to display items from blockserver BANNER_DESCRIPTION PV (previously hardcoded) |
 |  [#1485](https://github.com/ISISComputingGroup/IBEX/issues/1485) | Minor | Update build to explicitly make iocs (no wildcard) and tidy support makefile |
 |  [#1467](https://github.com/ISISComputingGroup/IBEX/issues/1467) | Patch | Fixed a bug where changes made to IOCs in the edit config dialog would persist after cancelling |
+|  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
 
 Change Types: 
 
