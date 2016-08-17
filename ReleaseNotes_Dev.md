@@ -121,7 +121,7 @@ Change Types:
 |  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
-|  [#1463](https://github.com/ISISComputingGroup/IBEX/issues/1463) | Minor | Fixed spelling mistake in spectra drop-down |
+|  [#1463](https://github.com/ISISComputingGroup/IBEX/issues/1463) | Patch | Fixed spelling mistake in spectra drop-down |
 
 
 Change Types: 
