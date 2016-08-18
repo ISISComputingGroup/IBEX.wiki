@@ -81,6 +81,8 @@ Change Types:
 
 (Alternatively you can clone the config repository from scratch in a temporary directory somewhere outside the instrument, and then just copy the relevant files from there. Don't forget to commit. Instructions on what to clone are in the Backend Getting Started page, section "Setting up a configurations directory")
 
+* Start_inst has been renamed to start_ibex_server for clarity
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
