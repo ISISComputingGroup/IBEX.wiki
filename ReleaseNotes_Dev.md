@@ -129,6 +129,7 @@ Change Types:
 |  [#1463](https://github.com/ISISComputingGroup/IBEX/issues/1463) | Patch | Fixed spelling mistake in spectra drop-down |
 |  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 |  [#1501](https://github.com/ISISComputingGroup/IBEX/issues/1501) | Patch | Fixed usage of self.blockserver in genie_epics_api |
+|  [#1498](https://github.com/ISISComputingGroup/IBEX/issues/1498) | Patch | Fixed blockserver unit tests for banner |
 
 
 Change Types: 
