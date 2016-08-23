@@ -36,7 +36,6 @@
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
-|  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
@@ -131,6 +130,7 @@ Change Types:
 |  [#1501](https://github.com/ISISComputingGroup/IBEX/issues/1501) | Patch | Fixed usage of self.blockserver in genie_epics_api |
 |  [#1498](https://github.com/ISISComputingGroup/IBEX/issues/1498) | Patch | Fixed blockserver unit tests for banner |
 |  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
+|  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
 
 
 Change Types: 
