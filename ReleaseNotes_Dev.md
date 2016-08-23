@@ -23,7 +23,7 @@
         1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
     1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
     1. If any configurations have eurotherms in them then edit them and add the eurotherm addresses and port to the a macros. The macros `ADDR_1` should be set to 1, `ADDR_2` = 2 and `ADDR_3` = 3.
-* For ticket 1209: 
+* For tickets 1209, 1334: 
     1. Update genie_python
 
 
@@ -41,6 +41,7 @@
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
+|  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 
 Change Types: 
 
