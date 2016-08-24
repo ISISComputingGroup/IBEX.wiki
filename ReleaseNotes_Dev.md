@@ -41,7 +41,6 @@
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
-|  [#1477](https://github.com/ISISComputingGroup/IBEX/issues/1477) | Patch | Linkam95 IOC pump status PV fixed |
 
 Change Types: 
 
@@ -135,6 +134,7 @@ Change Types:
 |  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
 |  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
 |  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
+|  [#1477](https://github.com/ISISComputingGroup/IBEX/issues/1477) | Patch | Linkam95 IOC pump status PV fixed |
 
 Change Types: 
 
