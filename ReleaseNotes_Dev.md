@@ -23,7 +23,7 @@
         1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
     1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
     1. If any configurations have eurotherms in them then edit them and add the eurotherm addresses and port to the a macros. The macros `ADDR_1` should be set to 1, `ADDR_2` = 2 and `ADDR_3` = 3.
-* For tickets 1209, 1334: 
+* For ticket 1334: 
     1. Update genie_python
 
 
@@ -39,7 +39,6 @@
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
-|  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
 |  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 
 Change Types: 
@@ -85,6 +84,8 @@ Change Types:
 (Alternatively you can clone the config repository from scratch in a temporary directory somewhere outside the instrument, and then just copy the relevant files from there. Don't forget to commit. Instructions on what to clone are in the Backend Getting Started page, section "Setting up a configurations directory")
 
 * Start_inst has been renamed to start_ibex_server for clarity
+* For ticket 1209
+     1. Update genie_python
 
 ## Summary of all changes
 
@@ -131,7 +132,7 @@ Change Types:
 |  [#1498](https://github.com/ISISComputingGroup/IBEX/issues/1498) | Patch | Fixed blockserver unit tests for banner |
 |  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
 |  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
-
+|  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
 
 Change Types: 
 
