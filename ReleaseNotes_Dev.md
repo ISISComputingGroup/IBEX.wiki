@@ -41,6 +41,7 @@
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
+|  [#1477](https://github.com/ISISComputingGroup/IBEX/issues/1477) | Patch | Linkam95 IOC pump status PV fixed |
 
 Change Types: 
 
