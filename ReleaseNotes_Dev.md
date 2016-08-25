@@ -23,8 +23,6 @@
         1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
     1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
     1. If any configurations have eurotherms in them then edit them and add the eurotherm addresses and port to the a macros. The macros `ADDR_1` should be set to 1, `ADDR_2` = 2 and `ADDR_3` = 3.
-* For ticket 1334: 
-    1. Update genie_python
 
 
 ## Summary of all changes
@@ -38,7 +36,6 @@
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
-|  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
 |  [#1386](https://github.com/ISISComputingGroup/IBEX/issues/1386) | Patch | Fixed an non-critical exception on opening the beam status view |
 |  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
@@ -86,7 +83,7 @@ Change Types:
 (Alternatively you can clone the config repository from scratch in a temporary directory somewhere outside the instrument, and then just copy the relevant files from there. Don't forget to commit. Instructions on what to clone are in the Backend Getting Started page, section "Setting up a configurations directory")
 
 * Start_inst has been renamed to start_ibex_server for clarity
-* For ticket 1209
+* For tickets 1209 and 1334:
      1. Update genie_python
 
 ## Summary of all changes
@@ -138,6 +135,7 @@ Change Types:
 |  [#1477](https://github.com/ISISComputingGroup/IBEX/issues/1477) | Patch | Linkam95 IOC pump status PV fixed |
 |  [#1513](https://github.com/ISISComputingGroup/IBEX/issues/1513) | Patch | Fixed GUI dependencies |
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
+|  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 
 Change Types: 
 
