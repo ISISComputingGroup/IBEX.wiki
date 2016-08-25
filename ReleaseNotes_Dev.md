@@ -16,14 +16,6 @@
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
 
-### All Instruments
-* For ticket 1425:
-    1. Clone the common calibrations git repository to settings
-        1. `cd /c/Instrument/Settings/config`
-        1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
-    1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
-    1. If any configurations have eurotherms in them then edit them and add the eurotherm addresses and port to the a macros. The macros `ADDR_1` should be set to 1, `ADDR_2` = 2 and `ADDR_3` = 3.
-
 
 ## Summary of all changes
 
@@ -32,7 +24,6 @@
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
@@ -73,15 +64,17 @@ Change Types:
 
 ### ALL INSTRUMENTS
 
-* For ticket 1208 (note that changes for ticket 1425 may supersede this):
-    1. Copy [default_calib.dat](release/default_calib.dat) to Instrument/Settings/calib/danfysik/
-
+* For ticket 1425:
+    1. Clone the common calibrations git repository to settings
+        1. `cd /c/Instrument/Settings/config`
+        1. `git clone http://control-svcs.isis.cclrc.ac.uk/gitroot/instconfigs/common.git`
+    1. Ensure that all calibration files on the system are now located in this directory (check c/Instrument/Settings/calib and c/Instrument/Settings/configuration/calib). If there are file in here make sure they are the same or add them.
+    1. If any configurations have eurotherms in them then edit them and add the eurotherm addresses and port to the a macros. The macros `ADDR_1` should be set to 1, `ADDR_2` = 2 and `ADDR_3` = 3.
 * For ticket 1421 - the _base component in Settings/config/NDXXX/configurations/components/_base/  does not match the schema for IOCS, Blocks, Groups etc.:
     1. Check out _base from master and copy it to the appropriate instrument directory on all the instrument machines (NDX)
     1. These changes then need to be checked back into the instrument branches
 
 (Alternatively you can clone the config repository from scratch in a temporary directory somewhere outside the instrument, and then just copy the relevant files from there. Don't forget to commit. Instructions on what to clone are in the Backend Getting Started page, section "Setting up a configurations directory")
-
 * Start_inst has been renamed to start_ibex_server for clarity
 * For tickets 1209 and 1334:
      1. Update genie_python
@@ -136,6 +129,7 @@ Change Types:
 |  [#1513](https://github.com/ISISComputingGroup/IBEX/issues/1513) | Patch | Fixed GUI dependencies |
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
+|  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
 
 Change Types: 
 
