@@ -130,7 +130,7 @@ Change Types:
 |  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
 |  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
-
+|  [#1492](https://github.com/ISISComputingGroup/IBEX/issues/1492) | Patch | Icons now correctly show on tycho build |
 Change Types: 
 
 * Major - Backward compatible breaking change
