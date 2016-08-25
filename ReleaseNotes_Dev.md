@@ -34,7 +34,6 @@
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
@@ -136,6 +135,7 @@ Change Types:
 |  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
 |  [#1477](https://github.com/ISISComputingGroup/IBEX/issues/1477) | Patch | Linkam95 IOC pump status PV fixed |
 |  [#1513](https://github.com/ISISComputingGroup/IBEX/issues/1513) | Patch | Fixed GUI dependencies |
+|  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 
 Change Types: 
 
