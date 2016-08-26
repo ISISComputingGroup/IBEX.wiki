@@ -77,6 +77,17 @@ Change Types:
 * Start_inst has been renamed to start_ibex_server for clarity
 * For tickets 1209 and 1334:
      1. Update genie_python
+* For ticket 1471:
+    - The IOC DB schema has been updated to include an IOC description and details fields. There are two possible update methods depending on instrument type.
+        1. Reform the DB schema. Note that this will completely reset the instrument database and so historical data may be lost. This is recommended for new or test instruments only.
+            - To use this workflow, go to `C:\Instrument\Apps\EPICS\SystemSetup` and run `config_mysql.bat`. Then start the server as normal
+        1. Add the new columns into the DB without disturbing the existing data
+            1. Open a MySql terminal (go to command line and run "C:\Program Files\MySQL\MySQL Server 5.6\bin\mysql.exe" -u root -p, assuming its not in your PATH variables). As a reminder, the password can be found in `C:\Instrument\Apps\EPICS\CSS\master\ArchiveEngine\setup_mysql_database.txt`
+            1. Run the following commands:
+                - `Use iocdb;`
+                - `Alter table iocs add column descr VARCHAR(100) COMMENT 'IOC full name/brief description';`
+                - `Alter table iocs add column details TEXT COMMENT 'IOC details';`
+            1. Start the IBEX server
 
 ## Summary of all changes
 
@@ -131,6 +142,7 @@ Change Types:
 |  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
 |  [#1492](https://github.com/ISISComputingGroup/IBEX/issues/1492) | Patch | Icons now correctly show on tycho build |
 |  [#1386](https://github.com/ISISComputingGroup/IBEX/issues/1386) | Patch | Fixed an non-critical exception on opening the beam status view |
+|  [#1471](https://github.com/ISISComputingGroup/IBEX/issues/1471) | Minor | Added description and details to IOC database for future use in GUI |
 Change Types: 
 
 * Major - Backward compatible breaking change
