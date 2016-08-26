@@ -28,7 +28,6 @@
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
-|  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
 
 Change Types: 
 
@@ -143,6 +142,7 @@ Change Types:
 |  [#1492](https://github.com/ISISComputingGroup/IBEX/issues/1492) | Patch | Icons now correctly show on tycho build |
 |  [#1386](https://github.com/ISISComputingGroup/IBEX/issues/1386) | Patch | Fixed an non-critical exception on opening the beam status view |
 |  [#1471](https://github.com/ISISComputingGroup/IBEX/issues/1471) | Minor | Added description and details to IOC database for future use in GUI |
+|  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
 Change Types: 
 
 * Major - Backward compatible breaking change
