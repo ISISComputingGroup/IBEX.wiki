@@ -38,7 +38,7 @@
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
-
+|  [#1398](https://github.com/ISISComputingGroup/IBEX/issues/1398) | Minor | Add 3D Magnet IOC |
 
 Change Types: 
 
