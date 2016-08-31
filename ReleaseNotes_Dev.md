@@ -151,6 +151,7 @@ Change Types:
 |  [#1471](https://github.com/ISISComputingGroup/IBEX/issues/1471) | Minor | Added description and details to IOC database for future use in GUI |
 |  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
 |  [#1519](https://github.com/ISISComputingGroup/IBEX/issues/1519) | Patch | Fix RECSIM and DISABLE macros for cryo valve so it can be started in the requested mode from the GUI |
+|  [#1468](https://github.com/ISISComputingGroup/IBEX/issues/1468) | Patch | Updated the sample changer IOC to fix an error message that was occurring with more than 10 motion set points  |
 
 Change Types: 
 
