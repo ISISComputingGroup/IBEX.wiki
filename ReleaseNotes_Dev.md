@@ -2,20 +2,6 @@
 
 ## Changes to make on specific instruments when releasing
 
-### Muon Front End 
-* For ticket 1210:
-    1. Add EXCLUSIVE1=:MFE to globals.txt
-    1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
-
-### IMAT
-* For ticket 1210:
-   1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
-
-
-### DEMO
-* For ticket 1210:
-    1. Add ACF_PV=ANYBODY to globals.txt
-
 ### ALL INSTRUMENTS
 
 * For ticket 1242:
@@ -26,12 +12,10 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
-|  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
-|  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
 |  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
 |  [#1514](https://github.com/ISISComputingGroup/IBEX/issues/1514) | Patch | The Experimental Database does not go into a restart loop if no RB numbers file is found |
 |  [#1420](https://github.com/ISISComputingGroup/IBEX/issues/1420) | Patch | The Experimental Database source folder has been renamed |
@@ -55,6 +39,9 @@ Change Types:
 * For ticket 1138: 
     1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDEMUONFE\configurations\galil`.
     1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
+* For ticket 1210:
+    1. Add EXCLUSIVE1=:MFE to globals.txt
+    1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
 
 ### LARMOR
 
@@ -69,6 +56,12 @@ Change Types:
 * For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 * For ticket 1455:
    1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
+* For ticket 1210:
+   1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
+
+### DEMO
+* For ticket 1210:
+    1. Add ACF_PV=ANYBODY to globals.txt
 
 ### ALL INSTRUMENTS
 
@@ -155,6 +148,8 @@ Change Types:
 |  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
 |  [#1519](https://github.com/ISISComputingGroup/IBEX/issues/1519) | Patch | Fix RECSIM and DISABLE macros for cryo valve so it can be started in the requested mode from the GUI |
 |  [#1468](https://github.com/ISISComputingGroup/IBEX/issues/1468) | Patch | Updated the sample changer IOC to fix an error message that was occurring with more than 10 motion set points  |
+|  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
+|  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 
 Change Types: 
 
