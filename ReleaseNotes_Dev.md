@@ -43,7 +43,6 @@ Change Types:
 
 * For ticket 1138: 
     1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDEMUONFE\configurations\galil`.
-    1. Copy `...\EPICS\support\barndoors\master\settings\calib\barndoors` to  `C:\Instrument\Settings\calib`.
     1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
 
 ### LARMOR
