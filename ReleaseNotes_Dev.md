@@ -36,6 +36,9 @@
 |  [#1514](https://github.com/ISISComputingGroup/IBEX/issues/1514) | Patch | The Experimental Database does not go into a restart loop if no RB numbers file is found |
 |  [#1420](https://github.com/ISISComputingGroup/IBEX/issues/1420) | Patch | The Experimental Database source folder has been renamed |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
+|  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
+|  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
+
 
 Change Types: 
 
