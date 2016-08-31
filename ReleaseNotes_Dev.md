@@ -33,6 +33,8 @@
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
 |  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
+|  [#1514](https://github.com/ISISComputingGroup/IBEX/issues/1514) | Patch | The Experimental Database does not go into a restart loop if no RB numbers file is found |
+|  [#1420](https://github.com/ISISComputingGroup/IBEX/issues/1420) | Patch | The Experimental Database source folder has been renamed |
 
 Change Types: 
 
