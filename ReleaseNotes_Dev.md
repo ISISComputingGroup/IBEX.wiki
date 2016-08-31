@@ -16,6 +16,10 @@
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
 
+### ALL INSTRUMENTS
+
+* For ticket 1242:
+    1. Verify that the DAE graphs are behaving as expected. We have updated the Nebula Visualization Widget plugin version which may affect the behaviour of these components. Please report any issues through the usual channel.
 
 ## Summary of all changes
 
@@ -28,6 +32,7 @@
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
+|  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
 
 Change Types: 
 
