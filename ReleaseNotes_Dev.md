@@ -17,8 +17,6 @@
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
 |  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
-|  [#1514](https://github.com/ISISComputingGroup/IBEX/issues/1514) | Patch | The Experimental Database does not go into a restart loop if no RB numbers file is found |
-|  [#1420](https://github.com/ISISComputingGroup/IBEX/issues/1420) | Patch | The Experimental Database source folder has been renamed |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
@@ -150,6 +148,8 @@ Change Types:
 |  [#1468](https://github.com/ISISComputingGroup/IBEX/issues/1468) | Patch | Updated the sample changer IOC to fix an error message that was occurring with more than 10 motion set points  |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
 |  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
+|  [#1514](https://github.com/ISISComputingGroup/IBEX/issues/1514) | Patch | The Experimental Database does not go into a restart loop if no RB numbers file is found |
+|  [#1420](https://github.com/ISISComputingGroup/IBEX/issues/1420) | Patch | The Experimental Database source folder has been renamed |
 
 Change Types: 
 
