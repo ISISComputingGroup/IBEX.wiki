@@ -21,6 +21,7 @@
 |  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
 |  [#1398](https://github.com/ISISComputingGroup/IBEX/issues/1398) | Minor | Add 3D Magnet IOC |
+|  [#1469](https://github.com/ISISComputingGroup/IBEX/issues/1469) | Minor | Add motor status PVs to motor-based IOCs other than Galils that provide human-readable motor status |
 
 Change Types: 
 
