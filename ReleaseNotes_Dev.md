@@ -18,7 +18,7 @@
 |  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1469](https://github.com/ISISComputingGroup/IBEX/issues/1469) | Minor | Add motor status PVs to motor-based IOCs other than Galils that provide human-readable motor status |
-|  [#1493](https://github.com/ISISComputingGroup/IBEX/issues/1493) | Minor | Added separate readback labels for currently set DAE tables / time channel & period files. |
+
 
 Change Types: 
 
@@ -152,6 +152,7 @@ Change Types:
 |  [#1398](https://github.com/ISISComputingGroup/IBEX/issues/1398) | Minor | Add 3D Magnet IOC |
 |  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
+|  [#1493](https://github.com/ISISComputingGroup/IBEX/issues/1493) | Minor | Added separate readback labels for currently set DAE tables / time channel & period files. |
 
 
 Change Types: 
