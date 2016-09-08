@@ -68,6 +68,8 @@
 |  [#1285](https://github.com/ISISComputingGroup/IBEX/issues/1285) | Minor | Add SIM records and OPI for Mercury iTC |
 |  [#1362](https://github.com/ISISComputingGroup/IBEX/issues/1362) | Minor | NICOS Script Server starts as part of the instrument on development machines. It does not start on real instruments, but a message is displayed. |
 |  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Minor | Muon front end: Barndoors and momentum slits |
+|  [#1124](https://github.com/ISISComputingGroup/IBEX/issues/1124) | Minor | Device screens list in the GUI |
+|  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message |
 | [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
 | [#1376](https://github.com/ISISComputingGroup/IBEX/issues/1376) | Patch | Install script bug fixed |
 | [#1350](https://github.com/ISISComputingGroup/IBEX/issues/1350) | Patch | Allow deletion of multiple configuration and synoptics |
@@ -76,8 +78,6 @@
 |  [#1165](https://github.com/ISISComputingGroup/IBEX/issues/1165) | Patch | RCPTT system test restart the block server |
 |  [#1345](https://github.com/ISISComputingGroup/IBEX/issues/1345) | Patch | Turn off Genie python script checking |
 |  [#1064](https://github.com/ISISComputingGroup/IBEX/issues/1064) | Patch | Factor out run control and synoptic manager |
-|  [#1124](https://github.com/ISISComputingGroup/IBEX/issues/1124) | Minor | Device screens list in the GUI |
-|  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message 
 |  [#1396](https://github.com/ISISComputingGroup/IBEX/issues/1396) | Patch | Fixed NoneType error when calling get_sample_pars and get_beamline_pars in genie_python |
 |  [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) | Minor | Improvements to the Danfysik IOC, including support for different models |
 |  [#1274](https://github.com/ISISComputingGroup/IBEX/issues/1274) | Minor | Calculation Method and Time Channel File to DAE tab |
