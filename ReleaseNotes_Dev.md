@@ -12,6 +12,7 @@
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1515](https://github.com/ISISComputingGroup/IBEX/issues/1515) | Minor | The database server SQL connection code has been refactored to reduce the number of new connections and improve performance. The `INTERESTING_PVS` PV has been removed as it is no longer used |
+|  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors |
 
 
 Change Types: 
