@@ -1,6 +1,6 @@
 # TODO as part of this release
 
-### Muon Front End 
+## MUON FRONT END 
 
 * For ticket 1138: 
     1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDEMUONFE\configurations\galil`.
@@ -9,7 +9,7 @@
     1. Add EXCLUSIVE1=:MFE to globals.txt
     1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
 
-### LARMOR
+## LARMOR
 
 * For ticket 1208:
     1. Set the Macro DFKPS_01__BAUD to 115200
@@ -18,18 +18,18 @@
 * For ticket 1455:
     1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
 
-### IMAT
+## IMAT
 * For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 * For ticket 1455:
    1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
 
-### DEMO
+## DEMO
 * For ticket 1210:
     1. Add ACF_PV=ANYBODY to globals.txt
 
-### ALL INSTRUMENTS
+## ALL INSTRUMENTS
 
 * For ticket 1425:
     1. Clone the common calibrations git repository to settings
@@ -59,8 +59,7 @@
 * For ticket 1242:
     1. Verify that the DAE graphs are behaving as expected. We have updated the Nebula Visualization Widget plugin version in the GUI which may affect the behaviour of these components. Please report any issues through the usual channel.
 
-
-## Summary of all changes
+# Changes since previous version
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
