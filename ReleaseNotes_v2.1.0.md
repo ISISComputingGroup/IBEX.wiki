@@ -70,6 +70,20 @@
 |  [#1138](https://github.com/ISISComputingGroup/IBEX/issues/1138) | Minor | Muon front end: Barndoors and momentum slits |
 |  [#1124](https://github.com/ISISComputingGroup/IBEX/issues/1124) | Minor | Device screens list in the GUI |
 |  [#1325](https://github.com/ISISComputingGroup/IBEX/issues/1325) | Minor | Empty log plotter view gives sensible message |
+|  [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) | Minor | Improvements to the Danfysik IOC, including support for different models |
+|  [#1274](https://github.com/ISISComputingGroup/IBEX/issues/1274) | Minor | Calculation Method and Time Channel File to DAE tab |
+|  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
+|  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
+|  [#1414](https://github.com/ISISComputingGroup/IBEX/issues/1414) | Minor | Renamed LAKESHORE218 IOC to LKSH218 |
+|  [#1421](https://github.com/ISISComputingGroup/IBEX/issues/1421)  | Minor | IDE unit tests |
+|  [#1406](https://github.com/ISISComputingGroup/IBEX/issues/1406) | Minor | Add MKS PDR 2000 pressure transducer |
+|  [#1455](https://github.com/ISISComputingGroup/IBEX/issues/1455) | Minor | Correct spelling of Danfysik in synoptic view. Update Danfysik and TPG300 macros to use full PV names. This may require updates to Danfysik and TPG300 synoptic components currently in use |
+|  [#1407](https://github.com/ISISComputingGroup/IBEX/issues/1407) | Minor | Modify sample changer to support Iris 1D version |
+|  [#1253](https://github.com/ISISComputingGroup/IBEX/issues/1253) | Minor | Changed banner to display items from blockserver BANNER_DESCRIPTION PV (previously hardcoded) |
+|  [#1485](https://github.com/ISISComputingGroup/IBEX/issues/1485) | Minor | Update build to explicitly make iocs (no wildcard) and tidy support makefile |
+|  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
+|  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
+|  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
 | [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
 | [#1376](https://github.com/ISISComputingGroup/IBEX/issues/1376) | Patch | Install script bug fixed |
 | [#1350](https://github.com/ISISComputingGroup/IBEX/issues/1350) | Patch | Allow deletion of multiple configuration and synoptics |
@@ -79,25 +93,12 @@
 |  [#1345](https://github.com/ISISComputingGroup/IBEX/issues/1345) | Patch | Turn off Genie python script checking |
 |  [#1064](https://github.com/ISISComputingGroup/IBEX/issues/1064) | Patch | Factor out run control and synoptic manager |
 |  [#1396](https://github.com/ISISComputingGroup/IBEX/issues/1396) | Patch | Fixed NoneType error when calling get_sample_pars and get_beamline_pars in genie_python |
-|  [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) | Minor | Improvements to the Danfysik IOC, including support for different models |
-|  [#1274](https://github.com/ISISComputingGroup/IBEX/issues/1274) | Minor | Calculation Method and Time Channel File to DAE tab |
 |  [#1428](https://github.com/ISISComputingGroup/IBEX/issues/1428) | Patch | Empty log plotter view now works with plots from OPIs |
 |  [#1438](https://github.com/ISISComputingGroup/IBEX/issues/1438) | Patch | Synoptic macro values can be edited even if OPI resources definition changes |
-|  [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411) | Minor | Added TPG26x (ISIS Vacuum System) IOC and OPI |
-|  [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405) | Minor | Added Iris cryo valve IOC and OPI |
-|  [#1414](https://github.com/ISISComputingGroup/IBEX/issues/1414) | Minor | Renamed LAKESHORE218 IOC to LKSH218 |
-|  [#1421](https://github.com/ISISComputingGroup/IBEX/issues/1421)  | Minor | IDE unit tests |
 |  [#1462](https://github.com/ISISComputingGroup/IBEX/issues/1462)  | Patch | Fixed historic bug whereby the simlevel was saved as "None" instead of "none" in configurations. Currently blockserver patched to accept both versions on load |
 | [#1394] (https://github.com/ISISComputingGroup/IBEX/issues/1394) | Patch | Fixed long config names not being visible on remote systems |
-|  [#1406](https://github.com/ISISComputingGroup/IBEX/issues/1406) | Minor | Add MKS PDR 2000 pressure transducer |
-|  [#1455](https://github.com/ISISComputingGroup/IBEX/issues/1455) | Minor | Correct spelling of Danfysik in synoptic view. Update Danfysik and TPG300 macros to use full PV names. This may require updates to Danfysik and TPG300 synoptic components currently in use |
-|  [#1407](https://github.com/ISISComputingGroup/IBEX/issues/1407) | Minor | Modify sample changer to support Iris 1D version |
-|  [#1253](https://github.com/ISISComputingGroup/IBEX/issues/1253) | Minor | Changed banner to display items from blockserver BANNER_DESCRIPTION PV (previously hardcoded) |
-|  [#1485](https://github.com/ISISComputingGroup/IBEX/issues/1485) | Minor | Update build to explicitly make iocs (no wildcard) and tidy support makefile |
 |  [#1467](https://github.com/ISISComputingGroup/IBEX/issues/1467) | Patch | Fixed a bug where changes made to IOCs in the edit config dialog would persist after cancelling |
-|  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
-|  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
-|  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
+
 |  [#1463](https://github.com/ISISComputingGroup/IBEX/issues/1463) | Patch | Fixed spelling mistake in spectra drop-down |
 |  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 |  [#1501](https://github.com/ISISComputingGroup/IBEX/issues/1501) | Patch | Fixed usage of self.blockserver in genie_epics_api |
