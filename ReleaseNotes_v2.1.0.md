@@ -84,6 +84,19 @@
 |  [#1445](https://github.com/ISISComputingGroup/IBEX/issues/1445) | Minor | Date created / modified labels in configuration summary tab now hidden if blank |
 |  [#1404](https://github.com/ISISComputingGroup/IBEX/issues/1404) | Minor | Support for Lakeshore336 Temperature Controller |
 |  [#1464](https://github.com/ISISComputingGroup/IBEX/issues/1464) | Minor | Added blank option to DAE table selection drop down menus to ensure changes are registered if only one file in list |
+|  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
+|  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
+|  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
+|  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
+|  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
+|  [#1471](https://github.com/ISISComputingGroup/IBEX/issues/1471) | Minor | Added description and details to IOC database for future use in GUI |
+|  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
+|  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
+|  [#1398](https://github.com/ISISComputingGroup/IBEX/issues/1398) | Minor | Add 3D Magnet IOC |
+|  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
+|  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
+|  [#1493](https://github.com/ISISComputingGroup/IBEX/issues/1493) | Minor | Added separate readback labels for currently set DAE tables / time channel & period files. |
+|  [#1469](https://github.com/ISISComputingGroup/IBEX/issues/1469) | Minor | Add motor status PVs to motor-based IOCs other than Galils that provide human-readable motor status |
 | [#1372](https://github.com/ISISComputingGroup/IBEX/issues/1372) | Patch | Perspectives can be hidden in preferences |
 | [#1376](https://github.com/ISISComputingGroup/IBEX/issues/1376) | Patch | Install script bug fixed |
 | [#1350](https://github.com/ISISComputingGroup/IBEX/issues/1350) | Patch | Allow deletion of multiple configuration and synoptics |
@@ -98,35 +111,21 @@
 |  [#1462](https://github.com/ISISComputingGroup/IBEX/issues/1462)  | Patch | Fixed historic bug whereby the simlevel was saved as "None" instead of "none" in configurations. Currently blockserver patched to accept both versions on load |
 | [#1394] (https://github.com/ISISComputingGroup/IBEX/issues/1394) | Patch | Fixed long config names not being visible on remote systems |
 |  [#1467](https://github.com/ISISComputingGroup/IBEX/issues/1467) | Patch | Fixed a bug where changes made to IOCs in the edit config dialog would persist after cancelling |
-
 |  [#1463](https://github.com/ISISComputingGroup/IBEX/issues/1463) | Patch | Fixed spelling mistake in spectra drop-down |
-|  [#1403](https://github.com/ISISComputingGroup/IBEX/issues/1403) | Minor | Update for Eurotherm allowing more eurotherms |
 |  [#1501](https://github.com/ISISComputingGroup/IBEX/issues/1501) | Patch | Fixed usage of self.blockserver in genie_epics_api |
 |  [#1498](https://github.com/ISISComputingGroup/IBEX/issues/1498) | Patch | Fixed blockserver unit tests for banner |
-|  [#1314](https://github.com/ISISComputingGroup/IBEX/issues/1314) | Minor | Mk3Chopper will automatically adjust to the number of choppers found on startup |
 |  [#1480](https://github.com/ISISComputingGroup/IBEX/issues/1480) | Patch | Numbering of controller numbers in motors perspective has been corrected in the 8-16 and 17-24 tabs |
-|  [#1209](https://github.com/ISISComputingGroup/IBEX/issues/1209) | Minor| TDK Lambda Genesys and Danfysik setpoints are autosaved and can be pushed to instrument at startup depending on a macro. Also, there is a genie_python command to reload the current configuration |
 |  [#1477](https://github.com/ISISComputingGroup/IBEX/issues/1477) | Patch | Linkam95 IOC pump status PV fixed |
 |  [#1513](https://github.com/ISISComputingGroup/IBEX/issues/1513) | Patch | Fixed GUI dependencies |
-|  [#1322](https://github.com/ISISComputingGroup/IBEX/issues/1322) | Minor | Allowed user to remove user details individually |
 |  [#1334](https://github.com/ISISComputingGroup/IBEX/issues/1334) | Patch | Fixed a bug in load_script command which stopped it working on Windows |
-|  [#1425](https://github.com/ISISComputingGroup/IBEX/issues/1425) | Minor | Calibration files are now in common directory |
 |  [#1492](https://github.com/ISISComputingGroup/IBEX/issues/1492) | Patch | Icons now correctly show on tycho build |
 |  [#1386](https://github.com/ISISComputingGroup/IBEX/issues/1386) | Patch | Fixed an non-critical exception on opening the beam status view |
-|  [#1471](https://github.com/ISISComputingGroup/IBEX/issues/1471) | Minor | Added description and details to IOC database for future use in GUI |
-|  [#1512](https://github.com/ISISComputingGroup/IBEX/issues/1512) | Minor | Added IOCs for Danfysiks 10 and 11 |
 |  [#1519](https://github.com/ISISComputingGroup/IBEX/issues/1519) | Patch | Fix RECSIM and DISABLE macros for cryo valve so it can be started in the requested mode from the GUI |
 |  [#1468](https://github.com/ISISComputingGroup/IBEX/issues/1468) | Patch | Updated the sample changer IOC to fix an error message that was occurring with more than 10 motion set points  |
 |  [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509) | Patch | Linkam95 IOC now sends initial T command before trying to set the pump to auto mode at startup |
-|  [#1210](https://github.com/ISISComputingGroup/IBEX/issues/1210) | Minor | Changes to provide more control over access security |
 |  [#1514](https://github.com/ISISComputingGroup/IBEX/issues/1514) | Patch | The Experimental Database does not go into a restart loop if no RB numbers file is found |
 |  [#1420](https://github.com/ISISComputingGroup/IBEX/issues/1420) | Patch | The Experimental Database source folder has been renamed |
 |  [#1402](https://github.com/ISISComputingGroup/IBEX/issues/1402) | Patch | Fixed a bug where spectra plots would not refresh properly after switching |
-|  [#1398](https://github.com/ISISComputingGroup/IBEX/issues/1398) | Minor | Add 3D Magnet IOC |
-|  [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) | Minor | Introduce McLennan motor IOC |
-|  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Minor | Widen motor record OPI to accommodate longer McLennan motor description |
-|  [#1493](https://github.com/ISISComputingGroup/IBEX/issues/1493) | Minor | Added separate readback labels for currently set DAE tables / time channel & period files. |
-|  [#1469](https://github.com/ISISComputingGroup/IBEX/issues/1469) | Minor | Add motor status PVs to motor-based IOCs other than Galils that provide human-readable motor status |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
