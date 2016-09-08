@@ -29,7 +29,6 @@ In the `globals.txt` file, there is a line setting the `MTRCTRL` macro of PIMOT_
 |  [#1093](https://github.com/ISISComputingGroup/IBEX/issues/1093) | Minor | User can type instrument name |
 |  [#1161](https://github.com/ISISComputingGroup/IBEX/issues/1161) | Minor | Default synoptic automatically selected in edit config |
 |  [#1199](https://github.com/ISISComputingGroup/IBEX/issues/1199) | Minor | Add Mercury IOC |
-
 |  [#1162](https://github.com/ISISComputingGroup/IBEX/issues/1162) | Patch | More informative error if MCR news is unavailable |
 |  [#1163](https://github.com/ISISComputingGroup/IBEX/issues/1163) | Patch | Fixed an initialisation error for the web links view |
 |  [#1278](https://github.com/ISISComputingGroup/IBEX/issues/1278) | Patch | Added extra homing routines to the Galils |
