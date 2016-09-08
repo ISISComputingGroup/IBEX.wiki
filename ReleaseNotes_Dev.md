@@ -2,10 +2,6 @@
 
 ## Changes to make on specific instruments when releasing
 
-### ALL INSTRUMENTS
-
-* For ticket 1242:
-    1. Verify that the DAE graphs are behaving as expected. We have updated the Nebula Visualization Widget plugin version which may affect the behaviour of these components. Please report any issues through the usual channel.
 
 ## Summary of all changes
 
@@ -13,7 +9,6 @@
 | ------ | ----  | ------------- |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1515](https://github.com/ISISComputingGroup/IBEX/issues/1515) | Minor | The database server SQL connection code has been refactored to reduce the number of new connections and improve performance. The `INTERESTING_PVS` PV has been removed as it is no longer used |
 
@@ -84,6 +79,9 @@ Change Types:
                 - `Alter table iocs add column descr VARCHAR(100) COMMENT 'IOC full name/brief description';`
                 - `Alter table iocs add column details TEXT COMMENT 'IOC details';`
             1. Start the IBEX server
+* For ticket 1242:
+    1. Verify that the DAE graphs are behaving as expected. We have updated the Nebula Visualization Widget plugin version in the GUI which may affect the behaviour of these components. Please report any issues through the usual channel.
+
 
 ## Summary of all changes
 
@@ -154,7 +152,7 @@ Change Types:
 |  [#1469](https://github.com/ISISComputingGroup/IBEX/issues/1469) | Minor | Add motor status PVs to motor-based IOCs other than Galils that provide human-readable motor status |
 |  [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) | Patch | The width of the motor OPI was increased to accommodate longer descriptions |
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
-
+|  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
 
 Change Types: 
 
