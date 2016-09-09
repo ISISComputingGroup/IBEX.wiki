@@ -10,7 +10,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO                        | [3300fc50](https://github.com/ISISComputingGroup/EPICS/commit/3300fc50e337b0b740379e37396afe1341b46952)| testing |
+                     DEMO                        | [Release 2.1.0]()| testing |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [[f5ca968]] | Changes: 1. DFK baudrate set to 112500, 2. Mercury Labview config set to 6, 3. Edit chopper start, uncomment choopers so they start |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
