@@ -16,12 +16,12 @@
     1. Remove the block for SETIRAW in blocks.xml in configurations\components\ISISSTAT
 * For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 * For ticket 1455:
-    1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
+    1. Go to the synoptics folder in the settings and do a search to replace "DANFSYIK" with "DANFYSIK". Then look for any synoptic using the TPG300, and replace the macro "N" (which has no value) with a macro called "TPG300" with value "TPG300_01"
 
 ## IMAT
 * For ticket 1414: the LAKESHORE218 IOC was renamed to LKSH218. As of 1/8/2016 there are no files needing updating in config/ but more recent files should be checked
 * For ticket 1455:
-   1. Update the macros for any Danfysik or TPG300 synoptic components as described by ticket 1455
+   1. Go to the synoptics folder in the settings and do a search to replace "DANFSYIK" with "DANFYSIK". Then look for any synoptic using the TPG300, and replace the macro "N" (which has no value) with a macro called "TPG300" with value "TPG300_01"
 * For ticket 1210:
    1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
 
