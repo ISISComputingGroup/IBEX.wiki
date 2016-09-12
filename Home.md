@@ -18,7 +18,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [[b1d0762|Releases#b1d0762]] | None |
                      WISH                        | *not currently running IBEX* | None |
-[[IRIS|IRIS-Instrument-Details]]                 | *not currently running IBEX* | None |
+[[IRIS|IRIS-Instrument-Details]]                 | [Release 2.1.0](ReleaseNotes_v2.1.0) | None |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
 [[MUONFE|MUONFE-Instrument-Details]]             | [[277383f|Releases#277383f]] | None |
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* | None |
