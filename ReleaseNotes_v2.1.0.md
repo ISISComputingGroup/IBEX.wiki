@@ -130,7 +130,7 @@
 |  [#1488](https://github.com/ISISComputingGroup/IBEX/issues/1488) | Patch | Fixed a bug in Lakeshore336 IOC and made db unit checker error message more explicit |
 |  [#1242](https://github.com/ISISComputingGroup/IBEX/issues/1242) | Patch | The GUI has been updated to use the Nebula Visualization widget v1.0.0  |
 |  [#1571](https://github.com/ISISComputingGroup/IBEX/issues/1571) | Patch | If getting the error on a blocks has an error mark it as in error as opposed to setting the value to error  |
-
+|  [#1576](https://github.com/ISISComputingGroup/IBEX/issues/1576) | Patch | Allow field on PV addresses |
 
 Change Types: 
 
