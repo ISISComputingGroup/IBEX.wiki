@@ -20,7 +20,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
                      WISH                        | *not currently running IBEX* | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [Release 2.1.0](ReleaseNotes_v2.1.0) | [[IRIS-Additions on 2.1.0|https://github.com/ISISComputingGroup/IBEX/issues/1587]]  |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
-[[MUONFE|MUONFE-Instrument-Details]]             | [[277383f|Releases#277383f]] | None |
+[[MUONFE|MUONFE-Instrument-Details]]             | [[2.0.0.1a59]] | [[Changes to the current and voltage displays for the Danfysiks|https://github.com/ISISComputingGroup/IBEX/issues/1597]] [[Other changes to the Danfysiks for functionality|https://github.com/ISISComputingGroup/IBEX/issues/1599]] |
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* | None |
 
 ## Releases
