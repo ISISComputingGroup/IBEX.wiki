@@ -132,6 +132,7 @@
 |  [#1571](https://github.com/ISISComputingGroup/IBEX/issues/1571) | Patch | If getting the error on a blocks has an error mark it as in error as opposed to setting the value to error  |
 |  [#1576](https://github.com/ISISComputingGroup/IBEX/issues/1576) | Patch | Allow field on PV addresses |
 |  [#1574](https://github.com/ISISComputingGroup/IBEX/issues/1574) | Patch | Alias the PVs of a PV with fields not the PV with field in the epics gateway from the blockserver |
+|  [#1584](https://github.com/ISISComputingGroup/IBEX/issues/1584) | Patch | Expand macro regex for the McLenan to allow broader values. |
 
 Change Types: 
 
