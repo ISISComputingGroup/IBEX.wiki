@@ -34,7 +34,7 @@ Change Types:
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |  [#1571](https://github.com/ISISComputingGroup/IBEX/issues/1571) | Patch | Fixed a bug where block values would be overwritten by "error" in GUI when receiving erroneous block alarm state (now triggers minor alarm instead) |
-|  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Lakeshore336 IP address macro has been replaced with `HOST` which takes the host name of the box |
+|  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Lakeshore336 IP address macro has been replaced with `HOST` which takes the host name of the device |
 
 Change Types: 
 
