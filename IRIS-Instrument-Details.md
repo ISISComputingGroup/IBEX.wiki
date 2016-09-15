@@ -123,3 +123,18 @@ The config files are located in the folder `SECI\Configurations\` on the control
 Similarly, IRIS has built up a significant collection of genie scripts over the years. Again, many scripts are old and may no longer be used regularly. Most runs on IRIS are controlled via scripts. There will be a need to convert some of these scripts to genie-python, but probably not all.
 
 The current list of IRIS genie scripts is listed on [trac](https://trac.isis.rl.ac.uk/ICP/wiki/IRIS).
+
+## Tested IOCs ##
+
+| What | When | Notes |
+| ---- | ---- | ----- |
+| Eurotherm 1 | 15/09/2016 | Temps 1-3 com 6 |
+| Eurotherm 2 | 15/09/2016 | Temps 4-6 com 14 |
+| Eurotherm 3 | 15/09/2016 | single reading com 8 |
+| Lakeshore 218 | 15/09/2016 | com 20 |
+| Lakeshore 336 | 15/09/2016 | ip ls336-1 |
+| MK3 Choppers | 15/09/2016 |  |
+| CryoValve | 15/09/2016 | com 13 |
+| TPG300 | 15/09/2016 |  |
+| TPG268 | 15/09/2016 | com11 |
+
