@@ -23,7 +23,7 @@
 * For ticket 1455:
    1. Go to the synoptics folder in the settings and do a search to replace "DANFSYIK" with "DANFYSIK". Then look for any synoptic using the TPG300, and replace the macro "N" (which has no value) with a macro called "TPG300" with value "TPG300_01"
 * For ticket 1210:
-   1. Create a gwext.pvlist file in Settings\config\NDEMUONFE\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
+   1. Create a gwext.pvlist file in Settings\config\NDXIMAT\AccessSecurity with the contents of [PVLIST](release/IMAT.pvlist)
 
 ## DEMO
 * For ticket 1210:
