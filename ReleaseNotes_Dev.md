@@ -13,7 +13,8 @@
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1515](https://github.com/ISISComputingGroup/IBEX/issues/1515) | Minor | The database server SQL connection code has been refactored to reduce the number of new connections and improve performance. The `INTERESTING_PVS` PV has been removed as it is no longer used |
 |  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
-|  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor| Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
+|  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
+|  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Changed Lakeshore 336 IPADDR macro to be the host name of the device instead |
 
 
 Change Types: 
