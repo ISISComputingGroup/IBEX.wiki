@@ -13,7 +13,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
                      DEMO                        | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing |
                      NDXIRISTEST                 | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
-[[LARMOR|LARMOR-Instrument-Details]]             | [Release 2.1.0](ReleaseNotes_v2.1.0) | |
+[[LARMOR|LARMOR-Instrument-Details]]             | [Release 2.1.0](ReleaseNotes_v2.1.0) | (https://github.com/ISISComputingGroup/IBEX/issues/1553) |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [[b1d0762|Releases#b1d0762]] | None |
