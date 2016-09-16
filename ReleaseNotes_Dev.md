@@ -2,7 +2,9 @@
 
 ## Changes to make on specific instruments when releasing
 
-(None so far)
+### IRIS
+
+Ticket 1587: Remove Lakeshore218 ipaddr setting from global.txt add it to configurations which include it.
 
 ## Summary of all changes
 
