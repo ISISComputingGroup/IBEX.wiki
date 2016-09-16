@@ -15,6 +15,7 @@
 |  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Changed Lakeshore 336 IPADDR macro to be the host name of the device instead |
+|  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
 
 
 Change Types: 
