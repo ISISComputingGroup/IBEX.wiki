@@ -37,6 +37,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
 |  [#1555](https://github.com/ISISComputingGroup/IBEX/issues/1555) | Patch | cshow for a single block is faster |
+|  [#1587](https://github.com/ISISComputingGroup/IBEX/issues/1587) | Patch | Fixed a bug in the installation of Lakeshore 218 whereby the protocol file wasn't in the expected location and the internal macros didn't work |
 
 Change Types: 
 
