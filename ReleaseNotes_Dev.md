@@ -2,10 +2,6 @@
 
 ## Changes to make on specific instruments when releasing
 
-### IRIS
-
-Ticket 1587: Remove Lakeshore218 ipaddr setting from global.txt add it to configurations which include it.
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -26,7 +22,9 @@ Change Types:
 
 ## Changes to make on specific instruments when releasing
 
-(None so far)
+### IRIS
+
+Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 
 ## Summary of all changes
 
