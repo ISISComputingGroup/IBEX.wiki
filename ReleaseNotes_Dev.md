@@ -12,7 +12,6 @@ Ticket 1587: Remove Lakeshore218 ipaddr setting from global.txt add it to config
 | ------ | ----  | ------------- |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
 
@@ -38,6 +37,7 @@ Change Types:
 |  [#1515](https://github.com/ISISComputingGroup/IBEX/issues/1515) | Minor | The database server SQL connection code has been refactored to reduce the number of new connections and improve performance. The `INTERESTING_PVS` PV has been removed as it is no longer used |
 |  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Changed Lakeshore 336 IPADDR macro to be the host name of the device instead |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
+|  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
 
 Change Types: 
 
