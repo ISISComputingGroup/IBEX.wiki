@@ -38,6 +38,7 @@ Change Types:
 |  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Changed Lakeshore 336 IPADDR macro to be the host name of the device instead |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
+|  [#1555](https://github.com/ISISComputingGroup/IBEX/issues/1555) | Patch | cshow for a single block is faster |
 
 Change Types: 
 
