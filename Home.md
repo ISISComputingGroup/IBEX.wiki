@@ -16,7 +16,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 [[LARMOR|LARMOR-Instrument-Details]]             | [Release 2.1.0](ReleaseNotes_v2.1.0) | [[Ticket|https://github.com/ISISComputingGroup/IBEX/issues/1553]] |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
-[[IMAT|IMAT-Instrument-Details]]                 | Added choppers back in [Release 2.1.0](ReleaseNotes_v2.1.0) | [[IRIS-Additions on 2.1.0|https://github.com/ISISComputingGroup/IBEX/issues/1587]]  |
+[[IMAT|IMAT-Instrument-Details]]                 |  [Release 2.1.0](ReleaseNotes_v2.1.0) | 1. [[Perform IRIS-Additions on 2.1.0 on IMAT|https://github.com/ISISComputingGroup/IBEX/issues/1587]] 2. Add choppers back in |
                      WISH                        | *not currently running IBEX* | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [Release 2.1.0](ReleaseNotes_v2.1.0) | [[IRIS-Additions on 2.1.0|https://github.com/ISISComputingGroup/IBEX/issues/1587]]  |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
