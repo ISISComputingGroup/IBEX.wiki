@@ -12,6 +12,7 @@
 |  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
 |  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Patch | Fixed formatting of current in dashboard so it can now display up to 9999.99 |
 |  [#1648](https://github.com/ISISComputingGroup/IBEX/issues/1648) | Patch | Dashboard set to auto-size better, so to handle up to 8 digits in the good and raw frames values |
+|  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
 
 
 Change Types: 
