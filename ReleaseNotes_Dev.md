@@ -9,7 +9,6 @@
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
-|  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
 |  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
 
 
@@ -42,6 +41,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1587](https://github.com/ISISComputingGroup/IBEX/issues/1587) | Patch | Fixed a bug in the genie_python installation where iPython wasn't set up correctly if Python wasn't already installed |
 |  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Patch | Fixed formatting of current in dashboard so it can now display up to 9999.99 |
 |  [#1648](https://github.com/ISISComputingGroup/IBEX/issues/1648) | Patch | Dashboard set to auto-size better, so to handle up to 8 digits in the good and raw frames values |
+|  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
 
 Change Types: 
 
