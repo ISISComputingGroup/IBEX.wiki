@@ -10,7 +10,7 @@
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
-
+|  [#1359](https://github.com/ISISComputingGroup/IBEX/issues/1359) | Minor | Script checker is enabled with better algorthm |
 
 Change Types: 
 
