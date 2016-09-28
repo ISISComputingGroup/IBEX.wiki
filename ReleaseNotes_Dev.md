@@ -43,7 +43,8 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1589](https://github.com/ISISComputingGroup/IBEX/issues/1589) | Patch | Changed Lakeshore 336 IPADDR macro to be the host name of the device instead |
 |  [#1470](https://github.com/ISISComputingGroup/IBEX/issues/1470) | Minor | The current config can no longer be selected in the delete configuration dialog |
 |  [#1546](https://github.com/ISISComputingGroup/IBEX/issues/1546) | Patch | The McLennan IOC can now be launched in simulation mode with multiple motors. Launching in non-simulation mode already works |
-|  [#1555](https://github.com/ISISComputingGroup/IBEX/issues/1555) | Patch | cshow for a single block is faster |
+|  [#1555](https://github.com/ISISComputingGroup/IBEX/issues/1555) | Patch | Gennie Python cshow for a single block is faster |
+|  [#1556](https://github.com/ISISComputingGroup/IBEX/issues/1556) | Patch | Gennie Python cget is faster |
 |  [#1587](https://github.com/ISISComputingGroup/IBEX/issues/1587) | Patch | Fixed a bug in the installation of Lakeshore 218 whereby the protocol file wasn't in the expected location and the internal macros didn't work |
 |  [#1587](https://github.com/ISISComputingGroup/IBEX/issues/1587) | Patch | Fixed a bug in the genie_python installation where iPython wasn't set up correctly if Python wasn't already installed |
 |  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Patch | Fixed formatting of current in dashboard so it can now display up to 9999.99 |
