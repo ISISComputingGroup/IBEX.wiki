@@ -12,6 +12,7 @@
 |  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
 |  [#1359](https://github.com/ISISComputingGroup/IBEX/issues/1359) | Minor | Script checker is enabled with better algorthm |
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
+|  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
 
 Change Types: 
 
