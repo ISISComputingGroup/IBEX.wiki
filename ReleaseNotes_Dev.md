@@ -2,6 +2,10 @@
 
 ## Changes to make on specific instruments when releasing
 
+### IRIS
+
+Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Instrument\Apps\EPICS\ioc\master\EUROTHERM\db\devEurotherm.db` line 181). 
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
