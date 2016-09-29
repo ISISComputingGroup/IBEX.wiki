@@ -14,7 +14,6 @@ Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Inst
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
-|  [#1359](https://github.com/ISISComputingGroup/IBEX/issues/1359) | Minor | Script checker is enabled with better algorithm |
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
 |  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
@@ -51,6 +50,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Patch | Fixed formatting of current in dashboard so it can now display up to 9999.99 |
 |  [#1648](https://github.com/ISISComputingGroup/IBEX/issues/1648) | Patch | Dashboard set to auto-size better, so to handle up to 8 digits in the good and raw frames values |
 |  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
+|  [#1359](https://github.com/ISISComputingGroup/IBEX/issues/1359) | Minor | Script checker is enabled with better algorithm |
 
 Change Types: 
 
