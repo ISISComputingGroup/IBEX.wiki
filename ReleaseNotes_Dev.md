@@ -19,8 +19,8 @@ Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Inst
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 |  [#1507](https://github.com/ISISComputingGroup/IBEX/issues/1507) | Minor | Table columns are now resizable in various places in the GUI. |
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
-|  [#1662](https://github.com/ISISComputingGroup/IBEX/issues/1662) | Major | cget now has a 'connected' field and the value returned as None if it is disconnected. People (James, Rob, Ian?) using this need to be informed of the change.
-|
+|  [#1662](https://github.com/ISISComputingGroup/IBEX/issues/1662) | Major | cget now has a 'connected' field and the value returned as None if it is disconnected. People (James, Rob, Ian?) using this need to be informed of the change. |
+|  [#1614](https://github.com/ISISComputingGroup/IBEX/issues/1614) | Patch | Database server commits SELECT queries to avoid data from repeat queries becoming out of sync with database |
 
 Change Types: 
 
