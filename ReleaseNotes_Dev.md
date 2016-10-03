@@ -2,9 +2,13 @@
 
 ## Changes to make on specific instruments when releasing
 
+### All instruments
+
+- Ticket 1662: Any scripts using `genie_python` function `cget` may need to be updated owing to the addition of a new key, and modified return value when disconnected.
+
 ### IRIS
 
-Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Instrument\Apps\EPICS\ioc\master\EUROTHERM\db\devEurotherm.db` line 181). 
+- Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Instrument\Apps\EPICS\ioc\master\EUROTHERM\db\devEurotherm.db` line 181). 
 
 ## Summary of all changes
 
