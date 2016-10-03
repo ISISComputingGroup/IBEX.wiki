@@ -17,7 +17,6 @@ Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Inst
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
 |  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
-|  [#1507](https://github.com/ISISComputingGroup/IBEX/issues/1507) | Minor | Table columns are now resizable in various places in the GUI. |
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
 |  [#1662](https://github.com/ISISComputingGroup/IBEX/issues/1662) | Major | cget now has a 'connected' field and the value returned as None if it is disconnected. People (James, Rob, Ian?) using this need to be informed of the change. |
 |  [#1614](https://github.com/ISISComputingGroup/IBEX/issues/1614) | Patch | Database server commits SELECT queries to avoid data from repeat queries becoming out of sync with database. Fixes issues with IOC data not updating in the client such as interesting PVs and running state. |
@@ -55,6 +54,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1648](https://github.com/ISISComputingGroup/IBEX/issues/1648) | Patch | Dashboard set to auto-size better, so to handle up to 8 digits in the good and raw frames values |
 |  [#1545](https://github.com/ISISComputingGroup/IBEX/issues/1545) | Patch | Re-sized linking containers pointing at motor.opi in a number of other OPIs |
 |  [#1359](https://github.com/ISISComputingGroup/IBEX/issues/1359) | Minor | Script checker is enabled with better algorithm |
+|  [#1507](https://github.com/ISISComputingGroup/IBEX/issues/1507) | Minor | Table columns are now resizable in various places in the GUI. |
 
 Change Types: 
 
