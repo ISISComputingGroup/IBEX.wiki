@@ -2,10 +2,6 @@
 
 ## Changes to make on specific instruments when releasing
 
-### All instruments
-
-- Ticket 1662: Any scripts using `genie_python` function `cget` may need to be updated owing to the addition of a new key, and modified return value when disconnected.
-
 ### IRIS
 
 - Ticket 1646: Ensure that the Scan field of OUT_SP is NOT commented out (`C:\Instrument\Apps\EPICS\ioc\master\EUROTHERM\db\devEurotherm.db` line 181). 
@@ -21,7 +17,6 @@
 |  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
-|  [#1662](https://github.com/ISISComputingGroup/IBEX/issues/1662) | Major | cget now has a 'connected' field and the value returned as None if it is disconnected. People (James, Rob, Ian?) using this need to be informed of the change. |
 |  [#1614](https://github.com/ISISComputingGroup/IBEX/issues/1614) | Patch | Database server commits SELECT queries to avoid data from repeat queries becoming out of sync with database. Fixes issues with IOC data not updating in the client such as interesting PVs and running state. |
 |  [#1458](https://github.com/ISISComputingGroup/IBEX/issues/1458) | Patch | IOC status in IOC dialog editor panel no longer gets out of sync if IOC is started/stopped outside of the GUI |
 |  [#1663](https://github.com/ISISComputingGroup/IBEX/issues/1663) | Minor | The PV names for the Iris cryo valve have been updated so that they will now work with `cset` in `genie_python`. The old PV names have been preserved for backwards compatibility |
@@ -35,6 +30,10 @@ Change Types:
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
+
+### All instruments
+
+- Ticket 1662: Any scripts using `genie_python` function `cget` may need to be updated owing to the addition of a new key, and modified return value when disconnected.
 
 ### IRIS
 
@@ -60,6 +59,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1359](https://github.com/ISISComputingGroup/IBEX/issues/1359) | Minor | Script checker is enabled with better algorithm |
 |  [#1507](https://github.com/ISISComputingGroup/IBEX/issues/1507) | Minor | Table columns are now resizable in various places in the GUI. |
 |  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
+|  [#1662](https://github.com/ISISComputingGroup/IBEX/issues/1662) | Major | cget now has a 'connected' field and the value returned as None if it is disconnected. People (James, Rob, Ian?) using this need to be informed of the change. |
 
 Change Types: 
 
