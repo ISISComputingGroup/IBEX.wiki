@@ -21,6 +21,7 @@
 |  [#1458](https://github.com/ISISComputingGroup/IBEX/issues/1458) | Patch | IOC status in IOC dialog editor panel no longer gets out of sync if IOC is started/stopped outside of the GUI |
 |  [#1663](https://github.com/ISISComputingGroup/IBEX/issues/1663) | Minor | The PV names for the Iris cryo valve have been updated so that they will now work with `cset` in `genie_python`. The old PV names have been preserved for backwards compatibility |
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
+|  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 
 Change Types: 
 
