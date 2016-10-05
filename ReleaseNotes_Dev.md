@@ -63,6 +63,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1507](https://github.com/ISISComputingGroup/IBEX/issues/1507) | Minor | Table columns are now resizable in various places in the GUI. |
 |  [#1631](https://github.com/ISISComputingGroup/IBEX/issues/1631) | Minor | lvDCOM driver for HIFI Magnet |
 |  [#1662](https://github.com/ISISComputingGroup/IBEX/issues/1662) | Major | cget now has a 'connected' field and the value returned as None if it is disconnected. People (James, Rob, Ian?) using this need to be informed of the change. |
+|  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Database server locks SQL queries to prevent multiple threads making simultaneous queries on the same connection |
 
 Change Types: 
 
