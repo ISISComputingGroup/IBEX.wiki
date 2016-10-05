@@ -16,7 +16,7 @@ Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
 [[LARMOR|LARMOR-Instrument-Details]]             | [Release 2.1.0](ReleaseNotes_v2.1.0) | [[Ticket|https://github.com/ISISComputingGroup/IBEX/issues/1553]] |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
-[[IMAT|IMAT-Instrument-Details]]                 |  [Release 2.1.0](ReleaseNotes_v2.1.0) | 1. [[Perform IRIS-Additions on 2.1.0 on IMAT|https://github.com/ISISComputingGroup/IBEX/issues/1587]] 2. Add choppers back in |
+[[IMAT|IMAT-Instrument-Details]]                 |  [Release 2.1.0](ReleaseNotes_v2.1.0) | 1. [[Perform IRIS-Additions on 2.1.0 on IMAT|https://github.com/ISISComputingGroup/IBEX/issues/1587]] 2. Add choppers back in 3. [[DB Server lock connection|https://github.com/ISISComputingGroup/EPICS-inst_servers/pull/85]] |
                      WISH                        | *not currently running IBEX* | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [Release 2.1.0](ReleaseNotes_v2.1.0) | 1. [[IRIS-Additions on 2.1.0|https://github.com/ISISComputingGroup/IBEX/issues/1587]] 2. Set Eurotherm auto start to 0 (see [[1630|https://github.com/ISISComputingGroup/IBEX/issues/1630]]) 3. Updated the client to [[2.1.0.IRIS|https://github.com/ISISComputingGroup/ibex_gui/releases/tag/v2.1.0.IRIS]] manual local build and deploy |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
