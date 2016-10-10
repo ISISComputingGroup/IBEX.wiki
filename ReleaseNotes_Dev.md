@@ -22,6 +22,7 @@
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
+|  [#1703](https://github.com/ISISComputingGroup/IBEX/issues/1703) | Patch | If the raw Eurotherm setpoint and readback differ by more than a tolerance then a request is made to reissue the setpoint up to N times at 1 second intervals. |
 
 Change Types: 
 
