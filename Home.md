@@ -8,7 +8,7 @@ The objective of the IBEX/ICP project is to create a new control system for the 
 ## Instrument Information ##
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
-Instrument Details | Currently Running ([[Build Number|Releases]])  | Notes
+Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
                      DEMO                        | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing |
                      NDXIRISTEST                 | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing |
