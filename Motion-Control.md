@@ -1,5 +1,5 @@
 ## Motion Control
-The information  below is currently used on LARMOR.  It could easily be generalised for any instrument.
+Much of the information  below is originally derived from LARMOR, in most cases it would apply to any instrument.
 
 ### SetPoints
 Fixed setpoints for sample changers and IN/OUT positions for beam monitors are defined in appropriately named text files held in the `C:\Instrument\Settings\config\NDXLARMOR\motionSetPoints\` directory.
