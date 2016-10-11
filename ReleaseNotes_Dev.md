@@ -16,7 +16,6 @@
 |  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
-|  [#1663](https://github.com/ISISComputingGroup/IBEX/issues/1663) | Minor | The PV names for the Iris cryo valve have been updated so that they will now work with `cset` in `genie_python`. The old PV names have been preserved for backwards compatibility |
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
@@ -72,6 +71,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1708](https://github.com/ISISComputingGroup/IBEX/issues/1708) | Minor | McLennan motors now support negative encoder ratios and can be set up to work with the sample changer OPIs |
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1458](https://github.com/ISISComputingGroup/IBEX/issues/1458) | Patch | IOC status in IOC dialog editor panel no longer gets out of sync if IOC is started/stopped outside of the GUI |
+|  [#1663](https://github.com/ISISComputingGroup/IBEX/issues/1663) | Minor | The PV names for the Iris cryo valve have been updated so that they will now work with `cset` in `genie_python`. The old PV names have been preserved for backwards compatibility |
 
 Change Types: 
 
