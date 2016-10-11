@@ -12,7 +12,6 @@
 | ------ | ----  | ------------- |
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
 |  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
@@ -72,6 +71,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1709](https://github.com/ISISComputingGroup/IBEX/issues/1709) | Patch | Temporary fix so Eurotherm does not send setpoint at startup. Will be superseeded by [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646). |
 |  [#1703](https://github.com/ISISComputingGroup/IBEX/issues/1703) | Patch | If the raw Eurotherm setpoint and readback differ by more than a tolerance then a request is made to reissue the setpoint up to N times at 1 second intervals. |
 |  [#1708](https://github.com/ISISComputingGroup/IBEX/issues/1708) | Minor | McLennan motors now support negative encoder ratios and can be set up to work with the sample changer OPIs |
+|  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 
 Change Types: 
 
