@@ -22,7 +22,6 @@
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
-|  [#1703](https://github.com/ISISComputingGroup/IBEX/issues/1703) | Patch | If the raw Eurotherm setpoint and readback differ by more than a tolerance then a request is made to reissue the setpoint up to N times at 1 second intervals. |
 
 Change Types: 
 
@@ -66,6 +65,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Database server locks SQL queries to prevent multiple threads making simultaneous queries on the same connection |
 |  [#1614](https://github.com/ISISComputingGroup/IBEX/issues/1614) | Patch | Database server commits SELECT queries to avoid data from repeat queries becoming out of sync with database. Fixes issues with IOC data not updating in the client such as interesting PVs and running state. |
 |  [#1709](https://github.com/ISISComputingGroup/IBEX/issues/1709) | Patch | Temporary fix so Eurotherm does not send setpoint at startup. Will be superseeded by [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646). |
+|  [#1703](https://github.com/ISISComputingGroup/IBEX/issues/1703) | Patch | If the raw Eurotherm setpoint and readback differ by more than a tolerance then a request is made to reissue the setpoint up to N times at 1 second intervals. |
 
 Change Types: 
 
