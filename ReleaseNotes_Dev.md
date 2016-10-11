@@ -66,6 +66,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1614](https://github.com/ISISComputingGroup/IBEX/issues/1614) | Patch | Database server commits SELECT queries to avoid data from repeat queries becoming out of sync with database. Fixes issues with IOC data not updating in the client such as interesting PVs and running state. |
 |  [#1709](https://github.com/ISISComputingGroup/IBEX/issues/1709) | Patch | Temporary fix so Eurotherm does not send setpoint at startup. Will be superseeded by [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646). |
 |  [#1703](https://github.com/ISISComputingGroup/IBEX/issues/1703) | Patch | If the raw Eurotherm setpoint and readback differ by more than a tolerance then a request is made to reissue the setpoint up to N times at 1 second intervals. |
+|  [#1708](https://github.com/ISISComputingGroup/IBEX/issues/1708) | Minor | McLennan motors now support negative encoder ratios and can be set up to work with the sample changer OPIs |
 
 Change Types: 
 
