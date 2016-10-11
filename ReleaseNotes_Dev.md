@@ -72,6 +72,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1550](https://github.com/ISISComputingGroup/IBEX/issues/1550) | Minor | Log messages can now be filtered by severity from a dropdown menu (hiding all messages of lower severity than the one selected) |
 |  [#1458](https://github.com/ISISComputingGroup/IBEX/issues/1458) | Patch | IOC status in IOC dialog editor panel no longer gets out of sync if IOC is started/stopped outside of the GUI |
 |  [#1663](https://github.com/ISISComputingGroup/IBEX/issues/1663) | Minor | The PV names for the Iris cryo valve have been updated so that they will now work with `cset` in `genie_python`. The old PV names have been preserved for backwards compatibility |
+|  [#1711](https://github.com/ISISComputingGroup/IBEX/issues/1711) | Minor | RunControl auto-restart setting is no longer-reapplied when the IOC restarts. This helps prevent an observed error whereby the RunCotrol IOC was not restarted when a configuration was updated. |
 
 Change Types: 
 
