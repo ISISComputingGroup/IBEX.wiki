@@ -12,10 +12,17 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+ACME | Model RR-E | Top-Loading Roadrunner Exterminator | | | [see ACME note](#noteACME)
+
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
+
+<a name="noteACME"></a>
+##### Note: ACME #####
+Beep, beep!
+
 
 ## VESUVIO SECI Configs ##
 Over the years, VESUVIO is likely to have accumulated a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  
