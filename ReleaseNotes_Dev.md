@@ -73,6 +73,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1711](https://github.com/ISISComputingGroup/IBEX/issues/1711) | Minor | RunControl auto-restart setting is no longer-reapplied when the IOC restarts. This helps prevent an observed error whereby the RunCotrol IOC was not restarted when a configuration was updated. |
 |  [#1635](https://github.com/ISISComputingGroup/IBEX/issues/1635) | Minor | Block logging is now enabled by default |
 |  [#1347](https://github.com/ISISComputingGroup/IBEX/issues/1347) | Minor | Implemented edit config window V2 design (summary moved from tab into main window) |
+|  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Minor | Danfysik 8800: Record to start change in current ramping |
 
 Change Types: 
 
