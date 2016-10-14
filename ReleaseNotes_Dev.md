@@ -21,6 +21,7 @@
 |  [#1125](https://github.com/ISISComputingGroup/IBEX/issues/1125) | Minor | Added a dialogue for editing the device screens |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
 |  [#1592](https://github.com/ISISComputingGroup/IBEX/issues/1592) | Minor | Big and small double values are now displayed in scientific notation |
+|  [#1621](https://github.com/ISISComputingGroup/IBEX/issues/1621) | Minor | Added a template for OPIs |
 
 
 Change Types: 
