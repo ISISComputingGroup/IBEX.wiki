@@ -13,7 +13,6 @@
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1222](https://github.com/ISISComputingGroup/IBEX/issues/1222) | Patch | The instruments list code has undergone some refactoring to improve the overall structure, reliability and readability |
-|  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
@@ -77,6 +76,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Minor | Danfysik 8800: Record to start change in current ramping |
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
+|  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 
 Change Types: 
 
