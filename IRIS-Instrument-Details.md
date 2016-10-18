@@ -46,8 +46,11 @@ Main Detector banks + 2-3 monitors.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
-2. One McLennan is used to control the Sample Changer.
+1. One McLennan will eventually be used to control the rotating centre-stick, McLennan-Newport Rotation Stage
+2. One McLennan is used to control the Sample Changer, currently set on port 1
+3. One McLennan has been used to control a stretching rig, currently set on port 2
+
+The homing behaviour for the McLennans is currently under review. The McLennan IOC startup scripts have been partially customised for Iris based on observed behaviour for each device. This behaviour is subject to review by the development team.
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
