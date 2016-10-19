@@ -18,7 +18,6 @@
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1125](https://github.com/ISISComputingGroup/IBEX/issues/1125) | Minor | Added a dialogue for editing the device screens |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
-|  [#1592](https://github.com/ISISComputingGroup/IBEX/issues/1592) | Minor | Big and small double values are now displayed in scientific notation |
 |  [#1686](https://github.com/ISISComputingGroup/IBEX/issues/1686) | Minor | Improve performance of the database server and experimental database server |
 |  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
@@ -78,6 +77,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
+|  [#1592](https://github.com/ISISComputingGroup/IBEX/issues/1592) | Minor | Big and small double values are now displayed in scientific notation |
 
 Change Types: 
 
