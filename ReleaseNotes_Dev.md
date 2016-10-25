@@ -22,7 +22,6 @@
 |  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
 |  [#1109](https://github.com/ISISComputingGroup/IBEX/issues/1109) | Patch | Update log and alarm settings so that they don't rely on custom instrument names having the "ND" prefix |
-|  [#1713](https://github.com/ISISComputingGroup/IBEX/issues/1713) | Minor | The tabs in the Eurotherm OPI now say "Sensor" rather than "Eurotherm". |
 
 
 Change Types: 
@@ -80,6 +79,7 @@ Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
 |  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
 |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 |  [#1592](https://github.com/ISISComputingGroup/IBEX/issues/1592) | Minor | Big and small double values are now displayed in scientific notation |
+|  [#1713](https://github.com/ISISComputingGroup/IBEX/issues/1713) | Minor | The tabs in the Eurotherm OPI now say "Sensor" rather than "Eurotherm". |
 
 Change Types: 
 
