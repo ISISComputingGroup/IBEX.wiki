@@ -21,6 +21,7 @@
 |  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
 |  [#1653](https://github.com/ISISComputingGroup/IBEX/issues/1653) | Patch | Run information panel in DAE perspective now correctly shows users and RB number. |
+|  [#1689](https://github.com/ISISComputingGroup/IBEX/issues/1689) | Patch | Dashboard size has been increased to accommodate additional digits in displayed data. |
 
 
 Change Types: 
