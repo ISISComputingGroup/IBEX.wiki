@@ -22,6 +22,7 @@ None
 |  [#1705](https://github.com/ISISComputingGroup/IBEX/issues/1705) | Minor | If on instrument name does not appear in the list and instrument at top has instrument name not host name.|
 |  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an intrument.|
 |  [#1665](https://github.com/ISISComputingGroup/IBEX/issues/1665) | Minor | Removed the `optional` flag from some method arguments in the genie_python documentation that were placed incorrectly. |
+|  [#1596](https://github.com/ISISComputingGroup/IBEX/issues/1596) | Minor | Change the title of the bottom right panel in the Beam Status perspective from `Beam stats` to `Beam statistics`. |
 
 Change Types: 
 
