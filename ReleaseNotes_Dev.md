@@ -21,6 +21,7 @@ None
 |  [#1706](https://github.com/ISISComputingGroup/IBEX/issues/1706) | Minor | GUI assumes test machines use TE:<machine name>: prefix. All machine names truncated to 8 characters with CRC8 if needed.|
 |  [#1705](https://github.com/ISISComputingGroup/IBEX/issues/1705) | Minor | If on instrument name does not appear in the list and instrument at top has instrument name not host name.|
 |  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an intrument.|
+|  [#1665](https://github.com/ISISComputingGroup/IBEX/issues/1665) | Minor | Removed the `optional` flag from some method arguments in the genie_python documentation that were placed incorrectly. |
 
 Change Types: 
 
