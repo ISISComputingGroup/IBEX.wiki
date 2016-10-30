@@ -78,8 +78,8 @@ Change Types:
 |  [#1347](https://github.com/ISISComputingGroup/IBEX/issues/1347) | Minor | Implemented edit config window V2 design (summary moved from tab into main window) |
 |  [#1632](https://github.com/ISISComputingGroup/IBEX/issues/1632) | Minor | Danfysik 8800: Record to start change in current ramping |
 |  [#1110](https://github.com/ISISComputingGroup/IBEX/issues/1110) | Minor | Custom instruments are now remembered on IBEX restart |
-|  [#1679,#1764](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
-|  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
+|  [#1679](https://github.com/ISISComputingGroup/IBEX/issues/1679) | Minor | Improve the stability of the Database Server |
+|  [#1764](https://github.com/ISISComputingGroup/IBEX/issues/1764) | Minor | Improve the stability of the Database |  [#1646](https://github.com/ISISComputingGroup/IBEX/issues/1646) | Patch | Eurotherm no longer set set point to 0 when it starts. Also update read value from it to reduce errors. |
 |  [#1592](https://github.com/ISISComputingGroup/IBEX/issues/1592) | Minor | Big and small double values are now displayed in scientific notation |
 |  [#1713](https://github.com/ISISComputingGroup/IBEX/issues/1713) | Minor | The tabs in the Eurotherm OPI now say "Sensor" rather than "Eurotherm". |
 |  [#1109](https://github.com/ISISComputingGroup/IBEX/issues/1109) | Patch | Update log and alarm settings so that they don't rely on custom instrument names having the "ND" prefix |
