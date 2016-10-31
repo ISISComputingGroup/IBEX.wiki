@@ -2,7 +2,9 @@
 
 ## Changes to make on specific instruments when releasing
 
-None
+### All instruments
+
+- Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 
 ## Summary of all changes
 
