@@ -16,7 +16,6 @@
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
-|  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
 |  [#1653](https://github.com/ISISComputingGroup/IBEX/issues/1653) | Patch | Run information panel in DAE perspective now correctly shows users and RB number. |
 |  [#1510](https://github.com/ISISComputingGroup/IBEX/issues/1510) | Minor | Genie python set instrument knows about he instrument list and does better at guessing the PV Prefix. |
@@ -90,6 +89,7 @@ Change Types:
 |  [#1689](https://github.com/ISISComputingGroup/IBEX/issues/1689) | Patch | Dashboard size has been increased to accommodate additional digits in displayed data. |
 |  [#1665](https://github.com/ISISComputingGroup/IBEX/issues/1665) | Minor | Removed the `optional` flag from some method arguments in the genie_python documentation that were placed incorrectly. |
 |  [#1596](https://github.com/ISISComputingGroup/IBEX/issues/1596) | Minor | Change the title of the bottom right panel in the Beam Status perspective from `Beam stats` to `Beam statistics`. |
+|  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
 
 Change Types: 
 
