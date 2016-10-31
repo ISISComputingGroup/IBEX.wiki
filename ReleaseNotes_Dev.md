@@ -21,7 +21,8 @@
 |  [#1510](https://github.com/ISISComputingGroup/IBEX/issues/1510) | Minor | Genie python set instrument knows about he instrument list and does better at guessing the PV Prefix. |
 |  [#1706](https://github.com/ISISComputingGroup/IBEX/issues/1706) | Minor | GUI assumes test machines use TE:<machine name>: prefix. All machine names truncated to 8 characters with CRC8 if needed.|
 |  [#1705](https://github.com/ISISComputingGroup/IBEX/issues/1705) | Minor | If on instrument name does not appear in the list and instrument at top has instrument name not host name.|
-|  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an intrument.|
+|  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an intrument. |
+|  [#1673](https://github.com/ISISComputingGroup/IBEX/issues/1673) | Minor | Improved block server behaviour when git repository is locked. |
 
 
 Change Types: 
