@@ -91,6 +91,7 @@ Change Types:
 |  [#1665](https://github.com/ISISComputingGroup/IBEX/issues/1665) | Minor | Removed the `optional` flag from some method arguments in the genie_python documentation that were placed incorrectly. |
 |  [#1596](https://github.com/ISISComputingGroup/IBEX/issues/1596) | Minor | Change the title of the bottom right panel in the Beam Status perspective from `Beam stats` to `Beam statistics`. |
 |  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
+|  [#1549](https://github.com/ISISComputingGroup/IBEX/issues/1549) | Patch | Set development version to 0.0.0. |
 
 Change Types: 
 
