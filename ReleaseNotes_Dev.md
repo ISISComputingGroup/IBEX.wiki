@@ -18,10 +18,6 @@
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
 |  [#1653](https://github.com/ISISComputingGroup/IBEX/issues/1653) | Patch | Run information panel in DAE perspective now correctly shows users and RB number. |
-|  [#1510](https://github.com/ISISComputingGroup/IBEX/issues/1510) | Minor | Genie python set instrument knows about he instrument list and does better at guessing the PV Prefix. |
-|  [#1706](https://github.com/ISISComputingGroup/IBEX/issues/1706) | Minor | GUI assumes test machines use TE:<machine name>: prefix. All machine names truncated to 8 characters with CRC8 if needed.|
-|  [#1705](https://github.com/ISISComputingGroup/IBEX/issues/1705) | Minor | If on instrument name does not appear in the list and instrument at top has instrument name not host name.|
-|  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an intrument. |
 |  [#1673](https://github.com/ISISComputingGroup/IBEX/issues/1673) | Minor | Improved block server behaviour when git repository is locked. |
 |  [#1734](https://github.com/ISISComputingGroup/IBEX/issues/1734) | Patch | Modules required by the script server have been added to genie_python. |
 
@@ -92,6 +88,11 @@ Change Types:
 |  [#1596](https://github.com/ISISComputingGroup/IBEX/issues/1596) | Minor | Change the title of the bottom right panel in the Beam Status perspective from `Beam stats` to `Beam statistics`. |
 |  [#1518](https://github.com/ISISComputingGroup/IBEX/issues/1518) | Minor | Blockserver no longer emits spurious messages from the `FILEWTCHR` when synoptics are deleted. |
 |  [#1549](https://github.com/ISISComputingGroup/IBEX/issues/1549) | Patch | Set development version to 0.0.0. |
+|  [#1510](https://github.com/ISISComputingGroup/IBEX/issues/1510) | Minor | Genie python set instrument knows about he instrument list and does better at guessing the PV Prefix. |
+|  [#1706](https://github.com/ISISComputingGroup/IBEX/issues/1706) | Minor | GUI assumes test machines use TE:<machine name>: prefix. All machine names truncated to 8 characters with CRC8 if needed.|
+|  [#1705](https://github.com/ISISComputingGroup/IBEX/issues/1705) | Minor | If on instrument name does not appear in the list and instrument at top has instrument name not host name.|
+|  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an instrument name when setting instrument. |
+|  [#1454](https://github.com/ISISComputingGroup/IBEX/issues/1454) | Minor | PV prefixes for developer machines are now TE:[MACHINE_NAME]:. PV prefixes for all machines longer than 8 characters are truncated to 6 characters plus an auto-generated 2-character identifier. |
 
 Change Types: 
 
