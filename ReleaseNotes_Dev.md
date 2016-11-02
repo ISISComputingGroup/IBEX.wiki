@@ -18,7 +18,6 @@
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
 |  [#1653](https://github.com/ISISComputingGroup/IBEX/issues/1653) | Patch | Run information panel in DAE perspective now correctly shows users and RB number. |
-|  [#1673](https://github.com/ISISComputingGroup/IBEX/issues/1673) | Minor | Improved block server behaviour when git repository is locked. |
 
 Change Types: 
 
@@ -93,6 +92,7 @@ Change Types:
 |  [#1479](https://github.com/ISISComputingGroup/IBEX/issues/1479) | Minor | MUONFE now works as an instrument name when setting instrument. |
 |  [#1454](https://github.com/ISISComputingGroup/IBEX/issues/1454) | Minor | PV prefixes for developer machines are now TE:[MACHINE_NAME]:. PV prefixes for all machines longer than 8 characters are truncated to 6 characters plus an auto-generated 2-character identifier. |
 |  [#1734](https://github.com/ISISComputingGroup/IBEX/issues/1734) | Patch | Modules required by the script server have been added to genie_python. |
+|  [#1673](https://github.com/ISISComputingGroup/IBEX/issues/1673) | Minor | Improved block server behaviour when git repository is locked. |
 
 Change Types: 
 
