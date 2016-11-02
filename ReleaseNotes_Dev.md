@@ -10,9 +10,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
-|  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
-|  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
 |  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
@@ -94,6 +91,9 @@ Change Types:
 |  [#1734](https://github.com/ISISComputingGroup/IBEX/issues/1734) | Patch | Modules required by the script server have been added to genie_python. |
 |  [#1673](https://github.com/ISISComputingGroup/IBEX/issues/1673) | Minor | Improved block server behaviour when git repository is locked. |
 |  [#1688](https://github.com/ISISComputingGroup/IBEX/issues/1688) | Patch | Experiments which have changed duration or date are deleted before being added in experimental database update. |
+|  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
+|  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
+|  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
 
 Change Types: 
 
