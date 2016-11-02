@@ -93,6 +93,7 @@ Change Types:
 |  [#1454](https://github.com/ISISComputingGroup/IBEX/issues/1454) | Minor | PV prefixes for developer machines are now TE:[MACHINE_NAME]:. PV prefixes for all machines longer than 8 characters are truncated to 6 characters plus an auto-generated 2-character identifier. |
 |  [#1734](https://github.com/ISISComputingGroup/IBEX/issues/1734) | Patch | Modules required by the script server have been added to genie_python. |
 |  [#1673](https://github.com/ISISComputingGroup/IBEX/issues/1673) | Minor | Improved block server behaviour when git repository is locked. |
+|  [#1688](https://github.com/ISISComputingGroup/IBEX/issues/1688) | Patch | Experiments which have changed duration or date are deleted before being added in experimental database update. |
 
 Change Types: 
 
