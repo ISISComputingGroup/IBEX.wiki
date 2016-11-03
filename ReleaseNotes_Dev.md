@@ -94,6 +94,7 @@ Change Types:
 |  [#1377](https://github.com/ISISComputingGroup/IBEX/issues/1377) | Minor | Improved validation of block log settings and fixed a bug where state was apparently not saved when exiting edit block dialog |
 |  [#1351](https://github.com/ISISComputingGroup/IBEX/issues/1351) | Minor | Removed currently selected text window in selection dialogs |
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
+|  [#1735](https://github.com/ISISComputingGroup/IBEX/issues/1735) | Patch | Run control settings flushed on begin run.|
 
 Change Types: 
 
