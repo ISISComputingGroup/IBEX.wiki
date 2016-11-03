@@ -95,6 +95,7 @@ Change Types:
 |  [#1500](https://github.com/ISISComputingGroup/IBEX/issues/1500) | Patch | All PV writes to the blockserver are queued.|
 |  [#1735](https://github.com/ISISComputingGroup/IBEX/issues/1735) | Patch | Run control settings flushed on begin run.|
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
+|  [#1733](https://github.com/ISISComputingGroup/IBEX/issues/1733) | Patch | Eurotherm is not in alarm on start up; unless there is an actual alarm. |
 
 Change Types: 
 
