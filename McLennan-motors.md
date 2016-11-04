@@ -21,3 +21,6 @@ Sometimes it is desirable to change the reported position of the motor without i
     1. Change the `Off` field to apply an offset to the current position
     1. Change the current position directly by changing the `MoveAbs` `User` field in the `Drive` section
 1. **Don't forget** to switch the `Cal` field back to `Use` once you're done or the motor won't move.
+
+### Homing
+The McLennan driver is currently set so that it will execute a constant velocity (`CV`) move to the next limit switch at a velocity equal to the base velocity. The base velocity is set to match the main velocity set via the IOC macros at startup. This can be edited in the motor details panel.
