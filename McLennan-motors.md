@@ -8,7 +8,7 @@ The McLennan motor velocity is set with the *VELO***n** IOC macros. The value se
 Acceleration is far less intuitive than velocity. The acceleration value on the device is the acceleration in units of `step/s^2`. It is calculated as the IOC macro values of velocity divided by the product of the motor resolution and acceleration. The IOC macro acceleration is therefore the number of seconds under linear acceleration to reach maximum speed.
 
 ### Setting the motor offset
-**Note that this applies equally to other motor types.**
+*Note that this applies equally to other motor types.*
 
 Sometimes it is desirable to change the reported position of the motor without it physically moving, effectively changing the origin of the axis. This can be achieved through EPICS by applying an offset to the reported motor position. In order to apply a fixed offset:
 
@@ -20,4 +20,4 @@ Sometimes it is desirable to change the reported position of the motor without i
 1. Either
     1. Change the `Off` field to apply an offset to the current position
     1. Change the current position directly by changing the `MoveAbs` `User` field in the `Drive` section
-1. *Don't forget* to switch the `Cal` field back to `Use` once you're done or the motor won't move.
+1. **Don't forget** to switch the `Cal` field back to `Use` once you're done or the motor won't move.
