@@ -97,6 +97,7 @@ Change Types:
 |  [#1735](https://github.com/ISISComputingGroup/IBEX/issues/1735) | Patch | Run control settings flushed on begin run.|
 |  [#1521](https://github.com/ISISComputingGroup/IBEX/issues/1521) | Patch | GUI no longer processes log updates on every message but groups them, this allows it to be responsive under high log message load. |
 |  [#1733](https://github.com/ISISComputingGroup/IBEX/issues/1733) | Patch | Eurotherm is not in alarm on start up; unless there is an actual alarm. |
+|  [#1743](https://github.com/ISISComputingGroup/IBEX/issues/1743) | Patch | RBNumber in iocs not always updated. |
 
 Change Types: 
 
