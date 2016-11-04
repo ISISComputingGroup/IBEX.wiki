@@ -31,6 +31,10 @@ Change Types:
 
 - None
 
+### ZOOM COMMISIONAING (Do not transfer until ZOOM commisioning)
+
+- When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
