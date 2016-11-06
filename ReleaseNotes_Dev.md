@@ -31,6 +31,8 @@ On IMAT: need to adjust configurations/fins to load new pressure db; also attenu
  
 ### All instruments
 
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
 |  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Enhancement | Add IMAT PLC vacuum readback |
 
 ### ZOOM COMMISIONAING (Do not transfer until ZOOM commisioning)
