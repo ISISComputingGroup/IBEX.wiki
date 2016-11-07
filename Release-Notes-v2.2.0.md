@@ -73,7 +73,8 @@
 |  [#1733](https://github.com/ISISComputingGroup/IBEX/issues/1733) | Patch | Eurotherm is not in alarm on start up; unless there is an actual alarm. |
 |  [#1743](https://github.com/ISISComputingGroup/IBEX/issues/1743) | Patch | RBNumber in iocs now always updated. |
 |  [#1767](https://github.com/ISISComputingGroup/IBEX/issues/1767) | Patch | When homing is requested on a McLennan motor, it will execute a constant velocity move until it encounters a limit switch. The McLennan behaviour is described in more detail [here](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors). |
-
+|  [#1774](https://github.com/ISISComputingGroup/IBEX/issues/1774) | Patch | IOC list points to correct PV. |
+|  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Minor | Eurotherm through PLC. |
 Change Types: 
 
 * Major - Backward compatible breaking change
