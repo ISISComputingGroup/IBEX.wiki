@@ -11,7 +11,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
                      DEMO                        | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing |
-                     NDXIRISTEST                 | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing |
+                     NDXIRISTEST                 | [Release 2.2.0](ReleaseNotes_v2.2.0)| testing |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]                 |  [Release 2.1.0](ReleaseNotes_v2.1.0) | 1. [[Perform IRIS-Additions on 2.1.0 on IMAT|https://github.com/ISISComputingGroup/IBEX/issues/1587]]<br> 2. Add choppers back in <br> 3. [[DB Server lock connection|https://github.com/ISISComputingGroup/EPICS-inst_servers/pull/85]] |
