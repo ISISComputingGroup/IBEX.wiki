@@ -15,7 +15,6 @@
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
 |  [#1717](https://github.com/ISISComputingGroup/IBEX/issues/1717) | Patch | Add precision for TPG readback |
 |  [#1768](https://github.com/ISISComputingGroup/IBEX/issues/1768) | Patch | RB number selector not coping with accents |
-|  [#1724](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug where device screens did not get updated properly. |
 |  [#1770](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug which sometimes caused a crash in the Blockserver whilst restarting |
 
 Change Types: 
@@ -35,6 +34,7 @@ On IMAT: need to adjust configurations/fins to load new pressure db; also attenu
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Enhancement | Add IMAT PLC vacuum readback |
+|  [#1724](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug where device screens did not get updated properly. |
 
 ### ZOOM COMMISIONAING (Do not transfer until ZOOM commisioning)
 
