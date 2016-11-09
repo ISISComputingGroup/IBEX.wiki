@@ -4,6 +4,8 @@
 
 - Ticket 1662: Any scripts using `genie_python` function `cget` may need to be updated owing to the addition of a new key, and modified return value when disconnected.
 
+- Ticket 1544: Change reference in `FINS_01.cmd` in `var/settings/config/NDXXXX/galil`. From `imat-attn.db` to `imat-plc-attn.db`.
+
 ### IRIS
 
 - Ticket 1589: Replace Lakeshore 336 IPADDR macro with HOST macro, value ls336-1
