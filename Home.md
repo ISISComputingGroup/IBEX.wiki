@@ -13,7 +13,7 @@ Instrument Details | Currently Running  | Notes
 [[IMAT|IMAT-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
-[[MUONFE|MUONFE-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
+[[MUONFE|MUONFE-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | Local modification to galil routines which are available to ensure compatibility with other Muon systems |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 **Test** ||
