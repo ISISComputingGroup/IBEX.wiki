@@ -19,6 +19,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 Neocera | Temperature Controller | LTC-21 | RS-232 | | [see Neocera note](#noteNeocera)
 Julabo | Waterbath | TBD | RS-232 | | [see Julabo note](#noteJulabo)
 Chell | Pressure Transducer | CCD100 | RS-232 | | [see Chell note](#noteChell)
+Keithley | Source Meter | 2410 | RS-232 | | [see Keithley note](#noteKeithley)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -56,6 +57,10 @@ Experiments requiring waterbath.
 <a name="noteChell"></a>
 ##### Note: Chell #####
 Experiments requiring pressure transducer.
+
+<a name="noteKeithley"></a>
+##### Note: Keithley #####
+Experiments requiring source meter.
 
 ## VESUVIO SECI Configs ##
 Over the years, VESUVIO is likely to have accumulated a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  
