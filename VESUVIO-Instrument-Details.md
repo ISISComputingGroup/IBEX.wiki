@@ -12,17 +12,32 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-ACME | Model RR-E | Top-Loading Roadrunner Exterminator | | | [see ACME note](#noteACME)
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | [see Pfeiffer note](#notePfeiffer)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-Main Detector banks + 2-3 monitors.
+Main Detector banks
 
-<a name="noteACME"></a>
-##### Note: ACME #####
-Beep, beep!
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724)
 
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+1. One McLennan is used to control the forwardscattering and backscattering foils (one set of foils per axis)
+2. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage, etc
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature of top-loading CCRs, Furnace, Orange Cryostat devices, etc.
 
 ## VESUVIO SECI Configs ##
 Over the years, VESUVIO is likely to have accumulated a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  
