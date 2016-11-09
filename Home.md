@@ -14,7 +14,7 @@ Instrument Details | Currently Running  | Notes
                      NDXIRISTEST                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
-[[IMAT|IMAT-Instrument-Details]]                 |  [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
+[[IMAT|IMAT-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None|
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
@@ -22,7 +22,7 @@ Instrument Details | Currently Running  | Notes
                      WISH                        | *not currently running IBEX* | None |
 [[VESUVIO|VESUVIO-Instrument-Details]]             | *not currently running IBEX* | None |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
-[[MUONFE|MUONFE-Instrument-Details]]             | [[2.0.0.1a59]] | [[Changes to the current and voltage displays for the Danfysiks|https://github.com/ISISComputingGroup/IBEX/issues/1597]] [[Other changes to the Danfysiks for functionality|https://github.com/ISISComputingGroup/IBEX/issues/1599]] |
+[[MUONFE|MUONFE-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
 
 ## Releases
