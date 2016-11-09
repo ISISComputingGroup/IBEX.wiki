@@ -10,20 +10,24 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO                        | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
-                     NDXIRISTEST                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
-[[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
-[[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
-[[LARMOR|LARMOR-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None|
-[[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
-[[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
-                     WISH                        | *not currently running IBEX* | None |
-[[VESUVIO|VESUVIO-Instrument-Details]]             | *not currently running IBEX* | None |
-[[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
+[[LARMOR|LARMOR-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[MUONFE|MUONFE-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
+[[ZOOM|ZOOM-Instrument-Details]]                 | [[d74f349|Releases#d74f349]] | None |
+[[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
+**Test** ||
+                     DEMO                        | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local 
+built FINS, hotfixed blockserver(1774) |
+                     NDXIRISTEST                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
+**Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
+[[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
+**Not Running** |||
+[[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
+[[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
+                     WISH                        | *not currently running IBEX* | None |
+[[VESUVIO|VESUVIO-Instrument-Details]]           | *not currently running IBEX* | None |
 
 ## Releases
 
