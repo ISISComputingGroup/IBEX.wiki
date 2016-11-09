@@ -27,16 +27,13 @@ Change Types:
 
 ## Changes to make on specific instruments when releasing
 
-On IMAT: need to adjust configurations/fins to load new pressure db; also attenuator db file has been renamed
- 
 ### All instruments
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Enhancement | Add IMAT PLC vacuum readback |
 |  [#1724](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug where device screens did not get updated properly. |
 
-### ZOOM COMMISIONAING (Do not transfer until ZOOM commisioning)
+### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
 - When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
