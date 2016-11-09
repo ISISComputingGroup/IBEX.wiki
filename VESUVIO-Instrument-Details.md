@@ -16,7 +16,9 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-
+Neocera | Temperature Controller | LTC-21 | RS-232 | | [see Neocera note](#noteNeocera)
+Julabo | Waterbath | TBD | RS-232 | | [see Julabo note](#noteJulabo)
+Chell | Pressure Transducer | CCD100 | RS-232 | | [see Chell note](#noteChell)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -24,8 +26,7 @@ Main Detector banks
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
-Devices controlled by Galil:
-1. Eulerian Cradle
+Devices controlled by Galil: Eulerian Cradle.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
@@ -43,6 +44,18 @@ Devices controlled by Galil:
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Used to control temperature of top-loading CCRs, Furnace, Orange Cryostat devices, etc.
+
+<a name="noteNeocera"></a>
+##### Note: Neocera #####
+Low temperature experiments?
+
+<a name="noteJulabo"></a>
+##### Note: Julabo #####
+Experiments requiring waterbath.
+
+<a name="noteChell"></a>
+##### Note: Chell #####
+Experiments requiring pressure transducer.
 
 ## VESUVIO SECI Configs ##
 Over the years, VESUVIO is likely to have accumulated a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  
