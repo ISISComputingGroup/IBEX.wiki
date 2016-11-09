@@ -11,7 +11,7 @@ The equipment listed below is used on VESUVIO. Please add new information (e.g. 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | [see Galil note](#noteGalil)
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | [see Pfeiffer note](#notePfeiffer)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -21,6 +21,11 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+Devices controlled by Galil:
+1. Eulerian Cradle
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
