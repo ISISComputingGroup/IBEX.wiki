@@ -10,7 +10,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
-                     DEMO                        | [Release 2.1.0](ReleaseNotes_v2.1.0)| testing - with local built FINS, hotfixed blockserver(1774) |
+                     DEMO                        | [Release 2.2.0](ReleaseNotes_v2.1.0)| testing - with local built FINS, hotfixed blockserver(1774) |
                      NDXIRISTEST                 | [Release 2.2.0](ReleaseNotes_v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
