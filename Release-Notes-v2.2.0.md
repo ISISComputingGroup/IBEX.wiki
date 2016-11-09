@@ -4,7 +4,9 @@
 
 - Ticket 1662: Any scripts using `genie_python` function `cget` may need to be updated owing to the addition of a new key, and modified return value when disconnected.
 
-- Ticket 1544: Change reference in `FINS_01.cmd` in `var/settings/config/NDXXXX/galil`. From `imat-attn.db` to `imat-plc-attn.db`.
+### IMAT 
+
+- Ticket 1544: Change reference in `FINS_01.cmd` in `var/settings/config/NDXXXX/fins`. From `imat-attn.db` to `imat-plc-attn.db`. 
 
 ### IRIS
 
@@ -76,7 +78,8 @@
 |  [#1743](https://github.com/ISISComputingGroup/IBEX/issues/1743) | Patch | RBNumber in iocs now always updated. |
 |  [#1767](https://github.com/ISISComputingGroup/IBEX/issues/1767) | Patch | When homing is requested on a McLennan motor, it will execute a constant velocity move until it encounters a limit switch. The McLennan behaviour is described in more detail [here](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors). |
 |  [#1774](https://github.com/ISISComputingGroup/IBEX/issues/1774) | Patch | IOC list points to correct PV. |
-|  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Minor | Eurotherm through PLC. |
+|  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Enhancement | Add IMAT PLC vacuum readback |
+
 Change Types: 
 
 * Major - Backward compatible breaking change
