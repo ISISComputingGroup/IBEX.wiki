@@ -34,7 +34,7 @@ Devices controlled by Galil:
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 1. One McLennan is used to control the forwardscattering and backscattering foils (one set of foils per axis)
-2. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage, etc
+2. One McLennan is used to control the Uranium Foil, Rotating centre-stick, EVS Rotating centre-stick, McLennan-Newport Rotation Stage, MAPS CCR, PRISMA Omega Centre Stick, etc
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
