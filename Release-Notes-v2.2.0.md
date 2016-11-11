@@ -79,6 +79,7 @@
 |  [#1767](https://github.com/ISISComputingGroup/IBEX/issues/1767) | Patch | When homing is requested on a McLennan motor, it will execute a constant velocity move until it encounters a limit switch. The McLennan behaviour is described in more detail [here](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors). |
 |  [#1774](https://github.com/ISISComputingGroup/IBEX/issues/1774) | Patch | IOC list points to correct PV. |
 |  [#1544](https://github.com/ISISComputingGroup/IBEX/issues/1544) | Enhancement | Add IMAT PLC vacuum readback |
+|  [#1379](https://github.com/ISISComputingGroup/IBEX/issues/1379) | Patch | Configurations are now pushed to version control |
 
 Change Types: 
 
