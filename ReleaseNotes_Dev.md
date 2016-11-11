@@ -6,6 +6,7 @@
 
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up. 
+- Ticket 728: Axes configurations and IOC macros for instruments using McLennans will need updating. I think this is currently just Iris but this needs confirmation. In the folder `C:\Instrument\Settings\config\NDX[INST]\mclennan` any files that use the macros `IFPORT#` need updating to `IFAXIS#`. For Iris in particular, the `axes.cmd` file should be updated so that the stretching rig configuration is called for `IFMTRCTRL2` and the sample changer with `IFMTRCTRL1`. Please see the [McLennan wiki page](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors) for more details.
 
 ## Summary of all changes
 
@@ -19,6 +20,7 @@
 |  [#1770](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug which sometimes caused a crash in the Blockserver whilst restarting |
 |  [#1595](https://github.com/ISISComputingGroup/IBEX/issues/1595) | Patch | Fixed a bug whereby new IOC macro values were not immediately being applied to their respective IOCs when the current configuration is edited.  |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
+|  [#1728](https://github.com/ISISComputingGroup/IBEX/issues/1728) | Minor | Updated the McLennan macros and available environment variables to make configuration of axes with multiple controllers easier. |
 
 Change Types: 
 
