@@ -18,6 +18,7 @@
 |  [#1768](https://github.com/ISISComputingGroup/IBEX/issues/1768) | Patch | RB number selector not coping with accents |
 |  [#1770](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug which sometimes caused a crash in the Blockserver whilst restarting |
 |  [#1595](https://github.com/ISISComputingGroup/IBEX/issues/1595) | Patch | Fixed a bug whereby new IOC macro values were not immediately being applied to their respective IOCs when the current configuration is edited.  |
+|  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
 
 Change Types: 
 
