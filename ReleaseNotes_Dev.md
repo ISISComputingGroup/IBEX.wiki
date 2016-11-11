@@ -21,6 +21,7 @@
 |  [#1595](https://github.com/ISISComputingGroup/IBEX/issues/1595) | Patch | Fixed a bug whereby new IOC macro values were not immediately being applied to their respective IOCs when the current configuration is edited.  |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
 |  [#1728](https://github.com/ISISComputingGroup/IBEX/issues/1728) | Minor | Updated the McLennan macros and available environment variables to make configuration of axes with multiple controllers easier. |
+|  [#1593](https://github.com/ISISComputingGroup/IBEX/issues/1593) | Minor | The SDTest OPI macro `DEV` can now be set from the synoptic editor in the client. |
 
 Change Types: 
 
