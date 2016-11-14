@@ -39,6 +39,8 @@ Change Types:
 |  [#1724](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug where device screens did not get updated properly. |
 |  [#1595](https://github.com/ISISComputingGroup/IBEX/issues/1595) | Patch | Fixed a bug whereby new IOC macro values were not immediately being applied to their respective IOCs when the current configuration is edited.  |
 |  [#1717](https://github.com/ISISComputingGroup/IBEX/issues/1717) | Patch | Add precision for TPG readback |
+|  [#1593](https://github.com/ISISComputingGroup/IBEX/issues/1593) | Minor | The SDTest OPI macro `DEV` can now be set from the synoptic editor in the client. |
+
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
