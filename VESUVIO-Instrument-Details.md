@@ -12,12 +12,12 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)
-[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | | [see Pfeiffer note](#notePfeiffer)
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 26x | ISIS Vacuum System | RS232 | EPICS | [see Pfeiffer note](#notePfeiffer)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Neocera | Temperature Controller | LTC-21 | RS-232 | | [see Neocera note](#noteNeocera)
-Julabo | Waterbath | TBD | RS-232 | | [see Julabo note](#noteJulabo)
+Julabo | Waterbath | TBD | RS-232 | EPICS | [see Julabo note](#noteJulabo)
 Chell | Pressure Transducer | CCD100 | RS-232 | | [see Chell note](#noteChell)
 Keithley | Source Meter | 2410 | RS-232 | | [see Keithley note](#noteKeithley)
 
@@ -35,8 +35,8 @@ Devices controlled by Galil: [Eulerian Cradle](http://www.xhuber.de/en/product-g
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-1. One McLennan is used to control the forwardscattering and backscattering foils (one set of foils per axis)
-2. One McLennan is used to control the Uranium Foil, Rotating centre-stick, EVS Rotating centre-stick, McLennan-Newport Rotation Stage, MAPS CCR, PRISMA Omega Centre Stick, etc
+1. One dual-axis McLennan is used to control both the forwardscattering and backscattering foils (one set of foils per axis)
+2. Another single-axis McLennan is used to control one of the following devices at a time: the Uranium Foil, Rotating centre-stick, EVS Rotating centre-stick, McLennan-Newport Rotation Stage, MAPS CCR, PRISMA Omega Centre Stick, etc
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
@@ -70,34 +70,34 @@ The config files are located in the folder `SECI\Configurations\` on the VESUVIO
 | Configuration Name | Sub-Configurations | Last Accessed | Required |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 VESUVIO_withTLCCR__31mar2015 | Sub_EVS_Base, Sub_EVS_Eurotherm_CCR | 16/09/2016 | - |
-highTfurnace__oct2015 || 12/10/2015 | - |
+highTfurnace__oct2015 | - | 12/10/2015 | - |
 EVS_Huber | eurotherm | 09/09/2015 | - |
 VESUVIO_Nbfurnace__15june2015 | eurotherm | 15/06/2015 | - |
 VESUVIO_emptyInstrument__26mar2015 | eurotherm | 26/03/2015 | - |
 VESUVIO_emptyInstrument__16mar2015 | eurotherm | 16/03/2015 | - |
 EVS Ambient | eurotherm | 22/08/2014 | - |
 tempalooza | eurotherm | 13/06/2014 | - |
-20130425 - EVS Ambient || 26/04/2013 | - |
-rotating cs + cryo || 28/07/2011 | - |
-heaters on sample 0 -100C || 28/07/2011 | - |
-EVS Heated Can || 22/07/2011 | - |
-EVS Cryostat || 22/07/2011 | - |
-EVS Ambient + Platinums || 22/07/2011 | - |
-Calibration || 31/03/2011 | - |
-U Foil Calibration || 14/02/2011 | - |
-rotating prisma cs || 14/02/2011 | - |
-rotating prisma cs + cryo || 14/02/2011 | - |
-rotating cs || 14/02/2011 | - |
-rotating ccr || 14/02/2011 | - |
-Neocera || 14/02/2011 | - |
-Kelvinox || 14/02/2011 | - |
-EVS Water Bath || 14/02/2011 | - |
-EVS Kelvinox || 14/02/2011 | - |
-EVS CCR || 14/02/2011 | - |
-EVS Ambient + Cryostat || 14/02/2011 | - |
-EVS 4K TLCCR || 14/02/2011 | - |
-ChipIR2 || 14/02/2011 | - |
-ChipIR || 14/02/2011 | - |
+20130425 - EVS Ambient | - | 26/04/2013 | - |
+rotating cs + cryo | - | 28/07/2011 | - |
+heaters on sample 0 -100C | - | 28/07/2011 | - |
+EVS Heated Can | - | 22/07/2011 | - |
+EVS Cryostat | - | 22/07/2011 | - |
+EVS Ambient + Platinums | - | 22/07/2011 | - |
+Calibration | - | 31/03/2011 | - |
+U Foil Calibration | - | 14/02/2011 | - |
+rotating prisma cs | - | 14/02/2011 | - |
+rotating prisma cs + cryo | - | 14/02/2011 | - |
+rotating cs | - | 14/02/2011 | - |
+rotating ccr | - | 14/02/2011 | - |
+Neocera | - | 14/02/2011 | - |
+Kelvinox | - | 14/02/2011 | - |
+EVS Water Bath | - | 14/02/2011 | - |
+EVS Kelvinox | - | 14/02/2011 | - |
+EVS CCR | - | 14/02/2011 | - |
+EVS Ambient + Cryostat | - | 14/02/2011 | - |
+EVS 4K TLCCR | - | 14/02/2011 | - |
+ChipIR2 | - | 14/02/2011 | - |
+ChipIR | - | 14/02/2011 | - |
 
 ## VESUVIO Genie Scripts ##
 Similarly, VESUVIO has built up a significant collection of genie scripts over the years. Again, many scripts are old and may no longer be used regularly. There will be a need to convert some of these scripts to genie-python, but probably not all.
