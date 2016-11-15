@@ -20,6 +20,7 @@
 |  [#1728](https://github.com/ISISComputingGroup/IBEX/issues/1728) | Minor | Updated the McLennan macros and available environment variables to make configuration of axes with multiple controllers easier. |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
+|  [#1655](https://github.com/ISISComputingGroup/IBEX/issues/1655) | Minor | Add units to various values. |
 
 Change Types: 
 
