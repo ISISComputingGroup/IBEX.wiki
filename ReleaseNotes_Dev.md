@@ -16,7 +16,6 @@
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 |  [#1655](https://github.com/ISISComputingGroup/IBEX/issues/1655) | Minor | Add units to various values. |
-|  [#1564](https://github.com/ISISComputingGroup/IBEX/issues/1564) | Minor | Can save a file to disk from the script generator. |
 
 Change Types: 
 
@@ -46,7 +45,7 @@ Change Types:
 |  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
 |  [#1770](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug which sometimes caused a crash in the Blockserver whilst restarting |
 |  [#1728](https://github.com/ISISComputingGroup/IBEX/issues/1728) | Minor | Updated the McLennan macros and available environment variables to make configuration of axes with multiple controllers easier. |
-
+|  [#1564](https://github.com/ISISComputingGroup/IBEX/issues/1564) | Minor | Can save a file to disk from the script generator. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
