@@ -18,7 +18,7 @@
 |  [#1770](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug which sometimes caused a crash in the Blockserver whilst restarting |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
 |  [#1728](https://github.com/ISISComputingGroup/IBEX/issues/1728) | Minor | Updated the McLennan macros and available environment variables to make configuration of axes with multiple controllers easier. |
-|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view configs on read-only instruments. |
+|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 
 Change Types: 
@@ -40,6 +40,8 @@ Change Types:
 |  [#1717](https://github.com/ISISComputingGroup/IBEX/issues/1717) | Patch | Add precision for TPG readback |
 |  [#1593](https://github.com/ISISComputingGroup/IBEX/issues/1593) | Minor | The SDTest OPI macro `DEV` can now be set from the synoptic editor in the client. |
 |  [#1768](https://github.com/ISISComputingGroup/IBEX/issues/1768) | Patch | RB number selector not coping with accents |
+|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
+|  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
