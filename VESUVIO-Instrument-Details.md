@@ -69,14 +69,14 @@ The config files are located in the folder `SECI\Configurations\` on the VESUVIO
 
 | Configuration Name | Sub-Configurations | Last Accessed | Required |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-VESUVIO_withTLCCR__31mar2015 || 16/09/2016 | - |
+VESUVIO_withTLCCR__31mar2015 | Sub_EVS_Base, Sub_EVS_Eurotherm_CCR | 16/09/2016 | - |
 highTfurnace__oct2015 || 12/10/2015 | - |
-EVS_Huber || 09/09/2015 | - |
-VESUVIO_Nbfurnace__15june2015 || 15/06/2015 | - |
-VESUVIO_emptyInstrument__26mar2015 || 26/03/2015 | - |
-VESUVIO_emptyInstrument__16mar2015 || 16/03/2015 | - |
-EVS Ambient || 22/08/2014 | - |
-tempalooza || 13/06/2014 | - |
+EVS_Huber | eurotherm | 09/09/2015 | - |
+VESUVIO_Nbfurnace__15june2015 | eurotherm | 15/06/2015 | - |
+VESUVIO_emptyInstrument__26mar2015 | eurotherm | 26/03/2015 | - |
+VESUVIO_emptyInstrument__16mar2015 | eurotherm | 16/03/2015 | - |
+EVS Ambient | eurotherm | 22/08/2014 | - |
+tempalooza | eurotherm | 13/06/2014 | - |
 20130425 - EVS Ambient || 26/04/2013 | - |
 rotating cs + cryo || 28/07/2011 | - |
 heaters on sample 0 -100C || 28/07/2011 | - |
