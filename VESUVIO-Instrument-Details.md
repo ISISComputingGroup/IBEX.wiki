@@ -27,7 +27,7 @@ Main Detector banks
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
-Devices controlled by Galil: Eulerian Cradle.
+Devices controlled by Galil: [Eulerian Cradle](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/).
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
@@ -48,7 +48,7 @@ Used to control temperature of top-loading CCRs, Furnace, Orange Cryostat device
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
-Low temperature experiments?
+Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
@@ -56,11 +56,11 @@ Experiments requiring waterbath.
 
 <a name="noteChell"></a>
 ##### Note: Chell #####
-Experiments requiring pressure transducer.
+Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
-Experiments requiring source meter.
+Experiments requiring source meter. [Keithly 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
 
 ## VESUVIO SECI Configs ##
 Over the years, VESUVIO is likely to have accumulated a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  
