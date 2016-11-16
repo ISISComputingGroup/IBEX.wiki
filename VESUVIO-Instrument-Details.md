@@ -16,6 +16,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Eurotherm | All models at ISIS | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+ISIS | RAL | Furnaces | N/A | | [see Furnace note](#noteFurnace)
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
 Julabo | TBD | Waterbath | RS-232 | EPICS | [see Julabo note](#noteJulabo)
 Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#noteChell)
@@ -45,6 +46,12 @@ Devices controlled by Galil: [Eulerian Cradle](http://www.xhuber.de/en/product-g
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Used to control temperature of top-loading CCRs, Furnace, Orange Cryostat devices, etc.
+
+<a name="noteFurnace"></a>
+##### Note: Furnaces #####
+Vesuvio uses RAL designed furnaces - RAL5, vanadium and niobium furnaces (see [Furnaces](http://www.isis.stfc.ac.uk/sample-environment/high-temperature/standard-furnaces/standard-furnaces13745.html)).
+
+These are controlled via a Eurotherm temperature controller.
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
