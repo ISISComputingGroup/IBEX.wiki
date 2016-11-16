@@ -16,6 +16,7 @@
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 |  [#1655](https://github.com/ISISComputingGroup/IBEX/issues/1655) | Minor | Add units to various values. |
+|  [#1820](https://github.com/ISISComputingGroup/IBEX/issues/1820) | Minor | Runcontrol manger should not hang if run controller does not start. |
 
 Change Types: 
 
