@@ -33,6 +33,9 @@ Change Types:
 
 - Ticket 1728: Axes configurations and IOC macros for instruments using McLennans will need updating. I think this is currently just Iris but this needs confirmation. In the folder `C:\Instrument\Settings\config\NDX[INST]\mclennan` any files that use the macros `IFPORT#` need updating to `IFAXIS#`. For Iris in particular, the `axes.cmd` file should be updated so that the stretching rig configuration is called for `IFMTRCTRL2` and the sample changer with `IFMTRCTRL1`. Please see the [McLennan wiki page](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors) for more details.
 
+### NDXIRIS
+
+- Push config to git repository `git push --set-upstream origin NDXIRIS`
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
