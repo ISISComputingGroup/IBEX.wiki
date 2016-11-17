@@ -67,7 +67,7 @@ Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
-Experiments requiring source meter. [Keithly 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
+Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
 
 ## VESUVIO SECI Configs ##
 Over the years, VESUVIO is likely to have accumulated a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  
