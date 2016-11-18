@@ -18,6 +18,7 @@
 |  [#1655](https://github.com/ISISComputingGroup/IBEX/issues/1655) | Minor | Add units to various values. |
 |  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
 |  [#1503](https://github.com/ISISComputingGroup/IBEX/issues/1503) | Patch | Create calibrated and uncalibrated Danfysik OPIs. |
+|  [#1692](https://github.com/ISISComputingGroup/IBEX/issues/1692) | Minor | Added extra TEMP and TEMP:SP PVs in Lakeshore336 so blocks work correctly |
 
 Change Types: 
 
