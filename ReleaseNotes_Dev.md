@@ -16,7 +16,7 @@
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 |  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
-|  [#1692](https://github.com/ISISComputingGroup/IBEX/issues/1692) | Minor | Added extra TEMP and TEMP:SP PVs in Lakeshore336 so blocks work correctly |
+
 
 Change Types: 
 
@@ -53,6 +53,7 @@ Change Types:
 |  [#1820](https://github.com/ISISComputingGroup/IBEX/issues/1820) | Minor | Runcontrol manger should not hang if run controller does not start. |
 |  [#1655](https://github.com/ISISComputingGroup/IBEX/issues/1655) | Minor | Add units to various values. |
 |  [#1503](https://github.com/ISISComputingGroup/IBEX/issues/1503) | Patch | Create calibrated and uncalibrated Danfysik OPIs. |
+|  [#1692](https://github.com/ISISComputingGroup/IBEX/issues/1692) | Minor | Added extra TEMP and TEMP:SP PVs in Lakeshore336 so blocks work correctly |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
