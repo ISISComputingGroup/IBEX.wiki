@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the new control system on ZOOM.
 ## Background & Timeline ##
-The [?ZOOM](http://www.isis.stfc.ac.uk/instruments/zoom/zoom8060.html) web page describes the background to the instrument. Additional material is also available on the ?[ZOOM sharepoint](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/ZOOM/Forms/AllItems.aspx).  ZOOM is expected to have 36 motion axes.
+The [ZOOM](http://www.isis.stfc.ac.uk/instruments/zoom/zoom8060.html) web page describes the background to the instrument. Additional material is also available on the [ZOOM sharepoint](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/ZOOM/Forms/AllItems.aspx).  ZOOM is expected to have 36 motion axes.
 
 The ZOOM shutter is due to open in November 2016 (see Zoom plan 28th May 2016). 
 
