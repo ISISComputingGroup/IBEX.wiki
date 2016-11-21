@@ -64,7 +64,8 @@ ISIS |  | Couette Cell ||  |[see ISIS Couette Cell note](#noteCouette)
  |  | Raman Spectroscopy | TBC |  |[see Raman Spectroscopy  note](#noteRaman)
 [Linkam](http://www.linkam.co.uk/) |  |  | RS232 |  |[see Linkam note](#noteLinkam)
 [Keithley](http://www.keithley.co.uk/) | All models in use at ISIS |  | RS232, USB |  |[see Keithley note](#noteKeithley)
-|||Closed Cycle Refrigerator|via Eurotherm?|||[see CCR note](#noteCCR)
+ |  | Closed Cycle Refrigerator | via Eurotherm? |  |[see CCR note](#noteCCR)
+
 
 <a name="noteFastShutter"></a>
 ##### Note: Fast Shutter #####
