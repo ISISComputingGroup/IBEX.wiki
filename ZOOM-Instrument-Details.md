@@ -351,4 +351,4 @@ There are VIs for this<br>
 ##### Note: CCR #####
 Model: TBC<br>
 Location: TBC<br>
-Details of [Closed-Cycle Refigerators](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/) at ISIS.
+Details of [Closed-Cycle Refrigerators](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/) at ISIS.
