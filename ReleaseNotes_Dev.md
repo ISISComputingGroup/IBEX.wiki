@@ -15,6 +15,7 @@
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
+|  [#1603](https://github.com/ISISComputingGroup/IBEX/issues/1603) | Minor | Perspective does not switch to IOC log when configuration is changed. |
 
 
 Change Types: 
