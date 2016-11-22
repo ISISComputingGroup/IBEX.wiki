@@ -17,6 +17,7 @@
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
 |  [#1603](https://github.com/ISISComputingGroup/IBEX/issues/1603) | Minor | Perspective does not switch to IOC log when configuration is changed. |
 |  [#1793](https://github.com/ISISComputingGroup/IBEX/issues/1793) | Patch | IOCs are now (re)started in parallel when loading/updating a configuration. This should improve performance, especially for configurations with lots of IOCs. |
+|  [#1712](https://github.com/ISISComputingGroup/IBEX/issues/1712) | Minor | The client will no longer let you save configs when there are spaces at the end of the name. |
 
 
 Change Types: 
