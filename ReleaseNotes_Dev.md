@@ -14,7 +14,6 @@
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
-|  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
 
 
@@ -55,6 +54,8 @@ Change Types:
 |  [#1503](https://github.com/ISISComputingGroup/IBEX/issues/1503) | Patch | Create calibrated and uncalibrated Danfysik OPIs. |
 |  [#1692](https://github.com/ISISComputingGroup/IBEX/issues/1692) | Minor | Added extra TEMP and TEMP:SP PVs in Lakeshore336 so blocks work correctly |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
+|  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
+
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
