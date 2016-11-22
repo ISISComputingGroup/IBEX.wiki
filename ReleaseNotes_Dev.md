@@ -57,7 +57,7 @@ Change Types:
 |  [#1692](https://github.com/ISISComputingGroup/IBEX/issues/1692) | Minor | Added extra TEMP and TEMP:SP PVs in Lakeshore336 so blocks work correctly |
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 |  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
-
+|  [#1547](https://github.com/ISISComputingGroup/IBEX/issues/1547) | Patch | Add script server proxy to pickle JSON for NICOS. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
