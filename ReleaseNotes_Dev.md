@@ -11,8 +11,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
-|  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Patch | Configurations are not pushed when on the wrong branch |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
 |  [#1603](https://github.com/ISISComputingGroup/IBEX/issues/1603) | Minor | Perspective does not switch to IOC log when configuration is changed. |
@@ -61,6 +59,7 @@ Change Types:
 |  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
 |  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
 |  [#1547](https://github.com/ISISComputingGroup/IBEX/issues/1547) | Patch | Add script server proxy to pickle JSON for NICOS. |
+|  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
