@@ -41,6 +41,7 @@ OMRON |  | PLC | Ethernet | FINS, #217 |[see OMRON PLC note](#noteOMRON)
 [Oxford Instruments](http://www.oxford-instruments.com/products) | ITC503 | Temp Controller | RS232 |  |[see Oxford Instruments Temperature Controller note](#noteOI_ITC503)
 [Oxford Instruments](http://www.oxford-instruments.com/products) | ILM200 series | Helium Level Meter | RS232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) |[see Oxford Instruments Helium Level Meter note](#noteOI_ILM200)
 [Eurotherm](http://www.eurotherm.co.uk/) | All models at ISIS | Temp Controller | RS232 | [ EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) |[see Eurotherm note](#noteEurotherm)
+[Eurotherm](http://www.eurotherm.co.uk/) | Nanodac | Temp Controller | Ethernet| |[see Eurotherm note](#noteEurotherm)
 [Thurlby](http://www.tti-test.com/) | [EX355P](http://www.tti-test.com/products-tti/text-pages/psu-ex355p.htm) | DC Power Supply | RS232 | #156 |[see Thurlby note](#noteThurlby)
 [KEPCO](http://www.kepcopower.com/bop.htm) | TBC | Bi-Polar Power Supply | RS232 | #189 |[see KEPCO note](#noteKEPCO)
 [Tektronix](http://www.tek.com/oscilloscope#all) | [MSO 4104B](http://www.tek.com/oscilloscope/mso4000-dpo4000) | Oscilloscope | Ethernet | #234 |[see Tektronix note](#noteTektronix)
@@ -70,20 +71,20 @@ ISIS |  | Couette Cell ||  |[see ISIS Couette Cell note](#noteCouette)
 <a name="noteFastShutter"></a>
 ##### Note: Fast Shutter #####
 Location: Front End<br>
-As used on: SANS2D<br>
 Due: Day 1<br>
+As used on: SANS2D<br>
 
 <a name="noteDDChopper"></a>
 ##### Note: ISIS Double Disk Chopper #####
 Location: Front End<br>
-As used on: SANS2D<br>
 Due: Day 1<br>
+As used on: SANS2D<br>
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 Location: Front End Vacuum Tank<br>
-As used on: Many instruments<br>
 Due: Day 1<br>
+As used on: Many instruments<br>
 Testing Summer 2015<br>
 
 <a name="notePGC"></a>
@@ -108,8 +109,8 @@ Single in/out axis<br>
 <a name="noteJJXray"></a>
 ##### Note: JJ X-Ray #####
 Location: Blockhouse<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 Due: Day 1<br>
+See also [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteSampleStack"></a>
 ##### Note: SampleStack #####
@@ -121,8 +122,8 @@ Due: Day 1<br>
 <a name="notePneumaticShutter"></a>
 ##### Note: Pneumatic Shutter #####
 Location: Blockhouse<br>
-As used on: SANS2D<br>
 Due: Day 1<br>
+As used on: SANS2D<br>
 
 <a name="noteTankTranslate"></a>
 ##### Note: Tank Translation #####
@@ -149,8 +150,8 @@ Due: Day 1<br>
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Location: Screened Room<br>
-As used on: Many instruments<br>
 Due: Day 1<br>
+As used on: Many instruments<br>
 
 <a name="noteCAEN"></a>
 ##### Note: CAEN HT #####
@@ -166,8 +167,8 @@ There are up to three functions for the PLC(s) - exactly which are to be include
 <a name="noteGalil"></a>
 ##### Note: Galil #####
 Location: Blockhouse x 1, Mezzanine x 4<br>
-As used on: Many instruments<br>
 Due: Day 1<br>
+As used on: Many instruments<br>
 There are at present 39 axes to be controlled via Galil<br>
 
 <a name="noteBeckhoff"></a>
@@ -179,14 +180,14 @@ Control of the 2 axis is NOT required via the Beckhoff system, monitoring of the
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 Location: TBC - alongside PLCs<br>
-As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 Due: Day 1<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
 Location: TBC<br>
-As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 Due: Day 1<br>
+As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="notePSU"></a>
 ##### Note: Power Supply Unit #####
@@ -208,9 +209,10 @@ As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Inst
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Model: all models at ISIS<br>
+Due: Day 1<br>
 Location: TBC<br>
 As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
-Due: Day 1<br>
+**Note:** ZOOM may also use a [Eurotherm Nanodac](http://www.eurotherm.co.uk/products/recorders/graphic/nanodac) to monitor detector temperatures.
 
 <a name="noteThurlby"></a>
 ##### Note: Thurlby #####
@@ -244,8 +246,8 @@ Same as used on: SANS2D/[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki
 <a name="notePI_Nano"></a>
 ##### Note: Physik Instrument #####
 Model: Nano-positioning Rotation Stage<br>
-[PI Software](http://www.physikinstrumente.com/en/products/prdetail.php?sortnr=1100018), [EPICS driver](http://www.aps.anl.gov/epics/modules/manufacturer.php#Physik%20Instrumente)<br>
 Location: TBC<br>
+[PI Software](http://www.physikinstrumente.com/en/products/prdetail.php?sortnr=1100018), [EPICS driver](http://www.aps.anl.gov/epics/modules/manufacturer.php#Physik%20Instrumente)<br>
 As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteBioLogic"></a>
@@ -312,13 +314,14 @@ Currently controlled from a seperate PC<br>
 <a name="noteCouette"></a>
 ##### Note: ISIS Couette Cell #####
 Location: TBC<br>
-LOQ<br>
+As used on LOQ<br>
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 Location: TBC<br>
-As used on: Many instruments<br>
 Due: Day 1<br>
+As used on: Many instruments<br>
+
 
 <a name="noteTJumpCell"></a>
 ##### Note: T-JumpCell #####
