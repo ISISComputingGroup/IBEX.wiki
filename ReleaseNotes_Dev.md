@@ -15,7 +15,7 @@
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
 |  [#1793](https://github.com/ISISComputingGroup/IBEX/issues/1793) | Patch | IOCs are now (re)started in parallel when loading/updating a configuration. This should improve performance, especially for configurations with lots of IOCs. |
 |  [#1850](https://github.com/ISISComputingGroup/IBEX/issues/1850) | Patch | When Log messages are no longer overloading the GUI the GUI does not continue to redraw the log table as fast as it can (reduces CPU load). |
-|  [#11807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
+|  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
 
 Change Types: 
 
