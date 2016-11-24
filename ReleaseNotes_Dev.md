@@ -13,7 +13,6 @@
 | ------ | ----  | ------------- |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
-|  [#1603](https://github.com/ISISComputingGroup/IBEX/issues/1603) | Minor | Perspective does not switch to IOC log when configuration is changed. |
 |  [#1793](https://github.com/ISISComputingGroup/IBEX/issues/1793) | Patch | IOCs are now (re)started in parallel when loading/updating a configuration. This should improve performance, especially for configurations with lots of IOCs. |
 |  [#1712](https://github.com/ISISComputingGroup/IBEX/issues/1712) | Minor | The client will no longer let you save configs when there are spaces at the end of the name. |
 |  [#1727](https://github.com/ISISComputingGroup/IBEX/issues/1727) | Minor | A confirmation dialog will appear if you try and save a configuration with the name of a pre-existing configuration |
@@ -60,6 +59,7 @@ Change Types:
 |  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
 |  [#1547](https://github.com/ISISComputingGroup/IBEX/issues/1547) | Patch | Add script server proxy to pickle JSON for NICOS. |
 |  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
+|  [#1603](https://github.com/ISISComputingGroup/IBEX/issues/1603) | Minor | Perspective does not switch to IOC log when configuration is changed. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
