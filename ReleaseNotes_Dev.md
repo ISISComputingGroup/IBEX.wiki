@@ -17,6 +17,7 @@
 |  [#1850](https://github.com/ISISComputingGroup/IBEX/issues/1850) | Patch | When Log messages are no longer overloading the GUI the GUI does not continue to redraw the log table as fast as it can (reduces CPU load). |
 |  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
+|  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 
 Change Types: 
 
