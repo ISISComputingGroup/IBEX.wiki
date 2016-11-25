@@ -19,7 +19,6 @@
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 |  [#1834](https://github.com/ISISComputingGroup/IBEX/issues/1834) | Minor | Fixed a bug where the server version wasn't correctly displayed in the help window. |
-|  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
 |  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
 |  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
@@ -70,6 +69,7 @@ Change Types:
 |  [#1712](https://github.com/ISISComputingGroup/IBEX/issues/1712) | Minor | The client will no longer let you save configs when there are spaces at the end of the name. |
 |  [#1793](https://github.com/ISISComputingGroup/IBEX/issues/1793) | Patch | IOCs are now (re)started in parallel when loading/updating a configuration. This should improve performance, especially for configurations with lots of IOCs. |
 |  [#1812](https://github.com/ISISComputingGroup/IBEX/issues/1812) | Patch| Removed SVN from ConfigVersioncontrol - should have no affect on users |
+|  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
