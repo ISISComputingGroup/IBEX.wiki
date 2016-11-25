@@ -18,6 +18,7 @@
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 |  [#1834](https://github.com/ISISComputingGroup/IBEX/issues/1834) | Minor | Fixed a bug where the server version wasn't correctly displayed in the help window. |
+|  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
 
 Change Types: 
 
