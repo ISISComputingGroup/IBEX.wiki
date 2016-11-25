@@ -21,6 +21,7 @@
 |  [#1834](https://github.com/ISISComputingGroup/IBEX/issues/1834) | Minor | Fixed a bug where the server version wasn't correctly displayed in the help window. |
 |  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
 |  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
+|  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 
 Change Types: 
 
