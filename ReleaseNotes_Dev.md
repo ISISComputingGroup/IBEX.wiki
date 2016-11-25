@@ -6,6 +6,7 @@
 
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
+- Ticket 1751: Existing device screens configurations need to be migrated from `/[instrument name]/configurations/configurations/[config name]/screens.xml` to new location `/[instrument name]/configurations/devices/screens.xml`
 
 ## Summary of all changes
 
@@ -19,6 +20,7 @@
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 |  [#1834](https://github.com/ISISComputingGroup/IBEX/issues/1834) | Minor | Fixed a bug where the server version wasn't correctly displayed in the help window. |
 |  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
+|  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
 
 Change Types: 
 
