@@ -117,7 +117,7 @@ See also [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrum
 ##### Note: SampleStack #####
 Location: Blockhouse<br>
 Due: Day 1<br>
-The [JJ X-Ray sample stack](#noteJJXray) will sit on rails to allow the entire sample stack to be translated back & forth along the beam.  The rails are not perfectly straight, so there needs to be an axis allowing motion perpendicular to the rails to correct for any imperfection in the rails.  In other words, two axes for wholesale motion of the sample stack (in addition to the 7 internal axes of the sample stack itself).  
+The [JJ X-Ray sample stack](#noteJJXray) will sit on rails to allow the entire sample stack to be translated back & forth along the beam.  The rails are not perfectly straight, so there needs to be an axis allowing motion perpendicular to the rails to correct for any slight misalignment in the rails.  In other words, there are two axes for wholesale motion of the sample stack (in addition to the 7 internal axes of the sample stack itself).  
 1. Across beam (i.e. perpendicular to the rails): Alignment stage for reproducibility.<br>
 2. Along beam (i.e. along the rails): Monitoring only, no control required.<br>
 See [ZOOM_Sample_Stack_Schematic](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ZOOM/ZOOM_Sample_Stack_Schematic.pptx)
