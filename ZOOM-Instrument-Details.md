@@ -105,6 +105,7 @@ Spin-flipper will be controlled by 2 Kepco Power Supplies<br>
 Location: Blockhouse<br>
 Due: Day 1<br>
 Single in/out axis<br>
+No control of the alignment laser is required, other than the ability to move it in/out of the beam.  It can treated like a monitor.
 
 <a name="noteJJXray"></a>
 ##### Note: JJ X-Ray 7-axis Sample Stack #####
