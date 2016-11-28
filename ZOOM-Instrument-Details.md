@@ -144,7 +144,8 @@ In/Out positioning - c.f. [LARMOR](https://github.com/ISISComputingGroup/IBEX/wi
 <a name="noteDMS"></a>
 ##### Note: Detector Motion System (DMS) #####
 Location: Tank<br>
-Due: Day 1<br>
+Due: Day 1
+
 7 axes consisting of:
 1. Baffle
 1. Detector translation
@@ -166,7 +167,10 @@ As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Inst
 ##### Note: OMRON PLC #####
 Location: TBC<br>
 As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details), [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
-There are up to three functions for the PLC(s) - exactly which are to be included in the computing control is TBC<br>
+There are up to three functions for the PLC(s) - exactly which are to be included in the computing control is TBC.  Current expectation is that the PLC will control:
+1. "Fast Shutter" (located at the front end of the beamline).  SANS2D has a similar shutter.
+1. "Pneumatic Shutter" (located in the blockhouse).  SANS2D has a similar shutter.
+1. [Pfeiffer](notePfeiffer) TPG 300 pressure gauges
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
