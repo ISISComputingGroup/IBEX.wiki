@@ -70,6 +70,7 @@ Change Types:
 |  [#1793](https://github.com/ISISComputingGroup/IBEX/issues/1793) | Patch | IOCs are now (re)started in parallel when loading/updating a configuration. This should improve performance, especially for configurations with lots of IOCs. |
 |  [#1812](https://github.com/ISISComputingGroup/IBEX/issues/1812) | Patch| Removed SVN from ConfigVersioncontrol - should have no affect on users |
 |  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
+|  [#1847](https://github.com/ISISComputingGroup/IBEX/issues/1847) | Patch | Do not log when motor moves. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
