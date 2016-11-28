@@ -41,6 +41,10 @@ Change Types:
 
 - Push config to git repository `git push --set-upstream origin NDXIRIS`
 
+### NDXIMAT
+
+- Check that the FINS attentuator is working correctly. E.g. `camonitor IN:IMAT:ATTEN:OPEN` returns no errors.
+
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1724](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug where device screens did not get updated properly. |
@@ -71,6 +75,7 @@ Change Types:
 |  [#1812](https://github.com/ISISComputingGroup/IBEX/issues/1812) | Patch| Removed SVN from ConfigVersioncontrol - should have no affect on users |
 |  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
 |  [#1847](https://github.com/ISISComputingGroup/IBEX/issues/1847) | Patch | Do not log when motor moves. |
+|  [#1801](https://github.com/ISISComputingGroup/IBEX/issues/1801) | Patch | FINS attenuator read status is a single read to reduce the load on the FINS. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
