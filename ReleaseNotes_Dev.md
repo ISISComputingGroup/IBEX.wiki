@@ -23,7 +23,7 @@
 |  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
 |  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
-|  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | Help version number is shown even if very long |
+|  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 
 Change Types: 
 
