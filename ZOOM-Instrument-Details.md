@@ -2,7 +2,7 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 The [ZOOM](http://www.isis.stfc.ac.uk/instruments/zoom/zoom8060.html) web page describes the background to the instrument. Additional material is also available on the [ZOOM sharepoint](http://www.facilities.rl.ac.uk/isis/projects/ts2/phase2instruments/ZOOM/Forms/AllItems.aspx).  ZOOM is expected to have 36 motion axes.
 
-The ZOOM shutter is due to open in November 2016 (see Zoom plan 28th May 2016). 
+The ZOOM shutter is due to open in February 2017 (see Zoom plan 28th May 2016). 
 
 ## Control System ##
 ZOOM will use the IBEX control system.
@@ -107,18 +107,20 @@ Due: Day 1<br>
 Single in/out axis<br>
 
 <a name="noteJJXray"></a>
-##### Note: JJ X-Ray #####
+##### Note: JJ X-Ray 7-axis Sample Stack #####
 Location: Blockhouse<br>
 Due: Day 1<br>
-[7-axis Sample Stack Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf)
+[7-axis Sample Stack Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf)<br>
 See also [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteSampleStack"></a>
 ##### Note: SampleStack #####
 Location: Blockhouse<br>
 Due: Day 1<br>
-1. Across beam: Alignement stage for reproducability<br>
-2. Along beam: Monitoring only, no control required<br>
+The [JJ X-Ray sample stack](#noteJJXray) will sit on rails to allow the entire sample stack to be translated back & forth along the beam.  The rails are not perfectly straight, so there needs to be an axis allowing motion perpendicular to the rails to correct for any imperfection in the rails.  In other words, two axes for wholesale motion of the sample stack (in addition to the 7 internal axes of the sample stack itself).  
+1. Across beam (i.e. perpendicular to the rails): Alignment stage for reproducibility.<br>
+2. Along beam (i.e. along the rails): Monitoring only, no control required.<br>
+See [ZOOM_Sample_Stack_Schematic](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ZOOM/ZOOM_Sample_Stack_Schematic.pptx)
 
 <a name="notePneumaticShutter"></a>
 ##### Note: Pneumatic Shutter #####
