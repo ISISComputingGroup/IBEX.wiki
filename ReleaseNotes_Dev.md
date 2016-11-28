@@ -22,6 +22,7 @@
 |  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
 |  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
+|  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1374) | Patch | Exception message on closing run-control dialog eliminated. |
 
 Change Types: 
 
