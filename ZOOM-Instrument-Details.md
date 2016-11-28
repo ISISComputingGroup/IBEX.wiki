@@ -134,7 +134,8 @@ As used on: SANS2D<br>
 ##### Note: Tank Translation #####
 Location: Blockhouse<br>
 Due: Day 1<br>
-Monitoring only, no control required<br>
+The tank will be moved by a motor connected to a [Beckhoff](#noteBeckhoff) controller.<br>
+Monitoring only, no control required.
 
 <a name="noteMonitor"></a>
 ##### Note: Monitor #####
@@ -184,7 +185,10 @@ There are at present 39 axes to be controlled via Galil<br>
 ##### Note: Beckhoff #####
 Location: TBC<br>
 As used on: [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
-Control of the 2 axis is NOT required via the Beckhoff system, monitoring of the locations is - a read only driver will be required<br>
+The Beckhoff controller will control two axes:
+   1. the motion of the JJ X-ray sample stack along the rails [see SampleStack](#noteSampleStack)
+   1. the motion of the [tank](#noteTankTranslate) (enclosing the detectors & detector motion system).
+IBEX is **NOT** required to actually control these two axes (that will be done independently).  IBEX is required to monitor the locations reported by the Beckhoff system - a read only driver will be required.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
