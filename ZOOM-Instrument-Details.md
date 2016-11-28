@@ -118,9 +118,10 @@ See also [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrum
 ##### Note: SampleStack #####
 Location: Blockhouse<br>
 Due: Day 1<br>
-The [JJ X-Ray sample stack](#noteJJXray) will sit on rails to allow the entire sample stack to be translated back & forth along the beam.  The rails are not perfectly straight, so there needs to be an axis allowing motion perpendicular to the rails to correct for any slight misalignment in the rails.  In other words, there are two axes for wholesale motion of the sample stack (in addition to the 7 internal axes of the sample stack itself).  
-1. Across beam (i.e. perpendicular to the rails): Alignment stage for reproducibility.<br>
-2. Along beam (i.e. along the rails): Monitoring only, no control required.<br>
+The [JJ X-Ray sample stack](#noteJJXray) will sit on rails to allow the entire sample stack to be translated back & forth along the beam.  The rails are not perfectly straight, so there needs to be an axis allowing motion perpendicular to the rails to correct for any slight misalignment in the rails.  In other words, there are two axes for wholesale motion of the sample stack (in addition to the 7 internal axes of the sample stack itself).
+
+  1. Across beam (i.e. perpendicular to the rails): Alignment stage for reproducibility.
+  2. Along beam (i.e. along the rails): Monitoring only, no control required.<br>
 See [ZOOM_Sample_Stack_Schematic](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ZOOM/ZOOM_Sample_Stack_Schematic.pptx)
 
 <a name="notePneumaticShutter"></a>
@@ -147,10 +148,10 @@ Location: Tank<br>
 Due: Day 1
 
 7 axes consisting of:
-1. Baffle
-1. Detector translation
-1. Strip Beam Stop
-1. 2x Disk Beam stop - x and y movement (total: 4 axes)
+   1. Baffle
+   1. Detector translation
+   1. Strip Beam Stop
+   1. 2x Disk Beam stop - x and y movement (total: 4 axes)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -168,9 +169,9 @@ As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Inst
 Location: TBC<br>
 As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details), [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 There are up to three functions for the PLC(s) - exactly which are to be included in the computing control is TBC.  Current expectation is that the PLC will control:
-1. "Fast Shutter" (located at the front end of the beamline).  SANS2D has a similar shutter.
-1. "Pneumatic Shutter" (located in the blockhouse).  SANS2D has a similar shutter.
-1. [Pfeiffer](notePfeiffer) TPG 300 pressure gauges
+   1. "Fast Shutter" (located at the front end of the beamline).  SANS2D has a similar shutter.
+   1. "Pneumatic Shutter" (located in the blockhouse).  SANS2D has a similar shutter.
+   1. [Pfeiffer](notePfeiffer) TPG 300 pressure gauges
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
