@@ -110,6 +110,7 @@ Single in/out axis<br>
 ##### Note: JJ X-Ray #####
 Location: Blockhouse<br>
 Due: Day 1<br>
+[7-axis Sample Stack Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Larmor/LARMOR%20JJXRAY%20SAMPLE%20STACK.pdf)
 See also [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
 
 <a name="noteSampleStack"></a>
