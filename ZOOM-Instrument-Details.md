@@ -188,6 +188,7 @@ As used on: [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrume
 The Beckhoff controller will control two axes:
    1. the motion of the JJ X-ray sample stack along the rails [see SampleStack](#noteSampleStack)
    1. the motion of the [tank](#noteTankTranslate) (enclosing the detectors & detector motion system).
+
 IBEX is **NOT** required to actually control these two axes (that will be done independently).  IBEX is required to monitor the locations reported by the Beckhoff system - a read only driver will be required.
 
 <a name="notePfeiffer"></a>
