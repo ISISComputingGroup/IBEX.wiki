@@ -22,7 +22,6 @@
 |  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
 |  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
-|  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
 |  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 |  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor| Tidied up validation of description on config dialog. |
 
@@ -79,6 +78,7 @@ Change Types:
 |  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
 |  [#1847](https://github.com/ISISComputingGroup/IBEX/issues/1847) | Patch | Do not log when motor moves. |
 |  [#1801](https://github.com/ISISComputingGroup/IBEX/issues/1801) | Patch | FINS attenuator read status is a single read to reduce the load on the FINS. |
+|  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
