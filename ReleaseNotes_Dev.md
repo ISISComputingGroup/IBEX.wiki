@@ -14,7 +14,6 @@
 | ------ | ----  | ------------- |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
-|  [#1850](https://github.com/ISISComputingGroup/IBEX/issues/1850) | Patch | When Log messages are no longer overloading the GUI the GUI does not continue to redraw the log table as fast as it can (reduces CPU load). |
 |  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
@@ -81,6 +80,7 @@ Change Types:
 |  [#1847](https://github.com/ISISComputingGroup/IBEX/issues/1847) | Patch | Do not log when motor moves. |
 |  [#1801](https://github.com/ISISComputingGroup/IBEX/issues/1801) | Patch | FINS attenuator read status is a single read to reduce the load on the FINS. |
 |  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
+|  [#1850](https://github.com/ISISComputingGroup/IBEX/issues/1850) | Patch | When Log messages are no longer overloading the GUI the GUI does not continue to redraw the log table as fast as it can (reduces CPU load). |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
