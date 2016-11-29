@@ -24,6 +24,7 @@
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
 |  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
 |  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
+|  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor| Tidied up validation of description on config dialog. |
 
 Change Types: 
 
