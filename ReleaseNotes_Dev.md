@@ -25,6 +25,7 @@
 |  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 |  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor | Tidied up validation of description on config dialog. |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
+|  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
 
 Change Types: 
 
