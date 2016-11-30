@@ -24,6 +24,7 @@
 |  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
+|  [#873](https://github.com/ISISComputingGroup/IBEX/issues/873) | Minor | The show/hide blocks menu now also appears when right clicking on a block. |
 
 Change Types: 
 
