@@ -17,7 +17,6 @@
 |  [#1834](https://github.com/ISISComputingGroup/IBEX/issues/1834) | Minor | Fixed a bug where the server version wasn't correctly displayed in the help window. |
 |  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
-|  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
 
@@ -82,6 +81,7 @@ Change Types:
 |  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
 |  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
 |  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
+|  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
