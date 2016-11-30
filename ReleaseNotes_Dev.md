@@ -22,7 +22,6 @@
 |  [#1788](https://github.com/ISISComputingGroup/IBEX/issues/1788) | Minor | If an IOC is set to auto restart, it will restart when the configuration is changed even if the auto start option hasn't also been activated. |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
 |  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
-|  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor | Tidied up validation of description on config dialog. |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
 
@@ -81,6 +80,7 @@ Change Types:
 |  [#1801](https://github.com/ISISComputingGroup/IBEX/issues/1801) | Patch | FINS attenuator read status is a single read to reduce the load on the FINS. |
 |  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
 |  [#1850](https://github.com/ISISComputingGroup/IBEX/issues/1850) | Patch | When Log messages are no longer overloading the GUI the GUI does not continue to redraw the log table as fast as it can (reduces CPU load). |
+|  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor | Tidied up validation of description on config dialog. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
