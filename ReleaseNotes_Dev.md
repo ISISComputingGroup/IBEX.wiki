@@ -11,8 +11,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
-|  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
 |  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
@@ -82,6 +80,8 @@ Change Types:
 |  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor | Tidied up validation of description on config dialog. |
 |  [#873](https://github.com/ISISComputingGroup/IBEX/issues/873) | Minor | The show/hide blocks menu now also appears when right clicking on a block and group. |
 |  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
+|  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
+|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
