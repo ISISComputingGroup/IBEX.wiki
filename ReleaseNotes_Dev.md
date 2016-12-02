@@ -15,6 +15,7 @@
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
+|  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog |
 
 Change Types: 
 
