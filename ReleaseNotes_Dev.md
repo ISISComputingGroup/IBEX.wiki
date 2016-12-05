@@ -82,6 +82,7 @@ Change Types:
 |  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
 |  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
 |  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
+|  [#382](https://github.com/ISISComputingGroup/IBEX/issues/382) | Minor | Changed the colours of the beam status graph plots to be more distinguishable to colour blind users. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
