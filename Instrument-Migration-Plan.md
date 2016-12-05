@@ -10,7 +10,7 @@ This page shows the current plan for migrating instruments from SECI to IBEX.  P
 Duration of shutdown periods is in days.
 
 Phase | Cycle | Start | Finish | Duration | Instruments to be migrated
------ | ----- | ------------- | ------------- | ------------- | -------------------------------------------
+----- | ----- | --------------- | --------------- | ------------- | ---------------------------------------
   1   | 2016/04 | 15-Nov-16 | 16-Dec-16 |    | |
   1   | Shutdown | 17-Dec-16 | 13-Feb-17 | 58 | VESUVIO, ZOOM, ALF |
   1   | 2016/05 | 14-Feb-17 | 31-Mar-17 |    | |
