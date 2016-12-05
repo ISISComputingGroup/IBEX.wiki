@@ -16,6 +16,7 @@
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
 |  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog |
+|  [#1618](https://github.com/ISISComputingGroup/IBEX/issues/1618) | Minor | Fixed a bug whereby an IOC wasn't restarted with the block server when the simulation level was changed. |
 
 Change Types: 
 
