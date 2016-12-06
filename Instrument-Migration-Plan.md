@@ -6,7 +6,7 @@ This page shows the current plan for migrating instruments from SECI to IBEX.  P
 
 ### Migration Schedule
 
-**Please note:** dates after 31-March-2018 are approximate (the accelerator schedule has not yet been published).
+**Please note:** dates after 31-March-2018 are approximate (the accelerator schedule has not yet been published beyond this date).  
 Duration of shutdown periods is in days.
 
 Cycle    | Start | Finish | Duration | Instruments to be migrated
