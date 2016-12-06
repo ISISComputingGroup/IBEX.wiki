@@ -17,7 +17,7 @@
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog |
 |  [#1618](https://github.com/ISISComputingGroup/IBEX/issues/1618) | Minor | Fixed a bug whereby an IOC wasn't restarted with the block server when the simulation level was changed. |
-|  [#1618](https://github.com/ISISComputingGroup/IBEX/issues/1644) | Major | `EUROTHERM` IOCs have been renamed to `EUROTHRM` for consistency with EPICS 8-character naming to help prevent PV overflow. Eurotherm PVs have been adjusted to the standard format such that `EUROTHERMn` would now be `EUROTHRM_0n`. |
+|  [#1644](https://github.com/ISISComputingGroup/IBEX/issues/1644) | Major | `EUROTHERM` IOCs have been renamed to `EUROTHRM` for consistency with EPICS 8-character naming to help prevent PV overflow. Eurotherm PVs have been adjusted to the standard format such that `EUROTHERMn` would now be `EUROTHRM_0n`. |
 
 Change Types: 
 
