@@ -21,6 +21,7 @@
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
 |  [#1432](https://github.com/ISISComputingGroup/IBEX/issues/1432) | Minor | Made table of motors more suitable for colour-blind users. |
 |  [#1567](https://github.com/ISISComputingGroup/IBEX/issues/1567) | Minor | ScriptGenerator creates actual meaningful genie_python scripts. |
+|  [#1856](https://github.com/ISISComputingGroup/IBEX/issues/1856) | Minor | Converted Eurotherm OPI to new format. Added error messages for the calibration and ramp files in case they're not found |
 
 Change Types: 
 
