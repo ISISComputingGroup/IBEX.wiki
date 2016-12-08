@@ -16,7 +16,6 @@
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
-|  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog |
 |  [#1644](https://github.com/ISISComputingGroup/IBEX/issues/1644) | Major | `EUROTHERM` IOCs have been renamed to `EUROTHRM` for consistency with EPICS 8-character naming to help prevent PV overflow. Eurotherm PVs have been adjusted to the standard format such that `EUROTHERMn` would now be `EUROTHRM_0n`. |
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
 |  [#1432](https://github.com/ISISComputingGroup/IBEX/issues/1432) | Minor | Made table of motors more suitable for colour-blind users. |
@@ -89,6 +88,7 @@ Change Types:
 |  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
 |  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
 |  [#1618](https://github.com/ISISComputingGroup/IBEX/issues/1618) | Minor | Fixed a bug whereby an IOC wasn't restarted with the block server when the simulation level was changed. |
+|  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog and moved IOC macros tab directly to the right of the IOCs tab. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
