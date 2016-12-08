@@ -21,6 +21,9 @@
 |  [#1432](https://github.com/ISISComputingGroup/IBEX/issues/1432) | Minor | Made table of motors more suitable for colour-blind users. |
 |  [#1567](https://github.com/ISISComputingGroup/IBEX/issues/1567) | Minor | ScriptGenerator creates actual meaningful genie_python scripts. |
 |  [#1856](https://github.com/ISISComputingGroup/IBEX/issues/1856) | Minor | Converted Eurotherm OPI to new format. Added error messages for the calibration and ramp files in case they're not found |
+|  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
+|  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
+|  [#858](https://github.com/ISISComputingGroup/IBEX/issues/858) | Minor | Added validation in synoptic editor so that duplicate PVs cannot be added |
 
 Change Types: 
 
