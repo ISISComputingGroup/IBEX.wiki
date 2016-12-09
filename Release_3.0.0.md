@@ -4,8 +4,11 @@
 
 ### All instruments
 
-- Ticket 1664: Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
-- Ticket 1664: Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
+- Ticket 1664: 
+    - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
+    - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
+    - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+
 
 ## Summary of all changes
 
