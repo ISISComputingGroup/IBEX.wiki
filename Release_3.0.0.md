@@ -19,4 +19,4 @@ Change Types:
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
 
-# Changes merged into Release_2.1.1
+# Changes merged into Release_3.0.0
