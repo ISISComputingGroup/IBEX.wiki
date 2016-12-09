@@ -4,6 +4,21 @@
 
 ### All instruments
 
+## Summary of all changes
+
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+
+Change Types: 
+
+* Major - Backward compatible breaking change
+* Minor - Change in API/functionality
+* Patch - Bug fix no change in functionality
+
+# Changes merged into Release_3.0.0
+
+### All instruments
+
 - Ticket 1664: 
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
@@ -21,5 +36,3 @@ Change Types:
 * Major - Backward compatible breaking change
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
-
-# Changes merged into Release_3.0.0
