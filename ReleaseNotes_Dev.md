@@ -37,7 +37,7 @@ Change Types:
 
 - Ticket 1728: Axes configurations and IOC macros for instruments using McLennans will need updating. I think this is currently just Iris but this needs confirmation. In the folder `C:\Instrument\Settings\config\NDX[INST]\mclennan` any files that use the macros `IFPORT#` need updating to `IFAXIS#`. For Iris in particular, the `axes.cmd` file should be updated so that the stretching rig configuration is called for `IFMTRCTRL2` and the sample changer with `IFMTRCTRL1`. Please see the [McLennan wiki page](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors) for more details.
 - Ticket 1751: Existing device screens configurations need to be moved from `/[instrument name]/configurations/configurations/[config name]/screens.xml` and merged into the new location `/[instrument name]/configurations/devices/screens.xml`. Once once commit and push changes.
-- Ticket 1664 (IMPORTANT: this is actually part of release 3.0.0) 
+- Ticket 1644 (IMPORTANT: this is actually part of release 3.0.0) 
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
     - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
