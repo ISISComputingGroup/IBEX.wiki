@@ -8,6 +8,19 @@
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
 
+### NDXZOOM
+
+- Ticket 1236: to use the DMS OPI, create a file in the config folder at NDXZOOM\configurations\galil\axes.cmd, with the following content:
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP1:X,mAXIS=MTR0101")`
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP1:Y,mAXIS=MTR0102")`
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP2:X,mAXIS=MTR0103")`
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP2:Y,mAXIS=MTR0104")`
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STRIP:BEAMSTOP,mAXIS=MTR0105")`
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DETECTORS,mAXIS=MTR0106")`
+`$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=BAFFLE,mAXIS=MTR0107")`
+
+The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate value of the motors in use in the DMS.
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -22,6 +35,7 @@
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
 |  [#858](https://github.com/ISISComputingGroup/IBEX/issues/858) | Minor | Added validation in synoptic editor so that duplicate PVs cannot be added |
+|  [#1236](https://github.com/ISISComputingGroup/IBEX/issues/1236) | Minor | Added OPI for the ZOOM DMS (detector motion system) |
 
 Change Types: 
 
