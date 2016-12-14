@@ -8,7 +8,9 @@
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
 - Ticket 1289: Search through all the synoptics and replace the following (IMPORTANT: remember to commit and push changes to git, or the blockserver will just pull again from the repo and undo all your changes):
-  - For synoptics containing components of type `MUON_FRONT_END`: replace macro key `MM_MuSR` with `MM_MUSR`, and `MM_HiFi` with `MM_HIFI`
+  - For synoptics containing components of type `MUON_FRONT_END`:
+    - replace macro key `MM_MuSR` with `MM_MUSR`
+    - replace macro key `MM_HiFi` with `MM_HIFI`
 
 ### NDXZOOM
 
