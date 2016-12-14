@@ -37,6 +37,24 @@
 	<value>some_value</value>
 </property>
      ```
+  - For synoptics containing components of type `JAWS`: the `MM`, `JAWS` and `M` macros were deleted
+    - delete the following sections:
+     ```
+<property>
+	<key>MM</key>
+	<value>some_value</value>
+</property>
+
+<property>
+	<key>JAWS</key>
+	<value>some_value</value>
+</property>
+
+<property>
+	<key>M</key>
+	<value>some_value</value>
+</property>
+     ```
 
 
 ### NDXZOOM
