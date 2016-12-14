@@ -23,7 +23,7 @@
     - replace macro key `MM_MuSR` with `MM_MUSR`
     - replace macro key `MM_HiFi` with `MM_HIFI`
   - For synoptics containing components of type `MOVINGMONITOR`, the `CHANNUM` macro was deleted
-    - delete the section:
+    - in MOVINGMONITOR delete the section:
     ```
 <property>
     <key>CHANNUM</key>
