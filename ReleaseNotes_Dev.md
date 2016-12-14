@@ -7,6 +7,8 @@
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
+- Ticket 1289: Search through all the synoptics and replace the following (IMPORTANT: remember to commit and push changes to git, or the blockserver will just pull again from the repo and undo all your changes):
+  - For synoptics containing components of type `MUON_FRONT_END`: replace macro key `MM_MuSR` with `MM_MUSR`, and `MM_HiFi` with `MM_HIFI`
 
 ### NDXZOOM
 
@@ -37,6 +39,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
 |  [#858](https://github.com/ISISComputingGroup/IBEX/issues/858) | Minor | Added validation in synoptic editor so that duplicate PVs cannot be added |
 |  [#1236](https://github.com/ISISComputingGroup/IBEX/issues/1236) | Minor | Added OPI for the ZOOM DMS (detector motion system) |
+|  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
 
 Change Types: 
 
