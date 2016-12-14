@@ -9,7 +9,7 @@
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
 - Ticket 1289: Search through all the synoptics and replace the following (IMPORTANT: remember to commit and push changes to git, or the blockserver will just pull again from the repo and undo all your changes):
   - For synoptics containing components of type `ATTENUATOR`, the `Q` macro was deleted
-    - replace the section
+    - in ATTENUATOR replace the section
     ```
 <properties>
 	<property>
@@ -31,7 +31,7 @@
 </property>
     ```
   - For synoptics containing components of type `MONITOR` and target name `Monitor` (not the `Double Monitor`!), the `CHANNUM`, `MM` and `N` macros were deleted
-    - delete the following sections:
+    - in MONITOR delete the following sections:
     ```
 <property>
 	<key>CHANNUM</key>
@@ -49,7 +49,7 @@
 </property>
      ```
   - For synoptics containing components of type `JAWS`: the `MM`, `JAWS` and `M` macros were deleted
-    - delete the following sections:
+    - in JAWS delete the following sections:
      ```
 <property>
 	<key>MM</key>
