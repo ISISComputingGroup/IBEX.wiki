@@ -15,8 +15,8 @@
     - delete the section:
     ```
 <property>
-	<key>CHANNUM</key>
-	<value>some_value</value>
+    <key>CHANNUM</key>
+    <value>some_value</value>
 </property>
     ```
 
