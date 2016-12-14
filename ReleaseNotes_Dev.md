@@ -13,12 +13,12 @@
     - replace macro key `MM_HiFi` with `MM_HIFI`
   - For synoptics containing components of type `MOVINGMONITOR`, the `CHANNUM` macro was deleted
     - delete the section:
-```
+    ```
 <property>
 	<key>CHANNUM</key>
 	<value>some_value</value>
 </property>
-```
+    ```
 
 
 ### NDXZOOM
