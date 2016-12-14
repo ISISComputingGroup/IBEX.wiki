@@ -19,6 +19,24 @@
     <value>some_value</value>
 </property>
     ```
+  - For synoptics containing components of type `MONITOR` and target name `Monitor` (not the `Double Monitor`!), the `CHANNUM`, `MM` and `N` macros were deleted
+    - delete the following sections:
+    ```
+<property>
+	<key>CHANNUM</key>
+	<value>some_value</value>
+</property>
+
+<property>
+	<key>MM</key>
+	<value>some_value</value>
+</property>
+
+<property>
+	<key>N</key>
+	<value>some_value</value>
+</property>
+     ```
 
 
 ### NDXZOOM
