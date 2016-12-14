@@ -111,6 +111,7 @@ Change Types:
 |  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog and moved IOC macros tab directly to the right of the IOCs tab. |
 |  [#1644](https://github.com/ISISComputingGroup/IBEX/issues/1644) | Major | IMPORTANT: this is actually part of release 3.0.0. `EUROTHERM` IOCs have been renamed to `EUROTHRM` for consistency with EPICS 8-character naming to help prevent PV overflow. Eurotherm PVs have been adjusted to the standard format such that `EUROTHERMn` would now be `EUROTHRM_0n`. |
 |  [#1432](https://github.com/ISISComputingGroup/IBEX/issues/1432) | Minor | Made table of motors more suitable for colour-blind users. |
+|  [#1891](https://github.com/ISISComputingGroup/IBEX/issues/1891) | Minor | Simulated motors now respect limits when they are changed during a move. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
