@@ -100,6 +100,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1578](https://github.com/ISISComputingGroup/IBEX/issues/1578) | Minor | Added method to genie python to get pv prefix, also additional parameter in get/set pv |
 |  [#1777](https://github.com/ISISComputingGroup/IBEX/issues/1777) | Patch | Fixed bug where PV values would be deleted when any key was pressed |
 |  [#1233](https://github.com/ISISComputingGroup/IBEX/issues/1233) | Minor | Add OPI for MuonFE polariser, guide and collimisation device. |
+|  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
 
 Change Types: 
 
