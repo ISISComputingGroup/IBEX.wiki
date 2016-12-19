@@ -16,6 +16,7 @@ Whilst the Front End control will be undertaken under IBEX, it must integrate wi
 | Glassman | PG200P2.5 | PSU | via PLC | | |
 | | | Kicker | via PLC | | This is monitoring of a relay state |
 | | | Momentum Slits | via Galil | Galil | This is a seperate project, and the same Galil controls the individual beamline jaws. See [see Barndoors and Momentum Slits note](#noteMomentumSlits) |
+| | | PGC | via Galil | Galil | See the [polariser, guide and collimator setup page](#notePGC) |
 | Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 | |
 | | | Valve Control | via PLC | | This is the monitoring of various valves |
 | Galil | DMC2280 | Motor Controller | Ethernet | EPICS | |
@@ -24,3 +25,8 @@ Whilst the Front End control will be undertaken under IBEX, it must integrate wi
 <a name="noteMomentumSlits"></a>
 ## Barndoors and Momentum Slits ##
 The barn doors and momentum slits control the muon beam delivered to the 3 muon instruments: HIFI, muSR and EMU.  The control of these devices is described on the [Barndoors & Momentum-Slits](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Barndoors-and-Momentum-Slits-on-MUON-Front-End) page
+
+
+<a name="notePGC"></a>
+## Polariser, Guide and Collimator ##
+The setup of this single-axis Galil is described on the [PGC](PGC) page.
