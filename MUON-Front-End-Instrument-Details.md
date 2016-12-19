@@ -16,7 +16,7 @@ Whilst the Front End control will be undertaken under IBEX, it must integrate wi
 | Glassman | PG200P2.5 | PSU | via PLC | | |
 | | | Kicker | via PLC | | This is monitoring of a relay state |
 | | | Momentum Slits | via Galil | Galil | This is a seperate project, and the same Galil controls the individual beamline jaws. See [see Barndoors and Momentum Slits note](#noteMomentumSlits) |
-| | | PGC | via Galil | Galil | See the [polariser, guide and collimator setup page](#notePGC) |
+| | | PGC | via Galil | Galil | See the [polariser, guide and collimator setup notes](#notePGC) |
 | Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 | |
 | | | Valve Control | via PLC | | This is the monitoring of various valves |
 | Galil | DMC2280 | Motor Controller | Ethernet | EPICS | |
