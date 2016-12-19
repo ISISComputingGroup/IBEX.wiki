@@ -16,7 +16,10 @@ Go to `C:\Instrument\Settings\Config\NDX[DEVICE_NAME]\configurations\galil` and 
 $(IFDMC01) epicsEnvSet "LOOKUPFILE2" "$(ICPCONFIGROOT)/motionSetPoints/pgc.txt"
 $(IFDMC01) motionSetPointsConfigure("LOOKUPFILE2","LOOKUPFILE2")
 $(IFDMC01) dbLoadRecords("$(MOTIONSETPOINTS)/db/motionSetPoints.db","P=$(MYPVPREFIX)LKUP:PGC:,TARGET_PV1=$(MYPVPREFIX)MOT:MTR0102,TARGET_RBV1=$(MYPVPREFIX)MOT:MTR0102.RBV,TARGET_DONE=$(MYPVPREFIX)MOT:MTR0102.DMOV,TOL=1,LOOKUP=LOOKUPFILE2")
+
 ```
+
+**Don't forget to add a new line at the end of the final or the final line won't be read**
 
 Note that there are several points of customisation here:
     1. The `01` in `IFDMC01` refers to the Galil number. If you are using IOC `GALIL_02` then this should instead be `IFDMC02`
