@@ -23,6 +23,8 @@ Change Types:
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
     - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+- Ticket 1895:
+    - As above for MK3CHOPPER renamed to MK3CHOPR
 
 
 ## Summary of all changes
@@ -30,6 +32,7 @@ Change Types:
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1644](https://github.com/ISISComputingGroup/IBEX/issues/1644) | Major | `EUROTHERM` IOCs have been renamed to `EUROTHRM` for consistency with EPICS 8-character naming to help prevent PV overflow. Eurotherm PVs have been adjusted to the standard format such that `EUROTHERMn` would now be `EUROTHRM_0n`. |
+|  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | `MK3CHOPPER` IOCs have been renamed to `MK3CHOPR` for consistency with EPICS 8-character naming to help prevent PV overflow |
 
 Change Types: 
 
