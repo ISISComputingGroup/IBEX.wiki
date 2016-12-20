@@ -97,6 +97,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1777](https://github.com/ISISComputingGroup/IBEX/issues/1777) | Patch | Fixed bug where PV values would be deleted when any key was pressed |
 |  [#1233](https://github.com/ISISComputingGroup/IBEX/issues/1233) | Minor | Add OPI for MuonFE polariser, guide and collimisation device. |
 |  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
+|  [#1895](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | IMPORTANT: this is actually part of release 3.0.0. The `MK3CHOPPER_01` IOC has been renamed to `MK3CHOPR_01` for consistency with EPICS 8-character naming to help prevent PV overflow. |
 
 Change Types: 
 
@@ -116,6 +117,8 @@ Change Types:
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
     - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+- Ticket 1895 (IMPORTANT: this is actually part of release 3.0.0) 
+    - As above for MK3CHOPPER renamed to MK3CHOPR
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
