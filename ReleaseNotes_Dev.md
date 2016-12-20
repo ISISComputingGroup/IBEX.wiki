@@ -4,9 +4,6 @@
 
 ### All instruments
 
-- Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
-- Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
-- Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
 - Ticket 1289: Search through all the synoptics and replace the following (**IMPORTANT**: remember to commit and push changes to git, or the blockserver will just pull again from the repo and undo all your changes):
   - For synoptics containing components of type `ATTENUATOR`, the `Q` macro was deleted
     - in ATTENUATOR replace the section
@@ -91,7 +88,6 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
-|  [#1567](https://github.com/ISISComputingGroup/IBEX/issues/1567) | Minor | ScriptGenerator creates actual meaningful genie_python scripts. |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
 |  [#858](https://github.com/ISISComputingGroup/IBEX/issues/858) | Minor | Added validation in synoptic editor so that duplicate PVs cannot be added |
@@ -120,6 +116,9 @@ Change Types:
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
     - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+- Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
+- Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
+- Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
 
 ### NDXIRIS
 
@@ -177,6 +176,7 @@ Change Types:
 |  [#1432](https://github.com/ISISComputingGroup/IBEX/issues/1432) | Minor | Made table of motors more suitable for colour-blind users. |
 |  [#1891](https://github.com/ISISComputingGroup/IBEX/issues/1891) | Minor | Simulated motors now respect limits when they are changed during a move. |
 |  [#1856](https://github.com/ISISComputingGroup/IBEX/issues/1856) | Minor | Converted Eurotherm OPI to new format. Added error messages for the calibration and ramp files in case they're not found |
+|  [#1567](https://github.com/ISISComputingGroup/IBEX/issues/1567) | Minor | ScriptGenerator creates actual meaningful genie_python scripts. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
