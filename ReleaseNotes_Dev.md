@@ -81,6 +81,7 @@
 |  [#1233](https://github.com/ISISComputingGroup/IBEX/issues/1233) | Minor | Add OPI for MuonFE polariser, guide and collimisation device. |
 |  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
 |  [#1895](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | IMPORTANT: this is actually part of release 3.0.0. The `MK3CHOPPER_01` IOC has been renamed to `MK3CHOPR_01` for consistency with EPICS 8-character naming to help prevent PV overflow. |
+|  [#1839](https://github.com/ISISComputingGroup/IBEX/issues/1839) | Minor | Added links to user manual & genie python documentation to weblinks perspective. Added link to user manual to Help menu. |
 
 Change Types: 
 
@@ -104,7 +105,7 @@ Change Types:
     - As above for MK3CHOPPER renamed to MK3CHOPR
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
-- Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter
+- Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter. This is based on genie python code as seen on LARMOR, check if other instruments deviate.
 
 ### NDXIRIS
 
