@@ -82,6 +82,7 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
+|  [#1917](https://github.com/ISISComputingGroup/IBEX/issues/1917) | Minor | The Pixelman OPI is now accessible from the client and the OPI has been updated to the current style guidelines. |
 
 Change Types: 
 
