@@ -70,7 +70,6 @@
 | ------ | ----  | ------------- |
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
 |  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
-|  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
@@ -183,6 +182,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1839](https://github.com/ISISComputingGroup/IBEX/issues/1839) | Minor | Added links to user manual & genie python documentation to weblinks perspective. Added link to user manual to Help menu. |
 |  [#1902](https://github.com/ISISComputingGroup/IBEX/issues/1902) | Minor | Fixed a problem with the way motors were displayed in the motors perspective. |
 |  [#1777](https://github.com/ISISComputingGroup/IBEX/issues/1777) | Patch | Fixed bug where PV values would be deleted when any key was pressed |
+|  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
