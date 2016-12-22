@@ -82,6 +82,8 @@
 |  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
 |  [#1895](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | IMPORTANT: this is actually part of release 3.0.0. The `MK3CHOPPER_01` IOC has been renamed to `MK3CHOPR_01` for consistency with EPICS 8-character naming to help prevent PV overflow. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Set the controls for the Eurotherm OPI to display only 2 decimal places as this is the accuracy used by the Eurotherm. |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1902](https://github.com/ISISComputingGroup/IBEX/issues/1902) | Minor | Fixed a problem with the way motors were displayed in the motors perspective. |
 
 Change Types: 
