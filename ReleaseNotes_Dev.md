@@ -84,7 +84,6 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
-|  [#1902](https://github.com/ISISComputingGroup/IBEX/issues/1902) | Minor | Fixed a problem with the way motors were displayed in the motors perspective. |
 
 Change Types: 
 
@@ -183,6 +182,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1567](https://github.com/ISISComputingGroup/IBEX/issues/1567) | Minor | ScriptGenerator creates actual meaningful genie_python scripts. |
 |  [#1236](https://github.com/ISISComputingGroup/IBEX/issues/1236) | Minor | Added OPI for the ZOOM DMS (detector motion system) |
 |  [#1839](https://github.com/ISISComputingGroup/IBEX/issues/1839) | Minor | Added links to user manual & genie python documentation to weblinks perspective. Added link to user manual to Help menu. |
+|  [#1902](https://github.com/ISISComputingGroup/IBEX/issues/1902) | Minor | Fixed a problem with the way motors were displayed in the motors perspective. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
