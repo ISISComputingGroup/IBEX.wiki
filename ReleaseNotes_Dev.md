@@ -77,7 +77,6 @@
 |  [#858](https://github.com/ISISComputingGroup/IBEX/issues/858) | Minor | Added validation in synoptic editor so that duplicate PVs cannot be added |
 |  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
 |  [#1578](https://github.com/ISISComputingGroup/IBEX/issues/1578) | Minor | Added method to genie python to get pv prefix, also additional parameter in get/set pv |
-|  [#1777](https://github.com/ISISComputingGroup/IBEX/issues/1777) | Patch | Fixed bug where PV values would be deleted when any key was pressed |
 |  [#1233](https://github.com/ISISComputingGroup/IBEX/issues/1233) | Minor | Add OPI for MuonFE polariser, guide and collimisation device. |
 |  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
 |  [#1895](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | IMPORTANT: this is actually part of release 3.0.0. The `MK3CHOPPER_01` IOC has been renamed to `MK3CHOPR_01` for consistency with EPICS 8-character naming to help prevent PV overflow. |
@@ -183,6 +182,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1236](https://github.com/ISISComputingGroup/IBEX/issues/1236) | Minor | Added OPI for the ZOOM DMS (detector motion system) |
 |  [#1839](https://github.com/ISISComputingGroup/IBEX/issues/1839) | Minor | Added links to user manual & genie python documentation to weblinks perspective. Added link to user manual to Help menu. |
 |  [#1902](https://github.com/ISISComputingGroup/IBEX/issues/1902) | Minor | Fixed a problem with the way motors were displayed in the motors perspective. |
+|  [#1777](https://github.com/ISISComputingGroup/IBEX/issues/1777) | Patch | Fixed bug where PV values would be deleted when any key was pressed |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
