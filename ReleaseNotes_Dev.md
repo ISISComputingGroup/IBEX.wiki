@@ -80,7 +80,6 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
-|  [#1917](https://github.com/ISISComputingGroup/IBEX/issues/1917) | Minor | The Pixelman OPI is now accessible from the client and the OPI has been updated to the current style guidelines. |
 |  [#1925](https://github.com/ISISComputingGroup/IBEX/issues/1925) | Patch | Fixed an internal exception caused by saving a synoptic before the synoptic perspective has been opened. |
 
 Change Types: 
@@ -185,6 +184,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
 |  [#1578](https://github.com/ISISComputingGroup/IBEX/issues/1578) | Minor | Added method to genie python to get pv prefix, also additional parameter in get/set pv |
 |  [#1233](https://github.com/ISISComputingGroup/IBEX/issues/1233) | Minor | Add OPI for MuonFE polariser, guide and collimisation device. |
+|  [#1917](https://github.com/ISISComputingGroup/IBEX/issues/1917) | Minor | The Pixelman OPI is now accessible from the client and the OPI has been updated to the current style guidelines. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
