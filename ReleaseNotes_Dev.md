@@ -80,6 +80,7 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1872](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Create a sensible error page for the web interface when it is unable to connect. |
+|  [#1878](https://github.com/ISISComputingGroup/IBEX/issues/1878) | Minor | The device screens perspective will pop up an error if the user tries to open a device screen without a target. |
 
 Change Types: 
 
