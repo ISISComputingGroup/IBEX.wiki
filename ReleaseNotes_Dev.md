@@ -79,7 +79,6 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1872](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Create a sensible error page for the web interface when it is unable to connect. |
-|  [#1878](https://github.com/ISISComputingGroup/IBEX/issues/1878) | Minor | The device screens perspective will pop up an error if the user tries to open a device screen without a target. |
 
 Change Types: 
 
@@ -187,6 +186,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1925](https://github.com/ISISComputingGroup/IBEX/issues/1925) | Patch | Fixed an internal exception caused by saving a synoptic before the synoptic perspective has been opened. |
 |  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
 |  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
+|  [#1878](https://github.com/ISISComputingGroup/IBEX/issues/1878) | Minor | The device screens perspective will pop up an error if the user tries to open a device screen without a target. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
