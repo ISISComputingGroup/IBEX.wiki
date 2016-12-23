@@ -80,6 +80,7 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
+|  [#1872](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Create a sensible error page for the web interface when it is unable to connect. |
 
 Change Types: 
 
