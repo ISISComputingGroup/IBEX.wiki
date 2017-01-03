@@ -76,7 +76,8 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
-|  [#1933](https://github.com/ISISComputingGroup/IBEX/issues/1933) | Minor | Removed some console messages in GUI startup. |
+|  [#1933](https://github.com/ISISComputingGroup/IBEX/issues/1933) | Patch | Removed some console messages in GUI startup. |
+|  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
 
 Change Types: 
 
