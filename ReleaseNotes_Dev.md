@@ -98,8 +98,10 @@ Change Types:
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
     - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+    - Remember to check for and update macros defined in `globals.txt`
 - Ticket 1895 (IMPORTANT: this is actually part of release 3.0.0) 
     - As above for MK3CHOPPER renamed to MK3CHOPR
+    - Pay particular note to updates to `globals.txt` as this is where the MK3 chopper is configured.
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter. This is based on genie python code as seen on LARMOR, check if other instruments deviate.
