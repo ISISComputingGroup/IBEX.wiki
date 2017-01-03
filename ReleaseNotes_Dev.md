@@ -79,6 +79,7 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1872](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Create a sensible error page for the web interface when it is unable to connect. |
+|  [#1358](https://github.com/ISISComputingGroup/IBEX/issues/1358) | Minor | Minor refactor of instrument switching code, should cause no behaviour change. |
 
 Change Types: 
 
