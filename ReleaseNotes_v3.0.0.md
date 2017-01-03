@@ -23,8 +23,11 @@ Change Types:
     - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
     - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
     - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+    - Remember to update any references to EUROTHERM macros in `globals.txt`
 - Ticket 1895:
     - As above for MK3CHOPPER renamed to MK3CHOPR
+    - Pay particular note to the `globals.txt` file as this generally holds the MK3 chopper configuration macro
+
 
 
 ## Summary of all changes
