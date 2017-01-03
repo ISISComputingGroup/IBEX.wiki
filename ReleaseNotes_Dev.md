@@ -79,6 +79,7 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1358](https://github.com/ISISComputingGroup/IBEX/issues/1358) | Minor | Minor refactor of instrument switching code, should cause no behaviour change. |
 |  [#1933](https://github.com/ISISComputingGroup/IBEX/issues/1933) | Minor | Removed some console messages in GUI startup. |
+|  [#1930](https://github.com/ISISComputingGroup/IBEX/issues/1930) | Minor | Make device screens available by default. |
 
 Change Types: 
 
