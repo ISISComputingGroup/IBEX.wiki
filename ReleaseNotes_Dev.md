@@ -81,7 +81,6 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1933](https://github.com/ISISComputingGroup/IBEX/issues/1933) | Patch | Removed some console messages in GUI startup. |
 |  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
-|  [#1932](https://github.com/ISISComputingGroup/IBEX/issues/1932) | Patch | Fixed a bug where synoptic menu items were not being disabled at startup. |
 |  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Minor | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
 
 Change Types: 
@@ -199,6 +198,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1358](https://github.com/ISISComputingGroup/IBEX/issues/1358) | Minor | Minor refactor of instrument switching code, should cause no behaviour change. |
 |  [#1930](https://github.com/ISISComputingGroup/IBEX/issues/1930) | Minor | Make device screens available by default. |
 |  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
+|  [#1932](https://github.com/ISISComputingGroup/IBEX/issues/1932) | Patch | Fixed a bug where synoptic menu items were not being disabled at startup. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
