@@ -78,6 +78,7 @@
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1933](https://github.com/ISISComputingGroup/IBEX/issues/1933) | Patch | Removed some console messages in GUI startup. |
 |  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
+|  [#1932](https://github.com/ISISComputingGroup/IBEX/issues/1932) | Patch | Fixed a bug where synoptic menu items were not being disabled at startup. |
 
 Change Types: 
 
