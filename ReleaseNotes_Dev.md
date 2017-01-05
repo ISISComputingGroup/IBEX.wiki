@@ -83,6 +83,7 @@
 |  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Minor | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
 |  [#1939](https://github.com/ISISComputingGroup/IBEX/issues/1939) | Patch | Fix a units error in the Kepco IOC. |
 |  [#1938](https://github.com/ISISComputingGroup/IBEX/issues/1938) | Minor | Fix a bug where the Kepco IOC wouldn't start in recsim mode. |
+|  [#1263](https://github.com/ISISComputingGroup/IBEX/issues/1263) | Minor | Add a get_version() command to genie python and display the current version on startup. |
 
 Change Types: 
 
