@@ -64,7 +64,7 @@
 </property>
 ```
 
-- Ticket 1904: For synoptics containing components of type `KEPCO`: the `IOC_NUM' macro has been replaced by the 'KEPCO' macro. The Kepco macro now expects a full PV name (e.g. KEPCO_01) rather than it's numeric identifier (e.g. 01)
+- Ticket 1904: For synoptics containing components of type `KEPCO`: the `IOC_NUM' macro has been replaced by the 'KEPCO' macro. The Kepco macro now expects a full PV name (e.g. KEPCO_01) rather than it's numeric identifier (e.g. 01). Search through synoptic for any synoptics containing a kepco and replace the IOC_NUM macro with the new KEPCO macro.
      
 
 
