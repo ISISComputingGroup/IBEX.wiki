@@ -85,7 +85,7 @@
 |  [#1938](https://github.com/ISISComputingGroup/IBEX/issues/1938) | Minor | Fix a bug where the Kepco IOC wouldn't start in recsim mode. |
 |  [#1263](https://github.com/ISISComputingGroup/IBEX/issues/1263) | Minor | Add a get_version() command to genie python and display the current version on startup. |
 |  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
-|  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Added volumetric rig emulator |
+|  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 
 Change Types: 
