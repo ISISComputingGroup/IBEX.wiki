@@ -70,8 +70,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1602](https://github.com/ISISComputingGroup/IBEX/issues/1602) | Minor | In the synoptic editor panel, when the component type is changed, the target details will always switch to the default value. |
-|  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
@@ -206,6 +204,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1939](https://github.com/ISISComputingGroup/IBEX/issues/1939) | Patch | Fix a units error in the Kepco IOC. |
 |  [#1263](https://github.com/ISISComputingGroup/IBEX/issues/1263) | Minor | Add a get_version() command to genie python and display the current version on startup. |
 |  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Major | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
+|  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
