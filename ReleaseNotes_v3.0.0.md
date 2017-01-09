@@ -17,17 +17,6 @@ Change Types:
 
 # Changes merged into Release_3.0.0
 
-### All instruments
-
-- Ticket 1644: 
-    - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
-    - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
-    - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
-    - Remember to update any references to EUROTHERM macros in `globals.txt`
-- Ticket 1895:
-    - As above for MK3CHOPPER renamed to MK3CHOPR
-    - Pay particular note to the `globals.txt` file as this generally holds the MK3 chopper configuration macro
-
 ### IMAT
 
 - Ticket 1685: MySQL is not running correctly in the correct place. Move to new location:
@@ -41,6 +30,25 @@ Change Types:
     1. Create a new service: `"C:\Program Files\MySQL\MySQL Server 5.6\bin\mysqld" --install MySQL56 --defaults-file=\"C:\Instrument\Var\mysql\my.ini\"
     1. Set the user running the service: LogOn tab -> This account to `NETWORK SERVICE` no password
     1. Start the service
+
+### All instruments
+
+- Ticket 1644: 
+    - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
+    - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
+    - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
+    - Remember to update any references to EUROTHERM macros in `globals.txt`
+- Ticket 1895:
+    - As above for MK3CHOPPER renamed to MK3CHOPR
+    - Pay particular note to the `globals.txt` file as this generally holds the MK3 chopper configuration macro
+- Ticket 1685: 
+    Add the lines after `[mysqld]` to `C:\Instrument\Var\mysql\my.ini`
+
+    ```
+    # turn off the performance schema
+    performance_schema=OFF
+    ``` 
+
 
 ## Summary of all changes
 
