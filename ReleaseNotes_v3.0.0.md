@@ -28,7 +28,18 @@ Change Types:
     - As above for MK3CHOPPER renamed to MK3CHOPR
     - Pay particular note to the `globals.txt` file as this generally holds the MK3 chopper configuration macro
 
+### IMAT
 
+- Ticket 1685: MySQL is not running correctly in the correct place. Move to new location:
+    1. Open services.msc
+    1. Ensure that the process is running under `NETWORK SERVICE` and copy the command line (screen shot)
+    1. Open command line in admin mode
+    1. Remove the old service: `"C:\Program Files\MySQL\MySQL Server 5.6\bin\mysqld" --remove MySQL56`
+    1. Move the data file from `C:\ProgramData\MySQL\data` to `C:\Instrument\Var\mysql\data`
+    1. Copy the my.ini file into `C:\Instrument\Var\mysql\` from upgrade resources in `EPICS\misc\upgrade\master\Upgrade_v2.2.0_TO_v3.0.0`
+    1. Create a new service: `"C:\Program Files\MySQL\MySQL Server 5.6\bin\mysqld" --install MySQL56 --defaults-file=\"C:\Instrument\Var\mysql\my.ini\"
+    1. Set the user running the service: LogOn tab -> This account to `NETWORK SERVICE` no password
+    1. Start the service
 
 ## Summary of all changes
 
