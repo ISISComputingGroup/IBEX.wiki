@@ -4,6 +4,33 @@
 
 ### All instruments
 
+
+## Summary of all changes
+
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+|  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
+|  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
+|  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
+|  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator |
+|  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
+|  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
+
+Change Types: 
+
+* Major - Backward compatible breaking change
+* Minor - Change in API/functionality
+* Patch - Bug fix no change in functionality
+
+# Changes merged into master
+
+## Changes to make on specific instruments when releasing
+
+### All instruments
+
 - Ticket 1289: Search through all the synoptics and replace the following (**IMPORTANT**: remember to commit and push changes to git, or the blockserver will just pull again from the repo and undo all your changes):
   - For synoptics containing components of type `ATTENUATOR`, the `Q` macro was deleted
     - in ATTENUATOR replace the section
@@ -63,35 +90,6 @@
 	<value>some_value</value>
 </property>
 ```
-     
-
-
-## Summary of all changes
-
-| Ticket | Type  | Change |
-| ------ | ----  | ------------- |
-|  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
-|  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
-|  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
-|  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
-|  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator |
-|  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
-|  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
-
-Change Types: 
-
-* Major - Backward compatible breaking change
-* Minor - Change in API/functionality
-* Patch - Bug fix no change in functionality
-
-# Changes merged into master
-
-## Changes to make on specific instruments when releasing
-
-### All instruments
 
 - Ticket 1728: Axes configurations and IOC macros for instruments using McLennans will need updating. I think this is currently just Iris but this needs confirmation. In the folder `C:\Instrument\Settings\config\NDX[INST]\mclennan` any files that use the macros `IFPORT#` need updating to `IFAXIS#`. For Iris in particular, the `axes.cmd` file should be updated so that the stretching rig configuration is called for `IFMTRCTRL2` and the sample changer with `IFMTRCTRL1`. Please see the [McLennan wiki page](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors) for more details.
 - Ticket 1751: Existing device screens configurations need to be moved from `/[instrument name]/configurations/configurations/[config name]/screens.xml` and merged into the new location `/[instrument name]/configurations/devices/screens.xml`. Once once commit and push changes.
@@ -206,6 +204,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1263](https://github.com/ISISComputingGroup/IBEX/issues/1263) | Minor | Add a get_version() command to genie python and display the current version on startup. |
 |  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Major | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
+|  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
