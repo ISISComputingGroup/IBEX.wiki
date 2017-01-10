@@ -49,6 +49,8 @@ Change Types:
     performance_schema=OFF
     ``` 
 
+    Stop the instrument and then restart the mysql service. (run services.msc, right click on mysql56 -> properties restart)
+
 
 ## Summary of all changes
 
