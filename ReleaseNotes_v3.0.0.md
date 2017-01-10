@@ -28,7 +28,7 @@ Change Types:
     1. Copy the my.ini file into `C:\Instrument\Var\mysql\` from upgrade resources in `EPICS\misc\upgrade\master\Upgrade_v2.2.0_TO_v3.0.0`
     1. Replace `<INST NAME>` with `NDXIMAT`.
     1. Create a new service: `"C:\Program Files\MySQL\MySQL Server 5.6\bin\mysqld" --install MySQL56 --defaults-file=\"C:\Instrument\Var\mysql\my.ini\"
-    1. Set the user running the service: LogOn tab -> This account to `NETWORK SERVICE` no password
+    1. Set the user running the service: LogOn tab -> This account to `NETWORK SERVICE` no password (this removes the notes and when you click start adds them back in)
     1. Start the service
 
 ### All instruments
