@@ -10,9 +10,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
 |  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
 |  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator |
@@ -205,6 +202,9 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Major | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
 |  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
+|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
