@@ -12,3 +12,5 @@ Read slow block 5
 Read fast block
 [Repeat]
 ```
+
+The time taken for each block is defined as the variable `SECONDS_PER_READ` in `.../ioc/EUROTHRM/iocBoot/iocEUROTHRM-IOC-01/st-timing.cmd`
