@@ -50,7 +50,9 @@ Change Types:
     ``` 
 
     Stop the instrument and then restart the mysql service. (run services.msc, right click on mysql56 -> properties restart)
-
+- Ticket 1765:
+    1. Update the experimental data schema with `"c:\Program Files\MySQL\MySQL Server 5.6\bin\mysql.exe" -u root -p < C:\Instrument\Apps\EPICS\SystemSetup\exp_data_mysql_schema.txt`
+    1. You will need to enter the root password
 
 ## Summary of all changes
 
