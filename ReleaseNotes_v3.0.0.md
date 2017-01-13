@@ -36,6 +36,9 @@
 - Ticket 1765:
     1. Update the experimental data schema with `"c:\Program Files\MySQL\MySQL Server 5.6\bin\mysql.exe" -u root -p < C:\Instrument\Apps\EPICS\SystemSetup\exp_data_mysql_schema.txt`
     1. You will need to enter the root password
+- Update System:
+    1. Update the sql server password using: `c:\Program Files\MySQL\MySQL Server 5.6\bin\mysqladmin.exe" -u root -p  password`
+    1. It will then prompt for the old password followed by the new password which is found in the passwords doc
 
 ## Summary of all changes
 
