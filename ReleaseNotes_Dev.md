@@ -4,6 +4,9 @@
 
 ### All instruments
 
+### MUON Front End
+
+- Ticket 1840: Ensure that the muon front end synoptic opi works. I.e. that macros work correctly with the OPI and IOC; correct if not as per suggestions.
 
 ## Summary of all changes
 
@@ -15,6 +18,7 @@
 |  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
+|  [#1840](https://github.com/ISISComputingGroup/IBEX/issues/1840) | Patch | Update OPI for muon front end. |
 
 Change Types: 
 
