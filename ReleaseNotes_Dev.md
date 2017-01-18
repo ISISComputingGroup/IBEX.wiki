@@ -13,7 +13,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
-|  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
 |  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
 |  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
@@ -210,6 +209,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
 |  [#1967](https://github.com/ISISComputingGroup/IBEX/issues/1967) | Minor | Fixed bug in getting local PV in genie python |
+|  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
