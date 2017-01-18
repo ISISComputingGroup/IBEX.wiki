@@ -4,10 +4,6 @@
 
 ### All instruments
 
-### MUON Front End
-
-- Ticket 1840: Ensure that the muon front end synoptic opi works. I.e. that macros work correctly with the OPI and IOC; correct if not as per suggestions.
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -87,6 +83,8 @@ Change Types:
 </property>
 ```
 
+
+
 - Ticket 1728: Axes configurations and IOC macros for instruments using McLennans will need updating. I think this is currently just Iris but this needs confirmation. In the folder `C:\Instrument\Settings\config\NDX[INST]\mclennan` any files that use the macros `IFPORT#` need updating to `IFAXIS#`. For Iris in particular, the `axes.cmd` file should be updated so that the stretching rig configuration is called for `IFMTRCTRL2` and the sample changer with `IFMTRCTRL1`. Please see the [McLennan wiki page](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors) for more details.
 - Ticket 1751: Existing device screens configurations need to be moved from `/[instrument name]/configurations/configurations/[config name]/screens.xml` and merged into the new location `/[instrument name]/configurations/devices/screens.xml`. Once once commit and push changes.
 - Ticket 1644 (IMPORTANT: this is actually part of release 3.0.0) 
@@ -124,6 +122,10 @@ $(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STRIP:BE
 $(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DETECTORS,mAXIS=MTR0106")
 $(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=BAFFLE,mAXIS=MTR0107")
 ```
+
+### MUON Front End
+
+- Ticket 1840: Ensure that the muon front end synoptic opi works. I.e. that macros work correctly with the OPI and IOC; correct if not as per suggestions.
 
 The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate value of the motors in use in the DMS.
 
