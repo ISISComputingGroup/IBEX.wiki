@@ -48,6 +48,7 @@
 |  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | `MK3CHOPPER` IOCs have been renamed to `MK3CHOPR` for consistency with EPICS 8-character naming to help prevent PV overflow |
 | [#1685](https://github.com/ISISComputingGroup/IBEX/issues/1685) | Server | Normalise mysql database settings and ensure performance schema is turned off. |
 | [#1765](https://github.com/ISISComputingGroup/IBEX/issues/1765) | Major | Update sql access to allow repeated RB numbers more correctly. |
+| [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Throttle communication with Eurotherm to avoid record scan error. |
 
 Change Types: 
 
