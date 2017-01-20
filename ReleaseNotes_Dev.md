@@ -82,7 +82,6 @@ Change Types:
 	<key>M</key>
 	<value>some_value</value>
 </property>
-- Ticket 1875: The IOC macros for McLennan motors have been changed so that each IOC takes a single baud rate, stop bits etc. Update those instruments that use McLennans (currently Iris, Vesuvio) so that the configurations use the new IOC macros.
 ```
 
 
@@ -103,6 +102,9 @@ Change Types:
 - Changes have been made to the web dashboard code, follow the deployment instructions described in https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Web-Dashboard#deployment
 
 - Ticket 1904: For synoptics containing components of type `KEPCO`: the `IOC_NUM' macro has been replaced by the 'KEPCO' macro. The Kepco macro now expects a full PV name (e.g. KEPCO_01) rather than it's numeric identifier (e.g. 01). Search through synoptic for any synoptics containing a kepco and replace the IOC_NUM macro with the new KEPCO macro.
+
+
+- Ticket 1875: The IOC macros for McLennan motors have been changed so that each IOC takes a single baud rate, stop bits etc. Update those instruments that use McLennans (currently Iris, Vesuvio) so that the configurations use the new IOC macros.
 
 ### NDXIRIS
 
