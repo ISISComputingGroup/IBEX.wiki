@@ -11,6 +11,7 @@
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can supprt multiple axes on the same crate |
+|  [#1940](https://github.com/ISISComputingGroup/IBEX/issues/1940) | Minor | Added java version and path to the Help->About menu |
 
 Change Types: 
 
