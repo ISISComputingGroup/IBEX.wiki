@@ -10,6 +10,7 @@
 | ------ | ----  | ------------- |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
+|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can supprt multiple axes on the same crate |
 
 Change Types: 
 
@@ -81,6 +82,7 @@ Change Types:
 	<key>M</key>
 	<value>some_value</value>
 </property>
+- Ticket 1875: The IOC macros for McLennan motors have been changed so that each IOC takes a single baud rate, stop bits etc. Update those instruments that use McLennans (currently Iris, Vesuvio) so that the configurations use the new IOC macros.
 ```
 
 
