@@ -29,7 +29,7 @@ Instrument Details | Currently Running  | Notes
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
                      WISH                        | *not currently running IBEX* | None |
-[[VESUVIO|VESUVIO-Instrument-Details]]           | [Release Notes v3.0.0](Release-Notes-v3.0.0) | DAE set to simulation mode as DAE currently off. Call to `st-ctrl.cmd` added in McLennan IOC `st-common.cmd`, which is present in upcoming version |
+[[VESUVIO|VESUVIO-Instrument-Details]]           | [Release Notes v3.0.0](Release-Notes-v3.0.0) | DAE set to simulation mode as DAE currently off. McLennan startup scripts from version 3.1.0 with st-converter to change 3.0.0 macros to those used in 3.1.0 |
 
 ## Releases
 
