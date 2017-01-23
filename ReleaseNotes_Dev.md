@@ -11,7 +11,6 @@
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can supprt multiple axes on the same crate |
-|  [#1940](https://github.com/ISISComputingGroup/IBEX/issues/1940) | Minor | Added java version and path to the Help->About menu |
 
 Change Types: 
 
@@ -217,6 +216,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Addes volumetric rig emulator, added lewis to genie_python, and removed plankton from sub modules |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1840](https://github.com/ISISComputingGroup/IBEX/issues/1840) | Patch | Update OPI for muon front end. |
+|  [#1940](https://github.com/ISISComputingGroup/IBEX/issues/1940) | Minor | Added java version and path to the Help->About menu |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
