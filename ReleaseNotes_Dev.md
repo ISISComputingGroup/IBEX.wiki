@@ -12,7 +12,7 @@
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can supprt multiple axes on the same crate |
 |  [#1941](https://github.com/ISISComputingGroup/IBEX/issues/1941) | Minor | The JRE is now bundled with the client |
-|  [#1981](https://github.com/ISISComputingGroup/IBEX/issues/1941) | Minor | Fixed a bug where the syntax `cset("block_name", value, wait=True)` wasn't allowed by genie_python |
+|  [#1981](https://github.com/ISISComputingGroup/IBEX/issues/1981) | Minor | Fixed a bug where the syntax `cset("block_name", value, wait=True)` wasn't allowed by genie_python |
 
 Change Types: 
 
