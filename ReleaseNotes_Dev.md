@@ -11,7 +11,6 @@
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can supprt multiple axes on the same crate |
-|  [#1941](https://github.com/ISISComputingGroup/IBEX/issues/1941) | Minor | The JRE is now bundled with the client |
 |  [#1981](https://github.com/ISISComputingGroup/IBEX/issues/1981) | Minor | Fixed a bug where the syntax `cset("block_name", value, wait=True)` wasn't allowed by genie_python |
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
 
@@ -220,6 +219,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1840](https://github.com/ISISComputingGroup/IBEX/issues/1840) | Patch | Update OPI for muon front end. |
 |  [#1940](https://github.com/ISISComputingGroup/IBEX/issues/1940) | Minor | Added java version and path to the Help->About menu |
+|  [#1941](https://github.com/ISISComputingGroup/IBEX/issues/1941) | Minor | The JRE is now bundled with the client |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
