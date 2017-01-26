@@ -13,6 +13,7 @@
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can supprt multiple axes on the same crate |
 |  [#1981](https://github.com/ISISComputingGroup/IBEX/issues/1981) | Minor | Fixed a bug where the syntax `cset("block_name", value, wait=True)` wasn't allowed by genie_python |
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
+|  [#1969](https://github.com/ISISComputingGroup/IBEX/issues/1969) | Patch | Minor rework of the ordering of queries sent to the Eurotherm |
 
 Change Types: 
 
