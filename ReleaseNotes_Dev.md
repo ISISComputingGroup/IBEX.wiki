@@ -15,6 +15,7 @@
 |  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826) | Minor | Added Keithley 2400 Source Meter IOC, OPI and emulator |
+|  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
 
 Change Types: 
 
