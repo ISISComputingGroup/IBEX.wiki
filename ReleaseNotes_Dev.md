@@ -13,7 +13,6 @@
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
 |  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
-|  [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826) | Minor | Added Keithley 2400 Source Meter IOC, OPI and emulator |
 |  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 
@@ -226,6 +225,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1981](https://github.com/ISISComputingGroup/IBEX/issues/1981) | Minor | Fixed a bug where the syntax `cset("block_name", value, wait=True)` wasn't allowed by genie_python |
 |  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
 |  [#1969](https://github.com/ISISComputingGroup/IBEX/issues/1969) | Patch | Minor rework of the ordering of queries sent to the Eurotherm |
+|  [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826) | Minor | Added Keithley 2400 Source Meter IOC, OPI and emulator |
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
