@@ -75,6 +75,9 @@
 - Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
 - Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
 - Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter. This is based on genie python code as seen on LARMOR, check if other instruments deviate.
+Current method signature: `dosans_normal(position="",title="",uamps=10.0,thickness=1.0,width="",height="",geometry="",waitfortype="uamps",rtype=0,delayed=0):`
+Desired method signature:
+`dosans_normal(position="",title="",waitfor=10.0,thickness=1.0,width="",height="",geometry="",waitfortype="uamps",rtype=0,delayed=0, change_period=1.0):`
 - Changes have been made to the web dashboard code, follow the deployment instructions described in https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Web-Dashboard#deployment
 
 - Ticket 1904: For synoptics containing components of type `KEPCO`: the `IOC_NUM' macro has been replaced by the 'KEPCO' macro. The Kepco macro now expects a full PV name (e.g. KEPCO_01) rather than it's numeric identifier (e.g. 01). Search through synoptic for any synoptics containing a kepco and replace the IOC_NUM macro with the new KEPCO macro.
