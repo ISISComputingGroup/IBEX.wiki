@@ -23,8 +23,6 @@ Change Types:
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
 
-# Changes merged into master
-
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
@@ -34,8 +32,6 @@ Change Types:
 
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
-
-- When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 - Set up the `axes.cmd` file to point the sample changer at the correct PVs. An example is:
 ```
 $(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:X,mAXIS=MTR0101")
@@ -49,6 +45,20 @@ $(IFDMC02) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:XR
 $(IFDMC02) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:YRAIL,mAXIS=MTR0202")
 ```
 This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and the last 2 (rail movement) at galil controller 2.
+
+# Changes merged into master
+
+## Changes to make on specific instruments when releasing
+
+### All instruments
+
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+
+
+### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
+
+- When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
 ## Summary of all changes
 
