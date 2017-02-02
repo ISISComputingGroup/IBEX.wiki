@@ -21,7 +21,7 @@ Instrument Details | Currently Running  | Notes
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 **Test** ||
                      DEMO                        | [Release Notes v3.1.0](Release-Notes-v3.1.0)| None |
-                     NDXIRISTEST                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
+                     NDXIRISTEST                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
                      NDXIRISTEST1                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
                      NDXIRISTEST2                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
 **Part Running** |||
