@@ -23,7 +23,6 @@ Instrument Details | Currently Running  | Notes
                      DEMO                        | [Release Notes v3.0.0](Release-Notes-v3.0.0)| None |
                      NDXIRISTEST                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
                      NDXIRISTEST1                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| None |
-
                      NDXIRISTEST2                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| None |
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
