@@ -20,7 +20,7 @@ Instrument Details | Currently Running  | Notes
 [[ZOOM|ZOOM-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 **Test** ||
-                     DEMO                        | [Release Notes v3.0.0](Release-Notes-v3.0.0)| None |
+                     DEMO                        | [Release Notes v3.1.0](Release-Notes-v3.1.0)| None |
                      NDXIRISTEST                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| testing - with local built FINS, hotfixed blockserver(1774) |
                      NDXIRISTEST1                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| None |
                      NDXIRISTEST2                 | [Release Notes v2.2.0](Release-Notes-v2.2.0)| None |
