@@ -10,6 +10,7 @@
 | ------ | ----  | ------------- |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can support multiple axes on the same crate |
+|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Replaced McLennan `MRES` macro with `MSTP`. The latter is the number of motor pulses per real-world unit. The relation will typically be `MSTP=1/MRES` |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
@@ -28,6 +29,9 @@ Change Types:
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
+
+## Ticket 1875
+Applies mostly to Iris. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
