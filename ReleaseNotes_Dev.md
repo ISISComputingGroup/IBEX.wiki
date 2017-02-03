@@ -19,6 +19,7 @@
 |  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
+|  [#1814](https://github.com/ISISComputingGroup/IBEX/issues/1814) | Patch | Corrected a bug where the upper/lower limit icons in the motors perspective were highlighted the wrong way around (e.g. upper limit icon highlighted when motor at lower limit) |
 
 Change Types: 
 
