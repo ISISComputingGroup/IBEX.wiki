@@ -13,17 +13,17 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
-[[IMAT|IMAT-Instrument-Details]]                 | [Release Notes v3.0.0](Release-Notes-v3.0.0) | FINS pressure db files increased the time between scans from 0.5 to 10 |
-[[IRIS|IRIS-Instrument-Details]]                 | [Release Notes v3.0.0](Release-Notes-v3.0.0) | None |
-[[LARMOR|LARMOR-Instrument-Details]]             | [Release Notes v2.2.0](Release-Notes-v2.2.0) | 1) Eutotherm edits [#1903 see final files db and protocol](https://github.com/ISISComputingGroup/IBEX/issues/1903)   |
+[[IMAT|IMAT-Instrument-Details]]                 | [3.0.0](Release-Notes-v3.0.0) | FINS pressure db files increased the time between scans from 0.5 to 10 |
+[[IRIS|IRIS-Instrument-Details]]                 | [3.0.0](Release-Notes-v3.0.0) | None |
+[[LARMOR|LARMOR-Instrument-Details]]             | [2.2.0](Release-Notes-v2.2.0) | 1) Eutotherm edits [#1903 see final files db and protocol](https://github.com/ISISComputingGroup/IBEX/issues/1903)   |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [Release Notes v3.0.0](Release-Notes-v3.0.0) | Local modifications for Galil, hotfixed[#1797](https://github.com/ISISComputingGroup/IBEX/issues/1797) and [#1424](https://github.com/ISISComputingGroup/IBEX/issues/1424) |
-[[ZOOM|ZOOM-Instrument-Details]]                 | [Release Notes v2.2.0](Release-Notes-v2.2.0) | None |
+[[ZOOM|ZOOM-Instrument-Details]]                 | [2.2.0](Release-Notes-v2.2.0) | None |
 [[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
 **Test** ||
-                     DEMO                        | [Release Notes v3.1.0](Release-Notes-v3.1.0)| None |
-                     NDXIRISTEST                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
-                     NDXIRISTEST1                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
-                     NDXIRISTEST2                 | [Release Notes v3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
+                     DEMO                        | [3.1.0](Release-Notes-v3.1.0)| None |
+                     NDXIRISTEST                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
+                     NDXIRISTEST1                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
+                     NDXIRISTEST2                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
 [[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
