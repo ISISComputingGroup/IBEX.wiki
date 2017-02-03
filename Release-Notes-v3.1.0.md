@@ -208,6 +208,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1969](https://github.com/ISISComputingGroup/IBEX/issues/1969) | Patch | Minor rework of the ordering of queries sent to the Eurotherm |
 |  [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826) | Minor | Added Keithley 2400 Source Meter IOC, OPI and emulator |
 |  [#1990](https://github.com/ISISComputingGroup/IBEX/issues/1990) | Minor | Add galil special move command for MUONFE |
+|  [#2011](https://github.com/ISISComputingGroup/IBEX/issues/2011) | Minor | Rename Keithly |
 
 
 # What components have been changed
