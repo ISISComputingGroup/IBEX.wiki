@@ -18,7 +18,7 @@ Instrument Details | Currently Running  | Notes
 [[LARMOR|LARMOR-Instrument-Details]]             | [2.2.0](Release-Notes-v2.2.0) | 1) Eutotherm edits [#1903 see final files db and protocol](https://github.com/ISISComputingGroup/IBEX/issues/1903)   |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [3.0.0](Release-Notes-v3.0.0) | Local modifications for Galil, hotfixed[#1797](https://github.com/ISISComputingGroup/IBEX/issues/1797) and [#1424](https://github.com/ISISComputingGroup/IBEX/issues/1424) |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [2.2.0](Release-Notes-v2.2.0) | None |
-[[ALF|ALF-Instrument-Details]]                   | *unknown*                    | None |
+[[ALF|ALF-Instrument-Details]]                   | [3.0.0](Release-Notes-v3.0.0) | None |
 **Test** ||
                      DEMO                        | [3.1.0](Release-Notes-v3.1.0)| None |
                      NDXIRISTEST                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
