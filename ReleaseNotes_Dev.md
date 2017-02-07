@@ -19,6 +19,7 @@
 |  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
+|  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
 
 Change Types: 
 
