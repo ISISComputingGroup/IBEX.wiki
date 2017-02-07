@@ -123,6 +123,7 @@ The [JJ X-Ray sample stack](#noteJJXray) will sit on rails to allow the entire s
   1. Across beam (i.e. perpendicular to the rails): Alignment stage for reproducibility.
   2. Along beam (i.e. along the rails): Monitoring only, no control required.<br>
 See [ZOOM_Sample_Stack_Schematic](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ZOOM/ZOOM_Sample_Stack_Schematic.pptx)
+  3. The axis setup is described [here](https://github.com/ISISComputingGroup/IBEX/wiki/ZOOM-Sample-stack-axis-setup)
 
 <a name="notePneumaticShutter"></a>
 ##### Note: Pneumatic Shutter #####
