@@ -29,6 +29,8 @@ Instrument Details | Currently Running  | Notes
 [[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
 **Not Running** |||
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
+[[ENGIN-X|ENGIN-X-Instrument-Details]]             | *not currently running IBEX* | None |
+[[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
                      WISH                        | *not currently running IBEX* | None |
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [3.1.0](Release-Notes-v3.1.0) | None |
