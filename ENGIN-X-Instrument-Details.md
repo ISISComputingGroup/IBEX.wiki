@@ -28,3 +28,6 @@ Document information about ENGIN-X SECI configs here.
 
 ## ENGIN-X Genie Scripts ##
 Similarly, Document information about ENGIN-X SECI Genie scripts here.
+
+## ENGIN-X Notes ##
+Add any notes about special items of equipment, setup or conditions on ENGIN-X that might impact the deployment and configuration of IBEX.
