@@ -15,7 +15,7 @@ Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[IMAT|IMAT-Instrument-Details]]                 | [3.1.0](Release-Notes-v3.1.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [3.1.0](Release-Notes-v3.1.0) | None |
-[[LARMOR|LARMOR-Instrument-Details]]             | [2.2.0](Release-Notes-v2.2.0) | 1) Eutotherm edits [#1903 see final files db and protocol](https://github.com/ISISComputingGroup/IBEX/issues/1903)   |
+[[LARMOR|LARMOR-Instrument-Details]]             | [3.1.0](Release-Notes-v3.1.0) | None   |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [3.0.0](Release-Notes-v3.0.0) | Local modifications for Galil, hotfixed[#1797](https://github.com/ISISComputingGroup/IBEX/issues/1797) and [#1424](https://github.com/ISISComputingGroup/IBEX/issues/1424) |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [2.2.0](Release-Notes-v2.2.0) | None |
 [[ALF|ALF-Instrument-Details]]                   | [3.1.0](Release-Notes-v3.1.0) | None |
