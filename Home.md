@@ -31,7 +31,7 @@ Instrument Details | Currently Running  | Notes
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
                      WISH                        | *not currently running IBEX* | None |
-[[VESUVIO|VESUVIO-Instrument-Details]]           | [3.1.0 RC2](Release-Notes-v3.1.0) | DAE set to simulation mode as DAE currently off |
+[[VESUVIO|VESUVIO-Instrument-Details]]           | [3.1.0](Release-Notes-v3.1.0) | DAE set to simulation mode as DAE currently off |
 
 ## Releases
 
