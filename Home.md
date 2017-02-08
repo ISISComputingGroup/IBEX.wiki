@@ -13,12 +13,13 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
+[[ALF|ALF-Instrument-Details]]                   | [3.1.0](Release-Notes-v3.1.0) | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [3.1.0](Release-Notes-v3.1.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [3.1.0](Release-Notes-v3.1.0) | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [3.1.0](Release-Notes-v3.1.0) | None   |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [3.0.0](Release-Notes-v3.0.0) | Local modifications for Galil, hotfixed[#1797](https://github.com/ISISComputingGroup/IBEX/issues/1797) and [#1424](https://github.com/ISISComputingGroup/IBEX/issues/1424) |
+[[VESUVIO|VESUVIO-Instrument-Details]]           | [3.1.0](Release-Notes-v3.1.0) | None |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [2.2.0](Release-Notes-v2.2.0) | None |
-[[ALF|ALF-Instrument-Details]]                   | [3.1.0](Release-Notes-v3.1.0) | None |
 **Test** ||
                      DEMO                        | [3.1.0](Release-Notes-v3.1.0)| None |
                      NDXIRISTEST                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
@@ -33,7 +34,6 @@ Instrument Details | Currently Running  | Notes
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
                      WISH                        | *not currently running IBEX* | None |
-[[VESUVIO|VESUVIO-Instrument-Details]]           | [3.1.0](Release-Notes-v3.1.0) | None |
 
 ## Releases
 
