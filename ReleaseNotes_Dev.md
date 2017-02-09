@@ -61,6 +61,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1814](https://github.com/ISISComputingGroup/IBEX/issues/1814) | Patch | Corrected a bug where the upper/lower limit icons in the motors perspective were highlighted the wrong way around (e.g. upper limit icon highlighted when motor at lower limit) |
+|  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
 
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
@@ -71,7 +72,6 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-|  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
 
 Change Types: 
 
