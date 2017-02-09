@@ -18,7 +18,6 @@
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
-|  [#2044](https://github.com/ISISComputingGroup/IBEX/issues/2044) | Patch | Updated McLennan velocity macro description so that the units are in "units/s" rather than "mm/s" since the length unit is variable depending on the other macros |
 |  [#2007](https://github.com/ISISComputingGroup/IBEX/issues/2007) | Patch | Component dependencies update correctly when component is added to multiple configs |
 
 Change Types: 
@@ -74,6 +73,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1814](https://github.com/ISISComputingGroup/IBEX/issues/1814) | Patch | Corrected a bug where the upper/lower limit icons in the motors perspective were highlighted the wrong way around (e.g. upper limit icon highlighted when motor at lower limit) |
 |  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
 |  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
+|  [#2044](https://github.com/ISISComputingGroup/IBEX/issues/2044) | Patch | Updated McLennan velocity macro description so that the units are in "units/s" rather than "mm/s" since the length unit is variable depending on the other macros |
 
 Change Types: 
 
