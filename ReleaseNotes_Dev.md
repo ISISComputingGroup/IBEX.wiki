@@ -19,7 +19,7 @@
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
 |  [#2007](https://github.com/ISISComputingGroup/IBEX/issues/2007) | Patch | Component dependencies update correctly when component is added to multiple configs |
-|  [#2056](https://github.com/ISISComputingGroup/IBEX/issues/2056) | Patch | Monitor spectrum numbers up to 1 million can now be set via the client |
+|  [#2056](https://github.com/ISISComputingGroup/IBEX/issues/2056) | Patch | Monitor spectrum numbers up to 1 million can now be set via the client. The previous limit was 100. |
 
 Change Types: 
 
