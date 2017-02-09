@@ -18,7 +18,6 @@
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
-|  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
 
 Change Types: 
@@ -72,6 +71,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+|  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
 
 Change Types: 
 
