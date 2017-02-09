@@ -19,7 +19,7 @@
 |  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
-|  [#2044](https://github.com/ISISComputingGroup/IBEX/issues/2044) | Patch | Updated McLennan velocity macro description so that the units are in "units/s" rather than "mm/s" since the length unit is variable depending on the other macros. |
+|  [#2044](https://github.com/ISISComputingGroup/IBEX/issues/2044) | Patch | Updated McLennan velocity macro description so that the units are in "units/s" rather than "mm/s" since the length unit is variable depending on the other macros |
 
 Change Types: 
 
