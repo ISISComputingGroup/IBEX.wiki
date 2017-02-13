@@ -20,6 +20,7 @@
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
 |  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
 |  [#2031](https://github.com/ISISComputingGroup/IBEX/issues/2031) | Patch | Fixed bug where component names were not being copied to save dialog. |
+|  [#1229](https://github.com/ISISComputingGroup/IBEX/issues/1229) | Patch | Updated GUI to CS-Studio 3.3.10 |
 
 Change Types: 
 
