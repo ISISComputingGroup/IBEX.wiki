@@ -19,6 +19,7 @@
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
 |  [#1229](https://github.com/ISISComputingGroup/IBEX/issues/1229) | Patch | Updated GUI to CS-Studio 3.3.10 |
+|  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 
 Change Types: 
 
