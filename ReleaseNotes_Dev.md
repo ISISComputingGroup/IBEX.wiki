@@ -8,7 +8,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can support multiple axes on the same crate |
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Replaced McLennan `MRES` macro with `MSTP`. The latter is the number of motor pulses per real-world unit. The relation will typically be `MSTP=1/MRES` |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
@@ -79,6 +78,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2007](https://github.com/ISISComputingGroup/IBEX/issues/2007) | Patch | Component dependencies update correctly when component is added to multiple configs |
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
 |  [#2031](https://github.com/ISISComputingGroup/IBEX/issues/2031) | Patch | Fixed bug where component names were not being copied to save dialog. |
+|  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 
 Change Types: 
 
