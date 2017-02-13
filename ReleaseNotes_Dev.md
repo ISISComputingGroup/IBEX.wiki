@@ -16,7 +16,6 @@
 |  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
-|  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
 |  [#1229](https://github.com/ISISComputingGroup/IBEX/issues/1229) | Patch | Updated GUI to CS-Studio 3.3.10 |
 |  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 |  [#1749](https://github.com/ISISComputingGroup/IBEX/issues/1749) | Minor | Make genie python's `g` available by default. |
@@ -84,6 +83,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
 |  [#2031](https://github.com/ISISComputingGroup/IBEX/issues/2031) | Patch | Fixed bug where component names were not being copied to save dialog. |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
+|  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
 
 Change Types: 
 
