@@ -26,7 +26,7 @@ DAE-2
 <a name="noteGalil"></a>
 ##### Note: Galil #####
 Model: [DMC2280](http://www.galilmc.com/products/dmc-22x0.php).<br>
-Photograph of [ALF Galil Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ALF/ALF_Galil_Crate.jpg).
+Photograph of [ALF Galil Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ALF/ALF_Galil_Crate.jpg).<br>
 Note that GALIL_02 had trouble communicating asynchronously so Freddie switched it to synchronous (done by making the third argument of `GalilCreateController("Galil", "$(GALILADDR02)", 20)` negative in `galil2.cmd`).
 
 <a name="noteJaws"></a>
