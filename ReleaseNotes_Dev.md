@@ -21,6 +21,7 @@
 |  [#1749](https://github.com/ISISComputingGroup/IBEX/issues/1749) | Minor | Make genie python's `g` available by default. |
 |  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
 |  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
+|  [#1987](https://github.com/ISISComputingGroup/IBEX/issues/1987) | Patch | Fixed an issue where the motor details view didn't get scrollbars. |
 
 Change Types: 
 
