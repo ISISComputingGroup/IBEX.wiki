@@ -86,6 +86,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2031](https://github.com/ISISComputingGroup/IBEX/issues/2031) | Patch | Fixed bug where component names were not being copied to save dialog. |
 |  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
 |  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
+|  [#2077](https://github.com/ISISComputingGroup/IBEX/issues/2077) | Patch| Add missing activemq and nicos plugins | |
 
 Change Types: 
 
