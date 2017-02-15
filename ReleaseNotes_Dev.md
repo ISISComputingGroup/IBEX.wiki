@@ -19,6 +19,7 @@
 |  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 |  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
+|  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
 
 Change Types: 
 
