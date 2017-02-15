@@ -26,7 +26,7 @@ McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/e
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-Main Detector banks + 2-3 monitors.
+Main Detector banks + fixed monitors.
 
 <a name="noteJJXray"></a>
 ##### Note: JJ X-Ray #####
