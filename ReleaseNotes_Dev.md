@@ -20,7 +20,6 @@
 |  [#1749](https://github.com/ISISComputingGroup/IBEX/issues/1749) | Minor | Make genie python's `g` available by default. |
 |  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
 |  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
-|  [#1987](https://github.com/ISISComputingGroup/IBEX/issues/1987) | Patch | Fixed an issue where the motor details view didn't get scrollbars. |
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 
 Change Types: 
@@ -88,6 +87,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
 |  [#2077](https://github.com/ISISComputingGroup/IBEX/issues/2077) | Patch| Add missing activemq and nicos plugins | |
 |  [#1229](https://github.com/ISISComputingGroup/IBEX/issues/1229) | Patch | Updated GUI to CS-Studio 3.3.11 |
+|  [#1987](https://github.com/ISISComputingGroup/IBEX/issues/1987) | Patch | Fixed an issue where the motor details view didn't get scrollbars. |
 
 Change Types: 
 
