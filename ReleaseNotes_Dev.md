@@ -17,7 +17,6 @@
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
-|  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
 |  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 
@@ -84,6 +83,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#1229](https://github.com/ISISComputingGroup/IBEX/issues/1229) | Patch | Updated GUI to CS-Studio 3.3.11 |
 |  [#1987](https://github.com/ISISComputingGroup/IBEX/issues/1987) | Patch | Fixed an issue where the motor details view didn't get scrollbars. |
 |  [#1749](https://github.com/ISISComputingGroup/IBEX/issues/1749) | Minor | Make genie python's `g` available by default. |
+|  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
 
 Change Types: 
 
