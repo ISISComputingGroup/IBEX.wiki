@@ -16,7 +16,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
   |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  Mounted inside sample tank
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
-[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | ISIS Vacuum System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | Gas Handling System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Chell | CCD100 | Pressure Transducer | RS-232 | #1827 | [see Chell note](#noteChell)
 Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
