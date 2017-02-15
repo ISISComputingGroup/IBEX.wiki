@@ -12,16 +12,16 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-[JJ-XRAY](http://www.jjxray.dk/) |  | 4 x 4-blade jaws |  |  |[see JJ X-Ray note](#noteJJXray)
-  |  | 1 x 4-blade jaws |  |  | mounted inside sample tank
+[JJ-XRAY](http://www.jjxray.dk/) |  | 4 x 4-blade jaws |  |  | Blades driven by Galils.  [see JJ X-Ray note](#noteJJXray)
+  |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  Mounted inside sample tank
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | ISIS Vacuum System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#noteChell)
 Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
-Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Dilution Fridge | Cryogenic System |   | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat| Cryogenic System |   | | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 
 <a name="noteDAE"></a>
@@ -31,6 +31,7 @@ Main Detector banks + 2-3 monitors.
 <a name="noteJJXray"></a>
 ##### Note: JJ X-Ray #####
 [4-blade jaws](http://www.jjxray.dk/products/jj-x-ray-slit-systems/neutron-slits)
+Blades are driven by Galils.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
