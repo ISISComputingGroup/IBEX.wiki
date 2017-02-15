@@ -31,8 +31,12 @@ Main Detector banks + fixed monitors.
 
 <a name="noteJJXray"></a>
 ##### Note: JJ X-Ray #####
-[4-blade jaws](http://www.jjxray.dk/products/jj-x-ray-slit-systems/neutron-slits)
-Blades are driven by Galils.
+[JJ X-Ray 4-blade jaws](http://www.jjxray.dk/products/jj-x-ray-slit-systems/neutron-slits)<br>
+All blades are driven by Galils.<br>
+POLARIS has two screens for managing all 5 sets of jaws:
+
+1. One screen to view & edit settings for jaw sets 1 -4 and display settings for jaw set 5
+1. A separate screen (Jaws Manager) to view & edit settings for all 5 jaw sets
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
