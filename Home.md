@@ -32,6 +32,7 @@ Instrument Details | Currently Running  | Notes
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[ENGIN-X|ENGIN-X-Instrument-Details]]             | *not currently running IBEX* | None |
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
+[[HRPD|HRPD-Instrument-Details]]             | *not currently running IBEX* | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
                      WISH                        | *not currently running IBEX* | None |
