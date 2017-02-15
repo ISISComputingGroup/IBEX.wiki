@@ -23,6 +23,7 @@ Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeith
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+ ? | ? | Hydrothermal Cell | RS-232 |  | [see Hydrothermal Cell note](#noteHydrothermal)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -63,6 +64,10 @@ There are at least 6 Eurotherm devices on IRIS, arranged in two crates of 3, as 
 ##### Note: McLennan #####
 1. One McLennan is used raise/lower the sample stick
 2. Another single-axis McLennan is used to rotate the sample-stick
+
+<a name="noteHydrothermal"></a>
+##### Note: Hydrothermal Cell #####
+No information about this at present.  Consult with Pressure & Furnaces team
 
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
