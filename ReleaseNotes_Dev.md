@@ -31,9 +31,6 @@ Change Types:
 
 ### All instruments
 
-## Ticket 1749
-Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
-
 ## Ticket 1875
 Applies mostly to Iris. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
 
@@ -62,9 +59,8 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 ### All instruments
 
-| Ticket | Type  | Change |
-| ------ | ----  | ------------- |
-
+## Ticket 1749
+Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 
