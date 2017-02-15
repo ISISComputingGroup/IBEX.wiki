@@ -54,8 +54,7 @@ Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.c
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Used to control temperature of top-loading CCRs, Be Filter, Furnace, Orange Cryostat devices.
-There are at least 6 Eurotherm devices on IRIS, arranged in two crates of 3, as illustrated in the photograph of the [Eurotherm Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Eurotherm_Triple_Crate.jpg).
+Used to control temperature Orange Cryostat devices.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
@@ -63,15 +62,17 @@ There are at least 6 Eurotherm devices on IRIS, arranged in two crates of 3, as 
 1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
    1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
 2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+   1. Are these the Heliox and ITC devices?
+   1. The Heliox device has a sorption insert (is that relevant to the control system?)
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-1. One McLennan is used raise/lower the sample stick
+1. One McLennan is used raise/lower the sample-stick
 2. Another single-axis McLennan is used to rotate the sample-stick
 
 <a name="noteHydrothermal"></a>
 ##### Note: Hydrothermal Cell #####
-No information about this at present.  Consult with Pressure & Furnaces team
+No information about this at present.  Consult with Pressure & Furnaces team.
 
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
