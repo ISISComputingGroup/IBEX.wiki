@@ -14,7 +14,7 @@ Cycle    | Start | Finish | Duration | Instruments to be migrated
 2016/04 | 15-Nov-16 | 16-Dec-16 |    | |
 Shutdown | 17-Dec-16 | 13-Feb-17 | 58 | VESUVIO, ZOOM, ALF |
 2016/05 | 14-Feb-17 | 31-Mar-17 |    | |
-Shutdown | 01-Apr-17 | 01-May-17 | 30 | |
+Shutdown | 01-Apr-17 | 01-May-17 | 30 | EMMA, POLARIS, HRPD |
 2017/01 | 02-May-17 | 02-Jun-17 |    | | 
 Shutdown | 03-Jun-17 | 10-Jul-17 | 37 | |
 2017/02 | 11-Jul-17 | 04-Aug-17 |    | | 
