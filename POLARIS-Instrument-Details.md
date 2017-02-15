@@ -20,7 +20,7 @@ ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 |
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Chell | CCD100 | Pressure Transducer | RS-232 | #1827 | [see Chell note](#noteChell)
 Keithley | 2410 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
-Oxford Instruments | Dilution Fridge | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 
@@ -56,6 +56,7 @@ There are at least 6 Eurotherm devices on IRIS, arranged in two crates of 3, as 
 ##### Note: Oxford Instruments #####
 
 1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+   1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
 2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
 
 <a name="noteMcLennan"></a>
