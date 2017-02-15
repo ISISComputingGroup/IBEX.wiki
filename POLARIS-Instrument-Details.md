@@ -12,16 +12,55 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+[JJ-XRAY](http://www.jjxray.dk/) |  | 4 x 4-blade jaws |  |  |[see JJ X-Ray note](#noteJJXray)
+  |  | 1 x 4-blade jaws |  |  | mounted inside sample tank
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
-xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | ISIS Vacuum System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#noteChell)
+Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
+Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
 
-<a name="noteXXXX"></a>
-##### Note: XXXX #####
-This is a note. 
+<a name="noteJJXray"></a>
+##### Note: JJ X-Ray #####
+[4-blade jaws](http://www.jjxray.dk/products/jj-x-ray-slit-systems/neutron-slits)
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+
+1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724)
+2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
+
+<a name="noteChell"></a>
+##### Note: Chell #####
+Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+
+<a name="noteKeithley"></a>
+##### Note: Keithley #####
+Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature of top-loading CCRs, Be Filter, Furnace, Orange Cryostat devices.
+There are at least 6 Eurotherm devices on IRIS, arranged in two crates of 3, as illustrated in the photograph of the [Eurotherm Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IRIS/IRIS_Eurotherm_Triple_Crate.jpg).
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+1. One McLennan is used raise/lower the sample stick
+2. Another single-axis McLennan is used to rotate the sample-stick
 
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
