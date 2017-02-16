@@ -20,7 +20,7 @@
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
 |  [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) | Patch | Fixed a bug which meant TPG300 02 and 03 wouldn't start. |
-|  [#2075](https://github.com/ISISComputingGroup/IBEX/issues/2075) | Patch | Add TS1 only option to genie_python. |
+|  [#2075](https://github.com/ISISComputingGroup/IBEX/issues/2075) | Minor| Add TS1 only option to genie_python. |
 
 Change Types: 
 
