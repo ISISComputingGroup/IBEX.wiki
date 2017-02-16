@@ -13,7 +13,6 @@
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
-|  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
@@ -86,6 +85,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#1987](https://github.com/ISISComputingGroup/IBEX/issues/1987) | Patch | Fixed an issue where the motor details view didn't get scrollbars. |
 |  [#1749](https://github.com/ISISComputingGroup/IBEX/issues/1749) | Minor | Make genie python's `g` available by default. |
 |  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
+|  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
 
 Change Types: 
 
