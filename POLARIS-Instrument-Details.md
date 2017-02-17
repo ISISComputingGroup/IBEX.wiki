@@ -26,7 +26,7 @@ McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/e
  ? | ? | Hydrothermal Cell | RS-232 | | [see Hydrothermal Cell note](#noteHydrothermal)
 ISIS | Sample Changer | RS-232 | | Specific device for POLARIS
 Applied Measurements Ltd | INT2-L | | RS-232 | Load Indicator/Controller
-ISIS | Pressure Cell Controller | RS-232 | |
+ISIS | Pressure Cell Controller | RS-232 | | |
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
