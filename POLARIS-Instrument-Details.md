@@ -24,9 +24,9 @@ Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
  ? | ? | Hydrothermal Cell | RS-232 | | [see Hydrothermal Cell note](#noteHydrothermal)
-ISIS | Sample Changer | Sample Changer | RS-232 | | Specific device for POLARIS
-Applied Measurements Ltd | INT2-L | Load Indicator/Controller | RS-232 | |
-ISIS | Pressure Cell Controller | Pressure Cell Controller | RS-232 | |
+ISIS | Sample Changer | Sample Changer | RS-232 | | Specific device for POLARIS (Copy of GEM)
+Applied Measurements Ltd | INT2-L | Load Indicator/Controller | RS-232 | | Hydrothermal Cell?
+ISIS | Pressure Cell Controller | Pressure Cell Controller | RS-232 | | Specific device for POLARIS (Copy of PEARL)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
