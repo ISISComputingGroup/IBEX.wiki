@@ -88,7 +88,8 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
 |  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
 |  [#2075](https://github.com/ISISComputingGroup/IBEX/issues/2075) | Minor| Add TS1 only option to genie_python. |
-|  [#2091](https://github.com/ISISComputingGroup/IBEX/issues/2091) | Minor| Updatye epics seq to 2.1.21. |
+|  [#2091](https://github.com/ISISComputingGroup/IBEX/issues/2091) | Minor| Update epics seq to 2.1.21. |
+|  [#2050](https://github.com/ISISComputingGroup/IBEX/issues/2050) | Minor| Update epics asyn to 4.30. |
 
 Change Types: 
 
