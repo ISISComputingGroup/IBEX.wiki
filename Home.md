@@ -28,6 +28,7 @@ Instrument Details | Currently Running  | Notes
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
 [[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
+[[LET|LET-Instrument-Details]] | *not currently running IBEX* but using EPICS for the SKFCHOPPER IOC| None |
 **Not Running** |||
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[ENGIN-X|ENGIN-X-Instrument-Details]]             | *not currently running IBEX* | None |
