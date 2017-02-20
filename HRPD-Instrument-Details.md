@@ -112,7 +112,7 @@ The HRPD team would probably wish to have separate configurations for experiment
 ## HRPD Genie Scripts ##
 The critical OpenGenie scripts, for initialisation and focussing, are in `C:\\OG` (duplicated, more or less, in `C:\\scripts\OG`)
 
-HRPD has a large collection of Genie scripts accumulated over the years, each of results from a specific user running a specific operation. A number of editable seed scripts are kept in (`C:\\scripts\keep`).  These might appropriately converted to genie_python.
+HRPD has a large collection of Genie scripts accumulated over the years, each of results from a specific user running a specific operation. A number of editable seed scripts are kept in (`C:\\scripts\keep`).  These might appropriately be converted to genie_python.
 
 ## HRPD Notes ##
 Add any notes about special items of equipment, setup or conditions on HRPD that might impact the deployment and configuration of IBEX.
