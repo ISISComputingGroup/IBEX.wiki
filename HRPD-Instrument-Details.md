@@ -40,8 +40,8 @@ HRPD does not use any Galils at the present time.
 
 <a name="noteLinMot"></a>
 ##### Note: LinMot #####
-HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.
-[LinMot User Mnual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
+HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
+[LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
@@ -89,6 +89,7 @@ May be required in the future.  No further information at present.
 <a name="noteMagnets"></a>
 ##### Note: Magnets #####
 May be required in the future.  No further information at present. 
+See [magnets at ISIS](http://www.isis.stfc.ac.uk/sample-environment/high-magnetic-field/high-magnetic-field-8812.html)
 
 <a name="noteRamanSpect"></a>
 ##### Note: mini-Raman Spectrometer #####
