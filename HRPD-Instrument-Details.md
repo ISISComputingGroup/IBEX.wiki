@@ -2,6 +2,8 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 HRPD, the High Resolution Powder Diffractometer is an instrument on TS1 at ISIS.  It is the highest resolution neutron powder diffractometer of its type in the world.  The [HRPD](http://www.isis.stfc.ac.uk/instruments/hrpd/hrpd.html) web page describes the background to the instrument.
 
+There is a proposal to re-build HRPD at some point in the next 3-5 years.
+
 ## Control System ##
 HRPD will migrate from the SECI control system to the IBEX control system.
 
