@@ -78,7 +78,7 @@ Used to control temperature Orange Cryostat devices.
 Uses the INT2-L pressure transducer.
 
 <a name="noteResistivity"></a>
-##### Note:  #####
+##### Note: Resistivity Measurements #####
 An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms and measured by Keithleys (models 2000, 2400?)
 
 ## POLARIS SECI Configs ##
