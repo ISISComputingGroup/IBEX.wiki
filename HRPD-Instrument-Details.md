@@ -87,12 +87,15 @@ May be required in the future.  No further information at present.
 A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
 
 ## HRPD SECI Configs ##
-HRPD has numerous heritage SECI configurations only two of which are now used routinely. 
+HRPD has numerous heritage SECI configurations only two of which are now used routinely.
+
 1. One is used for day-to-day operation with samples at RT, in cryostats or furnace (`HRPD_Eurotherms_2.conf`).
 1. The second is used with the sample changer (`HRPD_Sample_Changer_new_oct16.conf`).
+
 All located in `C:\\Program Files (x86)\STFC ISIS Facility\SECI\Configurations`
 
 The HRPD team would probably wish to have separate configurations for experiments involving:
+
 1. High-pressure devices (incl. various pressure transducers)
 1. Gas handling
 1. Magnets
