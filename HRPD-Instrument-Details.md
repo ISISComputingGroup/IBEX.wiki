@@ -64,7 +64,7 @@ Three Eurotherms in use on HRPD.  Used to control temperature of all top-loading
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-Making use of these devices will be a priority for HRPD over the next 12 months (from February 2017 inwards)..
+Making use of these devices will be a priority for HRPD over the next 12 months (from May 2017 onwards).
 
 1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
    1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
