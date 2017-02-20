@@ -19,7 +19,6 @@
 |  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
-|  [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) | Patch | Fixed a bug which meant TPG300 02 and 03 wouldn't start. |
 |  [#2079](https://github.com/ISISComputingGroup/IBEX/issues/2079) | Minor | CA Channel error messages will no longer be printed in the console when trying to connect to a PV that does not exist. The genie_python error `ERROR: PV MY_PV does not exist` will still be printed as before. |
 
 Change Types: 
@@ -92,6 +91,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#2050](https://github.com/ISISComputingGroup/IBEX/issues/2050) | Minor| Update epics asyn to 4.30. |
 |  [#2092](https://github.com/ISISComputingGroup/IBEX/issues/2092) | Minor| Update Stream Device to 2.7.7. |
 |  [#2076](https://github.com/ISISComputingGroup/IBEX/issues/2076) | Minor | Add option for ts1 only timing source to GUI. |
+|  [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) | Patch | Fixed a bug which meant TPG300 02 and 03 wouldn't start. |
 
 Change Types: 
 
