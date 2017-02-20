@@ -17,6 +17,10 @@ ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#no
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | Gas Handling System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Chell | CCD100 | Pressure Transducer | RS-232 | #1827 | [see Chell note](#noteChell)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS]
+Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+???| ??? | Pressure Transducer |  |  | [see Paris-Edinburgh Press note](#notePEPress)
 xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
 
 <a name="noteDAE"></a>
@@ -29,17 +33,33 @@ HRPD might not actually use any Galils at the present time.  It may use a differ
 
 <a name="noteMk3Chopper"></a>
 ##### Note: ISIS Mk3 Choppers #####
-HRPD has two ISIS Mk3 choppers: a double-disk chopper.
+HRPD has two ISIS Mk3 choppers.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 
-1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724)
-2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
+1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724), used on the furnace vacuum system 
+2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used on the tank/guide vacuum system 
 
 <a name="noteChell"></a>
 ##### Note: Chell #####
-Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+For future experiments requiring pressure transducer (pressure/gas flow data from gas panels). [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+Making use of these devices will be a priority for HRPD over the next 12 months (from February 2017 inwards)..
+
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+   1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
+2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+
+<a name="notePEPress"></a>
+##### Note: Paris-Edinburgh Press #####
+Pressure transducers for supporting use of [Paris-Edinburgh press](http://www.isis.stfc.ac.uk/sample-environment/high-pressure/clamped-cells/paris-edinburgh-cells/paris-edinburgh-cells14179.html) will be required.
 
 <a name="noteXXXX"></a>
 ##### Note: XXXX #####
