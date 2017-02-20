@@ -23,6 +23,7 @@
 |  [#2096](https://github.com/ISISComputingGroup/IBEX/issues/2096) | Minor | Allow multiple build architectures in same source tree. |
 |  [#1695](https://github.com/ISISComputingGroup/IBEX/issues/1695) | Minor | Auto-generate lvDCOM files from SECI blocks. |
 |  [#1952](https://github.com/ISISComputingGroup/IBEX/issues/1952) | Minor | lvDCOM flag to wait for labview. |
+|  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
 
 Change Types: 
 
@@ -95,6 +96,8 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#2092](https://github.com/ISISComputingGroup/IBEX/issues/2092) | Minor| Update Stream Device to 2.7.7. |
 |  [#2076](https://github.com/ISISComputingGroup/IBEX/issues/2076) | Minor | Add option for ts1 only timing source to GUI. |
 |  [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) | Patch | Fixed a bug which meant TPG300 02 and 03 wouldn't start. |
+|  [#2003](https://github.com/ISISComputingGroup/IBEX/issues/2003) | Minor | Add OpenSSL for curl. |
+|  [#2100](https://github.com/ISISComputingGroup/IBEX/issues/2100) | Minor | Add AreaDetector for DAE. |
 
 Change Types: 
 
