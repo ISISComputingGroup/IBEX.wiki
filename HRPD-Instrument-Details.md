@@ -29,7 +29,7 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-Main Detector banks + 2-3 monitors.
+Main Detector banks + one working fixed monitor upstream of sample position.
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
