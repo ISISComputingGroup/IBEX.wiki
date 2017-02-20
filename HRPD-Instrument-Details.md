@@ -14,7 +14,8 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
-  |  | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+[LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 |  | [see LinMot note](#noteLinMot) |
+??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ??? | ??? | Intermediate Shutter |  | | [see Intermediate Shutter note](#noteIMShutter) |
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#noteMk3Chopper) |
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
@@ -35,11 +36,16 @@ Main Detector banks + one working fixed monitor upstream of sample position.
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
-HRPD might not actually use any Galils at the present time.  It may use a different type of motor. 
+HRPD does not use any Galils at the present time.
+
+<a name="noteLinMot"></a>
+##### Note: LinMot #####
+HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.
+[LinMot User Mnual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-Single 4-blade jaws.  Mounted between guide exit and incident collimation slug – not currently known what types of motor are used to drive these. 
+Single 4-blade jaws.  Mounted between guide exit and incident collimation slug.  Jaws are driven by LinMot P0x-23 motors. 
 
 <a name="noteIMShutter"></a>
 ##### Note: Intermediate Shutter #####
