@@ -11,13 +11,35 @@ The equipment listed below is used on HRPD. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
+ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#noteMk3Chopper) |
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | Gas Handling System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Chell | CCD100 | Pressure Transducer | RS-232 | #1827 | [see Chell note](#noteChell)
 xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+HRPD might not actually use any Galils at the present time.  It may use a different type of motor. 
+
+<a name="noteMk3Chopper"></a>
+##### Note: ISIS Mk3 Choppers #####
+HRPD has two ISIS Mk3 choppers: a double-disk chopper.
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+
+1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724)
+2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
+
+<a name="noteChell"></a>
+##### Note: Chell #####
+Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
 
 <a name="noteXXXX"></a>
 ##### Note: XXXX #####
