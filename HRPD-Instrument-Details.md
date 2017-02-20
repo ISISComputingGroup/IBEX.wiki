@@ -12,6 +12,8 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
+  |  | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+??? | ??? | Intermediate Shutter |  | | [see Intermediate Shutter note](#noteIMShutter) |
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#noteMk3Chopper) |
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG26x | Gas Handling System | RS232 | #1411 |[see Pfeiffer note](#notePfeiffer)
@@ -20,7 +22,9 @@ Chell | CCD100 | Pressure Transducer | RS-232 | #1827 | [see Chell note](#noteCh
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS]
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
-???| ??? | Pressure Transducer |  |  | [see Paris-Edinburgh Press note](#notePEPress)
+??? | ??? | Pressure Transducer |  |  | [see Paris-Edinburgh Press note](#notePEPress)
+??? | ??? | Helium Level Meter |  |  | [see He Level Meter note](#noteHeLM)
+??? | ??? | Magnet| | | [see Magnets note](#noteMagnets)
 xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
 
 <a name="noteDAE"></a>
@@ -30,6 +34,14 @@ Main Detector banks + 2-3 monitors.
 <a name="noteGalil"></a>
 ##### Note: Galil #####
 HRPD might not actually use any Galils at the present time.  It may use a different type of motor. 
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Single 4-blade jaws.  Mounted between guide exit and incident collimation slug – not currently known what types of motor are used to drive these. 
+
+<a name="noteIMShutter"></a>
+##### Note: Intermediate Shutter #####
+HRPD features an "intermediate shutter".  This is hardware controlled and does **NOT** fall within the scope of IBEX (i.e. IBEX will provide no facility to control the intermediate shutter).
 
 <a name="noteMk3Chopper"></a>
 ##### Note: ISIS Mk3 Choppers #####
@@ -47,7 +59,7 @@ For future experiments requiring pressure transducer (pressure/gas flow data fro
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
+Three Eurotherms in use on HRPD.  Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
@@ -59,7 +71,15 @@ Making use of these devices will be a priority for HRPD over the next 12 months 
 
 <a name="notePEPress"></a>
 ##### Note: Paris-Edinburgh Press #####
-Pressure transducers for supporting use of [Paris-Edinburgh press](http://www.isis.stfc.ac.uk/sample-environment/high-pressure/clamped-cells/paris-edinburgh-cells/paris-edinburgh-cells14179.html) will be required.
+Pressure transducers for supporting use of [Paris-Edinburgh press](http://www.isis.stfc.ac.uk/sample-environment/high-pressure/clamped-cells/paris-edinburgh-cells/paris-edinburgh-cells14179.html) will be required.  HRPD may adopt same or similar configurations to PEARL.
+
+<a name="noteHeLM"></a>
+##### Note: He Level Meter #####
+May be required in the future.  No further information at present. 
+
+<a name="noteMagnets"></a>
+##### Note: Magnets #####
+May be required in the future.  No further information at present. 
 
 <a name="noteXXXX"></a>
 ##### Note: XXXX #####
