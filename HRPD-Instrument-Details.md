@@ -55,7 +55,8 @@ HRPD has two ISIS Mk3 choppers.
 
 <a name="noteChell"></a>
 ##### Note: Chell #####
-For future experiments requiring pressure transducer (pressure/gas flow data from gas panels). [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+[Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100):
+For future experiments requiring pressure transducer (pressure/gas flow data from gas panels). May need to consult with Chris Goodway - new transducer readouts are in progress.
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
