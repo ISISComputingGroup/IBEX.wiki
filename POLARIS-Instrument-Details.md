@@ -23,9 +23,9 @@ Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeith
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-ISIS | Eurotherm & Keithley | Resistivity Measurements | RS-232 | Only an offline experiment to date [see Resistivity note](#noteResistivity)
+ISIS | Eurotherm & Keithley | Resistivity Measurements | RS-232 | | Only an offline experiment to date [see Resistivity note](#noteResistivity)
 ISIS | POLARIS Sample Changer | Sample Changer | RS-232 | | Copy of GEM device
-Applied Measurements Ltd | INT2-L | Pressure Transducer | RS-232 | Used in the Hydrothermal Reaction Cell [see Hydrothermal Reaction Cell note](#noteHydrothermal) |
+Applied Measurements Ltd | INT2-L | Pressure Transducer | RS-232 | | Used in the Hydrothermal Reaction Cell [see Hydrothermal Reaction Cell note](#noteHydrothermal) |
 ISIS | POLARIS Pressure Cell Controller | Pressure Cell Controller | RS-232 | | Copy of PEARL device
 
 <a name="noteDAE"></a>
