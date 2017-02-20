@@ -25,7 +25,7 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
 ??? | ??? | Pressure Transducer |  |  | [see Paris-Edinburgh Press note](#notePEPress)
 ??? | ??? | Helium Level Meter |  |  | [see He Level Meter note](#noteHeLM)
 ??? | ??? | Magnet| | | [see Magnets note](#noteMagnets)
-xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
+??? | ??? | Raman Spectrometer| | | [see mini-Raman Spectrometer note](#noteRamanSpect)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -81,15 +81,26 @@ May be required in the future.  No further information at present.
 ##### Note: Magnets #####
 May be required in the future.  No further information at present. 
 
-<a name="noteXXXX"></a>
-##### Note: XXXX #####
-This is a note. 
+<a name="noteRamanSpect"></a>
+##### Note: mini-Raman Spectrometer #####
+A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
 
 ## HRPD SECI Configs ##
-Document information about HRPD SECI configs here.
+HRPD has numerous heritage SECI configurations only two of which are now used routinely. 
+1. One is used for day-to-day operation with samples at RT, in cryostats or furnace (`HRPD_Eurotherms_2.conf`).
+1. The second is used with the sample changer (`HRPD_Sample_Changer_new_oct16.conf`).
+All located in `C:\\Program Files (x86)\STFC ISIS Facility\SECI\Configurations`
+
+The HRPD team would probably wish to have separate configurations for experiments involving:
+1. High-pressure devices (incl. various pressure transducers)
+1. Gas handling
+1. Magnets
+1. In-situ light scattering (laser control, spectrometer data acquisition)
 
 ## HRPD Genie Scripts ##
-Similarly, Document information about HRPD SECI Genie scripts here.
+The critical OpenGenie scripts, for initialisation and focussing, are in `C:\\OG` (duplicated, more or less, in `C:\\scripts\OG`)
+
+HRPD has a large collection of Genie scripts accumulated over the years, each of results from a specific user running a specific operation. A number of editable seed scripts are kept in (`C:\\scripts\keep`).  These might appropriately converted to genie_python.
 
 ## HRPD Notes ##
 Add any notes about special items of equipment, setup or conditions on HRPD that might impact the deployment and configuration of IBEX.
