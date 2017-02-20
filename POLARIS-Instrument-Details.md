@@ -75,7 +75,7 @@ Used to control temperature Orange Cryostat devices.
 
 <a name="noteHydrothermal"></a>
 ##### Note: Hydrothermal Cell #####
-An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms and measure by Keithleys (2000, 2400?)
+An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms and measured by Keithleys (2000, 2400?)
 
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
