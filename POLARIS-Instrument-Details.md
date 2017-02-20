@@ -23,10 +23,10 @@ Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeith
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
- ? | ? | Hydrothermal Cell | RS-232 | | [see Hydrothermal Cell note](#noteHydrothermal)
-ISIS | Sample Changer | Sample Changer | RS-232 | | Specific device for POLARIS (Copy of GEM)
-Applied Measurements Ltd | INT2-L | Load Indicator/Controller | RS-232 | | Hydrothermal Cell?
-ISIS | Pressure Cell Controller | Pressure Cell Controller | RS-232 | | Specific device for POLARIS (Copy of PEARL)
+ISIS |  | Hydrothermal Reaction Cell | RS-232 | | [see Hydrothermal Reaction Cell note](#noteHydrothermal)
+ISIS | POLARIS Sample Changer | Sample Changer | RS-232 | | Copy of GEM device
+Applied Measurements Ltd | INT2-L | Pressure Transducer | RS-232 | |
+ISIS | POLARIS Pressure Cell Controller | Pressure Cell Controller | RS-232 | | Copy of PEARL device
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -75,7 +75,7 @@ Used to control temperature Orange Cryostat devices.
 
 <a name="noteHydrothermal"></a>
 ##### Note: Hydrothermal Cell #####
-No information about this at present.  Consult with Pressure & Furnaces team.
+An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms and measure by Keithleys (2000, 2400?)
 
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
