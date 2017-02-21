@@ -76,6 +76,7 @@ As used on: SANS2D<br>
 
 <a name="noteDDChopper"></a>
 ##### Note: ISIS Double Disk Chopper #####
+ISIS Mk3 Chopper
 Location: Front End<br>
 Due: Day 1<br>
 As used on: SANS2D<br>
