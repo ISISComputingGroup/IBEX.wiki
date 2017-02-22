@@ -84,6 +84,21 @@ An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms a
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
 
+| Configuration Name                                        | Sub-Configurations                                             | Last Accessed | Required |
+ POLARIS Base + Hydrothermal.conf                           | Chopper, Vacuum, Jaws, Eurotherms Test                         | 03/02/2017
+ POLARIS Base + Dilution Fridge.conf                        | Chopper, Vacuum, Jaws, Oxford - Dilution Fridge                | 15/12/2016
+ POLARIS Base + Sample Changer + Eurotherms_matt.conf       | Chopper, Vacuum, Jaws, Eurotherms Test, Sample Changer         | 12/12/2016
+ POLARIS Base + Sample Changer + Eurotherms + Heliox.conf   | Chopper, Vacuum, Jaws, Eurotherms Test, Sample Changer, Heliox | 19/09/2016
+ POLARIS Base.conf                                          | Chopper, Vacuum, Jaws,                                         | 30/11/2015
+ POLARIS Base + Sample Changer + Eurotherms.conf            | Chopper, Vacuum, Jaws, Eurotherms Test, Sample Changer         | 18/11/2015
+ POLARIS Base + Sample Changer + Eurotherms + ITC_matt.conf | Chopper, Vacuum, Jaws, Eurotherms Test, Sample Changer         | 25/06/2015
+ POLARIS Base + Eurotherms.conf                             | Chopper, Vacuum, Jaws, Eurotherms Test                         | 05/06/2014
+ POLARIS Base + Keithley (Voltage) + Eurotherms.conf        | Chopper, Vacuum, Jaws, Eurotherms Test, Keithley (Voltage)     | 02/06/2014
+ POLARIS Base + Keithley + Eurotherms.conf                  | Chopper, Vacuum, Jaws, Eurotherms Test, Keithley               | 25/03/2013
+ delete.conf                                                |                                                                | 01/10/2012
+ POLARIS Base + Sample Changer.conf                         | Chopper, Vacuum, Jaws, Sample Changer                          | 14/03/2012
+ test.conf                                                  |                                                                | 10/11/2011
+
 ## POLARIS Genie Scripts ##
 Similarly, document information about SECI Genie scripts currently used on POLARIS here.
 
