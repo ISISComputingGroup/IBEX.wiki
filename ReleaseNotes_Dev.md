@@ -99,6 +99,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) | Patch | Fixed a bug which meant TPG300 02 and 03 wouldn't start. |
 |  [#2003](https://github.com/ISISComputingGroup/IBEX/issues/2003) | Minor | Add OpenSSL for curl. |
 |  [#2100](https://github.com/ISISComputingGroup/IBEX/issues/2100) | Minor | Add AreaDetector for DAE. |
+|  [#1961](https://github.com/ISISComputingGroup/IBEX/issues/1961) | Minor | Fixed a bug which caused the coloured borders around blocks to slip out of place |
 
 Change Types: 
 
