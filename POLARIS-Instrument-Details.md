@@ -84,7 +84,8 @@ An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms a
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
 
-| Configuration Name                                        | Sub-Configurations                                             | Last Accessed | Required |
+Configuration Name                                        | Sub-Configurations                                             | Last Accessed | Required |
+----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|---------------|----------|
  POLARIS Base + Hydrothermal.conf                           | Chopper, Vacuum, Jaws, Eurotherms Test                         | 03/02/2017
  POLARIS Base + Dilution Fridge.conf                        | Chopper, Vacuum, Jaws, Oxford - Dilution Fridge                | 15/12/2016
  POLARIS Base + Sample Changer + Eurotherms_matt.conf       | Chopper, Vacuum, Jaws, Eurotherms Test, Sample Changer         | 12/12/2016
