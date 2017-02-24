@@ -26,7 +26,6 @@
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
 |  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Patch | Fix a GUI freeze during log message searches |
-|  [#2057](https://github.com/ISISComputingGroup/IBEX/issues/2057) | Patch | Make error messages when naming configs/pvs etc more intuitive |
 
 Change Types: 
 
@@ -105,6 +104,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#2079](https://github.com/ISISComputingGroup/IBEX/issues/2079) | Minor | CA Channel error messages will no longer be printed in the console when trying to connect to a PV that does not exist. The genie_python error `ERROR: PV MY_PV does not exist` will still be printed as before. |
 |  [#2059](https://github.com/ISISComputingGroup/IBEX/issues/2059) | Minor | Added a title to the PV selector dialog. |
 |  [#1973](https://github.com/ISISComputingGroup/IBEX/issues/1973) | Minor | When sorting a list of device screens, the sort is now case insensitive (e.g. `a` comes before `B`) |
+|  [#2057](https://github.com/ISISComputingGroup/IBEX/issues/2057) | Patch | Make error messages when naming configs/pvs etc more intuitive |
 
 Change Types: 
 
