@@ -26,6 +26,8 @@ ISIS | Gem-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS | GEM Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer
 
+From time-to-time, GEM has also used magnets, gas handling and high-pressure systems, but not frequently.
+
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + fixed monitors.
