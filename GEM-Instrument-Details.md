@@ -13,8 +13,9 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk2 or Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-??? |  | 5 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
+??? |  | 5 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
 ??? |  | 1 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
+ISIS | Collimator | Oscillating Radial |  |   | [see Collimator note](#noteCollimator)
 ??? | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -41,7 +42,7 @@ We assume that this will continue to be the case.
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 GEM has 5 four-blade jaws and one bespoke set of jaws (called the "beam-scraper").<br>
-These will be replaced during summer 2017.  The motors used to drive these jaws are yet to be determined.
+These will be replaced during summer 2017.  The 5 four-blade jaws will be driven by Galil controllers.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
