@@ -3,7 +3,7 @@ This page collects information that will be useful for the implementation of the
 GEM is a diffractometer instrument at ISIS, on TS1. The [GEM](http://www.isis.stfc.ac.uk/instruments/gem/gem2467.html) web page describes the background to the instrument.
 
 ## Control System ##
-GEM will migrate from the SECI control system to the IBEX control system.
+GEM will migrate from the SECI control system to the IBEX control system in summer 2017.  During the summer 2017 shutdown, new jaws will be installed on GEM.
 
 ## GEM Equipment ##
 The equipment listed below is used on GEM. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
@@ -11,17 +11,68 @@ The equipment listed below is used on GEM. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | Mk2 or Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
-xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
+??? |  | 5 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
+??? |  | 1 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
+??? | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+ISIS | Gem-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+ISIS | GEM Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-Main Detector banks + 2-3 monitors.
+Main Detector banks + fixed monitors.
 
-<a name="noteXXXX"></a>
-##### Note: XXXX #####
-This is a note. 
+<a name="noteChopper"></a>
+##### Note: Choppers #####
+3 choppers: 2 double-disk and one T0 chopper.<br>
+Choppers will be ISIS Mk2 or Mk3 choppers - need to check.
+
+<a name="noteCollimator"></a>
+##### Note: Oscillating Radial Collimator #####
+The oscillating radial collimator is currently driven by a McLennan system, controlled via a custom controller.
+We assume that this will continue to be the case.
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+GEM has 5 four-blade jaws and one bespoke set of jaws (called the "beam-scraper").<br>
+These will be replaced during summer 2017.  The motors used to drive these jaws are yet to be determined.
+
+<a name="noteVacuum"></a>
+##### Note: Vacuum System #####
+GEM does not need to control the vacuum system, but it does need to be able to view and log vacuum gauge readings.
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature Orange Cryostat devices.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
+1. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+   1. Are these the Heliox and ITC devices?
+   1. The Heliox device has a sorption insert (is that relevant to the control system?)
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+   1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
+
+<a name="noteISISFurnaces"></a>
+##### Note: ISIS Furnaces #####
+More information on [IRIS Furnaces](http://www.isis.stfc.ac.uk/sample-environment/high-temperature/standard-furnaces/standard-furnaces13745.html).  GEM uses:
+
+1. GEM Furnace
+1. RAL 4 Furnace
+1. Low temperature furnace
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+1. One McLennan is used raise/lower the sample-stick
+2. Another single-axis McLennan is used to rotate the sample-stick
 
 ## GEM SECI Configs ##
 Document information about GEM SECI configs here.
