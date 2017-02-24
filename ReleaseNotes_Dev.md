@@ -26,7 +26,7 @@
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#1973](https://github.com/ISISComputingGroup/IBEX/issues/1973) | Minor | When sorting a list of device screens, the sort is now case insensitive (e.g. `a` comes before `B`) |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
-|  [#2059](https://github.com/ISISComputingGroup/IBEX/issues/2059) | Minor | Add title to the PV selector dialog. |
+|  [#2059](https://github.com/ISISComputingGroup/IBEX/issues/2059) | Minor | Added a title to the PV selector dialog. |
 
 Change Types: 
 
