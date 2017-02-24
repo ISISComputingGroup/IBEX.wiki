@@ -21,6 +21,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+   |   | Closed Cycle Refrigerator | | | [see CCR note](#noteCCR)
 ISIS | Gem-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS | GEM Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer
@@ -62,6 +63,10 @@ Used to control temperature Orange Cryostat devices.
 1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
    1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
 
+<a name="noteCCR"></a>
+##### Note: Closed Cycle Refrigerators #####
+[CCRs](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/closed-cycle-refrigerators-ccrs8446.html). Not directly computer-controlled  - controlled via Eurotherm.
+
 <a name="noteISISFurnaces"></a>
 ##### Note: ISIS Furnaces #####
 More information on [IRIS Furnaces](http://www.isis.stfc.ac.uk/sample-environment/high-temperature/standard-furnaces/standard-furnaces13745.html).  GEM uses:
@@ -72,8 +77,7 @@ More information on [IRIS Furnaces](http://www.isis.stfc.ac.uk/sample-environmen
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-1. One McLennan is used raise/lower the sample-stick
-2. Another single-axis McLennan is used to rotate the sample-stick
+[see Collimator note](#noteCollimator)
 
 ## GEM SECI Configs ##
 Document information about GEM SECI configs here.
