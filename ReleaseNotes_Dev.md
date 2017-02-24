@@ -26,6 +26,7 @@
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
 |  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Patch | Fix a GUI freeze during log message searches |
+|  [#2057](https://github.com/ISISComputingGroup/IBEX/issues/2057) | Patch | Make error messages when naming configs/pvs etc more intuitive |
 
 Change Types: 
 
