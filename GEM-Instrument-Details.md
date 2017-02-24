@@ -16,13 +16,13 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ??? |  | 5 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
 ??? |  | 1 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
 ISIS | Collimator | Oscillating Radial |  |   | [see Collimator note](#noteCollimator)
-??? | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
    |   | Closed Cycle Refrigerator | | | [see CCR note](#noteCCR)
-ISIS | Gem-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
+ISIS | GEM-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS | GEM Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer
 
