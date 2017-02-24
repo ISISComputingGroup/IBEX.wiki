@@ -25,8 +25,9 @@
 |  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
-|  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Patch | Fix a GUI freeze during log message searches |
+|  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Minor| Fix a GUI freeze during log message searches |
 |  [#1854](https://github.com/ISISComputingGroup/IBEX/issues/1854) | Patch | GUI icon is now transparent |
+|  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
 
 Change Types: 
 
