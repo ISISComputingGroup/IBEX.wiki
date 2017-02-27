@@ -11,7 +11,7 @@ The equipment listed below is used on GEM. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk2 or Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Chopper note](#noteChopper)
+ISIS | Mk2 Chopper | Chopper | RS-232 |  | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ??? |  | 5 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
 ??? |  | 1 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
@@ -35,7 +35,7 @@ Main Detector banks + fixed monitors.
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
 3 choppers: 2 double-disk and one T0 chopper.<br>
-Choppers will be ISIS Mk2 or Mk3 choppers - need to check.
+Choppers are ISIS Mk2 choppers.  Mk2 choppers have a serial interface (not Ethernet like Mk3).
 
 <a name="noteCollimator"></a>
 ##### Note: Oscillating Radial Collimator #####
