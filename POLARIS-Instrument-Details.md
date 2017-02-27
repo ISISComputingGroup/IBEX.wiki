@@ -11,6 +11,7 @@ The equipment listed below is used on POLARIS. Please add new information (e.g. 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | Mk2 Chopper | Chopper | RS-232 |  | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 [JJ-XRAY](http://www.jjxray.dk/) |  | 4 x 4-blade jaws |  |  | Blades driven by Galils.  [see JJ X-Ray note](#noteJJXray)
   |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  Mounted inside sample tank
@@ -32,6 +33,11 @@ ISIS | POLARIS Pressure Cell Controller | Pressure Cell Controller | RS-232 | | 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + fixed monitors.
+
+<a name="noteChopper"></a>
+##### Note: Choppers #####
+One T0 chopper.<br>
+Chopper is ISIS Mk2 chopper.  Mk2 choppers have a serial interface (not Ethernet like Mk3).
 
 <a name="noteJJXray"></a>
 ##### Note: JJ X-Ray #####
