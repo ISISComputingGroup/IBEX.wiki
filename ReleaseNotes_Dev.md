@@ -20,7 +20,6 @@
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
 |  [#2096](https://github.com/ISISComputingGroup/IBEX/issues/2096) | Minor | Allow multiple build architectures in same source tree. |
 |  [#1695](https://github.com/ISISComputingGroup/IBEX/issues/1695) | Minor | Auto-generate lvDCOM files from SECI blocks. |
-|  [#1952](https://github.com/ISISComputingGroup/IBEX/issues/1952) | Minor | lvDCOM flag to wait for labview. |
 |  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
@@ -108,6 +107,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#2057](https://github.com/ISISComputingGroup/IBEX/issues/2057) | Patch | Make error messages when naming configs/pvs etc more intuitive |
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
 |  [#1854](https://github.com/ISISComputingGroup/IBEX/issues/1854) | Patch | GUI icon is now transparent |
+|  [#1952](https://github.com/ISISComputingGroup/IBEX/issues/1952) | Minor | lvDCOM flag to wait for labview. |
 
 Change Types: 
 
