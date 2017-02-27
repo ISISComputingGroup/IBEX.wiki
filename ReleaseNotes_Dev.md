@@ -25,7 +25,6 @@
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
 |  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Minor| Fix a GUI freeze during log message searches |
-|  [#1854](https://github.com/ISISComputingGroup/IBEX/issues/1854) | Patch | GUI icon is now transparent |
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
 |  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor| Java path in about dialog now wraps |
 
@@ -108,6 +107,7 @@ Genie python should now be imported as `g` by default. Existing scripts can have
 |  [#1973](https://github.com/ISISComputingGroup/IBEX/issues/1973) | Minor | When sorting a list of device screens, the sort is now case insensitive (e.g. `a` comes before `B`) |
 |  [#2057](https://github.com/ISISComputingGroup/IBEX/issues/2057) | Patch | Make error messages when naming configs/pvs etc more intuitive |
 |  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
+|  [#1854](https://github.com/ISISComputingGroup/IBEX/issues/1854) | Patch | GUI icon is now transparent |
 
 Change Types: 
 
