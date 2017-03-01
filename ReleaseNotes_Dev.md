@@ -22,10 +22,11 @@
 |  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors |
-|  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Minor| Fix a GUI freeze during log message searches |
+|  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Minor | Fix a GUI freeze during log message searches |
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
-|  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor| Java path in about dialog now wraps |
-|  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor| The jog buttons in the motor OPI are now toggles |
+|  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
+|  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
+|  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
 
 Change Types: 
 
