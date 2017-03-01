@@ -28,7 +28,6 @@
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
 |  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
-|  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
 |  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 
@@ -114,6 +113,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1952](https://github.com/ISISComputingGroup/IBEX/issues/1952) | Minor | lvDCOM flag to wait for labview. |
 |  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
 |  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Minor | Fix a GUI freeze during log message searches |
+|  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
 
 Change Types: 
 
