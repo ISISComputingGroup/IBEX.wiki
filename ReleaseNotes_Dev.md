@@ -28,6 +28,7 @@
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
 |  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
+|  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 
 Change Types: 
 
