@@ -4,6 +4,9 @@
 
 ### All instruments
 
+- Ticket 1875
+    Applies mostly to Iris. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -36,12 +39,11 @@ Change Types:
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
 
+# Changes in software for Zoom Commisioning
+
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
-
-## Ticket 1875
-Applies mostly to Iris. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
