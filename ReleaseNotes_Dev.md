@@ -27,6 +27,7 @@
 |  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
+|  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
 
 Change Types: 
 
