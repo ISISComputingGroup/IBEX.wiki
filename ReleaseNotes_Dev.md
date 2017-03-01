@@ -64,18 +64,18 @@ $(IFDMC02) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:YR
 ```
 This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and the last 2 (rail movement) at galil controller 2.
 
+- When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
+
+
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
 
-## Ticket 1749
-Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
+- Ticket 1749
+    Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
 
-### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
-
-- When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
 ## Summary of all changes
 
