@@ -31,7 +31,6 @@
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
 |  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
-|  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 
@@ -123,6 +122,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
 |  [#2017](https://github.com/ISISComputingGroup/IBEX/issues/2017) | Patch | Fix a memory leak when configurations are edited. |
 |  [#2096](https://github.com/ISISComputingGroup/IBEX/issues/2096) | Minor | Allow multiple build architectures in same source tree. |
+|  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
 
 Change Types: 
 
