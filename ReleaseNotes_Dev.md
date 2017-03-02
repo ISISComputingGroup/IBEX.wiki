@@ -33,6 +33,7 @@
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
+|  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
 
 Change Types: 
 
