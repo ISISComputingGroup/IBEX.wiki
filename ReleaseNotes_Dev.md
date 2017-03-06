@@ -22,7 +22,6 @@
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
-|  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
 |  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
@@ -127,6 +126,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors. Already included as part of release 3.1.1 |
 |  [#1695](https://github.com/ISISComputingGroup/IBEX/issues/1695) | Minor | Auto-generate lvDCOM files from SECI blocks. |
 |  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
+|  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 
 Change Types: 
 
