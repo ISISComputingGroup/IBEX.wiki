@@ -31,6 +31,7 @@
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1848](https://github.com/ISISComputingGroup/IBEX/issues/1848) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
 |  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
+|  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
 
 Change Types: 
 
@@ -126,7 +127,6 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
 |  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 |  [#1949](https://github.com/ISISComputingGroup/IBEX/issues/1949) | Patch | Fix typos in startup scripts. |
-|  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
 
 Change Types: 
 
