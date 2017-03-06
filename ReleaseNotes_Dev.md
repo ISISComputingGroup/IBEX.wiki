@@ -27,7 +27,6 @@
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
 |  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
-|  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
@@ -126,6 +125,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
 |  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors. Already included as part of release 3.1.1 |
 |  [#1695](https://github.com/ISISComputingGroup/IBEX/issues/1695) | Minor | Auto-generate lvDCOM files from SECI blocks. |
+|  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
 
 Change Types: 
 
