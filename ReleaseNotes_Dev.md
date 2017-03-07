@@ -30,7 +30,6 @@
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1848](https://github.com/ISISComputingGroup/IBEX/issues/1848) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
-|  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
 |  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
 
 Change Types: 
@@ -128,6 +127,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
 |  [#1949](https://github.com/ISISComputingGroup/IBEX/issues/1949) | Patch | Fix typos in startup scripts. |
 |  [#2026](https://github.com/ISISComputingGroup/IBEX/issues/2026) | Minor | Add DAE3 parallel running. |
+|  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
 
 Change Types: 
 
