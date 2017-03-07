@@ -31,6 +31,7 @@
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1848](https://github.com/ISISComputingGroup/IBEX/issues/1848) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
 |  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
+|  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
 
 Change Types: 
 
