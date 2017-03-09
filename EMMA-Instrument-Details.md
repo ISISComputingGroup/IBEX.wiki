@@ -15,7 +15,7 @@ ISIS |  | Monitors |  |  | [see DAE note](#noteDAE)
 ISIS | Mk2 Chopper | Chopper | RS-232 |  | [see Chopper note](#noteChopper)
 SKF |  | Fermi Chopper | RS-232 |  | [see FermiChopper note](#noteFermiChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)
-??? |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
+ADC |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 ISIS |  | YZ Table | [see Galil note](#noteGalil) |  | [see YZ Table note](#noteYZTable)
 ISIS |  | Rotation Stage | [see Galil note](#noteGalil) |  | [see RotationStage note](#noteRotationStage)
@@ -48,6 +48,7 @@ Fermi Chopper is an SKF chopper.
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 EMMA has one four-blade set of jaws.  All blades driven by motors connected to Galil controllers.
+Jaw set is manufactured by Advanced Design Consultancy.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
@@ -74,7 +75,7 @@ For the future - it's on the wish list (model not currently known).
 <a name="noteAcqirisDigitiser"></a>
 ##### Note: Acqiris Digitiser #####
 For the future - it's on the wish list.
-Desired model is Acqiris digitiser - PXI8570 controller chassis with DC 440 (400MS/s 100 MHz) digitiser card.
+Desired model is Acqiris digitiser - PXI8570 controller chassis with DC 440 (400MS/s 100 MHz) digitiser card.<br>
 Note that Acqiris is now part of Keysight (see [Keysight digitizers](http://www.keysight.com/en/pc-1128783/High-Speed-Digitizers-and-Multichannel-Data-Acquisition-Solution?cc=GB&lc=eng).
 
 <a name="noteNIDigitiser"></a>
