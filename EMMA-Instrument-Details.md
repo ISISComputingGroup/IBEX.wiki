@@ -19,7 +19,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 ISIS |  | YZ Table | [see Galil note](#noteGalil) |  | [see YZ Table note](#noteYZTable)
 ISIS |  | Rotation Stage | [see Galil note](#noteGalil) |  | [see RotationStage note](#noteRotationStage)
-[CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | #214 |[see CAEN HT note](#noteCAENHT)
+[CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | #212 |[see CAEN HT note](#noteCAENHT)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) |   | Digitiser | Ethernet |  |[see CAEN Digitiser note](#noteCAENDigitiser)
 Acqiris |  | Digitiser | RS-232 | | [see Acqiris Digitiser note](#noteAcqirisDigitiser)
 NI |  | Digitiser | RS-232 | | [see NI Digitiser note](#noteNIDigitiser)
@@ -65,23 +65,29 @@ See [see Galil note](#noteGalil)
 
 <a name="noteCAENHT"></a>
 ##### Note: CAEN HT #####
-For the future - it's on the wish list.
+CAEN high-voltage system will be a SYS2527 (see tickets: #212, #241, #320, #419, #424)
 
 <a name="noteCAENDigitiser"></a>
 ##### Note: CAEN Digitiser #####
-For the future - it's on the wish list.
+For the future - it's on the wish list (model not currently known).
 
 <a name="noteAcqirisDigitiser"></a>
 ##### Note: Acqiris Digitiser #####
 For the future - it's on the wish list.
+Desired model is Acqiris digitiser - PXI8570 controller chassis with DC 440 (400MS/s 100 MHz) digitiser card.
+Note that Acqiris is now part of Keysight (see [Keysight digitizers](http://www.keysight.com/en/pc-1128783/High-Speed-Digitizers-and-Multichannel-Data-Acquisition-Solution?cc=GB&lc=eng).
 
 <a name="noteNIDigitiser"></a>
 ##### Note: NI Digitiser #####
 For the future - it's on the wish list.
+Desired model is National Instruments digitiser - PXIe-1082 chassis, PXIe-8135 controller and a PXIe-5162 digitizer (5GS/s and 1.5GHz).
+See [NI Digitizers/Oscilloscopes](http://sine.ni.com/np/app/main/p/bot/no/ap/mi/lang/en/pg/1/sn/n17:mi,n21:40,n24:PXI-FSLASH-CompactPCI/).
 
 <a name="noteTektronix"></a>
 ##### Note: Tektronix #####
-For the future - it's on the wish list.
+For the future - it's on the wish list.  Desired models are:
+1. [Tektronix Oscilloscope DPO7000](http://www.tek.com/oscilloscope/dpo7000-digital-phosphor-oscilloscope)
+1. [Tektronix Oscilloscope MSO4054](http://www.tek.com/oscilloscope/mdo4000c-mixed-domain-oscilloscope)
 
 ## EMMA SECI Configs ##
 Document information about EMMA SECI configs here.
