@@ -76,7 +76,7 @@ For the future - it's on the wish list (model not currently known).
 ##### Note: Acqiris Digitiser #####
 For the future - it's on the wish list.
 Desired model is Acqiris digitiser - PXI8570 controller chassis with DC 440 (400MS/s 100 MHz) digitiser card.<br>
-Note that Acqiris is now part of Keysight (see [Keysight digitizers](http://www.keysight.com/en/pc-1128783/High-Speed-Digitizers-and-Multichannel-Data-Acquisition-Solution?cc=GB&lc=eng).
+Note that Acqiris is now part of Keysight (see [Keysight digitizers](http://www.keysight.com/en/pc-1128783/High-Speed-Digitizers-and-Multichannel-Data-Acquisition-Solution?cc=GB&lc=eng)).
 
 <a name="noteNIDigitiser"></a>
 ##### Note: NI Digitiser #####
