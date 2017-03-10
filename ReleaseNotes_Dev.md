@@ -7,6 +7,9 @@
 
 ## Changes to make on specific instruments when releasing
 
+- ALF - Ticket 2071
+Check that synoptics and device screens containing the goniometer still work (check that the OPI opens correctly). You will need to remove the "old" goniometer and then add in the "new" goniometer to synoptics.
+
 ### All instruments
 
 - Ticket 1875
@@ -33,6 +36,7 @@
 |  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
 |  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
+|  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
 
 Change Types: 
 
