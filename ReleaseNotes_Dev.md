@@ -37,6 +37,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 |  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
+|  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 
 Change Types: 
 
@@ -133,6 +134,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1949](https://github.com/ISISComputingGroup/IBEX/issues/1949) | Patch | Fix typos in startup scripts. |
 |  [#2026](https://github.com/ISISComputingGroup/IBEX/issues/2026) | Minor | Add DAE3 parallel running. |
 |  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
+
 
 Change Types: 
 
