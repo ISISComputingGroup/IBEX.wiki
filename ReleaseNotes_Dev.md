@@ -137,6 +137,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1949](https://github.com/ISISComputingGroup/IBEX/issues/1949) | Patch | Fix typos in startup scripts. |
 |  [#2026](https://github.com/ISISComputingGroup/IBEX/issues/2026) | Minor | Add DAE3 parallel running. |
 |  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
+|  [#2175](https://github.com/ISISComputingGroup/IBEX/issues/2175) | Minor | Change published install kit root. |
 
 
 Change Types: 
