@@ -38,6 +38,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 |  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
 |  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
+|  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 
 Change Types: 
 
