@@ -32,7 +32,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
-|  [#1848](https://github.com/ISISComputingGroup/IBEX/issues/1848) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
 |  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 |  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
@@ -139,6 +138,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
 |  [#2175](https://github.com/ISISComputingGroup/IBEX/issues/2175) | Minor | Change published install kit root. |
 |  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
+|  [#2125](https://github.com/ISISComputingGroup/IBEX/issues/2125) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
 
 
 Change Types: 
