@@ -41,6 +41,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
 |  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
+|  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch| Add logging to PVManager to try to catch the cause of the blank IOC list |
 
 Change Types: 
 
