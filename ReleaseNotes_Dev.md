@@ -41,6 +41,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
+|  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
 
 Change Types: 
 
