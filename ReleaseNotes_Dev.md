@@ -27,7 +27,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
-|  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
 |  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
@@ -145,7 +144,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Replaced McLennan `MRES` macro with `MSTP`. The latter is the number of motor pulses per real-world unit. The relation will typically be `MSTP=1/MRES` |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
-
+|  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
 
 Change Types: 
 
