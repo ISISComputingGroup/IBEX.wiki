@@ -91,7 +91,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 - Ticket 1749
     Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
 
-- General check the settings directory to ensure it contains only 1 copy of globals.txt and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. Any other files should have their content copied and commented out and placed in configurations.
+- Check the settings directory (`c:\Instrument\Settings` and children) to ensure it contains only 1 copy of globals.txt and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. Any other files should have their content copied and commented out and placed in configurations.
 
 ## Summary of all changes
 
