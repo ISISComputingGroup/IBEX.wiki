@@ -12,17 +12,10 @@ Check that synoptics and device screens containing the goniometer still work (ch
 
 ### All instruments
 
-- Ticket 1875
-    Applies mostly to Iris. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can support multiple axes on the same crate |
-|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Replaced McLennan `MRES` macro with `MSTP`. The latter is the number of motor pulses per real-world unit. The relation will typically be `MSTP=1/MRES` |
-|  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
-|  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
@@ -91,7 +84,11 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 - Ticket 1749
     Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
 
-- Check the settings directory (`c:\Instrument\Settings` and children) to ensure it contains only 1 copy of globals.txt and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. Any other files should have their content copied and commented out and placed in configurations.
+- Gerneral
+    Check the settings directory (`c:\Instrument\Settings` and children) to ensure it contains only 1 copy of globals.txt and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. Any other files should have their content copied and commented out and placed in configurations.
+
+- Ticket 1875
+    Applies mostly to Iris. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
 
 ## Summary of all changes
 
@@ -144,6 +141,10 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2175](https://github.com/ISISComputingGroup/IBEX/issues/2175) | Minor | Change published install kit root. |
 |  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
 |  [#2125](https://github.com/ISISComputingGroup/IBEX/issues/2125) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
+|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can support multiple axes on the same crate |
+|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Replaced McLennan `MRES` macro with `MSTP`. The latter is the number of motor pulses per real-world unit. The relation will typically be `MSTP=1/MRES` |
+|  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
+|  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
 
 
 Change Types: 
