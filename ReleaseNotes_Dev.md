@@ -35,7 +35,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
 |  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch| Add logging to PVManager to try to catch the cause of the blank IOC list |
 |  [#1364](https://github.com/ISISComputingGroup/IBEX/issues/1364) | Patch | Script Server: Send a script to NICOS from the GUI |
-|  [#2156](https://github.com/ISISComputingGroup/IBEX/issues/2156) | Patch | Fixed bug where IOC macros could not be set |
 
 Change Types: 
 
@@ -145,6 +144,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
 |  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
 |  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
+|  [#2156](https://github.com/ISISComputingGroup/IBEX/issues/2156) | Patch | Fixed bug where IOC macros could not be set |
 
 Change Types: 
 
