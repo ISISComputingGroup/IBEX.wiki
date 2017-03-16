@@ -30,7 +30,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
-|  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
 |  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch| Add logging to PVManager to try to catch the cause of the blank IOC list |
 |  [#1364](https://github.com/ISISComputingGroup/IBEX/issues/1364) | Patch | Script Server: Send a script to NICOS from the GUI |
@@ -146,6 +145,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
 |  [#2156](https://github.com/ISISComputingGroup/IBEX/issues/2156) | Patch | Fixed bug where IOC macros could not be set |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
+|  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
 
 Change Types: 
 
