@@ -147,6 +147,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
+|  [#2193](https://github.com/ISISComputingGroup/IBEX/issues/2193) | Minor| Build EPICS_UTILS with Jenkins |
 
 Change Types: 
 
