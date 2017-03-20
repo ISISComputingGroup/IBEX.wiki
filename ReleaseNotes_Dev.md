@@ -25,7 +25,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
-|  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 |  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
@@ -147,6 +146,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2156](https://github.com/ISISComputingGroup/IBEX/issues/2156) | Patch | Fixed bug where IOC macros could not be set |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
 |  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
+|  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 
 Change Types: 
 
