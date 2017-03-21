@@ -14,15 +14,13 @@ Cycle    | Start | Finish | Duration | Instruments to be migrated
 2016/04 | 15-Nov-16 | 16-Dec-16 |    | |
 Shutdown | 17-Dec-16 | 13-Feb-17 | 58 | VESUVIO, ZOOM, ALF |
 2016/05 | 14-Feb-17 | 31-Mar-17 |    | |
-Shutdown | 01-Apr-17 | 01-May-17 | 30 | EMMA, POLARIS, HRPD |
+Shutdown | 01-Apr-17 | 01-May-17 | 30 | POLARIS, HRPD |
 2017/01 | 02-May-17 | 02-Jun-17 |    | | 
-Shutdown | 03-Jun-17 | 10-Jul-17 | 37 | |
-2017/02 | 11-Jul-17 | 04-Aug-17 |    | | 
-Shutdown | 05-Aug-17 | 18-Sep-17 | 44 | |
+Shutdown | 03-Jun-17 | 18-Sep-17 | 81 | MAPS, ENGIN-X, GEM, EMMA, NIMROD, SANDALS, MARI, CHIPIR |
 2017/03 | 19-Sep-17 | 27-Oct-17 |    | | 
-Shutdown | 28-Oct-17 | 13-Nov-17 | 16 | |
+Shutdown | 28-Oct-17 | 13-Nov-17 | 16 | SXD, INES |
 2017/04 | 14-Nov-17 | 20-Dec-17 |    | | 
-Shutdown | 21-Dec-17 | 12-Feb-18 | 53 | |
+Shutdown | 21-Dec-17 | 12-Feb-18 | 53 | MERLIN, PEARL |
 2017/05 | 13-Feb-18 | 30-Mar-18 |    | | 
 Shutdown | 31-Mar-18 | 30-Apr-18 | 30 | |
 2018/01 | 01-May-18 | 01-Jun-18 |    | |
@@ -35,4 +33,9 @@ Shutdown | 27-Oct-18 | 12-Nov-18 | 16 | |
 Shutdown | 22-Dec-18 | 11-Feb-19 | 51 | |
 2018/05 | 12-Feb-19 | 29-Mar-19 |    | |
 Shutdown | 30-Mar-19 | 30-Apr-19 | 31 | |
-        |           |           |    | |
+
+### Instruments yet to be Scheduled
+The migration of the following instruments is yet to be scheduled:
+CRISP, EMU, HIFI, INES, INTER, LET, LOQ, MARI, MERLIN, MUSR, NIMROD, OFFSPEC, OSIRIS, PEARL, POLREF, SANDALS, SANS2D, SURF, SXD, TOSCA, WISH.
+
+
