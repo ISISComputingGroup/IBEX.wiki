@@ -10,6 +10,9 @@
 - ALF - Ticket 2071
 Check that synoptics and device screens containing the goniometer still work (check that the OPI opens correctly). You will need to remove the "old" goniometer and then add in the "new" goniometer to synoptics.
 
+- IMAT - Ticket 2110
+Get the latest version of the Instron Stress Rig VI, which should be updated to have newline characters removed from all its labels (specifically, "Waveform Running", "Cross Sectional Area (mm^2)", "Going to setpoint")
+
 ### All instruments
 
 ## Summary of all changes
