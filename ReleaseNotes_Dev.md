@@ -32,7 +32,8 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
 |  [#1364](https://github.com/ISISComputingGroup/IBEX/issues/1364) | Patch | Script Server: Send a script to NICOS from the GUI |
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
-|  [#1846](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor| Add run diagnostics 2 IOC support |
+|  [#1846](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add run diagnostics 2 IOC support |
+|  [#2098](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add LinMot motor support |
 
 
 Change Types: 
