@@ -21,7 +21,6 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 | ------ | ----  | ------------- |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
-|  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Minor | Added a "Reset server connection" button to the main IBEX menu that can be used in the event of a number of PV connectivity issues. |
 |  [#2066](https://github.com/ISISComputingGroup/IBEX/issues/2066) | Minor | Add Visa serial device support. |
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
@@ -149,11 +148,12 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
 |  [#2156](https://github.com/ISISComputingGroup/IBEX/issues/2156) | Patch | Fixed bug where IOC macros could not be set |
 |  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
-|  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor| Convert lakeshore 336 OPI to new style |
+|  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor | Convert lakeshore 336 OPI to new style |
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 |  [#2193](https://github.com/ISISComputingGroup/IBEX/issues/2193) | Minor| Build EPICS_UTILS with Jenkins |
 |  [#1843](https://github.com/ISISComputingGroup/IBEX/issues/1843) | Minor | Added support for a NANODAC device |
-|  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch| Add logging to PVManager to try to catch the cause of the blank IOC list |
+|  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch | Add logging to PVManager to try to catch the cause of the blank IOC list |
+|  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 
 Change Types: 
 
