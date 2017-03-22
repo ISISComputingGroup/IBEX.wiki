@@ -30,7 +30,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
-|  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch| Add logging to PVManager to try to catch the cause of the blank IOC list |
 |  [#1364](https://github.com/ISISComputingGroup/IBEX/issues/1364) | Patch | Script Server: Send a script to NICOS from the GUI |
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
 |  [#1846](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor| Add run diagnostics 2 IOC support |
@@ -150,6 +149,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
 |  [#2193](https://github.com/ISISComputingGroup/IBEX/issues/2193) | Minor| Build EPICS_UTILS with Jenkins |
 |  [#1843](https://github.com/ISISComputingGroup/IBEX/issues/1843) | Minor | Added support for a NANODAC device |
+|  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch| Add logging to PVManager to try to catch the cause of the blank IOC list |
 
 Change Types: 
 
