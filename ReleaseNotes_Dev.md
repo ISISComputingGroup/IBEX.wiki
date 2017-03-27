@@ -15,6 +15,14 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 
 ### All instruments
 
+Tickets 2082/2083
+
+Any instruments that use the JAWS DB records need an extra macro adding to them.
+
+e.g. `$(IFDMC02) dbLoadRecords("$(JAWS)/db/jaws.db","P=$(MYPVPREFIX)MOT:,JAWS=JAWS1:,mXN=MTR0201,mXS=MTR0202,mXW=MTR0203,mXE=MTR0204")` needs to be changed to `$(IFDMC02) dbLoadRecords("$(JAWS)/db/jaws.db","P=$(MYPVPREFIX)MOT:,JAWS=JAWS1:,mXN=MTR0201,mXS=MTR0202,mXW=MTR0203,mXE=MTR0204,ASG=DEFAULT")`
+
+The two available ASGs are `DEFAULT` (acts as before) and `MANAGER` (uses the new access security feature). Unless instrument scientists explicitly ask for it to be set as MANAGER it should be set to DEFAULT
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
