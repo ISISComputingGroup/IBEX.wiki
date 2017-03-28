@@ -93,7 +93,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
     Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
 
 - General:
-    Check the settings directory (`c:\Instrument\Settings` and children) to ensure it contains only 1 copy of `globals.txt` and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. If you find any other copies of `globals.txt`, copy the content into the genuine `globals.txt` file and comment it out.  Then delete the redundant copies of 'globals.txt`.
+    Check the settings directory (`c:\Instrument\Settings` and children) to ensure it contains only 1 copy of `globals.txt` and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. If you find any other copies of `globals.txt`, copy the content into the genuine `globals.txt` file and comment it out.  Then delete the redundant copies of `globals.txt`.
 
 - Ticket 1875:
     Applies mostly to IRIS. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
