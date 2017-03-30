@@ -55,6 +55,10 @@ Instrument Details | Currently Running  | Notes
 | [2d6c5ca](https://github.com/ISISComputingGroup/EPICS/tree/2d6c5ca)  | 01/06/2016  | BUILD 1151 | | |   |
 | V0.0.0 | Development | | | | [Release Notes Dev](ReleaseNotes_Dev) |
 
+## Sprint Demos
+
+[Timetable for sprint demos](Timetable-for-sprint-demos)
+
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
 
