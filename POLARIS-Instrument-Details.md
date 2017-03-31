@@ -29,6 +29,9 @@ ISIS | Eurotherm & Keithley | Resistivity Measurements | RS-232 | | Only an offl
 ISIS | POLARIS Sample Changer | Sample Changer | RS-232 | | Copy of GEM device
 Applied Measurements Ltd | INT2-L | Pressure Transducer | RS-232 | | Used in the Hydrothermal Reaction Cell [see Hydrothermal Reaction Cell note](#noteHydrothermal) |
 ISIS | POLARIS Pressure Cell Controller | Pressure Cell Controller | RS-232 | | Copy of PEARL device
+Spellman| SL600  | high-voltage power supply | N/A | | [see Spellman note](#noteSpellman)
+ISIS | CS155 centre stick | high voltage centre stick | N/A | | [see HV Centre Stick note](#noteHVCentreStick)
+
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -88,6 +91,15 @@ Uses the INT2-L pressure transducer.
 <a name="noteResistivity"></a>
 ##### Note: Resistivity Measurements #####
 An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms and measured by Keithleys (models 2000, 2400?)
+
+<a name="noteSpellman"></a>
+##### Note: Spellman High Voltage Power Supply #####
+6kV, 100mA, 600W, DC power supply
+Not possible to control this device via software.
+
+<a name="noteHVCentreStick"></a>
+##### Note: CS155 Centre Stick #####
+Not possible to control this device via software.  It connects to the [Spellman](#noteSpellman) HV-PS.
 
 ## POLARIS SECI Configs ##
 Document information about POLARIS SECI configs here.
