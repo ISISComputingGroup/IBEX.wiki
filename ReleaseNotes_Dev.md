@@ -35,7 +35,6 @@ The two available ASGs are `DEFAULT` (acts as before) and `MANAGER` (uses the ne
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
-|  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
@@ -164,6 +163,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
 |  [#1364](https://github.com/ISISComputingGroup/IBEX/issues/1364) | Patch | Script Server: Send a script to NICOS from the GUI |
 |  [#1846](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add run diagnostics 2 IOC support |
+|  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 
 Change Types: 
 
