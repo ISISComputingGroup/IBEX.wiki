@@ -94,8 +94,7 @@ An evacuated furnace cell for measuring resistivity.  Controlled by Eurotherms a
 
 <a name="noteSpellman"></a>
 ##### Note: Spellman High Voltage Power Supply #####
-6kV, 100mA, 600W, DC power supply
-Not possible to control this device via software.
+6kV, 100mA, 600W, DC power supply.  Not possible to control this device via software.
 
 <a name="noteHVCentreStick"></a>
 ##### Note: CS155 Centre Stick #####
