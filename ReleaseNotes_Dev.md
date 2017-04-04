@@ -45,7 +45,6 @@ The two available ASGs are `DEFAULT` (acts as before) and `MANAGER` (uses the ne
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
-|  [#2210](https://github.com/ISISComputingGroup/IBEX/issues/2210) | Minor | Add stubs for the PLC so that it is easier to update post-release. |
 
 Change Types: 
 
@@ -167,6 +166,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1846](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add run diagnostics 2 IOC support |
 |  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
+|  [#2210](https://github.com/ISISComputingGroup/IBEX/issues/2210) | Minor | Add stubs for the PLC so that it is easier to update post-release. |
 
 Change Types: 
 
