@@ -54,7 +54,7 @@ POLARIS has two screens for managing all 5 sets of jaws:
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 
-1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724)
+1. [Model TPG 26x](https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724)
 2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
 
 <a name="noteChell"></a>
