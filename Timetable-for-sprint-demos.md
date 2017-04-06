@@ -10,12 +10,13 @@ Instrument Scientists Team | IBEX Team | Date/Time
 -------------------------- | --------  | ---------
 ALF                        |           |
 IMAT                       |           |
-IRIS                       |           |
+IRIS                       | Adrian*   |
 LARMOR                     |           |
 MUONFE                     |           |
-VESUVIO                    | John (happy to swap)      |
+VESUVIO                    | John*     |
 ZOOM                       |           |
 
+*=Happy to swap
 
 # Change List which could be demoed
 
