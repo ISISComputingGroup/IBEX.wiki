@@ -36,7 +36,6 @@ IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is availab
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
-|  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
 |  [#2176](https://github.com/ISISComputingGroup/IBEX/issues/2176) | Minor | Create an OPI for a single Mk3 chopper |
 
 Change Types: 
@@ -166,6 +165,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2098](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add LinMot motor support |
 |  [#2083](https://github.com/ISISComputingGroup/IBEX/issues/2083) | Minor | Add support for the jaw set on polaris |
 |  [#2082](https://github.com/ISISComputingGroup/IBEX/issues/2082) | Major | Add support for access security |
+|  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
 
 Change Types: 
 
