@@ -18,14 +18,6 @@ IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is availab
 
 ### All instruments
 
-Tickets 2082/2083
-
-Any instruments that use the JAWS DB records need an extra macro adding to them. Check if the `C:\Instrument\Settings\config\NDWxxxx\configurations\galil\jaws.cmd` is used. If so, add a macro called `ASG` set to `DEFAULT`.
-
-e.g. `$(IFDMC02) dbLoadRecords("$(JAWS)/db/jaws.db","P=$(MYPVPREFIX)MOT:,JAWS=JAWS1:,mXN=MTR0201,mXS=MTR0202,mXW=MTR0203,mXE=MTR0204")` needs to be changed to `$(IFDMC02) dbLoadRecords("$(JAWS)/db/jaws.db","P=$(MYPVPREFIX)MOT:,JAWS=JAWS1:,mXN=MTR0201,mXS=MTR0202,mXW=MTR0203,mXE=MTR0204,ASG=DEFAULT")`
-
-The two available ASGs are `DEFAULT` (acts as before) and `MANAGER` (uses the new access security feature). Unless instrument scientists explicitly ask for it to be set as MANAGER it should be set to DEFAULT
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -42,8 +34,6 @@ The two available ASGs are `DEFAULT` (acts as before) and `MANAGER` (uses the ne
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
-|  [#2083](https://github.com/ISISComputingGroup/IBEX/issues/2083) | Minor | Add support for the jaw set on polaris |
-|  [#2082](https://github.com/ISISComputingGroup/IBEX/issues/2082) | Major | Add support for access security |
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
@@ -86,6 +76,9 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
+
+- POLARIS - Ticket 2082/2083:
+   Ensure that the jaws.cmd for Polaris is the same as in https://github.com/ISISComputingGroup/ibex_gui/pull/475/
 
 ### All instruments
 
@@ -171,6 +164,8 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
 |  [#2210](https://github.com/ISISComputingGroup/IBEX/issues/2210) | Minor | Add stubs for the PLC so that it is easier to update post-release. |
 |  [#2098](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add LinMot motor support |
+|  [#2083](https://github.com/ISISComputingGroup/IBEX/issues/2083) | Minor | Add support for the jaw set on polaris |
+|  [#2082](https://github.com/ISISComputingGroup/IBEX/issues/2082) | Major | Add support for access security |
 
 Change Types: 
 
