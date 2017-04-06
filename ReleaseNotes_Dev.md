@@ -13,6 +13,9 @@ Check that synoptics and device screens containing the goniometer still work (ch
 - IMAT - Ticket 2110
 Get the latest version of the Instron Stress Rig VI, which should be updated to have newline characters removed from all its labels (specifically, "Waveform Running", "Cross Sectional Area (mm^2)", "Going to setpoint")
 
+- IRIS - Ticket 2176
+IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is available, their synoptics should be changed to use the single chopper OPI rather than the "standard" multi-chopper OPI
+
 ### All instruments
 
 Tickets 2082/2083
@@ -44,6 +47,7 @@ The two available ASGs are `DEFAULT` (acts as before) and `MANAGER` (uses the ne
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
+|  [#2176](https://github.com/ISISComputingGroup/IBEX/issues/2176) | Minor | Create an OPI for a single Mk3 chopper |
 
 Change Types: 
 
