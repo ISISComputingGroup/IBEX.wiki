@@ -49,7 +49,7 @@ Fermi chopper has a bespoke drive (Julich?)
 
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
-A lift is used to raise/lower the Femi chopper.  Raised means the Fermi chopper is in the beam; lowered means it is out of the beam. is primarily controlled via scripts.<br>
+A lift is used to raise/lower the Femi chopper.  Raised means the Fermi chopper is in the beam; lowered means it is out of the beam.<br>
 Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the lowered position.
 
 <a name="noteGalil"></a>
