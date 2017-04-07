@@ -15,6 +15,7 @@ ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | TBD | T0 Chopper | TBD |  | [see T0 Chopper note](#noteT0Chopper) |
 ISIS | TBD | Disk Chopper | TBD |  | [see Disk Chopper note](#noteDiskChopper) |
 ISIS | TBD | Fermi Chopper | TBD |  | [see Fermi Chopper note](#noteFermiChopper) |
+ISIS | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
 ??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
@@ -45,6 +46,11 @@ At present, scientists often have to press a button on the chopper electronics c
 The Fermi chopper on MERLIN is primarily controlled via scripts.  Scripts are used to calculate the speed & phase (this could be folded into IOC).  The OPI should merely display the speed & phase, not allow the user to change them.<br>
 Current system exhibits odd behaviour at 600Hz - see if we can fix this when migrating to IBEX.<br>
 Fermi chopper has a bespoke drive (Julich?)
+
+<a name="noteFermiLift"></a>
+##### Note: MERLIN Fermi Chopper Lift #####
+A lift is used to raise/lower the Femi chopper.  Raised means the Fermi chopper is in the beam; lowered means it is out of the beam. is primarily controlled via scripts.<br>
+Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the lowered position.
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
