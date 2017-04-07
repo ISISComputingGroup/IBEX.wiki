@@ -94,7 +94,7 @@ MERLIN has a dedicated SUMITOMO 4K 100mm TL GM CCR: [CCR-62](http://www.isis.stf
 
 <a name="noteOrangeCryostat"></a>
 ##### Note: Orange Cryostat #####
-MERLIN will so have a dedicted Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Eurotherm controlled.
+MERLIN will soon have a dedicted Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Eurotherm controlled.
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
