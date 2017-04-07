@@ -27,7 +27,7 @@ Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sum
 ILL?| Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ??? | ??? | Heater | RS-232 | | controlled via Eurotherm
 ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
-Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
+Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
 ??? | ??? | Pressure Cell | N/A | | controlled manually
 
 <a name="noteDAE"></a>
@@ -101,15 +101,13 @@ MERLIN will soon have a dedicted Orange Cryostat: [models](http://www.isis.stfc.
 ##### Note: Neocera #####
 Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
-
-
 ## MERLIN SECI Configs ##
 MERLIN has a number of SECI configurations, which need to be migrated.
 
 ## MERLIN Genie Scripts ##
 The critical OpenGenie scripts, for initialisation and focussing, are in `C:\\OG` (duplicated, more or less, in `C:\\scripts\OG`)
 
-MERLIN has a number of instrument specific Genie scripts.. These need to be to genie_python.
+MERLIN has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
 
 ## MERLIN Notes ##
 Add any notes about special items of equipment, setup or conditions on MERLIN that might impact the deployment and configuration of IBEX.
