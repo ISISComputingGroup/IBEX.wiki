@@ -54,7 +54,7 @@ Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
 A lift is used to raise/lower the Femi chopper.  Lowered means the Fermi chopper is in the beam; raised means it is out of the beam.  It would be helpful if the lift can report its status to the IBEX GUI.<br>
-Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the lowered position.  Lift controls should not be accessible to the user.<br>
+Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the raised position.  Lift controls should not be accessible to the user.<br>
 Need to check details of safe operating modes and whether there are any interlocks to prevent unsafe usage.<br>
 
 <a name="noteGalil"></a>
