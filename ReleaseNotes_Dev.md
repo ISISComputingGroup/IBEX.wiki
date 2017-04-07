@@ -13,9 +13,6 @@ Check that synoptics and device screens containing the goniometer still work (ch
 - IMAT - Ticket 2110
 Get the latest version of the Instron Stress Rig VI, which should be updated to have newline characters removed from all its labels (specifically, "Waveform Running", "Cross Sectional Area (mm^2)", "Going to setpoint")
 
-- IRIS - Ticket 2176
-IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is available, their synoptics should be changed to use the single chopper OPI rather than the "standard" multi-chopper OPI
-
 ### All instruments
 
 ## Summary of all changes
@@ -80,6 +77,9 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 - POLARIS - Ticket 2082/2083:
    Ensure that the jaws.cmd for Polaris is the same as in https://github.com/ISISComputingGroup/ibex_gui/pull/475/
+
+- IRIS - Ticket 2176
+IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is available, their synoptics should be changed to use the single chopper OPI rather than the "standard" multi-chopper OPI
 
 ### All instruments
 
