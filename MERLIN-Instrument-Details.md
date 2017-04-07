@@ -32,7 +32,7 @@ Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteN
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-Main Detector banks + one working fixed monitor upstream of sample position.
+Main Detector banks + several fixed monitors.
 
 <a name="noteT0Chopper"></a>
 ##### Note: MERLIN T0 Chopper #####
