@@ -20,13 +20,15 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Chell | [CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100) | Pressure Transducer | RS-232 | #1827 | [see Chell note](#noteChell)
-Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
-??? | ??? | Pressure Transducer |  |  | [see Paris-Edinburgh Press note](#notePEPress)
-??? | ??? | Helium Level Meter |  |  | [see He Level Meter note](#noteHeLM)
-??? | ??? | Magnet| | | [see Magnets note](#noteMagnets)
-??? | ??? | Raman Spectrometer| | | [see mini-Raman Spectrometer note](#noteRamanSpect)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
+ISIS| | Collimator | via Galil| | [see Oscillating Radial Collimator note](#noteORCollimator)
+Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
+ILL?| Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
+??? | ??? | Heater | RS-232 | | controlled via Eurotherm
+ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
+Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
+??? | ??? | Pressure Cell | N/A | | controlled manually
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -45,12 +47,14 @@ At present, scientists often have to press a button on the chopper electronics c
 ##### Note: MERLIN Fermi Chopper #####
 The Fermi chopper on MERLIN is primarily controlled via scripts.  Scripts are used to calculate the speed & phase (this could be folded into IOC).  The OPI should merely display the speed & phase, not allow the user to change them.<br>
 Current system exhibits odd behaviour at 600Hz - see if we can fix this when migrating to IBEX.<br>
-Fermi chopper has a bespoke drive (Julich?)
+Fermi chopper has a bespoke drive (Julich?)<br>
+Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI & Complex UI
 
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
-A lift is used to raise/lower the Femi chopper.  Raised means the Fermi chopper is in the beam; lowered means it is out of the beam.<br>
-Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the lowered position.
+A lift is used to raise/lower the Femi chopper.  Raised means the Fermi chopper is in the beam; lowered means it is out of the beam.  It would be helpful if the lift can report its status to the IBEX GUI.<br>
+Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the lowered position.  Lift controls should not be accessible to the user.<br>
+Need to check details of safe operating modes and whether there are any interlocks to prevent unsafe usage.<br>
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
@@ -58,7 +62,8 @@ Galils are used to drive the jaws.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-Single 4-blade jaw-set.  Jaws are driven by Galils. 
+Single 4-blade jaw-set.  Jaws are driven by Galils.<br>
+Apparently, the position of these jaws is reported via a potentiometer (rather than an encoder), which might also have implications for working with limit switches (as in, it won't be possible).
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
@@ -67,6 +72,35 @@ Single 4-blade jaw-set.  Jaws are driven by Galils.
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Three Eurotherms in use on MERLIN.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
+   1. Typically used to rotate sample (about vertical axis) into position and hold for periods of several minutes to several hours before moving on to next measurement.<br>
+   1. MERLIN scientists would also like to be able to oscillate the rotating centre-stick (i.e. slowly rotate back & forth between two fixed angles).
+2. One McLennan is used to control the Sample Changer
+
+<a name="noteSampleChanger"></a>
+##### Note: Sample Changer #####
+The Sample Changer is driven by a McLennan motor.  It is similar (but not identical) to the sample changer used on IRIS.
+
+<a name="noteORCollimator"></a>
+##### Note: Oscillating Radial Collimator #####
+The Oscillating Radial Collimator (presumably) is driven by a Galil motor controller.  Oscillates at a fixed, low frequency - 0.2Hz.  A similar system is used on LET.
+
+<a name="noteSumitomo"></a>
+##### Note: Sumitomo #####
+MERLIN has a dedicated SUMITOMO 4K 100mm TL GM CCR: [CCR-62](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled  - controlled via Eurotherm.
+
+<a name="noteOrangeCryostat"></a>
+##### Note: Orange Cryostat #####
+MERLIN will so have a dedicted Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Eurotherm controlled.
+
+<a name="noteNeocera"></a>
+##### Note: Neocera #####
+Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+
+
 
 ## MERLIN SECI Configs ##
 MERLIN has a number of SECI configurations, which need to be migrated.
