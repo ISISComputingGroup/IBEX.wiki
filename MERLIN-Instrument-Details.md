@@ -41,15 +41,15 @@ Need to check how all choppers (T0, Disk & Fermi are driven & controlled).
 
 <a name="noteDiskChopper"></a>
 ##### Note: MERLIN Disk Chopper #####
-User needs the ability to change speed & phase settings.<br>
+User needs the ability to change speed & phase settings.  Also provide the ability to park the disc.<br>
 At present, scientists often have to press a button on the chopper electronics crate before they can change the settings.  It would be helpful if this was no longer the case (i.e. design IOC to eliminate this extra step, if possible).
 
 <a name="noteFermiChopper"></a>
 ##### Note: MERLIN Fermi Chopper #####
-The Fermi chopper on MERLIN is primarily controlled via scripts.  Scripts are used to calculate the speed & phase (this could be folded into IOC).  The OPI should merely display the speed & phase, not allow the user to change them.<br>
+The Fermi chopper on MERLIN is primarily controlled via scripts.  Scripts are used to calculate the speed & phase, based on the energy and frequency (this calculation could be folded into IOC).  The OPI should merely display the energy, frequency, speed & phase, not allow the user to change them. <br>
 Current system exhibits odd behaviour at 600Hz - see if we can fix this when migrating to IBEX.<br>
 Fermi chopper has a bespoke drive (Julich?)<br>
-Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI & Complex UI
+Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI & Complex UI.  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
 
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
