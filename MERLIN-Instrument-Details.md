@@ -36,7 +36,8 @@ Main Detector banks + several fixed monitors.
 
 <a name="noteT0Chopper"></a>
 ##### Note: MERLIN T0 Chopper #####
-T0 chopper is generally operated in read-only mode (i.e. visiting scientists should **_never_** change its settings).
+T0 chopper is generally operated in read-only mode (i.e. visiting scientists should **_never_** change its settings).<br>
+Need to check how all choppers (T0, Disk & Fermi are driven & controlled).
 
 <a name="noteDiskChopper"></a>
 ##### Note: MERLIN Disk Chopper #####
