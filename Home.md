@@ -34,6 +34,8 @@ Instrument Details | Currently Running  | Notes
 [[EMMA|EMMA-Instrument-Details]]             | *not currently running IBEX* | None |
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
 [[HRPD|HRPD-Instrument-Details]]             | *not currently running IBEX* | None |
+[[MAPS|MAPS-Instrument-Details]]             | *not currently running IBEX* | None |
+[[MERLIN|MERLIN-Instrument-Details]]             | *not currently running IBEX* | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
