@@ -32,7 +32,6 @@ IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is availab
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2155](https://github.com/ISISComputingGroup/IBEX/issues/2155) | Minor| Nagios Check for inst archive DAE pvs |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
-|  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
@@ -168,6 +167,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2083](https://github.com/ISISComputingGroup/IBEX/issues/2083) | Minor | Add support for the jaw set on polaris |
 |  [#2082](https://github.com/ISISComputingGroup/IBEX/issues/2082) | Major | Add support for access security |
 |  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
+|  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor| IOC macro text now updates better |
 
 Change Types: 
 
