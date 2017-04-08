@@ -11,7 +11,7 @@ Instrument Scientists Team | IBEX Team | Date/Time
 ALF                        |           |
 IMAT                       | Tom*      |
 IRIS                       | Adrian*   |
-LARMOR                     |           |
+LARMOR                     | Freddie*  |
 MUONFE                     |           |
 VESUVIO                    | John*     |
 ZOOM                       |           |
