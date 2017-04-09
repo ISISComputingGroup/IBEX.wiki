@@ -20,7 +20,7 @@ PV. In the resulting listing a   NC   means "not connected" i.e. PV does not exi
 
 ## Checking IOCs
 
-* start caSnooper on one window as e.g.      caSnooper -t30 -c0 > snoop.log
+* start caSnooper on one window as e.g.      _caSnooper -t30 -c0 > snoop.log_
 * restart the IOC under test
 * look at the generated report
  
