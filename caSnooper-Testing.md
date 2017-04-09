@@ -8,18 +8,19 @@ containing the top 10 names being looked for
     caSnooper -t30 -p10
 
 It prints the lookup frequency in Hz. Initially names are looked for rapidly, but this
-backs off over time and 0.7 is a typical long term frequency. 
-over 1Hz, 0.7 is long term. You can also type e.g.
+backs off over time and 0.7 is a typical long term frequency. You can also type e.g.
 
     caSnooper -t10 -l1
 
 which will print all lookups occurring more frequently than 1Hz
 
 Another useful option is  -c  it is like -p above, but will also check for existence of the
-PV. In the resulting listing a   NC   means "not connected" i.e. PV does not exist.
+PV. In the resulting listing a   NC   means "not connected" i.e. PV does not exist. -c0 or
+-p0 means check/print all PVs found.
 
-For checking IOCs you could:
-start caSnooper on one window as e.g.   caSnooper -t30 -c10
-restart the IOC under test
-look at the generated report
+## Checking IOCs
+
+* start caSnooper on one window as e.g.      caSnooper -t30 -c0 > snoop.log
+* restart the IOC under test
+* look at the generated report
  
