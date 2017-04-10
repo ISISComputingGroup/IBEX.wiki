@@ -10,6 +10,7 @@ The equipment listed below is used on ENGIN-X. Please add new information (e.g. 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | xxxx | Shutter | N/A| | [see Shutter note](#noteShutter)
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Monitors |  | | [#265](https://github.com/ISISComputingGroup/IBEX/issues/265) | [see Monitors note](#noteMonitors)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | [#169](https://github.com/ISISComputingGroup/IBEX/issues/169) | [see Mk3 Chopper note](#noteMk3Chopper) |
@@ -20,7 +21,17 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 xxxx | 7-axis Sample Positioning System | | | [#435](https://github.com/ISISComputingGroup/IBEX/issues/435) | [see Sample Positioning System note](#noteSampleStack)
 Cyberman(?)| 3-axis Sample Positioning System | | |  | [see Cyberman Positioning System note](#noteCyberman)
 xxxx | xxxx | ISIS Vacuum System | N/A |  | Analog only.  No computer control.
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Instron | Stress Rig | xxxx | GPIB | [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) - [#2116](https://github.com/ISISComputingGroup/IBEX/issues/2116) | [see Stress Rig note](#noteStressRig)
 xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
+
+<a name="noteShutter"></a>
+##### Note: Shutter #####
+ENGIN-X has two shutters:
+1. The first shutter is shared with HRPD.
+1. The second is solely for use by ENGIN-X
+
+**Note:** need to understand how two shutter mechanism relates to current IBEX dashboard.  Presumably status of both shutters needs to be indicated.
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -51,7 +62,7 @@ Three sets of 4-blade jaws.
 
 <a name="noteCollimators"></a>
 ##### Note: Collimators #####
-Two collimator units.  Each collimator is driven by a single Galil controlled axis.
+Two collimator units (to be installed in summer 2017).  Each collimator is driven by a single Galil controlled axis.
 
 <a name="noteSampleStack"></a>
 ##### Note: Sample Positioning System #####
@@ -60,11 +71,23 @@ Lower stack has X, Y & Z translational degrees of freedom, plus rotational degre
 Upper stack is an "off-the-shelf" tomography stack - 3 rotational degrees of freedom (see [Cyberman Positioning System note?](#noteCyberman)). <br>
 All axis motors are controlled by Galil.<br>
 ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons)<br>.
-Note: ENGIN-X would like an IMAT-style tomography stack.  However, at the current time (April 2017), there are insufficient Galil axes on ENGIN-X to permit such a device to be used.  Need to wait until additional Galil axes can be made available.
+**Note:** ENGIN-X would like an IMAT-style tomography stack.  However, at the current time (April 2017), there are insufficient Galil axes on ENGIN-X to permit such a device to be used.  Need to wait until additional Galil axes can be made available.
 
 <a name="noteCyberman"></a>
 ##### Note: Cyberman Positioning System #####
 3 axis sample positioning system (manufactured by Cyberman?) - 3 degrees of freedom.  Currently has its own, independent control system (i.e. not controlled by IBEX or SECI).
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature of CryoBox and Furnace devices.
+There are 3 Eurotherm devices on ENGIN-X, arranged in a single crate.
+
+<a name="noteStressRig"></a>
+##### Note: Stress Rig #####
+Used to put stress on samples under test on ENGIN-X.  This device is shared between IMAT and ENGIN-X.
+The ICP discussion site contains [Stress Rig documentation](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FInstron%20Stress%20Rig&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}).
+**Note:** Stress Rig uses GPIB communications protocol.
+
 
 ## ENGIN-X SECI Configs ##
 Document information about ENGIN-X SECI configs here.
