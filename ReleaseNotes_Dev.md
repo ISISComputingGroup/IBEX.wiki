@@ -76,7 +76,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 ## Changes to make on specific instruments when releasing
 
 - POLARIS - Ticket 2082/2083:
-   Ensure that the jaws.cmd for Polaris is the same as in https://github.com/ISISComputingGroup/ibex_gui/pull/475/
+   Ensure that the jaws.cmd for Polaris is the same as in https://github.com/ISISComputingGroup/ibex_gui/pull/475/ (note: the motor numbers in that PR are just dummies; they will need changing to the actual motor numbers)
 
 - IRIS - Ticket 2176
 IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is available, their synoptics should be changed to use the single chopper OPI rather than the "standard" multi-chopper OPI
