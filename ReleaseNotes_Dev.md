@@ -172,6 +172,7 @@ IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is availab
 |  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor | IOC macro text now updates better |
 |  [#2176](https://github.com/ISISComputingGroup/IBEX/issues/2176) | Minor | Create an OPI for a single Mk3 chopper |
 |  [#2052](https://github.com/ISISComputingGroup/IBEX/issues/2052) | Minor | Change controls for selecting spectra number/period from text field to spinner |
+|  [#2227](https://github.com/ISISComputingGroup/IBEX/issues/2227) | Patch | Sort configs list case insensitively |
 
 Change Types: 
 
