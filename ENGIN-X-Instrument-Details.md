@@ -23,7 +23,13 @@ Cyberman(?)| 3-axis Sample Positioning System | | |  | [see Cyberman Positioning
 xxxx | xxxx | ISIS Vacuum System | N/A |  | Analog only.  No computer control.
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Instron | Stress Rig | xxxx | GPIB | [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) - [#2116](https://github.com/ISISComputingGroup/IBEX/issues/2116) | [see Stress Rig note](#noteStressRig)
-xxxx | xxxxxxxxxxx | xxxxxxx | xxxxxxxxxxxxx | #NNNN | [see XXXX note](#noteXXXX)
+[Huber](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/)| xxxx | Eulerian Cradle| TBD| TBD | [see Huber note](#noteHuber)
+
+Computer control of the equipment listed below is is considered a "nice-to-have" for ENGIN-X. 
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+xxxx | xxxxxxxxxxx | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
@@ -85,9 +91,20 @@ There are 3 Eurotherm devices on ENGIN-X, arranged in a single crate.
 <a name="noteStressRig"></a>
 ##### Note: Stress Rig #####
 Used to put stress on samples under test on ENGIN-X.  This device is shared between IMAT and ENGIN-X.
-The ICP discussion site contains [Stress Rig documentation](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FInstron%20Stress%20Rig&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}).
+The ICP discussion site contains [Stress Rig documentation](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FInstron%20Stress%20Rig&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}).<br>
 **Note:** Stress Rig uses GPIB communications protocol.
 
+<a name="noteHuber"></a>
+##### Note: Huber #####
+2-degree of freedom Eulerian cradle.  Gareth has created a VI to control this via SECI.
+
+<a name="noteTheodolite"></a>
+##### Note: Theodolite #####
+ENGIN-X has a Theodolite, which is used to survey the instrument.  There is currently a VI to control the Theodolite from LabVIEW, but none of the current ENGIN-X team has ever needed to use the Theodolite.
+
+<a name="noteThermocoupleBox"></a>
+##### Note: ThermocoupleBox #####
+ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from SuperLogix.  Need to consult with Matt North about continued support for this device.
 
 ## ENGIN-X SECI Configs ##
 Document information about ENGIN-X SECI configs here.
