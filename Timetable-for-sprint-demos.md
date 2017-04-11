@@ -8,15 +8,14 @@ The time table for the sprint ending XXX is:
 
 Instrument Scientists Team | IBEX Team | Date/Time
 -------------------------- | --------  | ---------
-ALF                        | Thomas*   |
-IMAT                       | Tom*      |
-IRIS                       | Adrian*   |
-LARMOR                     | Freddie*  |
+ALF                        | Thomas    |
+IMAT                       | Tom       |
+IRIS                       | Adrian    |
+LARMOR                     | Freddie   |
 MUONFE                     |           |
-VESUVIO                    | John*     |
-ZOOM                       | Dom*      |
+VESUVIO                    | John      |
+ZOOM                       | Dom       |
 
-*=Happy to swap
 
 # Change List which could be demoed
 
