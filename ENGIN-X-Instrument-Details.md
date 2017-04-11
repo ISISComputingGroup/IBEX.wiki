@@ -34,7 +34,8 @@ xxxx | xxxxxxxxxxx | Function Generator | TBD | TBD |
 xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD | 
 [TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
 NI | xxxxxxxxxxx | Data Acquisition Box | TBD | TBD | [see NI High-Speed DAQ Box note](#noteNI_DQA_Box) 
-Berkeley | MCP Detector| Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
+Berkeley | MCP Detector | Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
+Basler | Pilot | Camera | GigE | TBD | [see Basler Pilot Camera note](#noteBaslerCamera) 
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
@@ -86,8 +87,7 @@ ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Used to control temperature of CryoBox and Furnace devices.
-There are 3 Eurotherm devices on ENGIN-X, arranged in a single crate.
+There are 3 Eurotherm devices on ENGIN-X, arranged in a single crate.  Typically used to control temperature of CryoBox and Furnace devices.
 
 <a name="noteStressRig"></a>
 ##### Note: Stress Rig #####
@@ -118,18 +118,24 @@ ENGIN-X has previously used a high-speed data acquisition box from National Inst
 1. continue to use the NI high-speed DAQ box (integration with IBEX would need prior investigation)
 2. use a "data-into-DAE" card to acquire the voltage data and embed it in the NeXus data file (will need prior consultation with the detector electronics team).
 
-[see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 <a name="noteBerkeleyMCP"></a>
 ##### Note: Berkeley MCP Detector #####
 ENGIN-X would like to use the Berkeley MCP detector (neutron camera) used on IMAT.  This device is controlled by its own PC, but it uses EPICS to communicate with IBEX.  The ENGIN-X team would like to set up the Berkeley MCP detector in the same way as IMAT. <br>
 **Note:** the ENGIN-X team would also like to use a hardware box to delay the signal between the Berkeley MCP detector and its control PC.  This hardware box uses a USB interface.
 
+<a name="noteBaslerCamera"></a>
+##### Note: Basler Pilot Camera #####
+ENGIN-X are consider whether it would be useful to use a high-performance GigE camera to acquire images.  A [Basler Pilot](https://www.baslerweb.com/en/products/cameras/area-scan-cameras/pilot/) area scan camera is being considered.<br>
+**Note:** GigE area scan cameras can generate a lot of data (hence the need for a gigabit Ethernet interface).  If there is a decision to use a GigE area scan camera, we will need to consider acquiring additional Ethernet cards (to avoid swamping the current network) or a separate PC to capture images.
+
+## ENGIN-X Notes ##
+* For each run, ENGIN-X generates .log and .txt files from the NeXus data file.  The .txt files are "3-column" files (as opposed to the "2-column" data files used on other instruments.  We need to dtermine if these "3-column" files are still required in the future and, if so, document how these "3-column" files are generated.
+* OpenGENIE is currently used to analyse ENGIN-X data.  In due course, the ENGIN-X team should consider migrating to Mantid.
 
 ## ENGIN-X SECI Configs ##
 Document information about ENGIN-X SECI configs here.
 
 ## ENGIN-X Genie Scripts ##
 Similarly, Document information about ENGIN-X SECI Genie scripts here.
-
-## ENGIN-X Notes ##
-Add any notes about special items of equipment, setup or conditions on ENGIN-X that might impact the deployment and configuration of IBEX.
+* ENGIN-X currently has one large master OpenGENIE script, which is used in (almost?) all runs.  This script has to be migrated to genie_python (or to a library of genie_python methods).
+* ENGIN-X also uses a position compensation script (to compensate for the movement of the target position as the sample is stretched on the stress rig).
