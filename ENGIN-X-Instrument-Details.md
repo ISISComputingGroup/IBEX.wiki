@@ -30,6 +30,7 @@ Computer control of the equipment listed below is is considered a "nice-to-have"
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 xxxx | xxxxxxxxxxx | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
+SuperLogix | xxxxxxxxxxx | Thermocouple Box | TBD | TBD | [see Thermocouple Box note](#noteThermocoupleBox)
 xxxx | xxxxxxxxxxx | Function Generator | TBD | TBD | 
 xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD | 
 [TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
@@ -104,7 +105,7 @@ The ICP discussion site contains [Stress Rig documentation](http://www.facilitie
 ENGIN-X has a Theodolite, which is used to survey the instrument.  There is currently a VI to control the Theodolite from LabVIEW, but none of the current ENGIN-X team has ever needed to use the Theodolite.
 
 <a name="noteThermocoupleBox"></a>
-##### Note: ThermocoupleBox #####
+##### Note: Thermocouple Box #####
 ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from SuperLogix.  Need to consult with Matt North about continued support for this device.
 
 <a name="noteTDKGenesys"></a>
