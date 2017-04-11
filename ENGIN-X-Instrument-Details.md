@@ -78,7 +78,7 @@ Comprises upper and lower stacks.<br>
 Lower stack has X, Y & Z translational degrees of freedom, plus rotational degree of freedom about the Z-axis. Z range = 0-1000mm, X & Y ranges = +/-500mm. Rotation is 0-370 degrees.<br>
 Upper stack is an "off-the-shelf" tomography stack - 3 rotational degrees of freedom (see [Cyberman Positioning System note?](#noteCyberman)). <br>
 All axis motors are controlled by Galil.<br>
-ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons)<br>.
+ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).<br>
 **Note:** ENGIN-X would like an IMAT-style tomography stack.  However, at the current time (April 2017), there are insufficient Galil axes on ENGIN-X to permit such a device to be used.  Need to wait until additional Galil axes can be made available.
 
 <a name="noteCyberman"></a>
