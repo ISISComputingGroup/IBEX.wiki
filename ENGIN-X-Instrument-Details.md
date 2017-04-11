@@ -121,8 +121,8 @@ ENGIN-X has previously used a high-speed data acquisition box from National Inst
 [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 <a name="noteBerkeleyMCP"></a>
 ##### Note: Berkeley MCP Detector #####
-ENGIN-X would like to use the Berkeley MCP detector (neutron camera) used on IMAT.  This device is controlled by its own PC, but it uses EPICS to communicate with IBEX.  The ENGIN-X team would like to set up the Berkeley MCP detector in the same way as IMAT.<br>
-Note: the ENGIN-X team would also like to use a hardware box to delay the signal between the Berkeley MCP detector and its control PC.  This hardware box uses a USB interface.
+ENGIN-X would like to use the Berkeley MCP detector (neutron camera) used on IMAT.  This device is controlled by its own PC, but it uses EPICS to communicate with IBEX.  The ENGIN-X team would like to set up the Berkeley MCP detector in the same way as IMAT. <br>
+**Note:** the ENGIN-X team would also like to use a hardware box to delay the signal between the Berkeley MCP detector and its control PC.  This hardware box uses a USB interface.
 
 
 ## ENGIN-X SECI Configs ##
