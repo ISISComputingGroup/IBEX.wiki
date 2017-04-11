@@ -32,6 +32,7 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 |  [#2221](https://github.com/ISISComputingGroup/IBEX/issues/2221) | Patch | Add interest field to eurotherm autotune |
 |  [#2104](https://github.com/ISISComputingGroup/IBEX/issues/2104) | Minor | Restart stuck block archiver on BEGIN |
 |  [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173) | Minor | Added device support for rotating sample changer |
+|  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
 
 
 Change Types: 
