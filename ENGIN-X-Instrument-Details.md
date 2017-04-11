@@ -30,6 +30,9 @@ Computer control of the equipment listed below is is considered a "nice-to-have"
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 xxxx | xxxxxxxxxxx | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
+xxxx | xxxxxxxxxxx | Function Generator | TBD | TBD | 
+xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD | 
+[TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDKLambda Genesys note](#noteTDKGenesys)
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
@@ -105,6 +108,11 @@ ENGIN-X has a Theodolite, which is used to survey the instrument.  There is curr
 <a name="noteThermocoupleBox"></a>
 ##### Note: ThermocoupleBox #####
 ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from SuperLogix.  Need to consult with Matt North about continued support for this device.
+
+<a name="noteTDKGenesys"></a>
+##### Note: TDK Lambda Genesys Power Supply #####
+ENGIN-X has previously used a TDK Lambda Genesys power supply, although it was not connected to SECI.  Ask ENGIN-X team if they will need IBEX to communicate with a TDK Lambda Genesys power supply.<br>
+**Note:** a generic power supply IOC & OPI would be a useful thing.
 
 ## ENGIN-X SECI Configs ##
 Document information about ENGIN-X SECI configs here.
