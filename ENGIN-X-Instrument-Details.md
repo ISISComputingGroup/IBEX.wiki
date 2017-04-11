@@ -32,7 +32,9 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 xxxx | xxxxxxxxxxx | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
 xxxx | xxxxxxxxxxx | Function Generator | TBD | TBD | 
 xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD | 
-[TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDKLambda Genesys note](#noteTDKGenesys)
+[TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
+NI | xxxxxxxxxxx | Data Acquisition Box | TBD | TBD | [see NI High-Speed DAQ Box note](#noteNI_DQA_Box) 
+Berkeley | MCP Detector| Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
@@ -48,11 +50,7 @@ Main Detector banks (transmission bank and diffraction banks) + 2 monitors.
 
 <a name="noteMonitors"></a>
 ##### Note: Monitors #####
-2 fixed monitors.
-
-<a name="noteXXXX"></a>
-##### Note: XXXX #####
-This is a note. 
+2 fixed monitors.  Monitors operate in histogram mode.
 
 <a name="noteMk3Chopper"></a>
 ##### Note: ISIS Mk3 Choppers #####
@@ -113,6 +111,19 @@ ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 therm
 ##### Note: TDK Lambda Genesys Power Supply #####
 ENGIN-X has previously used a TDK Lambda Genesys power supply, although it was not connected to SECI.  Ask ENGIN-X team if they will need IBEX to communicate with a TDK Lambda Genesys power supply.<br>
 **Note:** a generic power supply IOC & OPI would be a useful thing.
+
+<a name="noteNI_DQA_Box"></a>
+##### Note: NI High-Speed DAQ Box #####
+ENGIN-X has previously used a high-speed data acquisition box from National Instruments (NI). It has been used to make independent voltage measurements from various points on the stress rig.  There are two options for collecting these voltage measurements in future:
+1. continue to use the NI high-speed DAQ box (integration with IBEX would need prior investigation)
+2. use a "data-into-DAE" card to acquire the voltage data and embed it in the NeXus data file (will need prior consultation with the detector electronics team).
+
+[see Berkeley MCP Detector note](#noteBerkeleyMCP) 
+<a name="noteBerkeleyMCP"></a>
+##### Note: Berkeley MCP Detector #####
+ENGIN-X would like to use the Berkeley MCP detector (neutron camera) used on IMAT.  This device is controlled by its own PC, but it uses EPICS to communicate with IBEX.  The ENGIN-X team would like to set up the Berkeley MCP detector in the same way as IMAT.<br>
+Note: the ENGIN-X team would also like to use a hardware box to delay the signal between the Berkeley MCP detector and its control PC.  This hardware box uses a USB interface.
+
 
 ## ENGIN-X SECI Configs ##
 Document information about ENGIN-X SECI configs here.
