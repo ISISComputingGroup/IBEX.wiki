@@ -28,7 +28,7 @@ McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/e
 ISIS | Eurotherm & Keithley | Resistivity Measurements | RS-232 | | Only an offline experiment to date [see Resistivity note](#noteResistivity)
 ISIS | POLARIS Sample Changer | Sample Changer | RS-232 | | Copy of GEM device
 Applied Measurements Ltd | INT2-L | Pressure Transducer | RS-232 | | Used in the Hydrothermal Reaction Cell [see Hydrothermal Reaction Cell note](#noteHydrothermal) |
-ISIS | POLARIS Pressure Cell Controller | Pressure Cell Controller | RS-232 | | Copy of PEARL device
+ISIS | POLARIS Pressure Cell Controller | Pressure Cell Controller | RS-232 | | [see Pressure Cell Controller note](#notePressureCell)
 Spellman| SL600  | high-voltage power supply | N/A | | [see Spellman note](#noteSpellman)
 ISIS | CS155 centre stick | high voltage centre stick | N/A | | [see HV Centre Stick note](#noteHVCentreStick)
 
@@ -60,6 +60,10 @@ POLARIS has two screens for managing all 5 sets of jaws:
 <a name="noteChell"></a>
 ##### Note: Chell #####
 Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+
+<a name="notePressureCell"></a>
+##### Note: Pressure Cell Controller #####
+The pressure cell controller on POLARIS is a copy of the same device on PEARL.  At the current time (April 2017), it has not been used on POLARIS for some time.  However, it may be used at some future point (but probably not for another 12-18 months, by which time we should have implemented support for the pressure cell controller on PEARL).
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
