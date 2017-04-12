@@ -161,7 +161,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
 |  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
 |  [#2210](https://github.com/ISISComputingGroup/IBEX/issues/2210) | Minor | Add stubs for the PLC so that it is easier to update post-release. |
-|  [#2098](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add LinMot motor support |
+|  [#2098](https://github.com/ISISComputingGroup/IBEX/issues/1846) [#2219](https://github.com/ISISComputingGroup/IBEX/issues/2219) | Minor | Add LinMot motor support |
 |  [#2083](https://github.com/ISISComputingGroup/IBEX/issues/2083) | Minor | Add support for the jaw set on polaris |
 |  [#2082](https://github.com/ISISComputingGroup/IBEX/issues/2082) | Major | Add support for access security |
 |  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
