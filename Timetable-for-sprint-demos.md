@@ -16,7 +16,7 @@ ALF                        | Thomas, Adrian       |
 IMAT                       | Tom                  |
 IRIS                       | Adrian               |
 LARMOR                     | Freddie              |
-MUONFE                     | John                 |
+MUONFE                     | John, Thomas         |
 VESUVIO                    | John                 |
 ZOOM                       | Dom                  |
 
