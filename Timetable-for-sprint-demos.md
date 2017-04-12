@@ -12,7 +12,7 @@ ALF                        | Thomas, Adrian    |
 IMAT                       | Tom       |
 IRIS                       | Adrian    |
 LARMOR                     | Freddie   |
-MUONFE                     |           |
+MUONFE                     | John      |
 VESUVIO                    | John      |
 ZOOM                       | Dom       |
 
