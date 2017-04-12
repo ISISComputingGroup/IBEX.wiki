@@ -16,11 +16,11 @@ Shutdown | 17-Dec-16 | 13-Feb-17 | 58 | VESUVIO, ZOOM, ALF |
 2016/05 | 14-Feb-17 | 31-Mar-17 |    | |
 Shutdown | 01-Apr-17 | 01-May-17 | 30 | POLARIS, HRPD |
 2017/01 | 02-May-17 | 02-Jun-17 |    | | 
-Shutdown | 03-Jun-17 | 18-Sep-17 | 81 | MAPS, ENGIN-X, GEM, EMMA, NIMROD, SANDALS, MARI, CHIPIR |
+Shutdown | 03-Jun-17 | 18-Sep-17 | 81 | MERLIN, ENGIN-X, GEM, EMMA, NIMROD, SANDALS, CHIPIR |
 2017/03 | 19-Sep-17 | 27-Oct-17 |    | | 
 Shutdown | 28-Oct-17 | 13-Nov-17 | 16 | SXD, INES |
 2017/04 | 14-Nov-17 | 20-Dec-17 |    | | 
-Shutdown | 21-Dec-17 | 12-Feb-18 | 53 | MERLIN, PEARL |
+Shutdown | 21-Dec-17 | 12-Feb-18 | 53 | MAPS, MARI, PEARL |
 2017/05 | 13-Feb-18 | 30-Mar-18 |    | | 
 Shutdown | 31-Mar-18 | 30-Apr-18 | 30 | |
 2018/01 | 01-May-18 | 01-Jun-18 |    | |
