@@ -16,7 +16,7 @@ ISIS | Monitors |  | | [#265](https://github.com/ISISComputingGroup/IBEX/issues/
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | [#169](https://github.com/ISISComputingGroup/IBEX/issues/169) | [see Mk3 Chopper note](#noteMk3Chopper) |
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 [LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 |  | [see LinMot note](#noteLinMot) |
-??? | ??? | 2 x 2-blade jaws, 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+??? | ??? | 3 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ??? | ??? | 2 x collimators |  |  | [see Collimators note](#noteCollimators)
 xxxx | 5-axis Sample Positioning System | | | [#435](https://github.com/ISISComputingGroup/IBEX/issues/435) | [see Sample Positioning System note](#noteSampleStack)
 [Cybaman](http://www.cybamantech.co.uk/) | 3-axis Sample Positioning System |  |  |  | [see Cyberman Positioning System note](#noteCyberman)
@@ -66,9 +66,13 @@ HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-As of April 2017, ENGIN-X has three sets of 2-blade jaws.  All three sets of jaws are driven by LinMot P0x-23 motors.
-1. The first two sets of jaws (downstream from the shutter) are buried under shielding.
-2. There is a plan to upgrade the third set of jaws to a 4-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  The third set of jaws is located near the beam snout (i.e. close to the sample).
+As of April 2017, ENGIN-X has three sets of 4-blade jaws.  All three sets of jaws are driven by LinMot P0x-23 motors.  At the time of writing, the blades in each jaw set operate as linked pairs.  In each jaw-set:
+1. the north-south pair operate symmetrically and simultaneously.
+1. the east-west pair operate symmetrically and simultaneously.
+
+In effect, each jaw set has only 2 degrees of freedom (instead of 4, if the blades could operate independently).  In effect, you can only control the horizontal & vertical gaps; you cannot control the position of the centre of the blades.
+
+The first two sets of jaws (jaws 1 and jaws 2, counting downstream from the shutter) are buried under shielding.  These two sets of jaws will continue to operate as linked pairs of blades.  There is a plan to upgrade the third set of jaws (jaws 3) to a 4-independent-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  The third set of jaws is located near the beam snout (i.e. close to the sample).
 
 <a name="noteCollimators"></a>
 ##### Note: Collimators #####
