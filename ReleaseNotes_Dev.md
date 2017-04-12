@@ -26,7 +26,6 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2221](https://github.com/ISISComputingGroup/IBEX/issues/2221) | Patch | Add interest field to eurotherm autotune |
-|  [#2104](https://github.com/ISISComputingGroup/IBEX/issues/2104) | Minor | Restart stuck block archiver on BEGIN |
 |  [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173) | Minor | Added device support for rotating sample changer |
 |  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
 
@@ -173,6 +172,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
+|  [#2104](https://github.com/ISISComputingGroup/IBEX/issues/2104) | Minor | Restart stuck block archiver on BEGIN |
 
 Change Types: 
 
