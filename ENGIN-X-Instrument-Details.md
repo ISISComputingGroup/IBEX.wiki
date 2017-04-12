@@ -44,7 +44,7 @@ ENGIN-X and HRPD share the same primary shutter (which is directly equivalent to
 1. The status of the primary shutter is available in the same way as it is for any other instrument (i.e. via the appropriate PV).
 1. The status of the secondary shutter is not available to IBEX.
 
-The IBEX dashboard should continue to report the status of the primary shutter.
+The IBEX dashboard should continue to report the status of the primary shutter.<br>
 **Note:** IBEX only ever reports the status of the shutter.  IBEX _**never**_ controls the shutter (control of the shutter is part of the instrument safety system and is strictly outside the scope of IBEX).
 
 <a name="noteDAE"></a>
