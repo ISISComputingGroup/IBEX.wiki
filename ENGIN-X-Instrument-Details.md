@@ -10,7 +10,7 @@ The equipment listed below is used on ENGIN-X. Please add new information (e.g. 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | xxxx | Shutter | N/A| | [see Shutter note](#noteShutter)
+ISIS | N/A | Shutter | N/A| | [see Shutter note](#noteShutter)
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Monitors |  | | [#265](https://github.com/ISISComputingGroup/IBEX/issues/265) | [see Monitors note](#noteMonitors)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | [#169](https://github.com/ISISComputingGroup/IBEX/issues/169) | [see Mk3 Chopper note](#noteMk3Chopper) |
