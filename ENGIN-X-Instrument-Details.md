@@ -80,11 +80,15 @@ Two collimator units (to be installed in summer 2017).  Each collimator is drive
 
 <a name="noteSampleStack"></a>
 ##### Note: Sample Positioning System #####
-Comprises upper and lower stacks.<br>
-Lower stack has X, Y & Z translational degrees of freedom, plus rotational degree of freedom about the Z-axis. Z range = 0-1000mm, X & Y ranges = +/-500mm. Rotation is 0-370 degrees.<br>
-Upper stack is an "off-the-shelf" tomography stack - 3 rotational degrees of freedom (see [Cyberman Positioning System note?](#noteCyberman)). <br>
-All axis motors are controlled by Galil.<br>
-ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).<br>
+Sample Positioning System on ENGIN-X has 5 degrees of freedom.  All axis motors are controlled by Galil.
+1. X - translation parallel to the beam (in the horizontal plane)
+1. Y - translation perpendicular to the beam (in the horizontal plane)
+1. Z - translation perpendicular to the beam (in the vertical plane)
+1. W (omega) - rotation about the vertical axis
+1. S (slit rails) - translation of jaws 3 parallel to the beam (in the horizontal plane)
+
+ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).
+
 **Note:** ENGIN-X would like an IMAT-style tomography stack.  However, at the current time (April 2017), there are insufficient Galil axes on ENGIN-X to permit such a device to be used.  Need to wait until additional Galil axes can be made available.
 
 <a name="noteCybaman"></a>
