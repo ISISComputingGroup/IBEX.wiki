@@ -118,8 +118,9 @@ ENGIN-X has previously used a TDK Lambda Genesys power supply, although it was n
 <a name="noteNI_DQA_Box"></a>
 ##### Note: NI High-Speed DAQ Box #####
 ENGIN-X has a National Instruments (NI) [GPIB-ENET/100](http://sine.ni.com/nips/cds/view/p/lang/en/nid/10622) Ethernet-to-GPIB controller for high-speed data acquisition. It has been used to make independent voltage measurements from various points on the stress rig.  There are two options for collecting these voltage measurements in future:
-1. continue to use the NI high-speed DAQ box (integration with IBEX would need prior investigation)
+1. continue to use the GPIB-ENET/100 box (integration with IBEX would need prior investigation)
 2. use a "data-into-DAE" card to acquire the voltage data and embed it in the NeXus data file (will need prior consultation with the detector electronics team).
+
 **Note:** according to the NI web-site, the GPIB-ENET/100 box is now considered obsolete.
 
 <a name="noteBerkeleyMCP"></a>
