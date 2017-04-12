@@ -40,11 +40,12 @@ Basler | Pilot | Camera | GigE | TBD | [see Basler Pilot Camera note](#noteBasle
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
-ENGIN-X has two shutters:
-1. The first shutter is shared with HRPD.
-1. The second is solely for use by ENGIN-X
+ENGIN-X and HRPD share the same primary shutter (which is directly equivalent to the single shutter used on other instruments).  ENGIN-X and HRPD also have their own secondary shutters (so that each instrument can operate independently of the other when the primary shutter is open.
+1. The status of the primary shutter is available in the same way as it is for any other instrument (i.e. via the appropriate PV).
+1. The status of the secondary shutter is not available to IBEX.
 
-**Note:** need to understand how two shutter mechanism relates to current IBEX dashboard.  Presumably status of both shutters needs to be indicated.
+The IBEX dashboard should continue to report the status of the primary shutter.
+**Note:** IBEX only ever reports the status of the shutter.  IBEX _**never**_ controls the shutter (control of the shutter is part of the instrument safety system and is strictly outside the scope of IBEX).
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
