@@ -36,7 +36,7 @@ xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD |
 [TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
 Berkeley | MCP Detector | Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 Basler | Pilot | Camera | GigE | TBD | [see Basler Pilot Camera note](#noteBaslerCamera) 
-[Huber](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/)| xxxx | Eulerian Cradle| TBD| TBD | [see Huber note](#noteHuber)
+[Huber](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/)| [511](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/511/) | Eulerian Cradle| TBD| TBD | [see Huber note](#noteHuber)
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
