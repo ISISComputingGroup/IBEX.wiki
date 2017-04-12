@@ -12,6 +12,7 @@ The equipment listed below is used on HRPD. Please add new information (e.g. new
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | N/A | Shutter | N/A| | [see Shutter note](#noteShutter)
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#noteMk3Chopper) |
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
@@ -28,6 +29,15 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
 ??? | ??? | Helium Level Meter |  |  | [see He Level Meter note](#noteHeLM)
 ??? | ??? | Magnet| | | [see Magnets note](#noteMagnets)
 ??? | ??? | Raman Spectrometer| | | [see mini-Raman Spectrometer note](#noteRamanSpect)
+
+<a name="noteShutter"></a>
+##### Note: Shutter #####
+HRPD and ENGIN-X share the same primary shutter (which is directly equivalent to the single shutter used on other instruments).  HRPD and ENGIN-X also have their own secondary shutters (so that each instrument can operate independently of the other when the primary shutter is open.
+1. When the primary shutter is closed, neither instrument receives neutrons.  The status of the primary shutter is available in the same way as it is for any other instrument (i.e. via the appropriate PV).
+1. When the primary shutter is open, HRPD receives neutrons only if the secondary shutter is also open.  The status of the secondary shutter is not available to IBEX.
+
+The IBEX dashboard should continue to report the status of the primary shutter.<br>
+**Note:** IBEX only ever reports the status of the shutter.  IBEX _**never**_ controls the shutter (control of the shutter is part of the instrument safety system and is strictly outside the scope of IBEX).
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
