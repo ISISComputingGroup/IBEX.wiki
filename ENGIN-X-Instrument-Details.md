@@ -72,7 +72,7 @@ As of April 2017, ENGIN-X has three sets of 4-blade jaws.  All three sets of jaw
 
 In effect, each jaw set has only 2 degrees of freedom (instead of 4, if the blades could operate independently).  In effect, you can only control the horizontal & vertical gaps; you cannot control the position of the centre of the blades.
 
-The first two sets of jaws (jaws 1 and jaws 2, counting downstream from the shutter) are buried under shielding.  These two sets of jaws will continue to operate as linked pairs of blades.  There is a plan to upgrade the third set of jaws (jaws 3) to a 4-independent-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  The third set of jaws is located near the beam snout (i.e. close to the sample).
+The first two sets of jaws (jaws-1 and jaws-2, counting downstream from the shutter) are buried under shielding.  These two sets of jaws will continue to operate as linked pairs of blades.  There is a plan to upgrade the third set of jaws (jaws-3) to a 4-independent-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  The third set of jaws is located near the beam snout (i.e. close to the sample).
 
 <a name="noteCollimators"></a>
 ##### Note: Collimators #####
@@ -85,7 +85,7 @@ Sample Positioning System on ENGIN-X has 5 degrees of freedom.  All axis motors 
 1. Y - translation perpendicular to the beam (in the horizontal plane)
 1. Z - translation perpendicular to the beam (in the vertical plane)
 1. W (omega) - rotation about the vertical axis
-1. S (slit rails) - translation of jaws 3 parallel to the beam (in the horizontal plane)
+1. S (slit rails) - translation of slits (i.e. jaws-3) parallel to the beam (in the horizontal plane)
 
 ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).
 
