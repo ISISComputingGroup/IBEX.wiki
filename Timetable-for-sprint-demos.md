@@ -8,7 +8,7 @@ The time table for the sprint ending XXX is:
 
 Instrument Scientists Team | IBEX Team | Date/Time
 -------------------------- | --------  | ---------
-ALF                        | Thomas    |
+ALF                        | Thomas, Adrian    |
 IMAT                       | Tom       |
 IRIS                       | Adrian    |
 LARMOR                     | Freddie   |
