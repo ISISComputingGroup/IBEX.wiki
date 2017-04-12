@@ -27,6 +27,7 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173) | Minor | Added device support for rotating sample changer |
 |  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
+|  [#2023](https://github.com/ISISComputingGroup/IBEX/issues/2023) | Patch | Fix an infrequent crash of the DAE perspective |
 
 Change Types: 
 
