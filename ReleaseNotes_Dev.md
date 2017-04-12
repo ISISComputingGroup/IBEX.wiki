@@ -28,8 +28,6 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 |  [#2221](https://github.com/ISISComputingGroup/IBEX/issues/2221) | Patch | Add interest field to eurotherm autotune |
 |  [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173) | Minor | Added device support for rotating sample changer |
 |  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
-|  [#2232](https://github.com/ISISComputingGroup/IBEX/issues/2232) | Patch | Ensure that scripting and alarms perspectives close and reopen on instrument switch |
-
 
 Change Types: 
 
@@ -174,6 +172,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
 |  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
 |  [#2104](https://github.com/ISISComputingGroup/IBEX/issues/2104) | Minor | Restart stuck block archiver on BEGIN |
+|  [#2232](https://github.com/ISISComputingGroup/IBEX/issues/2232) | Patch | Ensure that scripting and alarms perspectives close and reopen on instrument switch |
 
 Change Types: 
 
