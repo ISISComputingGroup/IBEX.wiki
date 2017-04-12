@@ -16,27 +16,27 @@ ISIS | Monitors |  | | [#265](https://github.com/ISISComputingGroup/IBEX/issues/
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | [#169](https://github.com/ISISComputingGroup/IBEX/issues/169) | [see Mk3 Chopper note](#noteMk3Chopper) |
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 [LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 |  | [see LinMot note](#noteLinMot) |
-??? | ??? | 3 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+??? | ??? | 2 x 2-blade jaws, 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ??? | ??? | 2 x collimators |  |  | [see Collimators note](#noteCollimators)
-xxxx | 7-axis Sample Positioning System | | | [#435](https://github.com/ISISComputingGroup/IBEX/issues/435) | [see Sample Positioning System note](#noteSampleStack)
-Cyberman(?)| 3-axis Sample Positioning System | | |  | [see Cyberman Positioning System note](#noteCyberman)
+xxxx | 5-axis Sample Positioning System | | | [#435](https://github.com/ISISComputingGroup/IBEX/issues/435) | [see Sample Positioning System note](#noteSampleStack)
+[Cybaman](http://www.cybamantech.co.uk/) | 3-axis Sample Positioning System |  |  |  | [see Cyberman Positioning System note](#noteCyberman)
 xxxx | xxxx | ISIS Vacuum System | N/A |  | Analog only.  No computer control.
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Instron | Stress Rig | xxxx | GPIB | [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) - [#2116](https://github.com/ISISComputingGroup/IBEX/issues/2116) | [see Stress Rig note](#noteStressRig)
-[Huber](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/)| xxxx | Eulerian Cradle| TBD| TBD | [see Huber note](#noteHuber)
+SuperLogics | POE-8019(?) | Thermocouple Box | TBD | TBD | [see Thermocouple Box note](#noteThermocoupleBox)
+NI | GPIB-ENET/100| Data Acquisition Box | Ethernet | TBD | [see NI High-Speed DAQ Box note](#noteNI_DQA_Box) 
 
 Computer control of the equipment listed below is is considered a "nice-to-have" for ENGIN-X. 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-xxxx | xxxxxxxxxxx | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
-SuperLogix | xxxxxxxxxxx | Thermocouple Box | TBD | TBD | [see Thermocouple Box note](#noteThermocoupleBox)
+Leica | TM5100A | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
 xxxx | xxxxxxxxxxx | Function Generator | TBD | TBD | 
 xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD | 
 [TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
-NI | xxxxxxxxxxx | Data Acquisition Box | TBD | TBD | [see NI High-Speed DAQ Box note](#noteNI_DQA_Box) 
 Berkeley | MCP Detector | Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 Basler | Pilot | Camera | GigE | TBD | [see Basler Pilot Camera note](#noteBaslerCamera) 
+[Huber](http://www.xhuber.de/en/product-groups/1-positioning-devices/12-rotation/eulerian-cradles/)| xxxx | Eulerian Cradle| TBD| TBD | [see Huber note](#noteHuber)
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
@@ -66,9 +66,9 @@ HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-Three sets of 4-blade jaws.
-1. Two sets of jaws are driven by LinMot P0x-23 motors.  Both these jaws sets are buried under shielding.
-2. Third sets of jaws are currently also driven by LinMot P0x-23 motors, but _might_ be changed to Galil by September 2017.  These jaws are located near the beam snout (i.e. close to the sample).
+As of April 2017, ENGIN-X has three sets of 2-blade jaws.  All three sets of jaws are driven by LinMot P0x-23 motors.
+1. The first two sets of jaws (downstream from the shutter) are buried under shielding.
+2. There is a plan to upgrade the third set of jaws to a 4-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  The third set of jaws is located near the beam snout (i.e. close to the sample).
 
 <a name="noteCollimators"></a>
 ##### Note: Collimators #####
@@ -83,9 +83,9 @@ All axis motors are controlled by Galil.<br>
 ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).<br>
 **Note:** ENGIN-X would like an IMAT-style tomography stack.  However, at the current time (April 2017), there are insufficient Galil axes on ENGIN-X to permit such a device to be used.  Need to wait until additional Galil axes can be made available.
 
-<a name="noteCyberman"></a>
-##### Note: Cyberman Positioning System #####
-3 axis sample positioning system (manufactured by Cyberman?) - 3 degrees of freedom.  Currently has its own, independent control system (i.e. not controlled by IBEX or SECI).
+<a name="noteCybaman"></a>
+##### Note: Cybaman Positioning System #####
+3 axis sample positioning system (manufactured by [Cybaman](http://www.cybamantech.co.uk/)) - 3 degrees of freedom.  Currently has its own, independent control system (i.e. not controlled by IBEX or SECI).
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -103,11 +103,12 @@ The ICP discussion site contains [Stress Rig documentation](http://www.facilitie
 
 <a name="noteTheodolite"></a>
 ##### Note: Theodolite #####
-ENGIN-X has a Theodolite, which is used to survey the instrument.  There is currently a VI to control the Theodolite from LabVIEW, but none of the current ENGIN-X team has ever needed to use the Theodolite.
+ENGIN-X has a Leica Theodolite TM5100A, which is used to survey the instrument.  There is currently a VI to control the Theodolite from LabVIEW, but none of the current ENGIN-X team has ever needed to use the Theodolite.<br>
+The [Leica web-site](http://www.leica-geosystems.us/en/index.htm) no longer lists a TM5100A model of theodolite.  It does, however, list a [TM6100A](http://www.leica-geosystems.us/en/Leica-TM6100A_788.htm) model.
 
 <a name="noteThermocoupleBox"></a>
 ##### Note: Thermocouple Box #####
-ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from SuperLogix.  Need to consult with Matt North about continued support for this device.
+ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from [SuperLogics](http://www.superlogics.com).  The device sounds like it is one of these: [POE-8019](http://www.superlogics.com/data-acquisition/ethernet/POE-8019/86-5660.htm#). Need to consult with Matt North about continued support for this device.
 
 <a name="noteTDKGenesys"></a>
 ##### Note: TDK Lambda Genesys Power Supply #####
