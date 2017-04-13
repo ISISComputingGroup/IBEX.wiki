@@ -7,9 +7,6 @@
 
 ## Changes to make on specific instruments when releasing
 
-- IMAT - Ticket 2110
-Get the latest version of the Instron Stress Rig VI, which should be updated to have newline characters removed from all its labels (specifically, "Waveform Running", "Cross Sectional Area (mm^2)", "Going to setpoint")
-
 ### All instruments
 
 ## Summary of all changes
@@ -72,6 +69,9 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 - IRIS - Ticket 2176
 IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is available, their synoptics should be changed to use the single chopper OPI rather than the "standard" multi-chopper OPI
+
+- IMAT - Ticket 2110
+Get the latest version of the Instron Stress Rig VI, which should be updated to have newline characters removed from all its labels (specifically, "Waveform Running", "Cross Sectional Area (mm^2)", "Going to setpoint")
 
 - ALF - Ticket 2071
 Check that synoptics and device screens containing the goniometer still work (check that the OPI opens correctly). You will need to remove the "old" goniometer and then add in the "new" goniometer to synoptics.
