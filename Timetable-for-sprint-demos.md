@@ -15,7 +15,7 @@ Instrument Scientists Team | IBEX Demo Team       | Date/Time
 ALF                        | Thomas, Adrian       |
 IMAT                       | Tom                  |
 IRIS                       | Adrian               |
-LARMOR                     | Freddie              |
+LARMOR                     | Freddie, Tom         |
 MUONFE                     | John, Thomas         |
 VESUVIO                    | John, Dom, Morgan    |
 ZOOM                       | Dom                  |
