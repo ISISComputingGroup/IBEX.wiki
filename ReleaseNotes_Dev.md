@@ -25,6 +25,7 @@
 |  [#2023](https://github.com/ISISComputingGroup/IBEX/issues/2023) | Patch | Fix an infrequent crash of the DAE perspective |
 |  [#2195](https://github.com/ISISComputingGroup/IBEX/issues/2195) | Patch | Added fix in genie python to allow relative imports of loaded scripts |
 |  [#1355](https://github.com/ISISComputingGroup/IBEX/issues/1355) | Minor | IOCs from component are added to config when component is added |
+|  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 
 Change Types: 
 
