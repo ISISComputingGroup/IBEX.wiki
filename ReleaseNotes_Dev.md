@@ -178,6 +178,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
 |  [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) | Minor | lvDCOM OPI |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
+|  [#1235](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add DAE areaDetector support for ZOOM |
 
 Change Types: 
 
