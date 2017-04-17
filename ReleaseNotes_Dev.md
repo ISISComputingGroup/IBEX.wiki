@@ -179,6 +179,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) | Minor | lvDCOM OPI |
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#1235](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add DAE areaDetector support for ZOOM |
+|  [#2238](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add ad_kafka_interface for data streaming |
 
 Change Types: 
 
