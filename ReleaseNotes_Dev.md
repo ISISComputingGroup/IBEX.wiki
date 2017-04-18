@@ -22,10 +22,10 @@
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173) | Minor | Added device support for rotating sample changer |
 |  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
-|  [#2023](https://github.com/ISISComputingGroup/IBEX/issues/2023) | Patch | Fix an infrequent crash of the DAE perspective |
 |  [#2195](https://github.com/ISISComputingGroup/IBEX/issues/2195) | Patch | Added fix in genie python to allow relative imports of loaded scripts |
 |  [#1355](https://github.com/ISISComputingGroup/IBEX/issues/1355) | Minor | IOCs from component are added to config when component is added |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
+|  [#2182](https://github.com/ISISComputingGroup/IBEX/issues/2182) | Patch | Fix bugs in the synoptic regarding how it handles groups and the DAE |
 
 Change Types: 
 
@@ -180,6 +180,7 @@ Check that synoptics and device screens containing the goniometer still work (ch
 |  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
 |  [#1235](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add DAE areaDetector support for ZOOM |
 |  [#2238](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add ad_kafka_interface for data streaming |
+|  [#2023](https://github.com/ISISComputingGroup/IBEX/issues/2023) | Patch | Fix an infrequent crash of the DAE perspective |
 
 Change Types: 
 
