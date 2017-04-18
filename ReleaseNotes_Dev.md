@@ -56,3 +56,18 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 - When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
 # Changes merged into master
+
+## Changes to make on specific instruments when releasing
+
+## All instruments
+
+## Summary of all changes
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+Change Types: 
+
+* Major - Backward compatible breaking change
+* Minor - Change in API/functionality
+* Patch - Bug fix no change in functionality
