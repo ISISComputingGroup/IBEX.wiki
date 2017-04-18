@@ -1,7 +1,7 @@
 # Dependencies
 
 - MySQL 5.6.34
-- JRE **[Version TBD]**
+- JRE 1.8.0 update 121
 
 # Changes in software but still on a branch
 
