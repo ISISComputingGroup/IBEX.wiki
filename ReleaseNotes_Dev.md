@@ -39,10 +39,6 @@ Change Types:
 
 ### All instruments
 
-| Ticket | Type  | Change |
-| ------ | ----  | ------------- |
-
-
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 - Set up the `axes.cmd` file to point the sample changer at the correct PVs. An example is:
 ```
@@ -60,7 +56,6 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 - When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
-
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
@@ -76,6 +71,10 @@ Get the latest version of the Instron Stress Rig VI, which should be updated to 
 
 - ALF - Ticket 2071
 Check that synoptics and device screens containing the goniometer still work (check that the OPI opens correctly). You will need to remove the "old" goniometer and then add in the "new" goniometer to synoptics.
+
+
+- HRPD - Ticket 2219
+Follow the test procedure when setting up the Jaws.
 
 ### All instruments
 
