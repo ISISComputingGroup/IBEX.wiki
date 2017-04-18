@@ -1,228 +1,130 @@
+
 ## Changes to make on specific instruments when releasing
+
+- POLARIS - Ticket 2082/2083:
+   Ensure that the jaws.cmd for Polaris is the same as in https://github.com/ISISComputingGroup/ibex_gui/pull/475/ (note: the motor numbers in that PR are just dummies; they will need changing to the actual motor numbers)
+
+- IRIS - Ticket 2176
+IRIS specifically asked for a single chopper (Mk3) OPI. Now that this is available, their synoptics should be changed to use the single chopper OPI rather than the "standard" multi-chopper OPI
+
+- IMAT - Ticket 2110
+Get the latest version of the Instron Stress Rig VI, which should be updated to have newline characters removed from all its labels (specifically, "Waveform Running", "Cross Sectional Area (mm^2)", "Going to setpoint")
+
+- ALF - Ticket 2071
+Check that synoptics and device screens containing the goniometer still work (check that the OPI opens correctly). You will need to remove the "old" goniometer and then add in the "new" goniometer to synoptics.
+
+
+- HRPD - Ticket 2219
+Follow the test procedure when setting up the Jaws.
 
 ### All instruments
 
-- Ticket 1289: Search through all the synoptics and replace the following (**IMPORTANT**: remember to commit and push changes to git, or the blockserver will just pull again from the repo and undo all your changes):
-  - For synoptics containing components of type `ATTENUATOR`, the `Q` macro was deleted
-    - in ATTENUATOR replace the section
-    ```
-<properties>
-	<property>
-		<key>Q</key>
-		<value>some_value</value>
-	</property>
-</properties>
-    ```
-       with `<properties/>`
-  - For synoptics containing components of type `MUON_FRONT_END`:
-    - replace macro key `MM_MuSR` with `MM_MUSR`
-    - replace macro key `MM_HiFi` with `MM_HIFI`
-  - For synoptics containing components of type `MOVINGMONITOR`, the `CHANNUM` macro was deleted
-    - in MOVINGMONITOR delete the section:
-    ```
-<property>
-    <key>CHANNUM</key>
-    <value>some_value</value>
-</property>
-    ```
-  - For synoptics containing components of type `MONITOR` and target name `Monitor` (not the `Double Monitor`!), the `CHANNUM`, `MM` and `N` macros were deleted
-    - in MONITOR delete the following sections:
-    ```
-<property>
-	<key>CHANNUM</key>
-	<value>some_value</value>
-</property>
+- Ticket 2004:
+   Update the installed version of MySQL to 5.7.17 using the instructions on the [deployment page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Deployment-on-an-Instrument-Control-PC).
 
-<property>
-	<key>MM</key>
-	<value>some_value</value>
-</property>
+- Ticket 1749:
+    Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
 
-<property>
-	<key>N</key>
-	<value>some_value</value>
-</property>
-     ```
-  - For synoptics containing components of type `JAWS`: the `MM`, `JAWS` and `M` macros were deleted
-    - in JAWS delete the following sections:
-     ```
-<property>
-	<key>MM</key>
-	<value>some_value</value>
-</property>
+- General:
+    Check the settings directory (`c:\Instrument\Settings` and children) to ensure it contains only 1 copy of `globals.txt` and that this is in `C:\Instrument\Settings\config\<INST NAME>\configurations`. If you find any other copies of `globals.txt`, copy the content into the genuine `globals.txt` file and comment it out.  Then delete the redundant copies of `globals.txt`.
 
-<property>
-	<key>JAWS</key>
-	<value>some_value</value>
-</property>
+- Ticket 1875:
+    Applies mostly to IRIS. Configurations containing McLennans need updating to the new macros. Specifically, `MRES` has been replaced by `MSTP`. The relation will typically be `MSTP=1/MRES`. `MSTP` is often the denominator in the encoder ratio, though not always (the `ERES` fraction may have been simplified). If the value can't be derived elsewhere, check the original VI settings.
 
-<property>
-	<key>M</key>
-	<value>some_value</value>
-</property>
-```
-
-- Ticket 1728: Axes configurations and IOC macros for instruments using McLennans will need updating. I think this is currently just Iris but this needs confirmation. In the folder `C:\Instrument\Settings\config\NDX[INST]\mclennan` any files that use the macros `IFPORT#` need updating to `IFAXIS#`. For Iris in particular, the `axes.cmd` file should be updated so that the stretching rig configuration is called for `IFMTRCTRL2` and the sample changer with `IFMTRCTRL1`. Please see the [McLennan wiki page](https://github.com/ISISComputingGroup/IBEX/wiki/McLennan-motors) for more details.
-- Ticket 1751: Existing device screens configurations need to be moved from `/[instrument name]/configurations/configurations/[config name]/screens.xml` and merged into the new location `/[instrument name]/configurations/devices/screens.xml`. Once once commit and push changes.
-- Ticket 1644 (IMPORTANT: this is actually part of release 3.0.0) 
-    - Review the configurations, components and synoptics for all instruments and adjust references to `EUROTHERM_nn` IOCs to `EUROTHRM_nn`, and PVs from `EUROTHERMn` to `EUROTHERM_0n`.
-    - Update EUROTHERM to EUROTHRM for autosave files to preserve persisted behaviour.
-    - Check user and instrument scripts for instances of EUROTHERM that need converting to EUROTHRM
-    - Remember to check for and update macros defined in `globals.txt`
-- Ticket 1895 (IMPORTANT: this is actually part of release 3.0.0) 
-    - As above for MK3CHOPPER renamed to MK3CHOPR
-    - Pay particular note to updates to `globals.txt` as this is where the MK3 chopper is configured.
-- Ticket 1541: Pay particular attention to the period tab when comparing DAE settings before/after deployment as it has undergone some significant changes.
-- Ticket 1446: Confirm that the instrument configurations are being stored in a remote repository. See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/First-time-installing-and-building-(Windows)#setting-up-a-configurations-directory) for how to set this up.
-- Ticket 1567: All instruments intending to use the script generator need to make slight changes to the dosans_normal/dotrans_normal python methods: rename "uamps" parameter to "waitfor" and add "change_period" parameter. This is based on genie python code as seen on LARMOR, check if other instruments deviate.
-Current method signature: 
-```
-def dosans_normal(position="",title="",uamps=10.0,thickness=1.0,width="",height="",geometry="",waitfortype="uamps",rtype=0,delayed=0):
-```
-Desired method signature:
-```
-def dosans_normal(position="",title="",waitfor=10.0,thickness=1.0,width="",height="",geometry="",waitfortype="uamps",rtype=0,delayed=0, change_period=1.0):
-```
-- Changes have been made to the web dashboard code, follow the deployment instructions described in https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Web-Dashboard#deployment
-
-- Ticket 1904: For synoptics containing components of type `KEPCO`: the `IOC_NUM' macro has been replaced by the 'KEPCO' macro. The Kepco macro now expects a full PV name (e.g. KEPCO_01) rather than it's numeric identifier (e.g. 01). Search through synoptic for any synoptics containing a kepco and replace the IOC_NUM macro with the new KEPCO macro.
-
-
-- Ticket 1875: The IOC macros for McLennan motors have been changed so that each IOC takes a single baud rate, stop bits etc. Update those instruments that use McLennans (currently Iris, Vesuvio) so that the configurations use the new IOC macros.
-
-### NDXIRIS
-
-- Push config to git repository `git push --set-upstream origin NDXIRIS`
-- Delete configurations_to_delete folder in config
-
-### NDXIMAT
-
-- Check that the FINS attentuator is working correctly. E.g. `camonitor IN:IMAT:ATTEN:OPEN` returns no errors.
-
-### NDXZOOM
-
-- Ticket 1236: to use the DMS OPI, create a file in the config folder at NDXZOOM\configurations\galil\axes.cmd, with the following content:
-```
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP1:X,mAXIS=MTR0101")
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP1:Y,mAXIS=MTR0102")
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP2:X,mAXIS=MTR0103")
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DISK:BEAMSTOP2:Y,mAXIS=MTR0104")
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STRIP:BEAMSTOP,mAXIS=MTR0105")
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=DETECTORS,mAXIS=MTR0106")
-$(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=BAFFLE,mAXIS=MTR0107")
-```
-
-### MUON Front End
-
-- Ticket 1840: Ensure that the muon front end synoptic opi works. I.e. that macros work correctly with the OPI and IOC; correct if not as per suggestions.
-
-The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate value of the motors in use in the DMS.
+## Summary of all changes
 
 | Ticket | Type  | Change |
-| ------ | ----  | ------------- |
-|  [#1595](https://github.com/ISISComputingGroup/IBEX/issues/1595) | Patch | Fixed a bug whereby new IOC macro values were not immediately being applied to their respective IOCs when the current configuration is edited.  |
-|  [#1717](https://github.com/ISISComputingGroup/IBEX/issues/1717) | Patch | Add precision for TPG readback |
-|  [#1593](https://github.com/ISISComputingGroup/IBEX/issues/1593) | Minor | The SDTest OPI macro `DEV` can now be set from the synoptic editor in the client. |
-|  [#1768](https://github.com/ISISComputingGroup/IBEX/issues/1768) | Patch | RB number selector not coping with accents |
-|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
-|  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
-|  [#1541](https://github.com/ISISComputingGroup/IBEX/issues/1541) | Minor | Modified the layout of the "periods"-tab in experiment setup, so that the window only displays settings relevant to the selected period type / period source (following the layout of the "time channels"-tab) |
-|  [#1551](https://github.com/ISISComputingGroup/IBEX/issues/1551) | Minor | Added labels to the file/table selection controls in experiment setup, to clarify which file is currently loaded and which is selected to change to |
-|  [#1770](https://github.com/ISISComputingGroup/IBEX/issues/1724) | Patch | Fixed a bug which sometimes caused a crash in the Blockserver whilst restarting |
-|  [#1728](https://github.com/ISISComputingGroup/IBEX/issues/1728) | Minor | Updated the McLennan macros and available environment variables to make configuration of axes with multiple controllers easier. |
-|  [#1564](https://github.com/ISISComputingGroup/IBEX/issues/1564) | Minor | Can save a file to disk from the script generator. |
-|  [#1820](https://github.com/ISISComputingGroup/IBEX/issues/1820) | Minor | Runcontrol manger should not hang if run controller does not start. |
-|  [#1655](https://github.com/ISISComputingGroup/IBEX/issues/1655) | Minor | Add units to various values. |
-|  [#1503](https://github.com/ISISComputingGroup/IBEX/issues/1503) | Patch | Create calibrated and uncalibrated Danfysik OPIs. |
-|  [#1692](https://github.com/ISISComputingGroup/IBEX/issues/1692) | Minor | Added extra TEMP and TEMP:SP PVs in Lakeshore336 so blocks work correctly |
-|  [#1410](https://github.com/ISISComputingGroup/IBEX/issues/1410) | Minor | Can no longer appear to edit blocks on read-only instruments. |
-|  [#1725](https://github.com/ISISComputingGroup/IBEX/issues/1725) | Patch | Added underlying infrastructure to support custom McLennan homing routines. |
-|  [#1547](https://github.com/ISISComputingGroup/IBEX/issues/1547) | Patch | Add script server proxy to pickle JSON for NICOS. |
-|  [#1446](https://github.com/ISISComputingGroup/IBEX/issues/1446) | Minor | Configurations are not pushed to git if you are looking at the wrong branch |
-|  [#1603](https://github.com/ISISComputingGroup/IBEX/issues/1603) | Minor | Perspective does not switch to IOC log when configuration is changed. |
-|  [#1727](https://github.com/ISISComputingGroup/IBEX/issues/1727) | Minor | A confirmation dialog will appear if you try and save a configuration with the name of a pre-existing configuration |
-|  [#1727](https://github.com/ISISComputingGroup/IBEX/issues/1727) | Minor | When creating a new configuration, or editing a current one, the configuration cannot be saved with the name of the current configuration. The current configuration can only be modified from the `Edit current configuration` dialog. |
-|  [#1712](https://github.com/ISISComputingGroup/IBEX/issues/1712) | Minor | The client will no longer let you save configs when there are spaces at the end of the name. |
-|  [#1793](https://github.com/ISISComputingGroup/IBEX/issues/1793) | Patch | IOCs are now (re)started in parallel when loading/updating a configuration. This should improve performance, especially for configurations with lots of IOCs. |
-|  [#1812](https://github.com/ISISComputingGroup/IBEX/issues/1812) | Patch| Removed SVN from ConfigVersioncontrol - should have no affect on users |
-|  [#1855](https://github.com/ISISComputingGroup/IBEX/issues/1855) | Patch | Avoid NPE on no PVPrefix set in instrument info. |
-|  [#1847](https://github.com/ISISComputingGroup/IBEX/issues/1847) | Patch | Do not log when motor moves. |
-|  [#1801](https://github.com/ISISComputingGroup/IBEX/issues/1801) | Patch | FINS attenuator read status is a single read to reduce the load on the FINS. |
-|  [#1384](https://github.com/ISISComputingGroup/IBEX/issues/1384) | Patch | Exception message on closing run-control dialog eliminated. |
-|  [#1850](https://github.com/ISISComputingGroup/IBEX/issues/1850) | Patch | When Log messages are no longer overloading the GUI the GUI does not continue to redraw the log table as fast as it can (reduces CPU load). |
-|  [#1356](https://github.com/ISISComputingGroup/IBEX/issues/1356) | Minor | Tidied up validation of description on config dialog. |
-|  [#873](https://github.com/ISISComputingGroup/IBEX/issues/873) | Minor | The show/hide blocks menu now also appears when right clicking on a block and group. |
-|  [#1751](https://github.com/ISISComputingGroup/IBEX/issues/1751) | Minor | Device screens are saved per instrument rather than per configuration |
-|  [#1750](https://github.com/ISISComputingGroup/IBEX/issues/1750) | Minor | The instrument time at the latest data update will now be displayed on the dataweb. |
-|  [#1667](https://github.com/ISISComputingGroup/IBEX/issues/1667) | Minor | Can now view config on read-only instruments. |
-|  [#1344](https://github.com/ISISComputingGroup/IBEX/issues/1344) | Patch | "Help about" version number is resized to match size of number |
-|  [#1738](https://github.com/ISISComputingGroup/IBEX/issues/1738) | Patch | Tidy SFKChopper IOC boot scripts.. |
-|  [#1807](https://github.com/ISISComputingGroup/IBEX/issues/1807) | Minor | Fixed a bug whereby spurious dialogs were created after selecting `Edit block` from the block dashboard on the main view. |
-|  [#1434](https://github.com/ISISComputingGroup/IBEX/issues/1434) | Minor | Changed colour scheme of traces on beam status graph to high contrast colours more suitable for colour blind users. |
-|  [#1618](https://github.com/ISISComputingGroup/IBEX/issues/1618) | Minor | Fixed a bug whereby an IOC wasn't restarted with the block server when the simulation level was changed. |
-|  [#1816](https://github.com/ISISComputingGroup/IBEX/issues/1816) | Minor | Made the component tab the first tab in the edit configuration dialog and moved IOC macros tab directly to the right of the IOCs tab. |
-|  [#1644](https://github.com/ISISComputingGroup/IBEX/issues/1644) | Major | IMPORTANT: this is actually part of release 3.0.0. `EUROTHERM` IOCs have been renamed to `EUROTHRM` for consistency with EPICS 8-character naming to help prevent PV overflow. Eurotherm PVs have been adjusted to the standard format such that `EUROTHERMn` would now be `EUROTHRM_0n`. |
-|  [#1432](https://github.com/ISISComputingGroup/IBEX/issues/1432) | Minor | Made table of motors more suitable for colour-blind users. |
-|  [#1891](https://github.com/ISISComputingGroup/IBEX/issues/1891) | Minor | Simulated motors now respect limits when they are changed during a move. |
-|  [#1856](https://github.com/ISISComputingGroup/IBEX/issues/1856) | Minor | Converted Eurotherm OPI to new format. Added error messages for the calibration and ramp files in case they're not found |
-|  [#1567](https://github.com/ISISComputingGroup/IBEX/issues/1567) | Minor | ScriptGenerator creates actual meaningful genie_python scripts. |
-|  [#1236](https://github.com/ISISComputingGroup/IBEX/issues/1236) | Minor | Added OPI for the ZOOM DMS (detector motion system) |
-|  [#1839](https://github.com/ISISComputingGroup/IBEX/issues/1839) | Minor | Added links to user manual & genie python documentation to weblinks perspective. Added link to user manual to Help menu. |
-|  [#1902](https://github.com/ISISComputingGroup/IBEX/issues/1902) | Minor | Fixed a problem with the way motors were displayed in the motors perspective. |
-|  [#1777](https://github.com/ISISComputingGroup/IBEX/issues/1777) | Patch | Fixed bug where PV values would be deleted when any key was pressed |
-|  [#1862](https://github.com/ISISComputingGroup/IBEX/issues/1862) | Minor | Added keyboard shortcuts for the perspectives. |
-|  [#1578](https://github.com/ISISComputingGroup/IBEX/issues/1578) | Minor | Added method to genie python to get pv prefix, also additional parameter in get/set pv |
-|  [#1233](https://github.com/ISISComputingGroup/IBEX/issues/1233) | Minor | Add OPI for MuonFE polariser, guide and collimisation device. |
-|  [#1917](https://github.com/ISISComputingGroup/IBEX/issues/1917) | Minor | The Pixelman OPI is now accessible from the client and the OPI has been updated to the current style guidelines. |
-|  [#1925](https://github.com/ISISComputingGroup/IBEX/issues/1925) | Patch | Fixed an internal exception caused by saving a synoptic before the synoptic perspective has been opened. |
-|  [#1836](https://github.com/ISISComputingGroup/IBEX/issues/1836) | Minor | Moved Active MQ into it's own repository. |
-|  [#1870](https://github.com/ISISComputingGroup/IBEX/issues/1870) | Minor | Fixed bug in synoptic editor where READ/WRITE option was not being properly selected |
-|  [#1878](https://github.com/ISISComputingGroup/IBEX/issues/1878) | Minor | The device screens perspective will pop up an error if the user tries to open a device screen without a target. |
-|  [#1872](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Create a sensible error page for the web interface when it is unable to connect. |
-|  [#1895](https://github.com/ISISComputingGroup/IBEX/issues/1895) | Major | IMPORTANT: this is actually part of release 3.0.0. The `MK3CHOPPER_01` IOC has been renamed to `MK3CHOPR_01` for consistency with EPICS 8-character naming to help prevent PV overflow. |
-|  [#1358](https://github.com/ISISComputingGroup/IBEX/issues/1358) | Minor | Minor refactor of instrument switching code, should cause no behaviour change. |
-|  [#1930](https://github.com/ISISComputingGroup/IBEX/issues/1930) | Minor | Make device screens available by default. |
-|  [#1806](https://github.com/ISISComputingGroup/IBEX/issues/1806) | Patch | Close activeMQ connection to instrument in alarm perspective on switch instruments. |
-|  [#1932](https://github.com/ISISComputingGroup/IBEX/issues/1932) | Patch | Fixed a bug where synoptic menu items were not being disabled at startup. |
-|  [#1933](https://github.com/ISISComputingGroup/IBEX/issues/1933) | Patch | Removed some console messages in GUI startup. |
-|  [#1530](https://github.com/ISISComputingGroup/IBEX/issues/1530) | Minor | Added a function for finding a free port and added it to the Julabo. |
-|  [#1938](https://github.com/ISISComputingGroup/IBEX/issues/1938) | Minor | Fix a bug where the Kepco IOC wouldn't start in recsim mode. |
-|  [#1939](https://github.com/ISISComputingGroup/IBEX/issues/1939) | Patch | Fix a units error in the Kepco IOC. |
-|  [#1263](https://github.com/ISISComputingGroup/IBEX/issues/1263) | Minor | Add a get_version() command to genie python and display the current version on startup. |
-|  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Major | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
-|  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
-|  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
-|  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
-|  [#1967](https://github.com/ISISComputingGroup/IBEX/issues/1967) | Minor | Fixed bug in getting local PV in genie python |
-|  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
-|  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
-|  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Addes volumetric rig emulator, added lewis to genie_python, and removed plankton from sub modules |
-|  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
-|  [#1840](https://github.com/ISISComputingGroup/IBEX/issues/1840) | Patch | Update OPI for muon front end. |
-|  [#1940](https://github.com/ISISComputingGroup/IBEX/issues/1940) | Minor | Added java version and path to the Help->About menu |
-|  [#1941](https://github.com/ISISComputingGroup/IBEX/issues/1941) | Minor | The JRE is now bundled with the client |
-|  [#1981](https://github.com/ISISComputingGroup/IBEX/issues/1981) | Minor | Fixed a bug where the syntax `cset("block_name", value, wait=True)` wasn't allowed by genie_python |
-|  [#1906](https://github.com/ISISComputingGroup/IBEX/issues/1905) | Patch | Made a script to check formatting of new OPIs. |
-|  [#1969](https://github.com/ISISComputingGroup/IBEX/issues/1969) | Patch | Minor rework of the ordering of queries sent to the Eurotherm |
-|  [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826) | Minor | Added Keithley 2400 Source Meter IOC, OPI and emulator |
-|  [#1990](https://github.com/ISISComputingGroup/IBEX/issues/1990) | Minor | Add galil special move command for MUONFE |
-|  [#2011](https://github.com/ISISComputingGroup/IBEX/issues/2011) | Minor | Rename Keithly |
+| ------ | ------| ------------- |
+|  [#1814](https://github.com/ISISComputingGroup/IBEX/issues/1814) | Patch | Corrected a bug where the upper/lower limit icons in the motors perspective were highlighted the wrong way around (e.g. upper limit icon highlighted when motor at lower limit) |
+|  [#1238](https://github.com/ISISComputingGroup/IBEX/issues/1238) | Minor | Add GUI for the ZOOM sample stack |
+|  [#1804](https://github.com/ISISComputingGroup/IBEX/issues/1804) | Minor | Overhauled IOC adding/editing process |
+|  [#2044](https://github.com/ISISComputingGroup/IBEX/issues/2044) | Patch | Updated McLennan velocity macro description so that the units are in "units/s" rather than "mm/s" since the length unit is variable depending on the other macros |
+|  [#2056](https://github.com/ISISComputingGroup/IBEX/issues/2056) | Patch | Monitor spectrum numbers up to 1 million can now be set via the client. The previous limit was 100. |
+|  [#2007](https://github.com/ISISComputingGroup/IBEX/issues/2007) | Patch | Component dependencies update correctly when component is added to multiple configs |
+|  [#2006](https://github.com/ISISComputingGroup/IBEX/issues/2006) | Minor | Added component details to config editing backend |
+|  [#2031](https://github.com/ISISComputingGroup/IBEX/issues/2031) | Patch | Fixed bug where component names were not being copied to save dialog. |
+|  [#1756](https://github.com/ISISComputingGroup/IBEX/issues/1756) | Minor | Connected NICOS to the GUI backend. |
+|  [#2049](https://github.com/ISISComputingGroup/IBEX/issues/2049) | Minor | Removed the selection of default synoptic for components in the GUI |
+|  [#2077](https://github.com/ISISComputingGroup/IBEX/issues/2077) | Patch| Add missing activemq and nicos plugins | |
+|  [#1229](https://github.com/ISISComputingGroup/IBEX/issues/1229) | Patch | Updated GUI to CS-Studio 3.3.11 |
+|  [#1987](https://github.com/ISISComputingGroup/IBEX/issues/1987) | Patch | Fixed an issue where the motor details view didn't get scrollbars. |
+|  [#1749](https://github.com/ISISComputingGroup/IBEX/issues/1749) | Minor | Make genie python's `g` available by default. |
+|  [#1666](https://github.com/ISISComputingGroup/IBEX/issues/1666) | Patch | Edit default instrument script to be in line with #1749. |
+|  [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827) | Minor | Added support for CCD100 |
+|  [#2075](https://github.com/ISISComputingGroup/IBEX/issues/2075) | Minor| Add TS1 only option to genie_python. |
+|  [#2091](https://github.com/ISISComputingGroup/IBEX/issues/2091) | Minor| Update epics seq to 2.1.21. |
+|  [#2050](https://github.com/ISISComputingGroup/IBEX/issues/2050) | Minor| Update epics asyn to 4.30. |
+|  [#2092](https://github.com/ISISComputingGroup/IBEX/issues/2092) | Minor| Update Stream Device to 2.7.7. |
+|  [#2076](https://github.com/ISISComputingGroup/IBEX/issues/2076) | Minor | Add option for ts1 only timing source to GUI. |
+|  [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) | Patch | Fixed a bug which meant TPG300 02 and 03 wouldn't start. |
+|  [#2003](https://github.com/ISISComputingGroup/IBEX/issues/2003) | Minor | Add OpenSSL for curl. |
+|  [#2100](https://github.com/ISISComputingGroup/IBEX/issues/2100) | Minor | Add AreaDetector for DAE. |
+|  [#1961](https://github.com/ISISComputingGroup/IBEX/issues/1961) | Minor | Fixed a bug which caused the coloured borders around blocks to slip out of place |
+|  [#2079](https://github.com/ISISComputingGroup/IBEX/issues/2079) | Minor | CA Channel error messages will no longer be printed in the console when trying to connect to a PV that does not exist. The genie_python error `ERROR: PV MY_PV does not exist` will still be printed as before. |
+|  [#2059](https://github.com/ISISComputingGroup/IBEX/issues/2059) | Minor | Added a title to the PV selector dialog. |
+|  [#1973](https://github.com/ISISComputingGroup/IBEX/issues/1973) | Minor | When sorting a list of device screens, the sort is now case insensitive (e.g. `a` comes before `B`) |
+|  [#2057](https://github.com/ISISComputingGroup/IBEX/issues/2057) | Patch | Make error messages when naming configs/pvs etc more intuitive |
+|  [#1979](https://github.com/ISISComputingGroup/IBEX/issues/1979) | Minor | Allow LVDCOM Options to be set on 3D magnet |
+|  [#1854](https://github.com/ISISComputingGroup/IBEX/issues/1854) | Patch | GUI icon is now transparent |
+|  [#1952](https://github.com/ISISComputingGroup/IBEX/issues/1952) | Minor | lvDCOM flag to wait for labview. |
+|  [#2048](https://github.com/ISISComputingGroup/IBEX/issues/2048) | Minor | Descriptions now accompany each of the IOCs in the IOC and configuration editor dialogs. |
+|  [#1985](https://github.com/ISISComputingGroup/IBEX/issues/1985) | Minor | Fix a GUI freeze during log message searches |
+|  [#2135](https://github.com/ISISComputingGroup/IBEX/issues/2135) | Patch | Fix a resource leak causing one thread to use an entire core's worth of CPU |
+|  [#2096](https://github.com/ISISComputingGroup/IBEX/issues/2096) | Minor | Allow multiple build architectures in same source tree. |
+|  [#2087](https://github.com/ISISComputingGroup/IBEX/issues/2087) | Patch | Fix an issue where the log messages did not switch when the instrument is switched |
+|  [#2074](https://github.com/ISISComputingGroup/IBEX/issues/2074) | Patch | Refactored synoptic code to try and fix a number of errors. Already included as part of release 3.1.1 |
+|  [#1695](https://github.com/ISISComputingGroup/IBEX/issues/1695) | Minor | Auto-generate lvDCOM files from SECI blocks. |
+|  [#2016](https://github.com/ISISComputingGroup/IBEX/issues/2016) | Minor | Java path in about dialog now wraps |
+|  [#1752](https://github.com/ISISComputingGroup/IBEX/issues/1752) | Minor | Add ability to store device screens locally as well as remotely. |
+|  [#1949](https://github.com/ISISComputingGroup/IBEX/issues/1949) | Patch | Fix typos in startup scripts. |
+|  [#2026](https://github.com/ISISComputingGroup/IBEX/issues/2026) | Minor | Add DAE3 parallel running. |
+|  [#2150](https://github.com/ISISComputingGroup/IBEX/issues/2150) | Patch | Fixed bug where IOC macros could not be edited. |
+|  [#2175](https://github.com/ISISComputingGroup/IBEX/issues/2175) | Minor | Change published install kit root. |
+|  [#1946](https://github.com/ISISComputingGroup/IBEX/issues/1946) | Patch | Fixed a potential deadlock during startup |
+|  [#2125](https://github.com/ISISComputingGroup/IBEX/issues/2125) | Patch | Removed redundant message on the save synoptic and save config dialogs. |
+|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Fixed the McLennan IOC so that it can support multiple axes on the same crate |
+|  [#1875](https://github.com/ISISComputingGroup/IBEX/issues/1875) | Minor | Replaced McLennan `MRES` macro with `MSTP`. The latter is the number of motor pulses per real-world unit. The relation will typically be `MSTP=1/MRES` |
+|  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Patch | Fixed a bug where if one McLennan axis was set to open loop mode then it would apply to all axes on that controller |
+|  [#2000](https://github.com/ISISComputingGroup/IBEX/issues/2000) | Minor | Added the ability to select from a number of homing modes |
+|  [#2071](https://github.com/ISISComputingGroup/IBEX/issues/2071) | Minor | Rewrite ALF's goniometer OPI in CSS. |
+|  [#2156](https://github.com/ISISComputingGroup/IBEX/issues/2156) | Patch | Fixed bug where IOC macros could not be set |
+|  [#2021](https://github.com/ISISComputingGroup/IBEX/issues/2021) | Minor | The jog buttons in the motor OPI are now toggles |
+|  [#1758](https://github.com/ISISComputingGroup/IBEX/issues/1758) | Minor | Convert lakeshore 336 OPI to new style |
+|  [#2045](https://github.com/ISISComputingGroup/IBEX/issues/2045) | Minor | Allow Keithley 2400 general input reads/writes to function independently. |
+|  [#2193](https://github.com/ISISComputingGroup/IBEX/issues/2193) | Minor| Build EPICS_UTILS with Jenkins |
+|  [#1843](https://github.com/ISISComputingGroup/IBEX/issues/1843) | Minor | Added support for a NANODAC device |
+|  [#2161](https://github.com/ISISComputingGroup/IBEX/issues/2161) | Patch | Add logging to PVManager to try to catch the cause of the blank IOC list |
+|  [#2001](https://github.com/ISISComputingGroup/IBEX/issues/2001) | Minor | Improved feedback when attempting to delete components that are used in configurations. |
+|  [#1364](https://github.com/ISISComputingGroup/IBEX/issues/1364) | Patch | Script Server: Send a script to NICOS from the GUI |
+|  [#1846](https://github.com/ISISComputingGroup/IBEX/issues/1846) | Minor | Add run diagnostics 2 IOC support |
+|  [#2124](https://github.com/ISISComputingGroup/IBEX/issues/2124) | Minor| Allowed multiple devices to be deleted in the device screens |
+|  [#1766](https://github.com/ISISComputingGroup/IBEX/issues/1766) | Patch | Ampersands can now be set to the DAE title/users |
+|  [#2210](https://github.com/ISISComputingGroup/IBEX/issues/2210) | Minor | Add stubs for the PLC so that it is easier to update post-release. |
+|  [#2098](https://github.com/ISISComputingGroup/IBEX/issues/1846) [#2219](https://github.com/ISISComputingGroup/IBEX/issues/2219) | Minor | Add LinMot motor support |
+|  [#2083](https://github.com/ISISComputingGroup/IBEX/issues/2083) | Minor | Add support for the jaw set on polaris |
+|  [#2082](https://github.com/ISISComputingGroup/IBEX/issues/2082) | Major | Add support for access security |
+|  [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | Minor | Add MK2 chopper support |
+|  [#2172](https://github.com/ISISComputingGroup/IBEX/issues/2172) | Minor | IOC macro text now updates better |
+|  [#2176](https://github.com/ISISComputingGroup/IBEX/issues/2176) | Minor | Create an OPI for a single Mk3 chopper |
+|  [#2052](https://github.com/ISISComputingGroup/IBEX/issues/2052) | Minor | Change controls for selecting spectra number/period from text field to spinner |
+|  [#2227](https://github.com/ISISComputingGroup/IBEX/issues/2227) | Patch | Sort configs list case insensitively |
+|  [#1884](https://github.com/ISISComputingGroup/IBEX/issues/1884) | Minor | Added a check for duplicate blocks when adding components to a config |
+|  [#2144](https://github.com/ISISComputingGroup/IBEX/issues/2144) | Patch | Fixed bug where disconnected runtime PV was crashing website |
+|  [#1996](https://github.com/ISISComputingGroup/IBEX/issues/1996) | Patch | Updated genie_python to Lewis 1.0.2 |
+|  [#1698](https://github.com/ISISComputingGroup/IBEX/issues/1698) | Minor | Updated the script checker to check for 'g' and 'inst' on genie_python on the IBEX GUI |
+|  [#2104](https://github.com/ISISComputingGroup/IBEX/issues/2104) | Minor | Restart stuck block archiver on BEGIN |
+|  [#2232](https://github.com/ISISComputingGroup/IBEX/issues/2232) | Patch | Ensure that scripting and alarms perspectives close and reopen on instrument switch |
+|  [#2221](https://github.com/ISISComputingGroup/IBEX/issues/2221) | Patch | Add interest field to eurotherm autotune |
+|  [#2110](https://github.com/ISISComputingGroup/IBEX/issues/2110) | Minor | lvDCOM IOC wrapper for Stress Rig vi |
+|  [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) | Minor | lvDCOM OPI |
+|  [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | Minor | Add Neocera LTC21 device support |
+|  [#1235](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add DAE areaDetector support for ZOOM |
+|  [#2238](https://github.com/ISISComputingGroup/IBEX/issues/1235) | Minor | Add ad_kafka_interface for data streaming |
+|  [#2023](https://github.com/ISISComputingGroup/IBEX/issues/2023) | Patch | Fix an infrequent crash of the DAE perspective |
+|  [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173) | Minor | Added device support for rotating sample changer |
 
+Change Types: 
 
-# What components have been changed
-
-1. TPG
-1. SDTEST
-1. Experiment Details (RB Numbers)
-1. Blockserver
-1. McLennan
-1. Eurotherm
-1. IOC started in parrallel on load
-1. Motor logging
-1. FINS
-1. SKFChopper
-1. ActiveMQ (Logging and alarms)
-1. Instrument Switching
-1. Kepco
+* Major - Backward compatible breaking change
+* Minor - Change in API/functionality
+* Patch - Bug fix no change in functionality
