@@ -24,7 +24,7 @@ Follow the test procedure when setting up the Jaws.
 ### All instruments
 
 - Ticket 2004:
-   Update the installed version of MySQL to 5.7.17 using the instructions on the [deployment page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Deployment-on-an-Instrument-Control-PC).
+   Update the installed version of MySQL using the instructions on the [deployment page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Deployment-on-an-Instrument-Control-PC).
 
 - Ticket 1749:
     Genie python should now be imported as `g` by default. Existing scripts can have `from genie_python import genie as g` removed, but check that they still work after this change.
