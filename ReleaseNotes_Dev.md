@@ -25,6 +25,7 @@
 |  [#1355](https://github.com/ISISComputingGroup/IBEX/issues/1355) | Minor | IOCs from component are added to config when component is added |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2182](https://github.com/ISISComputingGroup/IBEX/issues/2182) | Patch | Fix bugs in the synoptic regarding how it handles groups and the DAE |
+|  [#2248](https://github.com/ISISComputingGroup/IBEX/issues/2248) | Minor | Add HRPD to the standard instrument list |
 
 Change Types: 
 
