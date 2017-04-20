@@ -10,15 +10,15 @@ There should be two people on each team, if possible we should try and have this
 
 The timetable for the sprint ending XXX is:
 
-Instrument Scientists Team | IBEX Demo Team       | Date/Time
--------------------------- | -------------------  | ---------------
-ALF                        | Thomas, Adrian       |
-IMAT                       | Tom                  |
-IRIS                       | Adrian               |
-LARMOR                     | Freddie, Tom         |
-MUONFE                     | John, Thomas         |
-VESUVIO                    | John, Dom, Morgan    |
-ZOOM                       | Dom                  |
+Instrument Scientists Team | IBEX Demo Team        | Date/Time
+-------------------------- | --------------------- | ---------------
+ALF                        | Thomas, Adrian        |
+IMAT                       | Tom                   |
+IRIS                       | Adrian                |
+LARMOR                     | Freddie, Tom          |
+MUONFE                     | John, Thomas, Kathryn |
+VESUVIO                    | John, Dom, Morgan     |
+ZOOM                       | Dom, Kathryn          |
 
 
 # Change List which could be demoed
