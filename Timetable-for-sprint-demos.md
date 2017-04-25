@@ -13,7 +13,7 @@ The timetable for the sprint ending XXX is:
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        | Thomas, Adrian        |
-IMAT                       | Tom                   |
+IMAT                       | Tom, Thomas           |
 IRIS                       | Adrian                |
 LARMOR                     | Freddie, Tom          |
 MUONFE                     | John, Thomas, Kathryn |
