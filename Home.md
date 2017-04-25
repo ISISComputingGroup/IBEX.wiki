@@ -14,7 +14,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [3.1.0](Release-Notes-v3.1.0) | None |
-[[IMAT|IMAT-Instrument-Details]]                 | [3.1.0](Release-Notes-v3.1.0) | None |
+[[IMAT|IMAT-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [3.1.0](Release-Notes-v3.1.0) | TPG300_02 fixed [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) |
 [[LARMOR|LARMOR-Instrument-Details]]             | [3.1.0](Release-Notes-v3.1.0) | TPG300_02 fixed [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)   |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [3.1.0](Release-Notes-v3.1.0) | This is currently using a version from a build to aid with testing motion control requirements, and a hot fix for the Genesys PSUs to ensure connection|
