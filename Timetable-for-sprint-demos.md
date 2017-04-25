@@ -14,11 +14,11 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        | Thomas, Adrian        |
 IMAT                       | Tom, Thomas, Matt     |
-IRIS                       | Adrian, Matt          |
+IRIS                       | Adrian, Matt, Chris   |
 LARMOR                     | Freddie, Tom          |
 MUONFE                     | John, Thomas, Kathryn |
 VESUVIO                    | John, Dom, Morgan     |
-ZOOM                       | Dom, Kathryn          |
+ZOOM                       | Dom, Kathryn, Chris   |
 
 
 # Change List which could be demoed
