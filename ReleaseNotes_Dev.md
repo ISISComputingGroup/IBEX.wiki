@@ -67,6 +67,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |  [#2248](https://github.com/ISISComputingGroup/IBEX/issues/2248) | Minor | Add HRPD to the standard instrument list |
+|  [#2249](https://github.com/ISISComputingGroup/IBEX/issues/2249) | Patch | Fix install genie python |
 
 Change Types: 
 
