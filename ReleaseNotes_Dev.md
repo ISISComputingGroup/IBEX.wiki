@@ -26,6 +26,7 @@
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2182](https://github.com/ISISComputingGroup/IBEX/issues/2182) | Patch | Fix bugs in the synoptic regarding how it handles groups and the DAE |
 |  [#2252](https://github.com/ISISComputingGroup/IBEX/issues/2252) | Minor | Add POLARIS to the standard instrument list |
+|  [#2254](https://github.com/ISISComputingGroup/IBEX/issues/2254) | Minor | Fixed some bugs in the device screens properties table |
 
 Change Types: 
 
