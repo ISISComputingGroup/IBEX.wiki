@@ -21,10 +21,10 @@ Instrument Details | Currently Running  | Notes
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [3.2.0](Release-Notes-v3.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
  **Test** |||
- DEMO                        | [3.1.0](Release-Notes-v3.1.0)| None |
- NDXIRISTEST                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
- NDXIRISTEST1                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
- NDXIRISTEST2                 | [3.1.0](Release-Notes-v3.1.0)| config not pushed to git |
+ DEMO                        | [3.2.0](Release-Notes-v3.2.0)| None |
+ NDXTEST1                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
+ NDXTEST2                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
+ HRPDTEST                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
 [[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
