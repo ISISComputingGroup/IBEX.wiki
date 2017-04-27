@@ -14,6 +14,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [3.2.0](Release-Notes-v3.2.0) | None |
+[[HRPD|HRPD-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | Awaiting sample changer hotfix [#2241] |
 [[IMAT|IMAT-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | TPG300_02 fixed [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) |
 [[LARMOR|LARMOR-Instrument-Details]]             | [3.2.0](Release-Notes-v3.2.0) | None |
@@ -34,7 +35,6 @@ Instrument Details | Currently Running  | Notes
 [[EMMA|EMMA-Instrument-Details]]             | *not currently running IBEX* | None |
 [[ENGIN-X|ENGIN-X-Instrument-Details]]             | *not currently running IBEX* | None |
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
-[[HRPD|HRPD-Instrument-Details]]             | *not currently running IBEX* | None |
 [[MAPS|MAPS-Instrument-Details]]             | *not currently running IBEX* | None |
 [[MERLIN|MERLIN-Instrument-Details]]             | *not currently running IBEX* | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | *not currently running IBEX* | None |
