@@ -19,7 +19,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ??? | ??? | 3 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ??? | ??? | 2 x collimators |  |  | [see Collimators note](#noteCollimators)
 xxxx | 5-axis Sample Positioning System | | | [#435](https://github.com/ISISComputingGroup/IBEX/issues/435) | [see Sample Positioning System note](#noteSampleStack)
-[Cybaman](http://www.cybamantech.co.uk/) | 3-axis Sample Positioning System |  |  |  | [see Cyberman Positioning System note](#noteCyberman)
+[Cybaman](http://www.cybamantech.co.uk/) | 3-axis Sample Positioning System |  |  |  | [see Cybaman Positioning System note](#noteCybaman)
 xxxx | xxxx | ISIS Vacuum System | N/A |  | Analog only.  No computer control.
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 [Instron](http://www.instron.co.uk/) | Stress Rig | xxxx | GPIB | [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) - [#2116](https://github.com/ISISComputingGroup/IBEX/issues/2116) | [see Stress Rig note](#noteStressRig)
