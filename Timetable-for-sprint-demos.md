@@ -15,7 +15,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 ALF                        | Adrian, David, Gareth |
 IMAT                       | Tom, Thomas, Matt     | 25/4/17 (done)
 IRIS                       | Adrian, Matt, Chris   |
-LARMOR                     | Freddie, Tom          | 28/4/17 (??)
+LARMOR                     | Freddie, Tom          | 28/4/17 (done)
 MUONFE                     | John, Kathryn         | Not Updating this time
 VESUVIO                    | John, Dom, Morgan     |
 ZOOM                       | Dom, Kathryn, Chris   | 27/4/17
