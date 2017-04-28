@@ -14,13 +14,15 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [3.2.0](Release-Notes-v3.2.0) | None |
-[[HRPD|HRPD-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | Awaiting sample changer hotfix [#2241](https://github.com/ISISComputingGroup/IBEX/issues/2241) |
+[[HRPD|HRPD-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | Has a hotfix described in https://github.com/ISISComputingGroup/EPICS-ioc/pull/140 |
 [[IMAT|IMAT-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | TPG300_02 fixed [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063) |
 [[LARMOR|LARMOR-Instrument-Details]]             | [3.2.0](Release-Notes-v3.2.0) | None |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [3.1.0](Release-Notes-v3.1.0) | This is currently using a version from a build to aid with testing motion control requirements, and a hot fix for the Genesys PSUs to ensure connection. This will not be updated to 3.2.0 but will be updated to the next release version after that|
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [3.2.0](Release-Notes-v3.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
+[[POLARIS|POLARIS-Instrument-Details]]           | [3.2.0](Release-Notes-v3.2.0) | Has a hotfix described in https://github.com/ISISComputingGroup/EPICS-ioc/pull/140 |
+
  **Test** |||
  DEMO                        | [3.2.0](Release-Notes-v3.2.0)| None |
  NDXTEST1                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
@@ -37,7 +39,6 @@ Instrument Details | Currently Running  | Notes
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
 [[MAPS|MAPS-Instrument-Details]]             | *not currently running IBEX* | None |
 [[MERLIN|MERLIN-Instrument-Details]]             | *not currently running IBEX* | None |
-[[POLARIS|POLARIS-Instrument-Details]]           | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
 
