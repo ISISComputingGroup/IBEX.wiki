@@ -20,6 +20,11 @@ ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 ISIS |  | YZ Table | [see Galil note](#noteGalil) |  | [see YZ Table note](#noteYZTable)
 ISIS |  | Rotation Stage | [see Galil note](#noteGalil) |  | [see RotationStage note](#noteRotationStage)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | #212 |[see CAEN HT note](#noteCAENHT)
+
+The following items are on EMMA's wish-list.  They are items for the future (i.e. support is not required until such times as the individual items can be procured).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 [CAEN](http://www.caen.it/csite/HomePage.jsp) |   | Digitiser | Ethernet |  |[see CAEN Digitiser note](#noteCAENDigitiser)
 Acqiris |  | Digitiser | RS-232 | | [see Acqiris Digitiser note](#noteAcqirisDigitiser)
 NI |  | Digitiser | RS-232 | | [see NI Digitiser note](#noteNIDigitiser)
