@@ -36,8 +36,13 @@ Devices controlled by Galil: [Eulerian Cradle](http://www.xhuber.de/en/product-g
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-1. One dual-axis McLennan is used to control both the forwardscattering and backscattering foils (one set of foils per axis)
-2. Another single-axis McLennan is used to control one of the following devices at a time: the Uranium Foil, Rotating centre-stick, EVS Rotating centre-stick, McLennan-Newport Rotation Stage, MAPS CCR, PRISMA Omega Centre Stick, etc
+1. The motors are set up in the following setup:
+    1. MTR0101: Forward scattering foil, left
+    1. MTR0102: Forward scattering foil, right
+    1. MTR0201: Uranium foil
+    1. MTR0202: Backward scattering foil
+1. The single axis McLennan (currently Uranium foil) may be used to control one of the following other devices at a time: Rotating centre-stick, EVS Rotating centre-stick, McLennan-Newport Rotation Stage, MAPS CCR, PRISMA Omega Centre Stick, etc
+1. The backward scattering foil is linked to hardware interlocks. If the cabin is open, the shutter can't be moved. In these cases, it will report being at either an upper or lower limit.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
