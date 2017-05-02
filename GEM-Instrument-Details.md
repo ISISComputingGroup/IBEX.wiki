@@ -25,7 +25,7 @@ Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see
 ISIS | GEM-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS | GEM Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer
-MKS | PDR2000 | Pressure Transducer | RS-232 | see [#1406](https://github.com/ISISComputingGroup/IBEX/issues/1406) | 
+MKS | PDR2000 | Pressure Transducer | RS-232 | | see [#1406](https://github.com/ISISComputingGroup/IBEX/issues/1406) and [#1620](https://github.com/ISISComputingGroup/IBEX/issues/1620)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS |
 
 
