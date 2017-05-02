@@ -21,7 +21,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
-   |   | Closed Cycle Refrigerator | | | [see CCR note](#noteCCR)
+   |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
 ISIS | GEM-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS | GEM Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer. See [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173)
