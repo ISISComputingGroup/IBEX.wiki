@@ -3,9 +3,10 @@
 The purpose of this page is two-fold:
 1. to collect proposals for strategic ideas - major new features or developments of IBEX
 1. to collect suggestions, opinions, comments on those ideas 
-   * pros v cons?, 
-   * should we do them sooner or later?,  
-   * how might they be implemented?, 
+   * pros v cons
+   * risks & benefits
+   * should we do them sooner or later?  
+   * how might they be implemented?
    * are there any pitfalls we need to avoid?, etc.
 
 Please add your contributions to the relevant sections below.  If you add a new strategic idea, please also add it to the table of Contents.
