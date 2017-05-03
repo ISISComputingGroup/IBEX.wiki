@@ -2,12 +2,26 @@ Welcome to the IBEX wiki!
 
 These pages are used to document information about the IBEX project (formerly known as the Instrument Control Project) at ISIS.  If you are looking for information about developing for or with IBEX, please consult the [IBEX Developer's Manual](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki).  If you are looking for the IBEX user manual or related end-user documentation, please consult the [IBEX User Manual](https://github.com/ISISComputingGroup/ibex_user_manual/wiki).
 
+<a name="tocContents"></a>
+## Contents ##
+1. [Project Vision](#tocVision)
+1. [Instrument Migration Plan](#tocMigrationPlan)
+1. [Releases](#tocInstrumentInfo)
+1. [Sprint Demos](#tocReleases)
+1. [Sprint Demos](#tocSprintDemos)
+1. [Information about Specific Instrument Devices](#tocSpecificDevices)
+
+<a name="tocVision"></a>
 ## Project Vision ##
-The objective of the IBEX/ICP project is to create a new control system for the neutron & muon instruments at ISIS.  The new control system will employ a modern, layered and distributed architecture, enabling the development of loosely-coupled client and server applications.  Device control and business logic will reside in the server applications.  The new control system, called IBEX, will be based on EPICS and related technologies.  In due course, IBEX will replace SECI, the current instrument control system used at ISIS.
+The objective of the IBEX/ICP project is to create a new control system for the neutron & muon instruments at ISIS.  The new control system will employ a modern, layered and distributed architecture, enabling the development of loosely-coupled client and server applications.  Device control and business logic will reside in the server applications.  The new control system, called IBEX, will be based on EPICS and related technologies.  In due course, IBEX will replace SECI, the current instrument control system used at ISIS.<br>
+[Return to Contents](#tocContents)
 
+<a name="tocMigrationPlan"></a>
 ## Instrument Migration Plan ##
-The [[Instrument Migration Plan|Instrument-Migration-Plan]] page describes the current plan for migrating instruments from SECI to IBEX.
+The [[Instrument Migration Plan|Instrument-Migration-Plan]] page describes the current plan for migrating instruments from SECI to IBEX.<br>
+[Return to Contents](#tocContents)
 
+<a name="tocInstrumentInfo"></a>
 ## Instrument Information ##
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
@@ -41,7 +55,10 @@ Instrument Details | Currently Running  | Notes
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
 
-## Releases
+[Return to Contents](#tocContents)
+
+<a name="tocReleases"></a>
+## Releases ##
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
@@ -60,13 +77,20 @@ Instrument Details | Currently Running  | Notes
 | [2d6c5ca](https://github.com/ISISComputingGroup/EPICS/tree/2d6c5ca)  | 01/06/2016  | BUILD 1151 | | |   |
 | V0.0.0 | Development | | | | [Release Notes Dev](ReleaseNotes_Dev) |
 
-## Sprint Demos
+[Return to Contents](#tocContents)
 
-[Timetable for sprint demos](Timetable-for-sprint-demos)
+<a name="tocSprintDemos"></a>
+## Sprint Demos ##
 
+[Timetable for sprint demos](Timetable-for-sprint-demos)<br>
+[Return to Contents](#tocContents)
+
+<a name="tocSpecificDevices"></a>
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
 
 1. [Two Tier Sample Changer](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger)
 1. [Motion Control: Set Points & Limits](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control)
 1. [ALF Goniometer Axes](https://github.com/ISISComputingGroup/IBEX/wiki/ALF-Goniometer-Axes)
+
+[Return to Contents](#tocContents)
