@@ -21,6 +21,7 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [EPICS 3.15](#tocEPICS315)
 1. [Visual Studio 2015/2017](#tocVS2015)
 1. [Blockserver Protocol](#tocBlockserverProtocol)
+1. [Mantid-IBEX Interactions](#tocMantidIBEX)
 
 
 <a name="tocEPICSreadonly"></a>
@@ -70,5 +71,14 @@ As Visual Studio evolves, we need to keep up with new editions.  We should consi
 <a name="tocBlockserverProtocol"></a>
 ## Changing client -> blockserver protocol ##
 Changing client -> blockserver protocol (is JSON over CA getting a bit restrictive?)
+
+<br>[Return to Contents](#tocContents)
+
+<a name="tocMantidIBEX"></a>
+## Provide better interaction between Mantid and IBEX ##
+We should work with Mantid and Instrument Scientists to find ways of using scripts to interact with both bits of software. A preliminary meeting came up with the following usecases:
+1. Taking data until a sufficient signal to noise ratio has been reached in a peak. (useful for express runs)
+1. Taking course scans across a state change then going back to take finer detail around the precise change
+1. Automating the ALF workflow, (take data and rotate sample until peaks are found)
 
 <br>[Return to Contents](#tocContents)
