@@ -5,15 +5,21 @@ These pages are used to document information about the IBEX project (formerly kn
 <a name="tocContents"></a>
 ## Contents ##
 1. [Project Vision](#tocVision)
+1. [Future Ideas](#tocFutureIdeas)
 1. [Instrument Migration Plan](#tocMigrationPlan)
-1. [Releases](#tocInstrumentInfo)
-1. [Sprint Demos](#tocReleases)
+1. [Instrument Information](#tocInstrumentInfo)
+1. [Releases](#tocReleases)
 1. [Sprint Demos](#tocSprintDemos)
 1. [Information about Specific Instrument Devices](#tocSpecificDevices)
 
 <a name="tocVision"></a>
 ## Project Vision ##
 The objective of the IBEX/ICP project is to create a new control system for the neutron & muon instruments at ISIS.  The new control system will employ a modern, layered and distributed architecture, enabling the development of loosely-coupled client and server applications.  Device control and business logic will reside in the server applications.  The new control system, called IBEX, will be based on EPICS and related technologies.  In due course, IBEX will replace SECI, the current instrument control system used at ISIS.<br>
+[Return to Contents](#tocContents)
+
+<a name="tocFutureIdeas"></a>
+## Future Ideas ##
+The [[Future Ideas|Future-Ideas]] page collects ideas, suggestions and discussion points for things we might do in the future.  Please add your own ideas as well as your comments, observations & suggestions for ideas proposed by others.<br>
 [Return to Contents](#tocContents)
 
 <a name="tocMigrationPlan"></a>
