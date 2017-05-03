@@ -2,7 +2,13 @@
 
 The purpose of this page is two-fold:
 1. to collect proposals for strategic ideas - major new features or developments of IBEX
-1. to collect suggestions, opinions, comments on those ideas - are they good ideas?, should we do them sooner or later?,  how might they be implemented?, are there any pitfalls we need to avoid?, etc.
+1. to collect suggestions, opinions, comments on those ideas 
+   * are they good ideas?, 
+   * should we do them sooner or later?,  
+   * how might they be implemented?, 
+   * are there any pitfalls we need to avoid?, etc.
+
+Please add your contributions to the relevant sections below.  If you add a new strategic idea, please also add it to the table of Contents.
 
 <a name="tocContents"></a>
 ## Contents ##
@@ -29,37 +35,37 @@ Moving to Eclipse v4
 [Return to Contents](#tocContents)
 
 <a name="tocLoggingFramework"></a>
-## Changing logging framework ##
+## Changing Logging Framework ##
 Changing logging framework
 <br>
 [Return to Contents](#tocContents)
 
 <a name="tocParallelBuild"></a>
-## Updating dependencies to allowing parallel building with make ##
+## Allow parallel building with make ##
 Updating dependencies to allowing parallel building with make
 <br>
 [Return to Contents](#tocContents)
 
 <a name="tocDeployIndividualIOCs"></a>
-## Deploying and updating individual IOCs (so static building of all of EPICS, copying support db files -> ioc) ##
+## Deploying and updating individual IOCs ##
 Deploying and updating individual IOCs (so static building of all of EPICS, copying support db files -> ioc)
 <br>
 [Return to Contents](#tocContents)
 
 <a name="tocEPICS315"></a>
-## Updating from EPICS 3.14 -> EPICS 3.15 ##
+## Move to EPICS 3.15 ##
 Updating from EPICS 3.14 -> EPICS 3.15
 <br>
 [Return to Contents](#tocContents)
 
 <a name="tocVS2015"></a>
-## Moving to Visual studio 2015 (or 2017) ##
+## Moving to Visual Studio 2015 (or 2017) ##
 Moving to Visual studio 2015 (or 2017)
 <br>
 [Return to Contents](#tocContents)
 
 <a name="tocBlockserverProtocol"></a>
-## Changing client -> blockserver protocol (is JSON over CA getting a bit restrictive?) ##
+## Changing client -> blockserver protocol ##
 Changing client -> blockserver protocol (is JSON over CA getting a bit restrictive?)
 <br>
 [Return to Contents](#tocContents)
