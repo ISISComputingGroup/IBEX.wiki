@@ -82,3 +82,8 @@ We should work with Mantid and Instrument Scientists to find ways of using scrip
 1. Automating the ALF workflow, (take data and rotate sample until peaks are found)
 
 <br>[Return to Contents](#tocContents)
+
+<a name="Should globals.txt trump the configuration settings"></a>
+## I wondered if it made more sense for the configuration to trump globals.txt##
+Would it not make more sense if the configuration macros trumped globals.txt?
+<br>[Return to Contents](#tocContents)
