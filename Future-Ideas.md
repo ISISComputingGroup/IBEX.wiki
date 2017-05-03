@@ -77,8 +77,8 @@ Changing client -> blockserver protocol (is JSON over CA getting a bit restricti
 <a name="tocMantidIBEX"></a>
 ## Provide better interaction between Mantid and IBEX ##
 We should work with Mantid and Instrument Scientists to find ways of using scripts to interact with both bits of software. A preliminary meeting came up with the following usecases:
-1. Taking data until a sufficient signal to noise ratio has been reached in a peak. (useful for express runs)
-1. Taking course scans across a state change then going back to take finer detail around the precise change
+1. Taking data until a sufficient signal to noise ratio has been reached in a peak. (useful for POLARIS and express runs)
+1. Taking course scans across a transition then going back to take finer detail around the precise change
 1. Automating the ALF workflow, (take data and rotate sample until peaks are found)
 
 <br>[Return to Contents](#tocContents)
