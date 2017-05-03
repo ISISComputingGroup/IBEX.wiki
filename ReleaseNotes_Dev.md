@@ -28,6 +28,8 @@
 |  [#2254](https://github.com/ISISComputingGroup/IBEX/issues/2254) | Minor | Fixed some bugs in the device screens properties table |
 |  [#2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) | Minor | Various minor changes to Polaris Jawset OPI & IOC |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
+|  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
+|  [#2291](https://github.com/ISISComputingGroup/IBEX/issues/2291) | Minor | Removed weird border around device screens table |
 
 
 Change Types: 
