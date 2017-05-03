@@ -84,7 +84,7 @@ We should work with Mantid and Instrument Scientists to find ways of using scrip
 <br>[Return to Contents](#tocContents)
 
 <a name="Should globals.txt trump the configuration settings"></a>
-## Should globals.txt trump the configuration settings
-Would it not make more sense if the configuration macros trumped globals.txt?
+## Should globals.txt trump the configuration settings?
+Would it not be helpful for the configuration macros to trump globals.txt? The settings would then be more local to the configuration rather than hidden in globals.txt. If the macros are not configured, look in globals.txt. Configurations could be copied from instrument to instrument, for example, a particular Mclennan rotation stage
 
 <br>[Return to Contents](#tocContents)
