@@ -86,4 +86,5 @@ We should work with Mantid and Instrument Scientists to find ways of using scrip
 <a name="Should globals.txt trump the configuration settings"></a>
 ## Should globals.txt trump the configuration settings
 Would it not make more sense if the configuration macros trumped globals.txt?
+
 <br>[Return to Contents](#tocContents)
