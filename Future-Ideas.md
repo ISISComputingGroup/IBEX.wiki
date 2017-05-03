@@ -12,7 +12,7 @@ Please add your contributions to the relevant sections below.  If you add a new 
 
 <a name="tocContents"></a>
 ## Contents ##
-1. [Making `instrument\apps\epics` read-only on deployment](#tocEPICSreadonly)
+1. [Make `instrument\apps\epics` read-only on deployment](#tocEPICSreadonly)
 1. [Moving to Eclipse v4](#tocEclipseV4)
 1. [Changing logging framework](#tocLoggingFramework)
 1. [Parallel building with `make`](#tocParallelBuild)
@@ -23,14 +23,14 @@ Please add your contributions to the relevant sections below.  If you add a new 
 
 
 <a name="tocEPICSreadonly"></a>
-## Making `instrument\apps\epics` read-only on deployment ##
+## Make `instrument\apps\epics` read-only on deployment ##
 Making `instrument\apps\epics` read-only on deployment
 
 <br>[Return to Contents](#tocContents)
 
 <a name="tocEclipseV4"></a>
 ## Moving to Eclipse v4 ##
-Moving to Eclipse v4
+We would like to take advantage of new features in CS-Studio 4.  However, CS-Studio 4 requires the use of Eclipse v4.  The current architecture of the IBEX client is not well-suited to make the process of migrating from Eclipse 3 to Eclipse 4 a straightforward process. We need to consider how best to achieve this migration.
 
 <br>[Return to Contents](#tocContents)
 
@@ -54,13 +54,15 @@ Deploying and updating individual IOCs (so static building of all of EPICS, copy
 
 <a name="tocEPICS315"></a>
 ## Move to EPICS 3.15 ##
-Updating from EPICS 3.14 -> EPICS 3.15
+Plan the migration from EPICS 3.14 -> EPICS 3.15.
+   * What is new in EPICS 3.15?
+   * Do we need to make any changes to our code to use EPICS 3.15?
 
 <br>[Return to Contents](#tocContents)
 
 <a name="tocVS2015"></a>
 ## Moving to Visual Studio 2015 (or 2017) ##
-Moving to Visual studio 2015 (or 2017)
+As Visual Studio evolves, we need to keep up with new editions.  We should consider moving to Visual Studio 2015, perhaps directly to Visual Studio 2017.
 
 <br>[Return to Contents](#tocContents)
 
