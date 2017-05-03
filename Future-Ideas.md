@@ -1,0 +1,65 @@
+# Future Ideas # 
+
+The purpose of this page is two-fold:
+1. to collect proposals for strategic ideas - major new features or developments of IBEX
+1. to collect suggestions, opinions, comments on those ideas - are they good ideas?, should we do them sooner or later?,  how might they be implemented?, are there any pitfalls we need to avoid?, etc.
+
+<a name="tocContents"></a>
+## Contents ##
+1. [Making instrument\apps\epics read-only on deployment](#tocEPICSreadonly)
+1. [Moving to Eclipse v4](#tocEclipseV4)
+1. [Changing logging framework](#tocLoggingFramework)
+1. [Parallel building with make](#tocParallelBuild)
+1. [Deploying individual IOCs](#tocDeployIndividualIOCs)
+1. [EPICS 3.15](#tocEPICS315)
+1. [Visual Studio 2015/2017](#tocVS2015)
+1. [Blockserver Protocol](#tocBlockserverProtocol)
+
+
+<a name="tocEPICSreadonly"></a>
+## Making instrument\apps\epics read-only on deployment ##
+Making instrument\apps\epics read-only on deployment
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocEclipseV4"></a>
+## Moving to Eclipse v4 ##
+Moving to Eclipse v4
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocLoggingFramework"></a>
+## Changing logging framework ##
+Changing logging framework
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocParallelBuild"></a>
+## Updating dependencies to allowing parallel building with make ##
+Updating dependencies to allowing parallel building with make
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocDeployIndividualIOCs"></a>
+## Deploying and updating individual IOCs (so static building of all of EPICS, copying support db files -> ioc) ##
+Deploying and updating individual IOCs (so static building of all of EPICS, copying support db files -> ioc)
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocEPICS315"></a>
+## Updating from EPICS 3.14 -> EPICS 3.15 ##
+Updating from EPICS 3.14 -> EPICS 3.15
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocVS2015"></a>
+## Moving to Visual studio 2015 (or 2017) ##
+Moving to Visual studio 2015 (or 2017)
+<br>
+[Return to Contents](#tocContents)
+
+<a name="tocBlockserverProtocol"></a>
+## Changing client -> blockserver protocol (is JSON over CA getting a bit restrictive?) ##
+Changing client -> blockserver protocol (is JSON over CA getting a bit restrictive?)
+<br>
+[Return to Contents](#tocContents)
