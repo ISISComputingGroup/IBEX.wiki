@@ -68,6 +68,7 @@ Instrument Details | Currently Running  | Notes
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V3.2.1 | 02-04-2017 | - | [7ef2b4c](https://github.com/ISISComputingGroup/ibex_gui/tree/v3.2.1) | - | [Release Notes v3.2.1](Release-Notes-v3.2.1) | 
 | V3.2.0 | 03-03-2017 | [b4f8482](https://github.com/ISISComputingGroup/EPICS/tree/v3.2.0) | [5abc44b](https://github.com/ISISComputingGroup/ibex_gui/tree/v3.2.0) | [9b0c0ad](https://github.com/ISISComputingGroup/genie_python/tree/v3.2.0)  | [Release Notes v3.2.0](Release-Notes-v3.2.0) | 
 | V3.2.0 RC1 | 18-04-2017 |[61a7cfc](https://github.com/ISISComputingGroup/EPICS/commit/d201d4ddcaccd637509765567b661eb1af781880) | [d201d4d](https://github.com/ISISComputingGroup/ibex_gui/commit/5abc44b7ef85c557cd47c54b1e450b3635c908d6) | [2764829](https://github.com/ISISComputingGroup/genie_python/commit/27648294b709f974830412655c24bfb4af2347e6)  | [Release Notes v3.2.0](Release-Notes-v3.2.0) | 
 | V3.1.1 | 03-03-2017 | [46dd4e](https://github.com/ISISComputingGroup/EPICS/tree/v3.1.0) | [42e560d](https://github.com/ISISComputingGroup/ibex_gui/tree/v3.1.1) | [b5fd12](https://github.com/ISISComputingGroup/genie_python/tree/v3.1.0)  | [Release Notes v3.1.1](Release-Notes-v3.1.1) | 
