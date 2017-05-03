@@ -23,7 +23,7 @@ Instrument Details | Currently Running  | Notes
 [[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | [3.2.0](Release-Notes-v3.2.0) | Has a hotfix [#2173](https://github.com/ISISComputingGroup/EPICS-ioc/pull/140) |
 
- **Test**
+ **Test** |---------------------------------------------- | -------------
  DEMO                        | [3.2.0](Release-Notes-v3.2.0)| None |
  NDXTEST1                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
  NDXTEST2                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
