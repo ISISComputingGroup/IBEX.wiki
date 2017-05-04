@@ -1,5 +1,3 @@
-# Future Ideas # 
-
 The purpose of this page is two-fold:
 1. to collect proposals for strategic ideas - major new features or developments of IBEX
 1. to collect suggestions, opinions, comments on those ideas 
