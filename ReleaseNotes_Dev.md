@@ -27,7 +27,6 @@
 |  [#2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) | Minor | Various minor changes to Polaris Jawset OPI & IOC |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
-|  [#2291](https://github.com/ISISComputingGroup/IBEX/issues/2291) | Minor | Removed weird border around device screens table |
 
 
 Change Types: 
@@ -74,6 +73,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
 |  [#2182](https://github.com/ISISComputingGroup/IBEX/issues/2182) | Patch | Fix bugs in the synoptic regarding how it handles groups and the DAE |
 |  [#2195](https://github.com/ISISComputingGroup/IBEX/issues/2195) | Patch | Added fix in genie python to allow relative imports of loaded scripts |
+|  [#2291](https://github.com/ISISComputingGroup/IBEX/issues/2291) | Minor | Removed weird border around device screens table |
 
 Change Types: 
 
