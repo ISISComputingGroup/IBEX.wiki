@@ -76,10 +76,11 @@ Changing client -> blockserver protocol (is JSON over CA getting a bit restricti
 
 <a name="tocMantidIBEX"></a>
 ## Provide better interaction between Mantid and IBEX ##
-We should work with Mantid and Instrument Scientists to find ways of using scripts to interact with both bits of software. A preliminary meeting came up with the following usecases:
+We should work with Mantid and Instrument Scientists to find ways of using scripts to interact with both bits of software. A preliminary meeting came up with the following use cases:
 1. Taking data until a sufficient signal to noise ratio has been reached in a peak. (useful for POLARIS and express runs)
+    1. Express runs are samples provided by other scientists they are put in the beam for an amount of time then results sent to then. Allowing a signal to noise to be specified would mean that the time taken would be correct sufficient for each sample. Making it either quicker so more samples could be done or making the results more useful by taking more time.
 1. Taking course scans across a transition then going back to take finer detail around the precise change
-1. Automating the ALF workflow, (take data and rotate sample until peaks are found)
+1. Automating the ALF workflow, (take data and rotate sample until peaks are found). This would probably use 1 to get the data for the peak.
 
 <br>[Return to Contents](#tocContents)
 
