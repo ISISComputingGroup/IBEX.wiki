@@ -20,7 +20,6 @@
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
-|  [#2195](https://github.com/ISISComputingGroup/IBEX/issues/2195) | Patch | Added fix in genie python to allow relative imports of loaded scripts |
 |  [#1355](https://github.com/ISISComputingGroup/IBEX/issues/1355) | Minor | IOCs from component are added to config when component is added |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2252](https://github.com/ISISComputingGroup/IBEX/issues/2252) | Minor | Add POLARIS to the standard instrument list |
@@ -74,6 +73,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2249](https://github.com/ISISComputingGroup/IBEX/issues/2249) | Patch | Fix install genie python |
 |  [#2168](https://github.com/ISISComputingGroup/IBEX/issues/2168) | Patch | Updates to the Julabo IOC to enable record simulation and the record simulation framework itself |
 |  [#2182](https://github.com/ISISComputingGroup/IBEX/issues/2182) | Patch | Fix bugs in the synoptic regarding how it handles groups and the DAE |
+|  [#2195](https://github.com/ISISComputingGroup/IBEX/issues/2195) | Patch | Added fix in genie python to allow relative imports of loaded scripts |
 
 Change Types: 
 
