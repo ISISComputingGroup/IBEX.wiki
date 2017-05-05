@@ -20,6 +20,8 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [Visual Studio 2015/2017](#tocVS2015)
 1. [Blockserver Protocol](#tocBlockserverProtocol)
 1. [Mantid-IBEX Interactions](#tocMantidIBEX)
+1. [Configs trump Globals.txt](#tocGlobalsTrump)
+1. [IBEX status board](#tocIBEXStatus) 
 
 
 <a name="tocEPICSreadonly"></a>
@@ -82,8 +84,21 @@ We should work with Mantid and Instrument Scientists to find ways of using scrip
 
 <br>[Return to Contents](#tocContents)
 
-<a name="Should globals.txt trump the configuration settings"></a>
+<a name="tocGlobalsTrump"></a>
 ## Should globals.txt trump the configuration settings?
 Would it not be helpful for the configuration macros to trump globals.txt? The settings would then be more local to the configuration rather than hidden in globals.txt. If the macros are not configured, look in globals.txt. Configurations could be copied from instrument to instrument, for example, a particular Mclennan rotation stage
+
+<br>[Return to Contents](#tocContents)
+
+<a name="tocIBEXStatus"></a>
+## Develop a status board showing all instruments
+With the potential of getting a large screen in the new office it would be useful from a support POV to see the status of all IBEX instruments at a glance. IMHO, during cycle, this would be more useful than build status'. Some information that this could show for each instrument (depending on presentability/space constraints):
+* Is the Blockserver running?
+* Is the DAE running?
+* Is NICOS running?
+* Is the dataweb running?
+* What percentage of the blocks are disconnected/alarmed?
+
+This would be a small project, ideal for a graduate/apprentice placement.
 
 <br>[Return to Contents](#tocContents)
