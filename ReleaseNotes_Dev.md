@@ -29,6 +29,7 @@
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
 |  [#2287](https://github.com/ISISComputingGroup/IBEX/issues/2287) | Minor | IOC description is now there when adding a new IOC. |
 |  [#2209](https://github.com/ISISComputingGroup/IBEX/issues/2209) | Minor | genie_python no longer hangs when zero or negative times are given to `waitfor_time`. Zero times have no wait, negative times result in an exception |
+|  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing plugin - fix and update validation procedures |
 
 Change Types: 
 
