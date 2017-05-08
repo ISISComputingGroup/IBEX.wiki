@@ -31,6 +31,8 @@
 |  [#2209](https://github.com/ISISComputingGroup/IBEX/issues/2209) | Minor | genie_python no longer hangs when zero or negative times are given to `waitfor_time`. Zero times have no wait, negative times result in an exception |
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
 |  [#2300](https://github.com/ISISComputingGroup/IBEX/issues/2300) | Patch | Exclude unmatched values from diagnostic returned count  |
+|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
+|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
 
 Change Types: 
 
