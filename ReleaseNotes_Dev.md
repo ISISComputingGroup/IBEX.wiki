@@ -33,6 +33,7 @@
 |  [#2300](https://github.com/ISISComputingGroup/IBEX/issues/2300) | Patch | Exclude unmatched values from diagnostic returned count  |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
+|  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
 
 Change Types: 
 
