@@ -127,4 +127,5 @@ Configuration Name                                        | Sub-Configurations  
 Similarly, document information about SECI Genie scripts currently used on POLARIS here.
 
 ## POLARIS Notes ##
-Add any notes about special items of equipment, setup or conditions on POLARIS that might impact the deployment and configuration of IBEX.
+
+GALIL_02 is currently set up to use QR instead of DR mode as documented in Ticket #2191.
