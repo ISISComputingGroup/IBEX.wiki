@@ -128,4 +128,4 @@ Similarly, document information about SECI Genie scripts currently used on POLAR
 
 ## POLARIS Notes ##
 
-GALIL_02 is currently set up to use QR instead of DR mode as documented in Ticket #2191.
+GALIL_02 is currently set up to use QR instead of DR mode because DR mode stopped working. This is the same issue as documented in Ticket #2191.
