@@ -12,7 +12,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk2 Chopper | Chopper | RS-232 |  | [see Chopper note](#noteChopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)| 
 [JJ-XRAY](http://www.jjxray.dk/) |  | 4 x 4-blade jaws |  |  | Blades driven by Galils.  [see JJ X-Ray note](#noteJJXray)
   |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  Mounted inside sample tank
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
@@ -88,6 +88,10 @@ Used to control temperature Orange Cryostat devices.
 1. One McLennan is used raise/lower the sample-stick
 2. Another single-axis McLennan is used to rotate the sample-stick
 
+<a name="noteGalil"></a>
+##### Note: Galil #####
+1. GALIL_02 is currently set up to use QR instead of DR mode because DR mode stopped working. This is the same issue as documented in Ticket #2191.
+
 <a name="noteHydrothermal"></a>
 ##### Note: Hydrothermal Cell #####
 Uses the INT2-L pressure transducer.
@@ -127,5 +131,3 @@ Configuration Name                                        | Sub-Configurations  
 Similarly, document information about SECI Genie scripts currently used on POLARIS here.
 
 ## POLARIS Notes ##
-
-GALIL_02 is currently set up to use QR instead of DR mode because DR mode stopped working. This is the same issue as documented in Ticket #2191.
