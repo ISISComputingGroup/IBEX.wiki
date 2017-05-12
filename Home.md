@@ -11,6 +11,7 @@ These pages are used to document information about the IBEX project (formerly kn
 1. [Releases](#tocReleases)
 1. [Sprint Demos](#tocSprintDemos)
 1. [Information about Specific Instrument Devices](#tocSpecificDevices)
+1. [Maintenance Day](#tocMaintenanceDay)
 
 <a name="tocVision"></a>
 ## Project Vision ##
@@ -90,6 +91,15 @@ Instrument Details | Currently Running  | Notes
 ## Sprint Demos ##
 
 [Timetable for sprint demos](Timetable-for-sprint-demos)<br>
+[Return to Contents](#tocContents)
+
+<a name="tocMaintenanceDay"></a>
+## Maintenance Day ##
+
+This is what we hope to do next maintenance day.
+
+[Maintenance Day](Maintenance-Day)
+
 [Return to Contents](#tocContents)
 
 <a name="tocSpecificDevices"></a>
