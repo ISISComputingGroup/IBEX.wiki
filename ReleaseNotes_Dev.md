@@ -32,6 +32,7 @@
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
 |  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
 |  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
+|  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 
 Change Types: 
 
