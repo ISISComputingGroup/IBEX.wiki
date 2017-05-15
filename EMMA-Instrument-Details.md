@@ -43,7 +43,8 @@ EMMA has 4 monitors:
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
 One T0 chopper.<br>
-Chopper is ISIS Mk2 choppers.  Mk2 choppers have a serial interface (not Ethernet like Mk3).
+Chopper is ISIS Mk2 chopper.  Mk2 choppers have a serial interface (not Ethernet like Mk3).
+See [2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) for IOC & OPI for Mk2 chopper.
 
 <a name="noteFermiChopper"></a>
 ##### Note: Fermi Chopper #####
