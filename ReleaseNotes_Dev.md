@@ -30,7 +30,6 @@
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
-|  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
 |  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 
@@ -83,6 +82,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2287](https://github.com/ISISComputingGroup/IBEX/issues/2287) | Minor | IOC description is now there when adding a new IOC. |
 |  [#2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) | Minor | Various minor changes to Polaris Jawset OPI & IOC |
 |  [#2300](https://github.com/ISISComputingGroup/IBEX/issues/2300) | Patch | Exclude unmatched values from diagnostic returned count  |
+|  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
 
 Change Types: 
 
