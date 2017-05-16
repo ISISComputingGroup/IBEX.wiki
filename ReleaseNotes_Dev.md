@@ -84,6 +84,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) | Minor | Various minor changes to Polaris Jawset OPI & IOC |
 |  [#2300](https://github.com/ISISComputingGroup/IBEX/issues/2300) | Patch | Exclude unmatched values from diagnostic returned count  |
 |  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
+|  [#2226](https://github.com/ISISComputingGroup/IBEX/issues/2226) | Patch | When editing a configuration and the final IOC is deleted, it will no longer be shown in the "Selected" box |
 
 Change Types: 
 
