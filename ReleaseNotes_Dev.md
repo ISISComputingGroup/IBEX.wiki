@@ -47,7 +47,7 @@ Change Types:
 ### All instruments
 
 #### Ticket 2990
-I've changed the name of the `MODE` macros to `CMOD`, which is less generic. Make sure that any McLennans have their macros migrated. This is especially relevant for **IRIS** and **VESUVIO**
+The McLennan macro `MODE` has been replaced with `CMOD`, which is less generic. Make sure that any McLennans have their macros migrated. This is especially relevant for **IRIS** and **VESUVIO**
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 - Set up the `axes.cmd` file to point the sample changer at the correct PVs. An example is:
