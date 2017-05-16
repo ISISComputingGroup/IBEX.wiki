@@ -107,3 +107,4 @@ Similarly, Document information about EMMA SECI Genie scripts here.
 
 ## EMMA Notes ##
 Add any notes about special items of equipment, setup or conditions on EMMA that might impact the deployment and configuration of IBEX.
+1. Screenshots of [EMMA VIs](https://github.com/ISISComputingGroup/ControlsWork/issues/239)
