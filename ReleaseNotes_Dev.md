@@ -32,6 +32,7 @@
 |  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
+|  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
 
 Change Types: 
 
@@ -44,6 +45,9 @@ Change Types:
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
+
+#### Ticket 2990
+I've changed the name of the `MODE` macros to `CMOD`, which is less generic. Make sure that any McLennans have their macros migrated. This is especially relevant for **IRIS** and **VESUVIO**
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 - Set up the `axes.cmd` file to point the sample changer at the correct PVs. An example is:
