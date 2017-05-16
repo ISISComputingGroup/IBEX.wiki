@@ -26,7 +26,6 @@
 |  [#2254](https://github.com/ISISComputingGroup/IBEX/issues/2254) | Minor | Fixed some bugs in the device screens properties table |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
-|  [#2209](https://github.com/ISISComputingGroup/IBEX/issues/2209) | Minor | genie_python no longer hangs when zero or negative times are given to `waitfor_time`. Zero times have no wait, negative times result in an exception |
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
@@ -85,6 +84,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2300](https://github.com/ISISComputingGroup/IBEX/issues/2300) | Patch | Exclude unmatched values from diagnostic returned count  |
 |  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
 |  [#2226](https://github.com/ISISComputingGroup/IBEX/issues/2226) | Patch | When editing a configuration and the final IOC is deleted, it will no longer be shown in the "Selected" box |
+|  [#2209](https://github.com/ISISComputingGroup/IBEX/issues/2209) | Minor | genie_python no longer hangs when zero or negative times are given to `waitfor_time`. Zero times have no wait, negative times result in an exception |
 
 Change Types: 
 
