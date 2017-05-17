@@ -33,6 +33,7 @@
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
+|  [#2326](https://github.com/ISISComputingGroup/IBEX/issues/2326) | Patch | Fixed a bug in getting readings from the CCD100 with unexpected white space |
 
 Change Types: 
 
