@@ -106,7 +106,7 @@ There are 3 Eurotherm devices on ENGIN-X, arranged in a single crate.  Typically
 Used to put stress on samples under test on ENGIN-X.  This device is shared between IMAT and ENGIN-X.
 The ICP discussion site contains [Stress Rig documentation](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FInstron%20Stress%20Rig&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}).<br>
 **Note:** Stress Rig uses GPIB communications protocol.<br>
-The Stress Rig is driven from its own PC (fitted with a GPIB card).  IBEX communicates with the Stress Rig PC via the GPIB card.
+The Stress Rig is driven from its own PC (fitted with a GPIB card).  IBEX communicates with the Stress Rig PC via the GPIB card.  See [#2338](https://github.com/ISISComputingGroup/IBEX/issues/2338) for ideas on how to test the Stress Rig IOC.
 
 <a name="noteHuber"></a>
 ##### Note: Huber #####
@@ -148,7 +148,7 @@ ENGIN-X are consider whether it would be useful to use a high-performance GigE c
 **Note:** GigE area scan cameras can generate a lot of data (hence the need for a gigabit Ethernet interface).  If there is a decision to use a GigE area scan camera, we will need to consider acquiring additional Ethernet cards (to avoid swamping the current network) or a separate PC to capture images.
 
 ## ENGIN-X Notes ##
-* For each run, ENGIN-X generates .log and .txt files from the NeXus data file.  The .txt files are "3-column" files (as opposed to the "2-column" data files used on other instruments.  We need to dtermine if these "3-column" files are still required in the future and, if so, document how these "3-column" files are generated.
+* For each run, ENGIN-X generates .log and .txt files from the NeXus data file.  The .txt files are "3-column" files (as opposed to the "2-column" data files used on other instruments.  We need to determine if these "3-column" files are still required in the future and, if so, document how these "3-column" files are generated.
 * OpenGENIE is currently used to analyse ENGIN-X data.  In due course, the ENGIN-X team should consider migrating to Mantid.
 
 ## ENGIN-X SECI Configs ##
