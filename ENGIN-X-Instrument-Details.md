@@ -87,13 +87,15 @@ Sample Positioning System on ENGIN-X has 5 degrees of freedom.  All axis motors 
 1. W (omega) - rotation about the vertical axis
 1. S (slit rails) - translation of slits (i.e. jaws-3) parallel to the beam (in the horizontal plane)
 
-ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).
+ENGIN-X uses a jog box for positioning samples.  IBEX will need to work with the existing jog-box interlock mechanism (for safety reasons).  There is an existing Galil program (i.e. a program that gets loaded into the Galil firmware) for communicating with the jog box.  IBEX needs to be set up to load this program alongside the Galil IOC (speak to Gareth to discover how to do this).
 
 **Note:** ENGIN-X would like an IMAT-style tomography stack.  However, at the current time (April 2017), there are insufficient Galil axes on ENGIN-X to permit such a device to be used.  Need to wait until additional Galil axes can be made available.
 
 <a name="noteCybaman"></a>
 ##### Note: Cybaman Positioning System #####
-3 axis sample positioning system (manufactured by [Cybaman](http://www.cybamantech.co.uk/)) - 3 degrees of freedom.  Currently has its own, independent control system (i.e. not controlled by IBEX or SECI).
+3 axis sample positioning system (manufactured by [Cybaman](http://www.cybamantech.co.uk/)) - 3 degrees of freedom.  Currently has its own, independent control system (which runs on a separate PC).<br>
+There is also a simple LabVIEW VI which can be used to drive the Cybaman. <br>
+To drive the Cybaman directly from EPICS, we'd probably need to create our own driver - this might be a lot of work for very little gain.
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -103,11 +105,12 @@ There are 3 Eurotherm devices on ENGIN-X, arranged in a single crate.  Typically
 ##### Note: Stress Rig #####
 Used to put stress on samples under test on ENGIN-X.  This device is shared between IMAT and ENGIN-X.
 The ICP discussion site contains [Stress Rig documentation](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FInstron%20Stress%20Rig&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}).<br>
-**Note:** Stress Rig uses GPIB communications protocol.
+**Note:** Stress Rig uses GPIB communications protocol.<br>
+The Stress Rig is driven from its own PC (fitted with a GPIB card).  IBEX communicates with the Stress Rig PC via the GPIB card.
 
 <a name="noteHuber"></a>
 ##### Note: Huber #####
-2-degree of freedom Eulerian cradle.  Gareth has created a VI to control this via SECI.
+2-degree of freedom Eulerian cradle.  The Huber can be driven from a Galil.  Gareth has created a VI to control this via SECI.
 
 <a name="noteTheodolite"></a>
 ##### Note: Theodolite #####
@@ -116,7 +119,8 @@ The [Leica web-site](http://www.leica-geosystems.us/en/index.htm) no longer list
 
 <a name="noteThermocoupleBox"></a>
 ##### Note: Thermocouple Box #####
-ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from [SuperLogics](http://www.superlogics.com).  The device sounds like it is one of these: [POE-8019](http://www.superlogics.com/data-acquisition/ethernet/POE-8019/86-5660.htm#). Need to consult with Matt North about continued support for this device.
+ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from [SuperLogics](http://www.superlogics.com).  The device sounds like it is one of these: [POE-8019](http://www.superlogics.com/data-acquisition/ethernet/POE-8019/86-5660.htm#). Need to consult with Matt North about continued support for this device.<br>
+The command set for the Thermocouple Box is, apparently, quite simple.  It should not be too difficult to reproduce the capabilities of the existing LabVIEW VI in EPICS.
 
 <a name="noteTDKGenesys"></a>
 ##### Note: TDK Lambda Genesys Power Supply #####
@@ -130,6 +134,8 @@ ENGIN-X has a National Instruments (NI) [GPIB-ENET/100](http://sine.ni.com/nips/
 2. use a "data-into-DAE" card to acquire the voltage data and embed it in the NeXus data file (will need prior consultation with the detector electronics team).
 
 **Note:** according to the NI web-site, the GPIB-ENET/100 box is now considered obsolete.
+
+Need to discover how data acquired by the NI High-Speed DAQ Box gets written to file.  We could use a signal generator to drive the DAQ box for testing purposes.
 
 <a name="noteBerkeleyMCP"></a>
 ##### Note: Berkeley MCP Detector #####
