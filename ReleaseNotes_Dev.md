@@ -92,6 +92,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2266](https://github.com/ISISComputingGroup/IBEX/issues/2266) | Minor | "Selected" text box in IOC tab when editing a configuration is cleared when no IOCs are selected. |
 |  [#2226](https://github.com/ISISComputingGroup/IBEX/issues/2226) | Patch | When editing a configuration and the final IOC is deleted, it will no longer be shown in the "Selected" box |
 |  [#2209](https://github.com/ISISComputingGroup/IBEX/issues/2209) | Minor | genie_python no longer hangs when zero or negative times are given to `waitfor_time`. Zero times have no wait, negative times result in an exception |
+|  [#2298](https://github.com/ISISComputingGroup/IBEX/issues/2298) | Patch | Add exceptions for cases where Ibex tries to write to a read-only PV |
 
 Change Types: 
 
