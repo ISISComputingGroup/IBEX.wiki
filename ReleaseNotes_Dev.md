@@ -34,6 +34,7 @@
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
 |  [#2326](https://github.com/ISISComputingGroup/IBEX/issues/2326) | Patch | Fixed a bug in getting readings from the CCD100 with unexpected white space |
+|  [#2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) | Patch | Add missing configuration file for IOC BKHOFF_02 |
 
 Change Types: 
 
