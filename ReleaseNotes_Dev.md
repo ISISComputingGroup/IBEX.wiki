@@ -33,7 +33,6 @@
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
-|  [#2326](https://github.com/ISISComputingGroup/IBEX/issues/2326) | Patch | Fixed a bug in getting readings from the CCD100 with unexpected white space |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
 |  [#2115](https://github.com/ISISComputingGroup/IBEX/issues/2115) | Minor | Add emulator for instron stress rig |
 
@@ -95,6 +94,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2298](https://github.com/ISISComputingGroup/IBEX/issues/2298) | Patch | Add exceptions for cases where Ibex tries to write to a read-only PV |
 |  [#2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) | Patch | Add missing configuration file for IOC BKHOFF_02 |
 |  [#2272](https://github.com/ISISComputingGroup/IBEX/issues/2272) | Patch | Merged interlock group boxes on the Mk2 Chopper OPI |
+|  [#2326](https://github.com/ISISComputingGroup/IBEX/issues/2326) | Patch | Fixed a bug in getting readings from the CCD100 with unexpected white space |
 
 Change Types: 
 
