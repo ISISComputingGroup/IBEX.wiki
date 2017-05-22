@@ -56,7 +56,7 @@ GEM does not need to control the vacuum system, but it does need to be able to v
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Used to control temperature Orange Cryostat devices.
+Used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
@@ -79,6 +79,8 @@ More information on [IRIS Furnaces](http://www.isis.stfc.ac.uk/sample-environmen
 1. GEM Furnace
 1. RAL 4 Furnace
 1. Low temperature furnace
+
+Furnaces are controlled via a temperature controller (e.g. Eurotherm), so nothing on the furnace itself for IBEX to control.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
