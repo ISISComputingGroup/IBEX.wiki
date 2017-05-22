@@ -11,7 +11,7 @@ The equipment listed below is used on GEM. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk2 Chopper | Chopper | RS-232 |  | [see Chopper note](#noteChopper)
+ISIS | Mk2 Chopper | Chopper | RS-232 | see [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ??? |  | 5 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
 ??? |  | 1 x 4-blade jaws |  |  | Blades driven by TBD.  [see Jaws note](#noteJaws)
