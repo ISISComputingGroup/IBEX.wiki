@@ -8,23 +8,24 @@ EMMA will migrate from the SECI control system to the IBEX control system in sum
 ## EMMA Equipment ##
 The equipment listed below is used on EMMA. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
 
-Manufacturer | Model | Type | Connection | Driver | Notes |
------------- | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 & 3 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS |  | Monitors |  |  | [see DAE note](#noteDAE)
-ISIS | Mk2 Chopper | Chopper | RS-232 | See [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | [see Chopper note](#noteChopper)
-SKF |  | Fermi Chopper | RS-232 |  | [see FermiChopper note](#noteFermiChopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)
+Manufacturer | Model | Type | Connection | Driver | Notes | Use in ISIS Cycle |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------|--------------
+ISIS | DAE 2 & 3 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)|17_1
+ISIS |  | Monitors |  |  | [see DAE note](#noteDAE)|17_1
+ISIS | Mk2 Chopper | Chopper | RS-232 | See [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | [see Chopper note](#noteChopper)|??
+SKF |  | Fermi Chopper | RS-232 |  | [see FermiChopper note](#noteFermiChopper)|??
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)|17_1
 ADC |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 ISIS |  | YZ Table | [see Galil note](#noteGalil) |  | [see YZ Table note](#noteYZTable)
 ISIS |  | Rotation Stage | [see Galil note](#noteGalil) |  | [see RotationStage note](#noteRotationStage)
+EUROTHERM | | Temperature Controller |
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | [#212](https://github.com/ISISComputingGroup/IBEX/issues/212) |[see CAEN HT note](#noteCAENHT)
 
 The following items are on EMMA's wish-list.  They are items for the future (i.e. support is not required until such times as the individual items can be procured).
 
-Manufacturer | Model | Type | Connection | Driver | Notes |
------------- | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+Manufacturer | Model | Type | Connection | Driver | Notes | Use in ISIS cycle
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------|----------
 [CAEN](http://www.caen.it/csite/HomePage.jsp) |   | Digitiser | Ethernet |  |[see CAEN Digitiser note](#noteCAENDigitiser)
 Acqiris |  | Digitiser | RS-232 | | [see Acqiris Digitiser note](#noteAcqirisDigitiser)
 NI |  | Digitiser | RS-232 | | [see NI Digitiser note](#noteNIDigitiser)
