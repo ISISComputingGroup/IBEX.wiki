@@ -19,7 +19,7 @@ ADC |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#not
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 ISIS |  | YZ Table | [see Galil note](#noteGalil) |  | [see YZ Table note](#noteYZTable)
 ISIS |  | Rotation Stage | [see Galil note](#noteGalil) |  | [see RotationStage note](#noteRotationStage)
-Euro-therm | | Temperature Controller |
+EURO-THERM | | Temperature Controller |
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | HT | Detector HV Control | Ethernet | [#212](https://github.com/ISISComputingGroup/IBEX/issues/212) |[see CAEN HT note](#noteCAENHT)
 
 The following items are on EMMA's wish-list.  They are items for the future (i.e. support is not required until such times as the individual items can be procured).
