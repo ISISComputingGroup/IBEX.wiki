@@ -47,8 +47,13 @@ The oscillating radial collimator is currently driven by a McLennan system, cont
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 GEM has 5 four-blade jaws and one bespoke set of jaws (called the "beam-scraper").<br>
-These will be replaced during summer 2017.  The 5 four-blade jaws will be driven by Galil controllers.<br>
-For the "beam-scraper" jaws - see #[2138](https://github.com/ISISComputingGroup/IBEX/issues/2138)
+For the "beam-scraper" jaws - see #[2138](https://github.com/ISISComputingGroup/IBEX/issues/2138)<br>
+The 5 four-blade jaws were due to be replaced with Galil driven units during summer 2017.  However, as of May 2017, the upgrade has been postponed:<br>
+`
+From Ivan da Silva:
+Finally, due to other instrument works’ priorities, the GEM works for replacing the jaws will not be carried out during the next summer shutdown, but during winter 2017/2018.
+Then, for 2017/02 cycle we will be still using the same jaws sets as for now. In principle, we will start using the new jaws on cycle 2017/04 (Feb-Apr 2018).
+`
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
