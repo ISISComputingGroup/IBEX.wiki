@@ -34,7 +34,6 @@
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
-|  [#2115](https://github.com/ISISComputingGroup/IBEX/issues/2115) | Minor | Add emulator for instron stress rig |
 
 Change Types: 
 
@@ -97,6 +96,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2326](https://github.com/ISISComputingGroup/IBEX/issues/2326) | Patch | Fixed a bug in getting readings from the CCD100 with unexpected white space |
 |  [#2208](https://github.com/ISISComputingGroup/IBEX/issues/2208) | Patch | Correct initialisation of startup script when scripting window launched on non-Instrument PC |
 |  [#2289](https://github.com/ISISComputingGroup/IBEX/issues/2289) | Patch | Fix bug in McLennan homing mode 2 where it was not homing and zeroing |
+|  [#2115](https://github.com/ISISComputingGroup/IBEX/issues/2115) | Minor | Add emulator for instron stress rig |
 
 Change Types: 
 
