@@ -27,8 +27,6 @@
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
-|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
-|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
 |  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
@@ -97,6 +95,8 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2208](https://github.com/ISISComputingGroup/IBEX/issues/2208) | Patch | Correct initialisation of startup script when scripting window launched on non-Instrument PC |
 |  [#2289](https://github.com/ISISComputingGroup/IBEX/issues/2289) | Patch | Fix bug in McLennan homing mode 2 where it was not homing and zeroing |
 |  [#2115](https://github.com/ISISComputingGroup/IBEX/issues/2115) | Minor | Add emulator for instron stress rig |
+|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
+|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
 
 Change Types: 
 
