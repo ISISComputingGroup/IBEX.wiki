@@ -96,6 +96,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2272](https://github.com/ISISComputingGroup/IBEX/issues/2272) | Patch | Merged interlock group boxes on the Mk2 Chopper OPI |
 |  [#2326](https://github.com/ISISComputingGroup/IBEX/issues/2326) | Patch | Fixed a bug in getting readings from the CCD100 with unexpected white space |
 |  [#2208](https://github.com/ISISComputingGroup/IBEX/issues/2208) | Patch | Correct initialisation of startup script when scripting window launched on non-Instrument PC |
+|  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | Fix bug in McLennan homing mode 2 where it was not homing and zeroing |
 
 Change Types: 
 
