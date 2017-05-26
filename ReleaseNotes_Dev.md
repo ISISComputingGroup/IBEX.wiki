@@ -23,7 +23,6 @@
 |  [#1355](https://github.com/ISISComputingGroup/IBEX/issues/1355) | Minor | IOCs from component are added to config when component is added |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2252](https://github.com/ISISComputingGroup/IBEX/issues/2252) | Minor | Add POLARIS to the standard instrument list |
-|  [#2254](https://github.com/ISISComputingGroup/IBEX/issues/2254) | Minor | Fixed some bugs in the device screens properties table |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
@@ -97,6 +96,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2115](https://github.com/ISISComputingGroup/IBEX/issues/2115) | Minor | Add emulator for instron stress rig |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | McLennan and LinMot motors will now respond correctly to collective motor commands (e.g. genie_python `waitfor_move(...)` and Ibex client bump strip diagnostics |
 |  [#2299](https://github.com/ISISComputingGroup/IBEX/issues/2299) | Patch | genie_python `waitfor_move` command now works with specified blocks |
+|  [#2254](https://github.com/ISISComputingGroup/IBEX/issues/2254) | Minor | Fixed some bugs in the device screens properties table |
 
 Change Types: 
 
