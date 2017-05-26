@@ -28,7 +28,7 @@ ILL?| Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note]
 ??? | ??? | Heater | RS-232 | | controlled via Eurotherm
 ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
-??? | ??? | Pressure Cell | N/A | | controlled manually
+McWhan | TIZR | Pressure Cell | N/A | | controlled manually? [see McWhan note](#noteMcWhan)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -56,9 +56,8 @@ Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
 A lift is used to raise/lower the Femi chopper.  Lowered means the Fermi chopper is in the beam; raised means it is out of the beam.  It would be helpful if the lift can report its status to the IBEX GUI.<br>
-Lift is controlled by a PLC.  Make/type of PLC - to be determined.  We can only read a PLC, not control it.
-Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the raised position.  Lift controls should not be accessible to the user.<br>
-Need to check details of safe operating modes and whether there are any interlocks to prevent unsafe usage.<br>
+Lift is controlled by a PLC, therefore IBEX can report status of lift by interrogating the PLC.  IBEX will not be able to change the lift position - that will have to be done on the PLC control panel.  Make/type of PLC - to be determined.<br>
+Given the above, the requirement that "The Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the raised position.  Lift controls should not be accessible to the user." is automatically satisfied.<br>
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
@@ -71,7 +70,7 @@ Apparently, the position of these jaws is reported via a potentiometer (rather t
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
-[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC.
+[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC (same PLC that controls the Fermi Chopper Lift).
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -103,6 +102,11 @@ MERLIN will soon have a dedicted Orange Cryostat: [models](http://www.isis.stfc.
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
 Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+
+<a name="noteMcWhan"></a>
+##### Note: McWhan #####
+McWhan pressure cell.  McWhan refers to the design of the cell (not to the manufacturer).  Cell cannot be controlled directly from IBEX.  It may be possible to report the current pressure via a device such as a Chell pressure transducer.
+See [General Clamped Cells](http://www.isis.stfc.ac.uk/sample-environment/high-pressure/clamped-cells/general-clamped-cells/general-clamped-cells14180.html) and [High Pressure Gas Cells](http://www.isis.stfc.ac.uk/sample-environment/sample-containers/high-pressure-gas-cells/high-pressure-gas-cells8936.html).
 
 ## MERLIN SECI Configs ##
 MERLIN has a number of SECI configurations, which need to be migrated.
