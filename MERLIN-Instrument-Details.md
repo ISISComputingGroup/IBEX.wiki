@@ -38,14 +38,13 @@ Main Detector banks + several fixed monitors.
 ##### Note: MERLIN T0 Chopper #####
 T0 chopper is generally operated in read-only mode (i.e. visiting scientists should **_never_** change its settings).<br>
 T0 is an ISIS Mk2 chopper.
-Need to check how all choppers (T0, Disk & Fermi are driven & controlled).
 
 <a name="noteDiskChopper"></a>
 ##### Note: MERLIN Disk Chopper #####
 User needs the ability to change speed & phase settings.  Also provide the ability to park the disc.<br>
 Disk Chopper is an ISIS Mk2 chopper.<br>
 At present, scientists often have to press a button on the chopper electronics crate before they can change the settings.  It would be helpful if this was no longer the case (i.e. design IOC to eliminate this extra step, if possible).
-This local vs computer-control switch.
+We believe this "button" is the local vs computer-control switch.  If set to local, the chopper can only be controlled by the control panel on the crate.  If set to computer-control, IBEX can control the chopper.  Unfortunately, the chopper control system does not serve up the state of the local vs computer-control switch.
 
 <a name="noteFermiChopper"></a>
 ##### Note: MERLIN Fermi Chopper #####
