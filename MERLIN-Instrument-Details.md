@@ -37,23 +37,27 @@ Main Detector banks + several fixed monitors.
 <a name="noteT0Chopper"></a>
 ##### Note: MERLIN T0 Chopper #####
 T0 chopper is generally operated in read-only mode (i.e. visiting scientists should **_never_** change its settings).<br>
+T0 is an ISIS Mk2 chopper.
 Need to check how all choppers (T0, Disk & Fermi are driven & controlled).
 
 <a name="noteDiskChopper"></a>
 ##### Note: MERLIN Disk Chopper #####
 User needs the ability to change speed & phase settings.  Also provide the ability to park the disc.<br>
+Disk Chopper is an ISIS Mk2 chopper.<br>
 At present, scientists often have to press a button on the chopper electronics crate before they can change the settings.  It would be helpful if this was no longer the case (i.e. design IOC to eliminate this extra step, if possible).
+This local vs computer-control switch.
 
 <a name="noteFermiChopper"></a>
 ##### Note: MERLIN Fermi Chopper #####
+Fermi chopper is Julich model (F2J?).<br>
 The Fermi chopper on MERLIN is primarily controlled via scripts.  Scripts are used to calculate the speed & phase, based on the energy and frequency (this calculation could be folded into IOC).  The OPI should merely display the energy, frequency, speed & phase, not allow the user to change them. <br>
 Current system exhibits odd behaviour at 600Hz - see if we can fix this when migrating to IBEX.<br>
-Fermi chopper has a bespoke drive (Julich?)<br>
-Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI & Complex UI.  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
+Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
 
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
 A lift is used to raise/lower the Femi chopper.  Lowered means the Fermi chopper is in the beam; raised means it is out of the beam.  It would be helpful if the lift can report its status to the IBEX GUI.<br>
+Lift is controlled by a PLC.  Make/type of PLC - to be determined.  We can only read a PLC, not control it.
 Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the raised position.  Lift controls should not be accessible to the user.<br>
 Need to check details of safe operating modes and whether there are any interlocks to prevent unsafe usage.<br>
 
@@ -68,7 +72,7 @@ Apparently, the position of these jaws is reported via a potentiometer (rather t
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
-[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.
+[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC.
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -79,7 +83,7 @@ Three Eurotherms in use on MERLIN.  Used to control temperature of all top-loadi
 1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
    1. Typically used to rotate sample (about vertical axis) into position and hold for periods of several minutes to several hours before moving on to next measurement.<br>
    1. MERLIN scientists would also like to be able to oscillate the rotating centre-stick (i.e. slowly rotate back & forth between two fixed angles).
-2. One McLennan is used to control the Sample Changer
+2. One McLennan is used to control the Sample Changer.
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
