@@ -15,12 +15,12 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 ALF                        |                       |
 IMAT                       |                       |
 HRPD                       |                       |
-IRIS                       |                       |  
+IRIS                       | , Chris               |  
 LARMOR                     |                       | 
 MUONFE                     |                       | 
 POLARIS                    | Tom                   |
 VESUVIO                    | Tom                   | 
-ZOOM                       | Kathryn               | 9/6/17 14:00
+ZOOM                       | Kathryn, Chris         | 9/6/17 14:00
 
 # Change List which could be demoed
 
