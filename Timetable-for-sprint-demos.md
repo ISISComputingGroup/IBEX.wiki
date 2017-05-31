@@ -8,7 +8,49 @@ Sprint demos will:
 
 There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
-The timetable for the sprint ending XXX is:
+The timetable for the sprint ending May 2017 is:
+
+Instrument Scientists Team | IBEX Demo Team        | Date/Time
+-------------------------- | --------------------- | ---------------
+ALF                        |                       |
+IMAT                       |                       |
+HRPD                       |                       |
+IRIS                       |                       |  
+LARMOR                     |                       | 
+MUONFE                     |                       | 
+POLARIS                    |                       |
+VESUVIO                    |                       | 
+ZOOM                       |                       | 
+
+# Change List which could be demoed
+
+Sprint demo spreadsheet in sharpoint; below are highlights.
+
+## Definitely Mention
+- 2170, 2172 Test and Deploy new version of IBEX (3.2.0)
+- 2264 GUI: Right click edit block has duplicate block name error
+- 2295 Web Dashboard: Display error message when IBEX offline
+- Still working on 1968 Spectra not updating
+- Nearly done 2054 GUI: Add run diagnostics 2 page
+
+## Definitely Mention for XX and maybe others
+### Vesuvio
+
+- 2299 Motor: Lin mots and Mclenans do report motors are moving
+- 2289 IOC: McLennan reverse home and limit not working on Vesuvio
+
+### POLARIS
+
+- 2322 CCD100: Fix read of values
+
+## Maybe Mention
+- 2195 Python module path with genie_python loadscript
+- 2111 ENGIN-X / IMAT: Instron (Stress Rig): IOC - Rig Commands
+- 2115 ENGIN-X / IMAT: Instron (Stress Rig): Emulator
+- 1865 IOC Inhibitor: IOC with SNL to disable record based on state
+- 2270 IOCTestingFramework
+
+# Last Demo 
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
@@ -20,11 +62,3 @@ MUONFE                     | John, Kathryn         | Not Updating this time
 VESUVIO                    | John, Dom, Morgan     | 5/5/17, 15:00
 ZOOM                       | Dom, Kathryn, Chris   | 27/4/17
 
-
-# Change List which could be demoed
-
-ToDo
-
-
-
-Note for IRIS: get some detail from Vicky on https://github.com/ISISComputingGroup/IBEX/issues/2200
