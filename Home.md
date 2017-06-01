@@ -44,7 +44,7 @@ Instrument Details | Currently Running  | Notes
 [[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | [3.2.1](Release-Notes-v3.2.1) | Has hotfixes [#2173 ioc](https://github.com/ISISComputingGroup/EPICS-ioc/pull/140), [#2173 motor](https://github.com/ISISComputingGroup/EPICS-motor/pull/11), [ticket 2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) and [ticket 2322](https://github.com/ISISComputingGroup/IBEX/issues/2322) and [ticket 2326](https://github.com/ISISComputingGroup/IBEX/issues/2326)  |
  **Test**                 |||
- DEMO                     | [3.2.0](Release-Notes-v3.2.0)| None |
+ DEMO                     | Latest build on 31st May 2017 | None |
  NDXTEST1                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
  NDXTEST2                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
  HRPDTEST                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
