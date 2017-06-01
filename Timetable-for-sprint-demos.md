@@ -13,9 +13,9 @@ The timetable for the sprint ending May 2017 is:
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       |
-IMAT                       |                       |
+IMAT                       | Adrian                |
 HRPD                       |                       |
-IRIS                       | , Chris               |  
+IRIS                       | Adrian , Chris        |  
 LARMOR                     |                       | 
 MUONFE                     |                       | 
 POLARIS                    | Tom, Matt              |
