@@ -24,7 +24,7 @@ ZOOM                       | Kathryn, Chris         | 9/6/17 14:00
 
 # Change List which could be demoed
 
-Sprint demo spreadsheet in sharpoint; below are highlights.
+Sprint demo spreadsheet in SharePoint; below are highlights.
 
 ## Definitely Mention
 - 2170, 2172 Test and Deploy new version of IBEX (3.2.0)
