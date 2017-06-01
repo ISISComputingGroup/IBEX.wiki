@@ -30,6 +30,7 @@
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
 |  [#2259](https://github.com/ISISComputingGroup/IBEX/issues/2259) | Minor | Minor alterations to the config/component editor Dialog |
+|  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
 
 Change Types: 
 
