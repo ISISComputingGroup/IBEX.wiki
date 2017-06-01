@@ -18,8 +18,8 @@ HRPD                       |                       |
 IRIS                       | , Chris               |  
 LARMOR                     |                       | 
 MUONFE                     |                       | 
-POLARIS                    | Tom                   |
-VESUVIO                    | Tom                   | 
+POLARIS                    | Tom, Matt              |
+VESUVIO                    | Tom, Matt              | 
 ZOOM                       | Kathryn, Chris         | 9/6/17 14:00
 
 # Change List which could be demoed
