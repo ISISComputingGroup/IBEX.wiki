@@ -29,7 +29,6 @@
 |  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
-|  [#2259](https://github.com/ISISComputingGroup/IBEX/issues/2259) | Minor | Minor alterations to the config/component editor Dialog |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
 
 Change Types: 
@@ -38,7 +37,7 @@ Change Types:
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
 
-# Changes in software for Zoom Commisioning
+# Changes in software for Zoom Commissioning
 
 ## Changes to make on specific instruments when releasing
 
@@ -99,6 +98,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2254](https://github.com/ISISComputingGroup/IBEX/issues/2254) | Minor | Fixed some bugs in the device screens properties table |
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
+|  [#2259](https://github.com/ISISComputingGroup/IBEX/issues/2259) | Minor | Minor alterations to the config/component editor Dialog |
 
 Change Types: 
 
