@@ -99,6 +99,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2264](https://github.com/ISISComputingGroup/IBEX/issues/2264) | Patch | Can edit a component block by right clicking in the blocks bar. Previously it would complain of it being a duplicate. |
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
 |  [#2259](https://github.com/ISISComputingGroup/IBEX/issues/2259) | Minor | Minor alterations to the config/component editor Dialog |
+|  [#2270](https://github.com/ISISComputingGroup/IBEX/issues/2270) | Minor | Add an AMINT2L device; IOC, Emulator and OPI  |
 
 Change Types: 
 
