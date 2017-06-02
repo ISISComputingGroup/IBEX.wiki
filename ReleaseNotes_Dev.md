@@ -102,6 +102,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2290](https://github.com/ISISComputingGroup/IBEX/issues/2290) | Minor | A macro is now available to set custom names for Linmots and McLennans |
 |  [#2259](https://github.com/ISISComputingGroup/IBEX/issues/2259) | Minor | Minor alterations to the config/component editor Dialog |
 |  [#2270](https://github.com/ISISComputingGroup/IBEX/issues/2270) | Minor | Add an AMINT2L device; IOC, Emulator and OPI  |
+|  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | Add change rb number to genie_python |
 
 Change Types: 
 
