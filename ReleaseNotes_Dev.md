@@ -30,6 +30,7 @@
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
+|  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
 
 Change Types: 
 
