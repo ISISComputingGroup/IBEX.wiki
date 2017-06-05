@@ -76,12 +76,14 @@ The vacuum system on EMMA is currently (06/03/2017) not operational.  Outside po
 <a name="noteYZTable"></a>
 ##### Note: Y-Z Table #####
 Driven by Galil controlled motors. See [see Galil note](#noteGalil).<br>
-In SECI, Y-Z Table has its own GUI.  No particular reason for this; it could be merged with the Rotation Stage UI.
+In SECI, Y-Z Table has its own GUI.  No particular reason for this; it could be merged with the Rotation Stage UI.<br>
+[Photograph of Y-Z table](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_Y_Z_Table_2017_06_05.jpg).
 
 <a name="noteRotationStage"></a>
 ##### Note: Rotation Stage #####
 Driven by Galil controlled motors.  See [see Galil note](#noteGalil).<br>
-In SECI, Rotation Stage has its own GUI.  No particular reason for this; it could be merged with the Y-Z Table UI.
+In SECI, Rotation Stage has its own GUI.  No particular reason for this; it could be merged with the Y-Z Table UI.<br>
+[Photograph of Rotation Stage](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_Rotation_Stage_2017_06_05.jpg).
 
 <a name="noteCAENHT"></a>
 ##### Note: CAEN HT #####
