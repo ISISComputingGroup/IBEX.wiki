@@ -83,7 +83,7 @@ In SECI, Y-Z Table has its own GUI.  No particular reason for this; it could be 
 ##### Note: Rotation Stage #####
 Driven by Galil controlled motors.  See [see Galil note](#noteGalil).<br>
 In SECI, Rotation Stage has its own GUI.  No particular reason for this; it could be merged with the Y-Z Table UI.<br>
-[Photograph of Rotation Stage](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_Rotation_Stage_2017_06_05.jpg).
+[Photograph of Rotation Stage](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_Rotation_Stage_2017_06_05.jpg).  It sits on top of the Y-Z table when in use.
 
 <a name="noteCAENHT"></a>
 ##### Note: CAEN HT #####
