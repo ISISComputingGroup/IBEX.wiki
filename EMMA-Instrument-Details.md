@@ -57,6 +57,13 @@ The Fermi chopper control crates (located in the EMMA rack) look like this:
 * [Front View (upper & lower crates)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Front_Upper_Lower_2017_06_05.jpg)
 * [Rear View (upper crate)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Rear_Upper_2017_06_05.jpg)
 * [Rear View (lower crate)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Rear_Lower_2017_06_05.jpg)
+
+<a name="noteFermiChopperLift"></a>
+##### Note: Fermi Chopper Lift #####
+The Fermi chopper is lifted into position by a Galil controlled motor.<br>
+The Fermi chopper must not be operated when it is not in the beam (i.e. in the lowered position)
+Apparently, there is (at present, 5th June 2017) no PLC or other type of hardware interlock to prevent the Fermi chopper from being operated in the lowered position.  There is a software interlock (not yet sure how this is implemented).
+
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 EMMA has one four-blade set of jaws.  All blades driven by motors connected to Galil controllers.
