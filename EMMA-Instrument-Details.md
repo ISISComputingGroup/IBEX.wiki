@@ -16,7 +16,7 @@ ISIS | Mk2 Chopper | Chopper | RS-232 | See [#2130](https://github.com/ISISCompu
 SKF |  | Fermi Chopper | RS-232 |  | [see FermiChopper note](#noteFermiChopper)|??
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil)|17_1
 ADC |  | 1 x 4-blade jaws |  |  | Blades driven by Galils.  [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+ISIS | TPG300 | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 ISIS |  | YZ Table | [see Galil note](#noteGalil) |  | [see YZ Table note](#noteYZTable)
 ISIS |  | Rotation Stage | [see Galil note](#noteGalil) |  | [see RotationStage note](#noteRotationStage)
 EURO-THERM | | Temperature Controller |
@@ -71,7 +71,7 @@ Jaw set is manufactured by Advanced Design Consultancy.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-The vacuum system on EMMA is currently (06/03/2017) not operational.  Outside possibility that it may be operational by cycle 2017/02.
+The vacuum system ([TPG300](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_TPG300_2017_06_05.jpg)) on EMMA is currently (06/03/2017) not operational.  Outside possibility that it may be operational by cycle 2017/02.
 
 <a name="noteYZTable"></a>
 ##### Note: Y-Z Table #####
@@ -87,7 +87,7 @@ In SECI, Rotation Stage has its own GUI.  No particular reason for this; it coul
 
 <a name="noteCAENHT"></a>
 ##### Note: CAEN HT #####
-CAEN high-voltage system is a SYS2527 (see tickets: #212, #241, #320, #419, #424)
+CAEN high-voltage system is a [SYS2527](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_CAEN_HV_PSU_2017_06_05.jpg) (see tickets: #212, #241, #320, #419, #424)
 
 <a name="noteCAENDigitiser"></a>
 ##### Note: CAEN Digitiser #####
