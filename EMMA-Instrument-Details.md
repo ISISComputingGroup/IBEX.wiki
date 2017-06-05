@@ -61,8 +61,8 @@ The Fermi chopper control crates (located in the EMMA rack) look like this:
 <a name="noteFermiChopperLift"></a>
 ##### Note: Fermi Chopper Lift #####
 The Fermi chopper is lifted into position by a Galil controlled motor.<br>
-The Fermi chopper must not be operated when it is not in the beam (i.e. in the lowered position)
-Apparently, there is (at present, 5th June 2017) no PLC or other type of hardware interlock to prevent the Fermi chopper from being operated in the lowered position.  There is a software interlock (not yet sure how this is implemented).
+The Fermi chopper must not be operated when it is not in the beam (i.e. in the parked/upper position)
+There is a hardware interlock to prevent the Fermi chopper from being operated in the parked position.  This interlock is implemented via a Galil program (described in the [EMMA chopper lifter - Handover](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA%20chopper%20lifter%20-%20Handover.docx) document).  In SECI a simple VI used to provide a GUI so that the user can control the Fermi Chopper lift.  IBEX needs to provide a similar IOC and OPI.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
