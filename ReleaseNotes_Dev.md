@@ -26,7 +26,6 @@
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
-|  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 |  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
@@ -103,6 +102,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2259](https://github.com/ISISComputingGroup/IBEX/issues/2259) | Minor | Minor alterations to the config/component editor Dialog |
 |  [#2270](https://github.com/ISISComputingGroup/IBEX/issues/2270) | Minor | Add an AMINT2L device; IOC, Emulator and OPI  |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | Add change rb number to genie_python |
+|  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 
 Change Types: 
 
