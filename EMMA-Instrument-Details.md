@@ -45,13 +45,18 @@ EMMA has 4 monitors:
 ##### Note: Choppers #####
 One T0 chopper.<br>
 Chopper is ISIS Mk2 chopper.  Mk2 choppers have a serial interface (not Ethernet like Mk3).
-See [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) for IOC & OPI for Mk2 chopper.
+See [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) for IOC & OPI for Mk2 chopper.<br>
+The front panel of the Mk2 chopper control crate (located in the EMMA rack) looks like this:
+* [wide angle view](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_T0_Chopper_Front_Panel_(wide)_2017_06_05.jpg)
+* [zoomed-in view](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_T0_Chopper_Front_Panel_(zoom)_2017_06_05.jpg)
 
 <a name="noteFermiChopper"></a>
 ##### Note: Fermi Chopper #####
-One Fermi chopper.<br>
-Fermi Chopper is an SKF chopper.
-
+EMMA has a single Fermi chopper (manufactured by SKF).<br>
+The Fermi chopper control crates (located in the EMMA rack) look like this:
+* [Front View (upper & lower crates)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Front_Upper_Lower_2017_06_05.jpg)
+* [Rear View (upper crate)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Rear_Upper_2017_06_05.jpg)
+* [Rear View (lower crate)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Rear_Lower_2017_06_05.jpg)
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 EMMA has one four-blade set of jaws.  All blades driven by motors connected to Galil controllers.
