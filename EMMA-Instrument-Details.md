@@ -71,21 +71,21 @@ Jaw set is manufactured by Advanced Design Consultancy.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-The vacuum system on EMMA is currently (06/03/2017) not operational.
+The vacuum system on EMMA is currently (06/03/2017) not operational.  Outside possibility that it may be operational by cycle 2017/02.
 
 <a name="noteYZTable"></a>
 ##### Note: Y-Z Table #####
-Driven by Galil controlled motors.<br>
-See [see Galil note](#noteGalil)
+Driven by Galil controlled motors. See [see Galil note](#noteGalil).<br>
+In SECI, Y-Z Table has its own GUI.  No particular reason for this; it could be merged with the Rotation Stage UI.
 
 <a name="noteRotationStage"></a>
 ##### Note: Rotation Stage #####
-Driven by Galil controlled motors.<br>
-See [see Galil note](#noteGalil)
+Driven by Galil controlled motors.  See [see Galil note](#noteGalil).<br>
+In SECI, Rotation Stage has its own GUI.  No particular reason for this; it could be merged with the Y-Z Table UI.
 
 <a name="noteCAENHT"></a>
 ##### Note: CAEN HT #####
-CAEN high-voltage system will be a SYS2527 (see tickets: #212, #241, #320, #419, #424)
+CAEN high-voltage system is a SYS2527 (see tickets: #212, #241, #320, #419, #424)
 
 <a name="noteCAENDigitiser"></a>
 ##### Note: CAEN Digitiser #####
