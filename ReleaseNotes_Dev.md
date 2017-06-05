@@ -31,6 +31,7 @@
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
 |  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
 |  [#2369](https://github.com/ISISComputingGroup/IBEX/issues/2369) | Minor | Automatically add trailing colon to `PVPREFIX` |
+|  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 
 Change Types: 
 
