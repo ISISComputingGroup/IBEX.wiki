@@ -14,8 +14,8 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       |
 IMAT                       | Adrian                |
-HRPD                       |                       |
-IRIS                       | Adrian , Chris        |  
+HRPD                       | Adrian                |
+IRIS                       | Chris                 |  
 LARMOR                     |                       | 
 MUONFE                     |                       | 
 POLARIS                    | Tom, Matt              |
