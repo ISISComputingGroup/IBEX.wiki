@@ -14,7 +14,7 @@ ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk2 Chopper | Chopper | RS-232 | see [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ??? |  | 5 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-??? |  | 1 x 4-blade ("beamscraper") jaws |  |  | [see Jaws note](#noteJaws)
+??? |  | 1 x 4-blade jaws |  |  | "Beamscraper" Jaws [see Jaws note](#noteJaws)
 ISIS | Collimator | Oscillating Radial |  |   | [see Collimator note](#noteCollimator)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
@@ -54,6 +54,7 @@ From Ivan da Silva:
 Finally, due to other instrument works’ priorities, the GEM works for replacing the jaws will not be carried out during the next summer shutdown, but during winter 2017/2018.
 Then, for 2017/02 cycle we will be still using the same jaws sets as for now. In principle, we will start using the new jaws on cycle 2017/04 (Feb-Apr 2018).
 `
+Therefore, all jaws on GEM will continue to be controlled by LinMot controllers until, at least, cycle 2014/04.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
