@@ -32,6 +32,7 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Patch | Handling of spectra by the client and server have been modified to significantly reduce traffic |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
+|  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 
 Change Types: 
 
