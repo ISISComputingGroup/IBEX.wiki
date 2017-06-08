@@ -48,7 +48,7 @@ We believe this "button" is the local vs computer-control switch.  If set to loc
 
 <a name="noteFermiChopper"></a>
 ##### Note: MERLIN Fermi Chopper #####
-Fermi chopper is a Julich model (F2J?) - probably custom built for ISIS (therefore unique).  David Keymer has a copy of the manual (PDF) and wrote the original VIs.<br>
+Fermi chopper is a Julich model (F2J?) - probably custom built for ISIS (therefore unique, although very similar to models installed on MAPS and MARI).  A copy of the communications manual (PDF) is [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Communications%20Protocol.pdf) and the operating manual [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Operating%20Manual.pdf).  David Keymer wrote the original VIs, which are a useful reference.<br>
 The Fermi chopper on MERLIN is primarily controlled via scripts.  Scripts are used to calculate the speed & phase, based on the energy and frequency (this calculation could be folded into IOC).  The OPI should merely display the energy, frequency, speed & phase, not allow the user to change them. <br>
 Current system exhibits odd behaviour at 600Hz - see if we can fix this when migrating to IBEX.<br>
 Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
