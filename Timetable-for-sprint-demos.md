@@ -16,11 +16,11 @@ ALF                        |                       |
 IMAT                       | Adrian                |
 HRPD                       | Adrian                |
 IRIS                       | Chris, John           | 8/6/17 13:00-13:30 
-LARMOR                     | John                  | 
+LARMOR                     | John, David           | 
 MUONFE                     |                       | 
-POLARIS                    | Tom, Matt              |
-VESUVIO                    | Tom, Matt              | 
-ZOOM                       | Kathryn, Chris         | 9/6/17 14:00
+POLARIS                    | Tom, Matt             |
+VESUVIO                    | Tom, Matt             | 
+ZOOM                       | Kathryn, Chris        | 9/6/17 14:00
 
 # Change List which could be demoed
 
