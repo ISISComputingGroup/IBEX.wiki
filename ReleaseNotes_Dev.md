@@ -31,6 +31,7 @@
 |  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Patch | Handling of spectra by the client and server have been modified to significantly reduce traffic |
+|  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Patch | change_users now works as expected in genie_python |
 
 Change Types: 
 
