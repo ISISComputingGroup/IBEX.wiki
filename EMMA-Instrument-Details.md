@@ -53,7 +53,7 @@ The front panel of the Mk2 chopper control crate (located in the EMMA rack) look
 <a name="noteFermiChopper"></a>
 ##### Note: Fermi Chopper #####
 EMMA has a single Fermi chopper (manufactured by SKF).<br>
-Link to [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/Mirrortron-SKF%20892-0053%20MB350PC_R%20Rev%20C.pdf)
+Link to [Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/Mirrortron-SKF%20892-0053%20MB350PC_R%20Rev%20C.pdf)<br>
 The Fermi chopper control crates (located in the EMMA rack) look like this:
 * [Front View (upper & lower crates)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Front_Upper_Lower_2017_06_05.jpg)
 * [Rear View (upper crate)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/EMMA/EMMA_SKF_FermiChopper_Controller_Rear_Upper_2017_06_05.jpg)
