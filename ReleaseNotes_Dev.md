@@ -25,7 +25,6 @@
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
 |  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
-|  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
 |  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
@@ -107,6 +106,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1936](https://github.com/ISISComputingGroup/IBEX/issues/1936) | Minor | Added pv address errors to synoptic title bar. |
 |  [#2369](https://github.com/ISISComputingGroup/IBEX/issues/2369) | Minor | Automatically add trailing colon to `PVPREFIX` |
 |  [#2134](https://github.com/ISISComputingGroup/IBEX/issues/2134) | Patch | Put all the files in the configurations directory under git |
+|  [#2233](https://github.com/ISISComputingGroup/IBEX/issues/2233) | Minor | New device screens are now autoselected. |
 
 Change Types: 
 
