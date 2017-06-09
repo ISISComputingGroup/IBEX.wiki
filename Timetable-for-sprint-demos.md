@@ -14,7 +14,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       |
 IMAT                       | Adrian, Freddie       |
-HRPD                       | Adrian, Matt          |
+HRPD                       | Adrian, Matt          | 12/6/17 13:00-13:30
 IRIS                       | Chris, John           | 8/6/17 13:00-13:30 
 LARMOR                     | John, David           | 
 MUONFE                     |                       | 
