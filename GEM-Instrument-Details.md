@@ -42,7 +42,7 @@ Choppers are ISIS Mk2 choppers.  Mk2 choppers have a serial interface (not Ether
 
 <a name="noteCollimator"></a>
 ##### Note: Oscillating Radial Collimator #####
-The oscillating radial collimator is currently driven by a McLennan system, controlled via a custom controller at present. At some point this controller is going to be replaced by a Galil system. when converting we should take care to ensure that we don't undertake unnecessary work and check when this conversion is due to occur.
+The oscillating radial collimator is currently driven by a McLennan system, controlled via a custom controller at present. At some point this controller is going to be replaced by a Galil system, but this will not be done by September 2017.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
