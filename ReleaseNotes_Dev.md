@@ -18,7 +18,6 @@
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
-|  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
 |  [#2111](https://github.com/ISISComputingGroup/IBEX/issues/2111) | Minor | Add IOC for Instron stress rig (part 1) |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
 |  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
@@ -107,6 +106,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1355](https://github.com/ISISComputingGroup/IBEX/issues/1355) | Minor | IOCs from component are added to config when component is added |
 |  [#2252](https://github.com/ISISComputingGroup/IBEX/issues/2252) | Minor | Add POLARIS to the standard instrument list |
 |  [#2295](https://github.com/ISISComputingGroup/IBEX/issues/2295) | Minor | Web dashboard gives sensible error when IBEX is not running |
+|  [#2308](https://github.com/ISISComputingGroup/IBEX/issues/2308) | Patch | GUI fails to build due to missing managermode plugin |
 
 Change Types: 
 
