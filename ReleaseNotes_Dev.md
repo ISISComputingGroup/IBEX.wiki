@@ -26,6 +26,7 @@
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 |  [#2273](https://github.com/ISISComputingGroup/IBEX/issues/2273) | Minor | Groups from components can now be ordered within configurations that contain them. |
 |  [#2412](https://github.com/ISISComputingGroup/IBEX/issues/2412) | Minor | Added some missing descriptions to the rotating sample changer |
+|  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
 
 Change Types: 
 
