@@ -26,6 +26,7 @@
 |  [#2273](https://github.com/ISISComputingGroup/IBEX/issues/2273) | Minor | Groups from components can now be ordered within configurations that contain them. |
 |  [#2412](https://github.com/ISISComputingGroup/IBEX/issues/2412) | Minor | Added some missing descriptions to the rotating sample changer |
 |  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
+|  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 
 Change Types: 
 
