@@ -11,7 +11,7 @@
 
 ### ALF
 
-- https://github.com/ISISComputingGroup/IBEX/issues/2288 One of Alf's goniometer axes has been renamed from THETA to RROT. In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
+- [Ticket 2288](https://github.com/ISISComputingGroup/IBEX/issues/2288): One of Alf's goniometer axes has been renamed from THETA to RROT. In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
 
 ## Summary of all changes
 
