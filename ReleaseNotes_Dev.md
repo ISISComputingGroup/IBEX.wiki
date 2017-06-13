@@ -9,6 +9,10 @@
 
 ### All instruments
 
+### ALF
+
+- https://github.com/ISISComputingGroup/IBEX/issues/2288 One of Alf's goniometer axes has been renamed from THETA to RROT. In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -27,6 +31,7 @@
 |  [#2412](https://github.com/ISISComputingGroup/IBEX/issues/2412) | Minor | Added some missing descriptions to the rotating sample changer |
 |  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
+|  [#2288](https://github.com/ISISComputingGroup/IBEX/issues/2288) | Minor | Rename Alf's goniometer axis from theta to rrot |
 
 Change Types: 
 
