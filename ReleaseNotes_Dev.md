@@ -33,6 +33,7 @@
 |  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 |  [#2288](https://github.com/ISISComputingGroup/IBEX/issues/2288) | Minor | Rename Alf's goniometer axis from theta to rrot |
+|  [#2242](https://github.com/ISISComputingGroup/IBEX/issues/2242) | Minor | Patch motors so that limit switch is preserved regardless of motion direction |
 
 Change Types: 
 
