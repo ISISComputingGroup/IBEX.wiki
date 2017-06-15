@@ -118,6 +118,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2412](https://github.com/ISISComputingGroup/IBEX/issues/2412) | Minor | Added some missing descriptions to the rotating sample changer |
 |  [#2273](https://github.com/ISISComputingGroup/IBEX/issues/2273) | Minor | Groups from components can now be ordered within configurations that contain them. |
 |  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
+|  [#2054](https://github.com/ISISComputingGroup/IBEX/issues/2054) | Minor | Add run diagnostics GUI |
 
 Change Types: 
 
