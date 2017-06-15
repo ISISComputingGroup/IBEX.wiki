@@ -15,6 +15,18 @@
   * In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
   * In the "Jaws and Goniometer" component, change the block that points at "THETA" to point at "RROT"
 
+### POLARIS
+
+- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
+  * In Polaris' configurations, replace the block which points at `ROTSC_01:MOVE_TO_POSN` to point at `ROTSC_01:POSN:SP`
+
+### HRPD
+
+- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
+  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN` and change it to point at `ROTSC_01:POSN:SP`
+  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN:NO_LOWER` and change it to point at `ROTSC_01:POSN:NO_LOWER:SP`
+
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -32,6 +44,7 @@
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 |  [#2288](https://github.com/ISISComputingGroup/IBEX/issues/2288) | Minor | Rename Alf's goniometer axis from theta to rrot |
 |  [#2242](https://github.com/ISISComputingGroup/IBEX/issues/2242) | Minor | Patch motors so that limit switch is preserved regardless of motion direction |
+|  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 
 Change Types: 
 
