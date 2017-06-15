@@ -25,7 +25,6 @@
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
-|  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
@@ -118,6 +117,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1968](https://github.com/ISISComputingGroup/IBEX/issues/1968) | Patch | Handling of spectra by the client and server have been modified to significantly reduce traffic |
 |  [#2412](https://github.com/ISISComputingGroup/IBEX/issues/2412) | Minor | Added some missing descriptions to the rotating sample changer |
 |  [#2273](https://github.com/ISISComputingGroup/IBEX/issues/2273) | Minor | Groups from components can now be ordered within configurations that contain them. |
+|  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
 
 Change Types: 
 
