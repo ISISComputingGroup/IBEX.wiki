@@ -9,12 +9,6 @@
 
 ### All instruments
 
-### ALF
-
-- [Ticket 2288](https://github.com/ISISComputingGroup/IBEX/issues/2288): One of Alf's goniometer axes has been renamed from THETA to RROT. 
-  * In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
-  * In the "Jaws and Goniometer" component, change the block that points at "THETA" to point at "RROT"
-
 ### POLARIS
 
 - [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
@@ -42,7 +36,6 @@
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 |  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
-|  [#2288](https://github.com/ISISComputingGroup/IBEX/issues/2288) | Minor | Rename Alf's goniometer axis from theta to rrot |
 |  [#2242](https://github.com/ISISComputingGroup/IBEX/issues/2242) | Minor | Patch motors so that limit switch is preserved regardless of motion direction |
 |  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 
@@ -57,6 +50,12 @@ Change Types:
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
+
+### ALF
+
+- [Ticket 2288](https://github.com/ISISComputingGroup/IBEX/issues/2288): One of Alf's goniometer axes has been renamed from THETA to RROT. 
+  * In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
+  * In the "Jaws and Goniometer" component, change the block that points at "THETA" to point at "RROT"
 
 #### Ticket 2990
 The McLennan macro `MODE` has been replaced with `CMOD`, which is less generic. Make sure that any McLennans have their macros migrated. This is especially relevant for **IRIS** and **VESUVIO**
@@ -132,6 +131,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2273](https://github.com/ISISComputingGroup/IBEX/issues/2273) | Minor | Groups from components can now be ordered within configurations that contain them. |
 |  [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) | Minor | Add test cases and emulator for TPG26x |
 |  [#2054](https://github.com/ISISComputingGroup/IBEX/issues/2054) | Minor | Add run diagnostics GUI |
+|  [#2288](https://github.com/ISISComputingGroup/IBEX/issues/2288) | Minor | Rename Alf's goniometer axis from theta to rrot. Add new goniometer icon |
 
 Change Types: 
 
