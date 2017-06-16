@@ -27,7 +27,6 @@
 | ------ | ----  | ------------- |
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
-|  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
@@ -133,6 +132,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2054](https://github.com/ISISComputingGroup/IBEX/issues/2054) | Minor | Add run diagnostics GUI |
 |  [#2288](https://github.com/ISISComputingGroup/IBEX/issues/2288) | Minor | Rename Alf's goniometer axis from theta to rrot. Add new goniometer icon |
 |  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
+|  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 
 
 Change Types: 
