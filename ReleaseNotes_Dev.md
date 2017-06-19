@@ -36,6 +36,7 @@
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 |  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
+| [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | Minor | Add IOC for Superlogics device   |
 
 Change Types: 
 
