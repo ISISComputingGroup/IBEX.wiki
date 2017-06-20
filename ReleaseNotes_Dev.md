@@ -33,7 +33,6 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
-|  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 |  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
 | [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | Minor | Add IOC for Superlogics device   |
@@ -135,6 +134,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2361](https://github.com/ISISComputingGroup/IBEX/issues/2361) | Minor | Add access security to the Mk2 chopper |
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2242](https://github.com/ISISComputingGroup/IBEX/issues/2242) | Minor | Patch motors so that limit switch is preserved regardless of motion direction |
+|  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 
 
 Change Types: 
