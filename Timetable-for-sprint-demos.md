@@ -43,6 +43,10 @@ Sprint demo spreadsheet in SharePoint; below are highlights.
 
 - 2322 CCD100: Fix read of values
 
+### LARMOR
+
+ - Not in this release, as it is configuration only, but the Danfysik is now set up and working in a way that means that CURR and CURR:SP read and set the correct values
+
 ## Maybe Mention
 - 2195 Python module path with genie_python loadscript
 - 2111 ENGIN-X / IMAT: Instron (Stress Rig): IOC - Rig Commands
