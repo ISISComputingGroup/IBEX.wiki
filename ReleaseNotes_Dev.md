@@ -37,7 +37,6 @@
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
 | [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | Minor | Add IOC for Superlogics device   |
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
-| [#2343](https://github.com/ISISComputingGroup/IBEX/issues/2343)  | Minor | Make interesting `calc`, `calcout` and `transform` records readonly |
 
 Change Types: 
 
@@ -136,6 +135,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#1723](https://github.com/ISISComputingGroup/IBEX/issues/1723) | Patch | Fix issues which caused alarm view to not update |
 |  [#2242](https://github.com/ISISComputingGroup/IBEX/issues/2242) | Minor | Patch motors so that limit switch is preserved regardless of motion direction |
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
+| [#2343](https://github.com/ISISComputingGroup/IBEX/issues/2343)  | Minor | Make interesting `calc` records readonly |
 
 
 Change Types: 
