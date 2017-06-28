@@ -41,6 +41,7 @@
 | [#2381](https://github.com/ISISComputingGroup/IBEX/issues/2381)  | Minor | Mk3 and Mk2 choppers only allow specific frequencies |
 | [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
 | [#2263](https://github.com/ISISComputingGroup/IBEX/issues/2263)  | Minor | Run information PVs on the web dashboard are now ordered the same as in SECI |
+| [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 
 Change Types: 
 
