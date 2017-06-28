@@ -39,7 +39,9 @@
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
 | [#2381](https://github.com/ISISComputingGroup/IBEX/issues/2381)  | Minor | Mk3 and Mk2 choppers only allow specific frequencies |
-
+| [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
+| [#2441](https://github.com/ISISComputingGroup/IBEX/issues/2441)  | Minor | Changed all pressure gauge graphs to be logarithmic |
+| [#2263](https://github.com/ISISComputingGroup/IBEX/issues/2263)  | Minor | Run information PVs on the web dashboard are now ordered the same as in SECI |
 
 Change Types: 
 
