@@ -38,6 +38,8 @@
 | [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | Minor | Add IOC for Superlogics device   |
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
+| [#2381](https://github.com/ISISComputingGroup/IBEX/issues/2381)  | Minor | Mk3 and Mk2 choppers only allow specific frequencies |
+
 
 Change Types: 
 
