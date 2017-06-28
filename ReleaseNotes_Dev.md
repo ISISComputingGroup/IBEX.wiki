@@ -141,6 +141,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 |  [#2242](https://github.com/ISISComputingGroup/IBEX/issues/2242) | Minor | Patch motors so that limit switch is preserved regardless of motion direction |
 |  [#2347](https://github.com/ISISComputingGroup/IBEX/issues/2347) | Minor | Switch on and off detector diagnostics when viewed |
 | [#2343](https://github.com/ISISComputingGroup/IBEX/issues/2343)  | Minor | Make interesting `calc` records readonly |
+| [#2441](https://github.com/ISISComputingGroup/IBEX/issues/2441)  | Minor | Changed all pressure gauge graphs to be logarithmic |
 
 
 Change Types: 
