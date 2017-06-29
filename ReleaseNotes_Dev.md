@@ -35,7 +35,6 @@
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 |  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
-| [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | Minor | Add IOC for Superlogics device   |
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
 | [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
@@ -142,6 +141,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 | [#2441](https://github.com/ISISComputingGroup/IBEX/issues/2441)  | Minor | Changed all pressure gauge graphs to be logarithmic |
 | [#2381](https://github.com/ISISComputingGroup/IBEX/issues/2381)  | Minor | Mk3 and Mk2 choppers only allow specific frequencies |
 | [#2263](https://github.com/ISISComputingGroup/IBEX/issues/2263)  | Minor | Run information PVs on the web dashboard are now ordered the same as in SECI |
+| [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | Minor | Add IOC for Superlogics device   |
 
 Change Types: 
 
