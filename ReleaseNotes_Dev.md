@@ -81,6 +81,16 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 - When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
+- For the FINS PLC Vacuum controller you should add a configuration file to `configuration\fins\`. The important points to change are the IP address and the `Q` macro, which is just the prefix to address the PLC by:
+```
+#Init and connect
+finsUDPInit("PLC", "$(PLCIP=<ip-address>)", "TCP")
+
+## Load our record instances
+
+dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(RECSIM=0),DISABLE=$(DISABLE=0)")
+```
+
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
