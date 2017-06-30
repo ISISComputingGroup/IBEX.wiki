@@ -40,6 +40,7 @@
 | [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 | [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
+| [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 
 Change Types: 
 
