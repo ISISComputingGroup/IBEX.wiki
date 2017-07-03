@@ -95,6 +95,10 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 ## Changes to make on specific instruments when releasing
 
+### ALF
+
+Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existing axis THETA. Having spoken to Russell, he would prefer all parts of the system use RROT. Please update the axis configuration and any blocks to use RROT rather than THETA.
+
 ## All instruments
 
 ## Summary of all changes
