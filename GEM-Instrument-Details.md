@@ -54,7 +54,8 @@ From Ivan da Silva:
 Finally, due to other instrument works’ priorities, the GEM works for replacing the jaws will not be carried out during the next summer shutdown, but during winter 2017/2018.
 Then, for 2017/02 cycle we will be still using the same jaws sets as for now. In principle, we will start using the new jaws on cycle 2017/04 (Feb-Apr 2018).
 `<br>
-Therefore, all jaws on GEM will continue to be controlled by LinMot controllers until, at least, cycle 2014/04.
+Therefore, all jaws on GEM will continue to be controlled by LinMot controllers until, at least, cycle 2017/04.
+Confirmed by Nick Webb (04-07-2017): new GEM jaws, controlled by Galil, will be installed in November 2017.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
