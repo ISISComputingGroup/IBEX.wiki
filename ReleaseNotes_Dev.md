@@ -42,6 +42,7 @@
 | [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
 | [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
+| [#2420](https://github.com/ISISComputingGroup/IBEX/issues/2420)  | Patch | Bug that stopped device screens being written to the server has been fixed |
 
 Change Types: 
 
