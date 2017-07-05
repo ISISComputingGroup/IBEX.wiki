@@ -14,21 +14,19 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | TBD | T0 Chopper | TBD |  | [see T0 Chopper note](#noteT0Chopper) |
 ISIS | TBD | Disk Chopper | TBD |  | [see Disk Chopper note](#noteDiskChopper) |
-ISIS | TBD | Fermi Chopper | TBD |  | [see Fermi Chopper note](#noteFermiChopper) |
-ISIS | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
-??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+FZJ | TBD | Fermi Chopper | TBD |  | [see Fermi Chopper note](#noteFermiChopper) |
+??? | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
+LINMOT | TBD | Motion Controller | RS232 | EPICS | [see LinMot note](#noteLinMot) | 
+HEASON? | ??? | 2 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
-ISIS| | Collimator | via Galil| | [see Oscillating Radial Collimator note](#noteORCollimator)
 Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
 ILL?| Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ??? | ??? | Heater | RS-232 | | controlled via Eurotherm
 ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
-McWhan | TIZR | Pressure Cell | N/A | | controlled manually? [see McWhan note](#noteMcWhan)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -59,14 +57,13 @@ A lift is used to raise/lower the Femi chopper.  Lowered means the Fermi chopper
 Lift is controlled by a PLC, therefore IBEX can report status of lift by interrogating the PLC.  IBEX will not be able to change the lift position - that will have to be done on the PLC control panel.  Make/type of PLC - to be determined.<br>
 Given the above, the requirement that "The Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the raised position.  Lift controls should not be accessible to the user." is automatically satisfied.<br>
 
-<a name="noteGalil"></a>
-##### Note: Galil #####
-Galils are used to drive the jaws.
+<a name="noteLinMot"></a>
+##### Note: LinMot #####
+LinMots are used to drive the jaws.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-Single 4-blade jaw-set.  Jaws are driven by Galils.<br>
-Apparently, the position of these jaws is reported via a potentiometer (rather than an encoder), which might also have implications for working with limit switches (as in, it won't be possible).
+There are two 4-blade sets: one named "fermi" and the other "sample" which relate to their positions in the beamline..  Jaws are driven by LinMots.<br>
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
@@ -74,22 +71,12 @@ Apparently, the position of these jaws is reported via a potentiometer (rather t
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Three Eurotherms in use on MERLIN.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
+Eurotherms in use on MAPS.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
    1. Typically used to rotate sample (about vertical axis) into position and hold for periods of several minutes to several hours before moving on to next measurement.<br>
-   1. MERLIN scientists would also like to be able to oscillate the rotating centre-stick (i.e. slowly rotate back & forth between two fixed angles).
-2. One McLennan is used to control the Sample Changer.
-
-<a name="noteSampleChanger"></a>
-##### Note: Sample Changer #####
-The Sample Changer is driven by a McLennan motor.  It is similar (but not identical) to the sample changer used on IRIS.
-
-<a name="noteORCollimator"></a>
-##### Note: Oscillating Radial Collimator #####
-The Oscillating Radial Collimator (presumably) is driven by a Galil motor controller.  Oscillates at a fixed, low frequency - 0.2Hz.  A similar system is used on LET.
 
 <a name="noteSumitomo"></a>
 ##### Note: Sumitomo #####
@@ -103,18 +90,13 @@ MERLIN will soon have a dedicted Orange Cryostat: [models](http://www.isis.stfc.
 ##### Note: Neocera #####
 Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
-<a name="noteMcWhan"></a>
-##### Note: McWhan #####
-[McWhan pressure cell](http://www.isis.stfc.ac.uk/sample-environment/high-pressure-and-gas-handling-/clamped-cells/mcwhan-clamped-cell-8653.html).  McWhan refers to the design of the cell (not to the manufacturer).  Cell cannot be controlled directly from IBEX.  It may be possible to report the current pressure via a device such as a Chell pressure transducer.
-See also [General Clamped Cells](http://www.isis.stfc.ac.uk/sample-environment/high-pressure/clamped-cells/general-clamped-cells/general-clamped-cells14180.html) and [High Pressure Gas Cells](http://www.isis.stfc.ac.uk/sample-environment/sample-containers/high-pressure-gas-cells/high-pressure-gas-cells8936.html).
+## MAPS SECI Configs ##
+MAPS has a number of SECI configurations, which need to be migrated.
 
-## MERLIN SECI Configs ##
-MERLIN has a number of SECI configurations, which need to be migrated.
+## MAPS Genie Scripts ##
+Critical OpenGenie scripts for initialisation and focussing.
 
-## MERLIN Genie Scripts ##
-The critical OpenGenie scripts, for initialisation and focussing, are in `C:\\OG` (duplicated, more or less, in `C:\\scripts\OG`)
+MAPS has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
 
-MERLIN has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
-
-## MERLIN Notes ##
-Add any notes about special items of equipment, setup or conditions on MERLIN that might impact the deployment and configuration of IBEX.
+## MAPS Notes ##
+Add any notes about special items of equipment, setup or conditions on MAPS that might impact the deployment and configuration of IBEX.
