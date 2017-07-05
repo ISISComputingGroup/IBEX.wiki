@@ -7,7 +7,7 @@ MAPS is a chopper spectrometer on TS1 at ISIS. The [MAPS](http://www.isis.stfc.a
 MAPS will migrate from the SECI control system to the IBEX control system.
 
 ## MAPS Equipment ##
-The equipment listed below is used on MERLIN. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+The equipment listed below is used on MAPS. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
@@ -22,8 +22,6 @@ HEASON? | ??? | 2 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
-Sumitomo | 4K 100mm TL GM | Top-Loading Closed Cycle Refrigerator | | | [see Sumitomo note](#noteSumitomo)
-ILL?| Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ??? | ??? | Heater | RS-232 | | controlled via Eurotherm
 ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
@@ -47,7 +45,7 @@ We believe this "button" is the local vs computer-control switch.  If set to loc
 <a name="noteFermiChopper"></a>
 ##### Note: MAPS Fermi Chopper #####
 The fermi chopper is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS (therefore unique, although very similar to models installed on MAPS and MARI).  A copy of the communications manual (PDF) is [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Communications%20Protocol.pdf) and the operating manual [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Operating%20Manual.pdf).<br>
-The control program will need to include various safety-critical condition monitoring routines (e.g. overspeed, bearing voltage out-of-range).  There are some aspects of the control system which are specific to MERLIN and will need to be incorporated into the IOC.  Ideally, they would be modular (e.g. macro, configuration file) so that the main program would be compatible between the three systems (MERLIN, MAPS, MARI).  David Keymer wrote the original VIs, which are a useful reference.<br>
+The control program will need to include various safety-critical condition monitoring routines (e.g. overspeed, bearing voltage out-of-range).  There are some aspects of the control system which are specific to MAPS and will need to be incorporated into the IOC.  Ideally, they would be modular (e.g. macro, configuration file) so that the main program would be compatible between the three systems (MERLIN, MAPS, MARI).  David Keymer wrote the original VIs, which are a useful reference.<br>
 The Fermi chopper on MAPS is primarily controlled via scripts.  Scripts are used to calculate the speed & phase, based on the energy and frequency (this calculation could be folded into IOC).  The OPI should merely display the energy, frequency, speed & phase, not allow the user to change them. <br>
 Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
 
@@ -77,14 +75,6 @@ Eurotherms in use on MAPS.  Used to control temperature of all top-loading CCRs,
 ##### Note: McLennan #####
 1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
    1. Typically used to rotate sample (about vertical axis) into position and hold for periods of several minutes to several hours before moving on to next measurement.<br>
-
-<a name="noteSumitomo"></a>
-##### Note: Sumitomo #####
-MERLIN has a dedicated SUMITOMO 4K 100mm TL GM CCR: [CCR-62](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled  - controlled via Eurotherm.
-
-<a name="noteOrangeCryostat"></a>
-##### Note: Orange Cryostat #####
-MERLIN will soon have a dedicted Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Eurotherm controlled.
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
