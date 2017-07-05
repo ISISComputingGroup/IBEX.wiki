@@ -43,6 +43,7 @@
 | [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
 | [#2420](https://github.com/ISISComputingGroup/IBEX/issues/2420)  | Patch | Bug that stopped device screens being written to the server has been fixed |
+| [#2315](https://github.com/ISISComputingGroup/IBEX/issues/2315)  | Major | Changed ActiveMQ port |
 
 Change Types: 
 
