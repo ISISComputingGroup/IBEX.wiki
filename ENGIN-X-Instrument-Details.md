@@ -66,13 +66,17 @@ HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-As of April 2017, ENGIN-X has three sets of 4-blade jaws.  All three sets of jaws are driven by LinMot P0x-23 motors.  At the time of writing, the blades in each jaw set operate as linked pairs.  In each jaw-set:
+As of April 2017, ENGIN-X has three sets of 4-blade jaws.  All three sets of jaws are driven by LinMot P0x-23 motors.  The first two sets of jaws (jaws-1 and jaws-2, counting downstream from the shutter) are buried under shielding.  The third set of jaws (jaws-3) is located near the beam snout (i.e. close to the sample, not under shielding).  
+
+jaws-1 and jaws-2 are "traditional" four-blade jaws (i.e. each blade can be operated independently - 4 degrees of freedom).
+
+jaws-3 also has 4 blades, but they operate as 2 linked pairs.  In jaws-3:
 1. the north-south pair operate symmetrically and simultaneously.
 1. the east-west pair operate symmetrically and simultaneously.
 
-In effect, each jaw set has only 2 degrees of freedom (instead of 4, if the blades could operate independently).  In effect, you can only control the horizontal & vertical gaps; you cannot control the position of the centre of the blades.
+In effect, jaws-3 has only 2 degrees of freedom (instead of 4, if the blades could operate independently).  In practice, you can only control the horizontal & vertical gaps; you cannot control the position of the centre of the blades.
 
-The first two sets of jaws (jaws-1 and jaws-2, counting downstream from the shutter) are buried under shielding.  These two sets of jaws will continue to operate as linked pairs of blades.  There is a plan to upgrade the third set of jaws (jaws-3) to a 4-independent-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  The third set of jaws is located near the beam snout (i.e. close to the sample).
+There is a plan to upgrade the third set of jaws (jaws-3) to a 4-independent-blade set, which will be driven by Galil controllers.  The upgrade is expected to be complete by September 2017, but there is no guarantee.  
 
 <a name="noteCollimators"></a>
 ##### Note: Collimators #####
