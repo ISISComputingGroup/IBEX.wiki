@@ -43,6 +43,7 @@
 | [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
 | [#2315](https://github.com/ISISComputingGroup/IBEX/issues/2315)  | Major | Changed ActiveMQ port |
+| [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Added support for ENGIN-X jaws |
 
 Change Types: 
 
