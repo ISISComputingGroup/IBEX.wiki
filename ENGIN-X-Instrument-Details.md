@@ -23,7 +23,7 @@ xxxx | 5-axis Sample Positioning System | | | [#435](https://github.com/ISISComp
 xxxx | xxxx | ISIS Vacuum System | N/A |  | Analog only.  No computer control.
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 [Instron](http://www.instron.co.uk/) | Stress Rig | xxxx | GPIB | [#2109](https://github.com/ISISComputingGroup/IBEX/issues/2109) - [#2116](https://github.com/ISISComputingGroup/IBEX/issues/2116) | [see Stress Rig note](#noteStressRig)
-SuperLogics | POE-8019(?) | Thermocouple Box | Ethernet  | TBD | [see Thermocouple Box note](#noteThermocoupleBox)
+SuperLogics | POE-8019(?) | Thermocouple Box | Ethernet  | [#2378](https://github.com/ISISComputingGroup/IBEX/issues/2378)  | [see Thermocouple Box note](#noteThermocoupleBox)
 NI | GPIB-ENET/100| Data Acquisition Box | Ethernet | TBD | [see NI High-Speed DAQ Box note](#noteNI_DQA_Box) 
 
 Computer control of the equipment listed below is is considered a "nice-to-have" for ENGIN-X. 
