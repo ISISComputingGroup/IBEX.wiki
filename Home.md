@@ -61,6 +61,7 @@ Instrument Details | Currently Running  | Notes
 [[MERLIN|MERLIN-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
+[[POLREF|POLREF-Instrument-Details]]             | *not currently running IBEX* | None |
 
 [Return to Contents](#tocContents)
 
