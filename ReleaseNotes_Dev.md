@@ -44,7 +44,7 @@
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Added support for ENGIN-X jaws |
 | [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
-
+| [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 Change Types: 
 
 * Major - Backward compatible breaking change
