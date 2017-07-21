@@ -168,6 +168,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2321](https://github.com/ISISComputingGroup/IBEX/issues/2321)  | Minor | Generate linker MAP file |
 | [#2420](https://github.com/ISISComputingGroup/IBEX/issues/2420)  | Patch | Bug that stopped device screens being written to the server has been fixed |
 | [#2315](https://github.com/ISISComputingGroup/IBEX/issues/2315)  | Major | Changed ActiveMQ port |
+| [#2461](https://github.com/ISISComputingGroup/IBEX/issues/2461)  | Minor | Add mark and space parity options |
 
 Change Types: 
 
