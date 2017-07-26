@@ -40,7 +40,6 @@
 | [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 | [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
-| [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Added support for ENGIN-X jaws |
 | [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
@@ -169,6 +168,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2420](https://github.com/ISISComputingGroup/IBEX/issues/2420)  | Patch | Bug that stopped device screens being written to the server has been fixed |
 | [#2315](https://github.com/ISISComputingGroup/IBEX/issues/2315)  | Major | Changed ActiveMQ port |
 | [#2461](https://github.com/ISISComputingGroup/IBEX/issues/2461)  | Minor | Add mark and space parity options |
+| [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 
 Change Types: 
 
