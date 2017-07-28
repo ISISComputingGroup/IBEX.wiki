@@ -45,6 +45,7 @@
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2413](https://github.com/ISISComputingGroup/IBEX/issues/2413)  | Patch | Fixed bug where view would crash if the GUI started pointing at a PROCESSING DAE |
 | [#2389](https://github.com/ISISComputingGroup/IBEX/issues/2389)  | Patch | Make default error level MINOR |
+| [#2355](https://github.com/ISISComputingGroup/IBEX/issues/2355)  | Minor | Add IOC/OPI/Emulator/Tests for fermi chopper |
 
 Change Types: 
 
