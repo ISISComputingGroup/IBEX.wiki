@@ -32,6 +32,7 @@
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2389](https://github.com/ISISComputingGroup/IBEX/issues/2389)  | Patch | Make default error level MINOR |
 | [#2355](https://github.com/ISISComputingGroup/IBEX/issues/2355)  | Minor | Add IOC/OPI/Emulator/Tests for fermi chopper |
+| [#2479](https://github.com/ISISComputingGroup/IBEX/issues/2479)  | Minor | Add IOC/Emulator/Tests for AG33220A |
 
 Change Types: 
 
