@@ -30,7 +30,6 @@
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Added support for ENGIN-X jaws |
 | [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
-| [#2413](https://github.com/ISISComputingGroup/IBEX/issues/2413)  | Patch | Fixed bug where view would crash if the GUI started pointing at a PROCESSING DAE |
 | [#2389](https://github.com/ISISComputingGroup/IBEX/issues/2389)  | Patch | Make default error level MINOR |
 | [#2355](https://github.com/ISISComputingGroup/IBEX/issues/2355)  | Minor | Add IOC/OPI/Emulator/Tests for fermi chopper |
 
@@ -170,6 +169,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
 |  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
+| [#2413](https://github.com/ISISComputingGroup/IBEX/issues/2413)  | Patch | Fixed bug where view would crash if the GUI started pointing at a PROCESSING DAE |
 
 Change Types: 
 
