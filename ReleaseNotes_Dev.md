@@ -9,17 +9,6 @@
 
 ### All instruments
 
-### POLARIS
-
-- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
-  * In Polaris' configurations, replace the block which points at `ROTSC_01:MOVE_TO_POSN` to point at `ROTSC_01:POSN:SP`
-
-### HRPD
-
-- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
-  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN` and change it to point at `ROTSC_01:POSN:SP`
-  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN:NO_LOWER` and change it to point at `ROTSC_01:POSN:NO_LOWER:SP`
-
 
 ## Summary of all changes
 
@@ -33,7 +22,6 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
-|  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
@@ -58,6 +46,17 @@ Change Types:
 ## Changes to make on specific instruments when releasing
 
 ### All instruments
+
+### POLARIS
+
+- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
+  * In Polaris' configurations, replace the block which points at `ROTSC_01:MOVE_TO_POSN` to point at `ROTSC_01:POSN:SP`
+
+### HRPD
+
+- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
+  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN` and change it to point at `ROTSC_01:POSN:SP`
+  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN:NO_LOWER` and change it to point at `ROTSC_01:POSN:NO_LOWER:SP`
 
 ### ALF
 
@@ -170,6 +169,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2461](https://github.com/ISISComputingGroup/IBEX/issues/2461)  | Minor | Add mark and space parity options |
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
 | [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
+|  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 
 Change Types: 
 
