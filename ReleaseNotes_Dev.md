@@ -33,6 +33,8 @@
 | [#2479](https://github.com/ISISComputingGroup/IBEX/issues/2479)  | Minor | Add IOC/Emulator/Tests for AG33220A |
 | [#2488](https://github.com/ISISComputingGroup/IBEX/issues/2488)  | Minor | Added get_tcb command to genie, allowed optional arguments to set_tcb |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
+| [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)  | Minor | Add Emulator/Tests for TDK Lambda Genesys |
+
 
 Change Types: 
 
