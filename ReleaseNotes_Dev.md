@@ -34,6 +34,7 @@
 | [#2488](https://github.com/ISISComputingGroup/IBEX/issues/2488)  | Minor | Added get_tcb command to genie, allowed optional arguments to set_tcb |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
 | [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)  | Minor | Add Emulator/Tests for TDK Lambda Genesys |
+| [#2401](https://github.com/ISISComputingGroup/IBEX/issues/2401)  | Minor | Add facility to produce a log file from an IOCs |
 
 
 Change Types: 
