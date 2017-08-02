@@ -176,6 +176,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2413](https://github.com/ISISComputingGroup/IBEX/issues/2413)  | Patch | Fixed bug where view would crash if the GUI started pointing at a PROCESSING DAE |
 | [#2355](https://github.com/ISISComputingGroup/IBEX/issues/2355)  | Minor | Add IOC/OPI/Emulator/Tests for fermi chopper |
 | [#2389](https://github.com/ISISComputingGroup/IBEX/issues/2389)  | Patch | Make default error level MINOR |
+| [#2159](https://github.com/ISISComputingGroup/IBEX/issues/2159)  | Patch | Fixed some non-visible html errors in the dataweb |
 
 Change Types: 
 
