@@ -35,6 +35,7 @@
 | [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)  | Minor | Add Emulator/Tests for TDK Lambda Genesys |
 | [#2401](https://github.com/ISISComputingGroup/IBEX/issues/2401)  | Minor | Add facility to produce a log file from an IOCs |
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Add support for ENGIN-X Jaws |
+| [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
 
 
 Change Types: 
