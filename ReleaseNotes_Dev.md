@@ -17,7 +17,6 @@
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
-|  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
@@ -179,6 +178,8 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2389](https://github.com/ISISComputingGroup/IBEX/issues/2389)  | Patch | Make default error level MINOR |
 | [#2159](https://github.com/ISISComputingGroup/IBEX/issues/2159)  | Patch | Fixed some non-visible html errors in the dataweb |
 | [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)  | Minor | Add Emulator/Tests for TDK Lambda Genesys |
+|  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
+
 
 Change Types: 
 
