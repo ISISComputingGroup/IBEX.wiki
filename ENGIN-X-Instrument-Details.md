@@ -14,7 +14,7 @@ ISIS | N/A | Shutter | N/A| | [see Shutter note](#noteShutter)
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Monitors |  | | [#265](https://github.com/ISISComputingGroup/IBEX/issues/265) | [see Monitors note](#noteMonitors)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | [#169](https://github.com/ISISComputingGroup/IBEX/issues/169) | [see Mk3 Chopper note](#noteMk3Chopper) |
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
 [LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#noteLinMot) |
 ??? | ??? | 3 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ??? | ??? | 2 x collimators |  |  | [see Collimators note](#noteCollimators)
@@ -63,6 +63,11 @@ ENGIN-X has two ISIS Mk3 double-disk choppers.
 ##### Note: LinMot #####
 HRPD uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
 [LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+As of 04/08/2017, ENGIN-X has a single Galil (support for up to 8 axes).  5 of these axes are used to control the Sample Positioning System.  2 more are used to control the collimators.<br>
+When the collimators are further upgraded to 4 motors, an additional Galil rack will be required.  All 4 collimator motors should be moved to the new rack (so that all 4 can be exclusively controlled using EPICS).
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
