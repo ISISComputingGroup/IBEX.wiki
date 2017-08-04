@@ -178,6 +178,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2355](https://github.com/ISISComputingGroup/IBEX/issues/2355)  | Minor | Add IOC/OPI/Emulator/Tests for fermi chopper |
 | [#2389](https://github.com/ISISComputingGroup/IBEX/issues/2389)  | Patch | Make default error level MINOR |
 | [#2159](https://github.com/ISISComputingGroup/IBEX/issues/2159)  | Patch | Fixed some non-visible html errors in the dataweb |
+| [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)  | Minor | Add Emulator/Tests for TDK Lambda Genesys |
 
 Change Types: 
 
