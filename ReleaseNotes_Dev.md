@@ -178,7 +178,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
 | [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
-
+| [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456) | Minor | Created Riken frontend OPI | 
 
 Change Types: 
 
