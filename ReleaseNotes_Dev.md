@@ -19,7 +19,6 @@
 |  [#2070](https://github.com/ISISComputingGroup/IBEX/issues/2070) | Minor | Added code to show run control values on Web dashboard |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
-|  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
@@ -179,6 +178,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2159](https://github.com/ISISComputingGroup/IBEX/issues/2159)  | Patch | Fixed some non-visible html errors in the dataweb |
 | [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)  | Minor | Add Emulator/Tests for TDK Lambda Genesys |
 |  [#2342](https://github.com/ISISComputingGroup/IBEX/issues/2342) | Minor | Added change_rb command to genie_python |
+|  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 
 
 Change Types: 
