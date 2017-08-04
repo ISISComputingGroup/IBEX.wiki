@@ -20,7 +20,6 @@
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
-| [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 | [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
 | [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
