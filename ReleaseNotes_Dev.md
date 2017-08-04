@@ -179,6 +179,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 |  [#2112](https://github.com/ISISComputingGroup/IBEX/issues/2112) | Minor | Added support for the Instron Stress rig's channel commands. |
 | [#2275](https://github.com/ISISComputingGroup/IBEX/issues/2275)  | Minor | Add an "overview" opi for the muon front end |
 |  [#2237](https://github.com/ISISComputingGroup/IBEX/issues/2237) | Patch | Handle mm^2 etc in build server units check |
+| [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
 
 
 Change Types: 
