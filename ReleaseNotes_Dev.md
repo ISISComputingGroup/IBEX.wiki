@@ -21,7 +21,6 @@
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 | [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
-| [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2479](https://github.com/ISISComputingGroup/IBEX/issues/2479)  | Minor | Add IOC/Emulator/Tests for AG33220A |
 | [#2488](https://github.com/ISISComputingGroup/IBEX/issues/2488)  | Minor | Added get_tcb command to genie, allowed optional arguments to set_tcb |
@@ -179,6 +178,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2348](https://github.com/ISISComputingGroup/IBEX/issues/2348)  | Patch | Added timeout to IOC system tests |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456) | Minor | Created Riken frontend OPI | 
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
+| [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
 
 Change Types: 
 
