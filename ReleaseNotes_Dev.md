@@ -178,7 +178,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 |  [#1994](https://github.com/ISISComputingGroup/IBEX/issues/1994) | Minor| Build MSI kits |
 | [#2475](https://github.com/ISISComputingGroup/IBEX/issues/2475)  | Minor | use cygwin64 versions of procServ, conserver and console |
 |  [#1781](https://github.com/ISISComputingGroup/IBEX/issues/1781) | Patch | Fix error in PSCTRL ioc startup. |
-| [#2114](https://github.com/ISISComputingGroup/IBEX/issues/2401)  | Minor | Add facility to produce a log file from an IOCs |
+| [#2114](https://github.com/ISISComputingGroup/IBEX/issues/2114)  | Minor | Add facility to produce a log file from an IOCs |
 
 Change Types: 
 
