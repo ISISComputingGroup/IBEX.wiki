@@ -181,6 +181,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2114](https://github.com/ISISComputingGroup/IBEX/issues/2114)  | Minor | Add facility to produce a log file from an IOCs |
 | [#1232](https://github.com/ISISComputingGroup/IBEX/issues/1232)  | Minor | Add an OPI and IOC for Zoom FINS PLC |
 | [#2401](https://github.com/ISISComputingGroup/IBEX/issues/2401)  | Minor | Add an OPI and IOC for Sample positioning system on Engin-X |
+| [#2439](https://github.com/ISISComputingGroup/IBEX/issues/2439)  | Minor | Stress rig put in databrowser graphs | 
 
 Change Types: 
 
