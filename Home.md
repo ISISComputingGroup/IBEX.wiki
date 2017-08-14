@@ -12,6 +12,7 @@ These pages are used to document information about the IBEX project (formerly kn
 1. [Sprint Demos](#tocSprintDemos)
 1. [Information about Specific Instrument Devices](#tocSpecificDevices)
 1. [Maintenance Day](#tocMaintenanceDay)
+1. [Short Description of IBEX (for inclusion in papers)](Short-Description-of-IBEX-(for-inclusion-in-papers))
 
 <a name="tocVision"></a>
 ## Project Vision ##
