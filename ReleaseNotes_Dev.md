@@ -16,6 +16,8 @@
 | ------ | ----  | ------------- |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
+| [#2469](https://github.com/ISISComputingGroup/IBEX/issues/2469)  | Minor | Add IOC for IEG |
+| [#2489](https://github.com/ISISComputingGroup/IBEX/issues/2489)  | Minor | Add IOC for Cybaman |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
 
 
