@@ -187,6 +187,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 | [#2536](https://github.com/ISISComputingGroup/IBEX/issues/2536)  | Patch | Edit config dialog displays the correct config name |
 | [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
+| [#2515](https://github.com/ISISComputingGroup/IBEX/issues/2515)  | Minor | Add ASYN echo server (for testing) |
 
 Change Types: 
 
