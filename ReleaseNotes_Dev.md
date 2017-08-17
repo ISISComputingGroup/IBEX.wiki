@@ -19,6 +19,7 @@
 | [#2469](https://github.com/ISISComputingGroup/IBEX/issues/2469)  | Minor | Add IOC for IEG |
 | [#2489](https://github.com/ISISComputingGroup/IBEX/issues/2489)  | Minor | Add IOC for Cybaman |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
+| [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
 
 
 Change Types: 
