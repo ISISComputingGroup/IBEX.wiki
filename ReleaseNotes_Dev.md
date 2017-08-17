@@ -20,6 +20,8 @@
 | [#2489](https://github.com/ISISComputingGroup/IBEX/issues/2489)  | Minor | Add IOC for Cybaman |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
 | [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
+| [#2537](https://github.com/ISISComputingGroup/IBEX/issues/2537)  | Major| Make RUNSTATE_STR actually a string |
+| [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 
 
 Change Types: 
