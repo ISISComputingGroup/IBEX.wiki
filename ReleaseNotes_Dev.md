@@ -23,6 +23,7 @@
 | [#2537](https://github.com/ISISComputingGroup/IBEX/issues/2537)  | Major| Make RUNSTATE_STR actually a string |
 | [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 | [#2510](https://github.com/ISISComputingGroup/IBEX/issues/2510)  | Minor | Print readable stack backtraces  |
+| [#2557](https://github.com/ISISComputingGroup/IBEX/issues/2557)  | Minor | Get VisualDCT working again  |
 
 
 Change Types: 
