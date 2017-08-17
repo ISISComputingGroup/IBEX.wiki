@@ -21,7 +21,8 @@
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
 | [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
 | [#2537](https://github.com/ISISComputingGroup/IBEX/issues/2537)  | Major| Make RUNSTATE_STR actually a string |
-| [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
+| [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
+| [#2510](https://github.com/ISISComputingGroup/IBEX/issues/2510)  | Minor | Print readable stack backtraces  |
 
 
 Change Types: 
