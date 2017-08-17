@@ -18,7 +18,6 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 |  [#2265](https://github.com/ISISComputingGroup/IBEX/issues/2265) | Minor | change_users now works as expected in genie_python |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
-| [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2488](https://github.com/ISISComputingGroup/IBEX/issues/2488)  | Minor | Added get_tcb command to genie, allowed optional arguments to set_tcb |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
@@ -183,6 +182,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2526](https://github.com/ISISComputingGroup/IBEX/issues/2526)  | Minor | Fixed slowest in BlockServer relating to run-control IOC | 
 | [#2479](https://github.com/ISISComputingGroup/IBEX/issues/2479)  | Minor | Add IOC/Emulator/Tests for AG33220A |
 | [#2502](https://github.com/ISISComputingGroup/IBEX/issues/2502)  | Minor | Blockserver: tests failing with new lxml library | 
+| [#2410](https://github.com/ISISComputingGroup/IBEX/issues/2410)  | Minor | Update to EPICS base 3.15.5 |
 
 Change Types: 
 
