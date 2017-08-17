@@ -183,6 +183,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Add support for ENGIN-X Jaws |
 | [#2488](https://github.com/ISISComputingGroup/IBEX/issues/2488)  | Minor | Added get_tcb command to genie, allowed optional arguments to set_tcb |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
+| [#2536](https://github.com/ISISComputingGroup/IBEX/issues/2536)  | Patch | Edit config dialog displays the correct config name |
 
 Change Types: 
 
