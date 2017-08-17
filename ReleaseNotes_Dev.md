@@ -17,7 +17,6 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
-| [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
 
 
 Change Types: 
@@ -184,6 +183,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2488](https://github.com/ISISComputingGroup/IBEX/issues/2488)  | Minor | Added get_tcb command to genie, allowed optional arguments to set_tcb |
 | [#2421](https://github.com/ISISComputingGroup/IBEX/issues/2421)  | Patch | Fixed bug where run control was not getting set through IBEX |
 | [#2536](https://github.com/ISISComputingGroup/IBEX/issues/2536)  | Patch | Edit config dialog displays the correct config name |
+| [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
 
 Change Types: 
 
