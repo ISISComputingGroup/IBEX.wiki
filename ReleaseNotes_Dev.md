@@ -25,7 +25,7 @@
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Add support for ENGIN-X Jaws |
 | [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
 | [#2502](https://github.com/ISISComputingGroup/IBEX/issues/2502)  | Minor | Blockserver: tests failing with new lxml library | 
-| [#2439](https://github.com/ISISComputingGroup/IBEX/issues/2439)  | Minor | Stress rig put in databrowser graphs | 
+
 
 Change Types: 
 
