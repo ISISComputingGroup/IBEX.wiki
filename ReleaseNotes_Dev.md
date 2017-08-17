@@ -24,7 +24,6 @@
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
 | [#2400](https://github.com/ISISComputingGroup/IBEX/issues/2400)  | Minor | Add support for ENGIN-X Jaws |
 | [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
-| [#2502](https://github.com/ISISComputingGroup/IBEX/issues/2502)  | Minor | Blockserver: tests failing with new lxml library | 
 
 
 Change Types: 
@@ -183,6 +182,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2439](https://github.com/ISISComputingGroup/IBEX/issues/2439)  | Minor | Stress rig put in databrowser graphs |
 | [#2526](https://github.com/ISISComputingGroup/IBEX/issues/2526)  | Minor | Fixed slowest in BlockServer relating to run-control IOC | 
 | [#2479](https://github.com/ISISComputingGroup/IBEX/issues/2479)  | Minor | Add IOC/Emulator/Tests for AG33220A |
+| [#2502](https://github.com/ISISComputingGroup/IBEX/issues/2502)  | Minor | Blockserver: tests failing with new lxml library | 
 
 Change Types: 
 
