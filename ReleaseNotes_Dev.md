@@ -23,7 +23,6 @@
 | [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 | [#2510](https://github.com/ISISComputingGroup/IBEX/issues/2510)  | Minor | Print readable stack backtraces  |
 | [#2557](https://github.com/ISISComputingGroup/IBEX/issues/2557)  | Minor | Get VisualDCT working again  |
-| [#2113](https://github.com/ISISComputingGroup/IBEX/issues/2113)  | Minor | Add Instron stress rig waveform commands  |
 
 
 Change Types: 
@@ -193,6 +192,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2455](https://github.com/ISISComputingGroup/IBEX/issues/2455)  | Minor | Add support for RIKEN PSUs |
 | [#2515](https://github.com/ISISComputingGroup/IBEX/issues/2515)  | Minor | Add ASYN echo server (for testing) |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
+| [#2113](https://github.com/ISISComputingGroup/IBEX/issues/2113)  | Minor | Add Instron stress rig waveform commands  |
 
 Change Types: 
 
