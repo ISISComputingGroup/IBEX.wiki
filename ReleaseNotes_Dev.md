@@ -23,6 +23,7 @@
 | [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 | [#2510](https://github.com/ISISComputingGroup/IBEX/issues/2510)  | Minor | Print readable stack backtraces  |
 | [#2557](https://github.com/ISISComputingGroup/IBEX/issues/2557)  | Minor | Get VisualDCT working again  |
+| [#2113](https://github.com/ISISComputingGroup/IBEX/issues/2113)  | Minor | Add Instron stress rig waveform commands  |
 
 
 Change Types: 
