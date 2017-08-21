@@ -4,7 +4,8 @@ This page collects information that will be useful for the implementation of the
 LET is a cold neutron multi-chopper spectrometer on TS2 at ISIS. The [LET](http://www.isis.stfc.ac.uk/instruments/let/let6414.html) web page describes the background to the instrument.
 
 ## Control System ##
-LET will migrate from the SECI control system to the IBEX control system.
+LET will migrate from the SECI control system to the IBEX control system - date TBD.
+LET does currently use IBEX to control its SKF choppers (but that's all).
 
 ## LET Equipment ##
 The equipment listed below is used on LET. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
