@@ -193,6 +193,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2515](https://github.com/ISISComputingGroup/IBEX/issues/2515)  | Minor | Add ASYN echo server (for testing) |
 | [#2456](https://github.com/ISISComputingGroup/IBEX/issues/2456)  | Minor | Added RIKEN front end OPI |
 | [#2113](https://github.com/ISISComputingGroup/IBEX/issues/2113)  | Minor | Add Instron stress rig waveform commands  |
+| [#2545](https://github.com/ISISComputingGroup/IBEX/issues/2545)  | Minor | Improved the returned message in genie_python on changing the TCB |
 
 Change Types: 
 
