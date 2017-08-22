@@ -21,7 +21,6 @@
 | [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2537](https://github.com/ISISComputingGroup/IBEX/issues/2537)  | Major| Make RUNSTATE_STR actually a string |
-| [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 | [#2239](https://github.com/ISISComputingGroup/IBEX/issues/2239)  | Minor | Web dashboard: make run status obvious  |
 
 
@@ -196,6 +195,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2545](https://github.com/ISISComputingGroup/IBEX/issues/2545)  | Minor | Improved the returned message in genie_python on changing the TCB |
 | [#2510](https://github.com/ISISComputingGroup/IBEX/issues/2510)  | Minor | Print readable stack backtraces  |
 | [#2557](https://github.com/ISISComputingGroup/IBEX/issues/2557)  | Minor | Get VisualDCT working again  |
+| [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 
 Change Types: 
 
