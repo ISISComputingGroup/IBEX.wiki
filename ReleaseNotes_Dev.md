@@ -22,6 +22,7 @@
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2537](https://github.com/ISISComputingGroup/IBEX/issues/2537)  | Major| Make RUNSTATE_STR actually a string |
 | [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
+| [#2239](https://github.com/ISISComputingGroup/IBEX/issues/2239)  | Minor | Web dashboard: make run status obvious  |
 
 
 Change Types: 
