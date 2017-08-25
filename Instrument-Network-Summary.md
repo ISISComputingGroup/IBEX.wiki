@@ -4,5 +4,43 @@ This page summarises which instrument networks have been switched to be private 
 
 Instrument | Network | Notes
 ---------- | ------- | -----------------------------------------------
-XXXX | Private | Blah, blah
+**Muons**||
+ARGUS | Not private | 
+DEVA | Not private | 
+EMU | Not private | 
+HIFI | Not private | 
+MUSR | Not private | 
+**TS1**||
+ALF | Private | 
+CRISP | Not private | 
+ENGIN-X | Private | 
+GEM | Not private | 
+HRPD | Private |
+INES | Not private | 
+IRIS | Not private | 
+LOQ | Not private | 
+MAPS | Not private | 
+MARI | Not private | 
+MERLIN | Private | 
+OSIRIS | Not private | 
+PEARL | Not private | 
+POLARIS | Private | 
+SANDALS | Not private | 
+SURF | Not private | 
+SXD | Not private | 
+TOSCA | Not private | 
+VESUVIO | Private | 
+**TS2**||
+CHIPIR | Not private | 
+IMAT | Private | 
+INTER | Not private | 
+LARMOR | Private | 
+LET | Not private | 
+NIMROD | Not private | 
+OFFSPEC | Not private | 
+POLREF | Not private | 
+SANS2D | Not private | 
+WISH | Not private | 
+ZOOM | Private | 
+
 
