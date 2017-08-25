@@ -7,6 +7,7 @@ These pages are used to document information about the IBEX project (formerly kn
 1. [Project Vision](#tocVision)
 1. [Future Ideas](#tocFutureIdeas)
 1. [Instrument Migration Plan](#tocMigrationPlan)
+1. [Instrument Network Summary](#tocNetworkSummary)
 1. [Instrument Information](#tocInstrumentInfo)
 1. [Releases](#tocReleases)
 1. [Sprint Demos](#tocSprintDemos)
@@ -27,6 +28,11 @@ The [[Future Ideas|Future-Ideas]] page collects ideas, suggestions and discussio
 <a name="tocMigrationPlan"></a>
 ## Instrument Migration Plan ##
 The [[Instrument Migration Plan|Instrument-Migration-Plan]] page describes the current plan for migrating instruments from SECI to IBEX.<br>
+[Return to Contents](#tocContents)
+
+<a name="tocNetworkSummary"></a>
+## Instrument Network Summary ##
+The [[Instrument Network Summary|Instrument-Network Summary]] page summarises information about the network on each instrument (e.g. is the network private).<br>
 [Return to Contents](#tocContents)
 
 <a name="tocInstrumentInfo"></a>
