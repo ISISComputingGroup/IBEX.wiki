@@ -21,7 +21,7 @@
 | [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2561](https://github.com/ISISComputingGroup/IBEX/issues/2561)  | Patch | Print text that can't be split in DBUnitChecker  |
-| [#2440](https://github.com/ISISComputingGroup/IBEX/issues/2440)  | Patch | Make eurotherm graphs update continuously  |
+| [#2508](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Set PVs by string in Genie Python  |
 
 
 Change Types: 
@@ -198,6 +198,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2487](https://github.com/ISISComputingGroup/IBEX/issues/2487)  | Minor | Write multiple log files  |
 | [#2537](https://github.com/ISISComputingGroup/IBEX/issues/2537)  | Major| Make RUNSTATE_STR actually a string |
 | [#2239](https://github.com/ISISComputingGroup/IBEX/issues/2239)  | Minor | Web dashboard: make run status obvious  |
+| [#2440](https://github.com/ISISComputingGroup/IBEX/issues/2440)  | Patch | Make eurotherm graphs update continuously  |
 
 Change Types: 
 
