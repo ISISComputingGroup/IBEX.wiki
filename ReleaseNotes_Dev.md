@@ -21,6 +21,7 @@
 | [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2561](https://github.com/ISISComputingGroup/IBEX/issues/2561)  | Patch | Print text that can't be split in DBUnitChecker  |
+| [#2440](https://github.com/ISISComputingGroup/IBEX/issues/2440)  | Patch | Make eurotherm graphs update continuously  |
 
 
 Change Types: 
