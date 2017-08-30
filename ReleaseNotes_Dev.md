@@ -17,7 +17,6 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2469](https://github.com/ISISComputingGroup/IBEX/issues/2469)  | Minor | Add IOC for IEG |
-| [#2489](https://github.com/ISISComputingGroup/IBEX/issues/2489)  | Minor | Add IOC for Cybaman |
 | [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script |
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2561](https://github.com/ISISComputingGroup/IBEX/issues/2561)  | Patch | Print text that can't be split in DBUnitChecker  |
@@ -200,6 +199,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2239](https://github.com/ISISComputingGroup/IBEX/issues/2239)  | Minor | Web dashboard: make run status obvious  |
 | [#2440](https://github.com/ISISComputingGroup/IBEX/issues/2440)  | Patch | Make eurotherm graphs update continuously  |
 | [#2443](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Make sure controls aren't cut off when the DAE system view is resized  |
+| [#2489](https://github.com/ISISComputingGroup/IBEX/issues/2489)  | Minor | Add IOC for Cybaman |
 
 Change Types: 
 
