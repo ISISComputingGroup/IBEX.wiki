@@ -21,6 +21,8 @@
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2561](https://github.com/ISISComputingGroup/IBEX/issues/2561)  | Patch | Print text that can't be split in DBUnitChecker  |
 | [#2508](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Set PVs by string in Genie Python  |
+| [#2338](https://github.com/ISISComputingGroup/IBEX/issues/2338)  | Minor | Make stress rig IOC work against real hardware  |
+| [#2520](https://github.com/ISISComputingGroup/IBEX/issues/2520)  | Minor | Add LvDCOM IOC for engin-x collimators |
 
 
 Change Types: 
