@@ -30,7 +30,7 @@ SANDALS | Not private |
 SURF | Not private | 
 SXD | Not private | 
 TOSCA | Not private | 
-VESUVIO | Private | 
+VESUVIO | Private | For details of private network [ControlsWork#276](https://github.com/ISISComputingGroup/ControlsWork/issues/276)
 **TS2**||
 CHIPIR | Not private | 
 IMAT | Private | 
