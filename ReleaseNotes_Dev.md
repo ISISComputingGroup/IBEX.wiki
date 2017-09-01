@@ -9,6 +9,11 @@
 
 ### All instruments
 
+### MUONFE
+
+- [Ticket 2334](https://github.com/ISISComputingGroup/IBEX/issues/2334): The muon_front_end OPI has been removed in favour of a single slit set OPI.
+  * Remove the synoptic called "slits"
+  * In the MuonFE synoptic, change the "momentum slits" item to refer to the new OPI
 
 ## Summary of all changes
 
