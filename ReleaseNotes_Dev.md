@@ -28,6 +28,7 @@
 | [#2338](https://github.com/ISISComputingGroup/IBEX/issues/2338)  | Minor | Make stress rig IOC work against real hardware  |
 | [#2520](https://github.com/ISISComputingGroup/IBEX/issues/2520)  | Minor | Add LvDCOM IOC for engin-x collimators |
 | [#2334](https://github.com/ISISComputingGroup/IBEX/issues/2334)  | Minor | Add OPI for slit set with a single degree of freedom |
+| [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530)  | Minor | Add HLG device |
 
 
 Change Types: 
