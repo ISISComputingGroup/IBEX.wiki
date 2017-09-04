@@ -28,7 +28,6 @@
 | [#2338](https://github.com/ISISComputingGroup/IBEX/issues/2338)  | Minor | Make stress rig IOC work against real hardware  |
 | [#2520](https://github.com/ISISComputingGroup/IBEX/issues/2520)  | Minor | Add LvDCOM IOC for engin-x collimators |
 | [#2334](https://github.com/ISISComputingGroup/IBEX/issues/2334)  | Minor | Add OPI for slit set with a single degree of freedom |
-| [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530)  | Minor | Add HLG device |
 
 
 Change Types: 
@@ -209,6 +208,7 @@ Ticket #2288: The new gonionmeter OPI points at axis RROT rather than the existi
 | [#2443](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Make sure controls aren't cut off when the DAE system view is resized  |
 | [#2489](https://github.com/ISISComputingGroup/IBEX/issues/2489)  | Minor | Add IOC for Cybaman |
 | [#2561](https://github.com/ISISComputingGroup/IBEX/issues/2561)  | Patch | Print text that can't be split in DBUnitChecker  |
+| [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530)  | Minor | Add HLG device |
 
 Change Types: 
 
