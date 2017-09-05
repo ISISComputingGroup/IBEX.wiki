@@ -1,7 +1,7 @@
 # Dependencies
 
 - MySQL 5.6.34
-- JRE 1.8.0 update 121
+- JRE 1.8.0 update 144
 
 # Changes to make on specific instruments when releasing
 
