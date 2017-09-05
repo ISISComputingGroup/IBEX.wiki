@@ -27,6 +27,7 @@
 | [#2520](https://github.com/ISISComputingGroup/IBEX/issues/2520)  | Minor | Add LvDCOM IOC for engin-x collimators |
 | [#2334](https://github.com/ISISComputingGroup/IBEX/issues/2334)  | Minor | Add OPI for slit set with a single degree of freedom |
 | [#2531](https://github.com/ISISComputingGroup/IBEX/issues/2531)  | Patch | Fix modbus excessive logging on disconnect (for SKF choppers) |
+| [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 
 
 Change Types: 
