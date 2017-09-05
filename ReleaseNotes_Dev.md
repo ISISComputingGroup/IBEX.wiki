@@ -38,29 +38,7 @@ Change Types:
 
 # Changes in software for Zoom Commissioning
 
-## Changes to make on specific instruments when releasing
 
-### All instruments
-
-### POLARIS
-
-- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
-  * In Polaris' configurations, replace the block which points at `ROTSC_01:MOVE_TO_POSN` to point at `ROTSC_01:POSN:SP`
-
-### HRPD
-
-- [Ticket 2314](https://github.com/ISISComputingGroup/IBEX/issues/2314): The PV names on the rotating sample changer have been updated. 
-  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN` and change it to point at `ROTSC_01:POSN:SP`
-  * In HRPD's configurations, look for any block which points at `ROTSC_01:MOVE_TO_POSN:NO_LOWER` and change it to point at `ROTSC_01:POSN:NO_LOWER:SP`
-
-### ALF
-
-- [Ticket 2288](https://github.com/ISISComputingGroup/IBEX/issues/2288): One of Alf's goniometer axes has been renamed from THETA to RROT. 
-  * In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
-  * In the "Jaws and Goniometer" component, change the block that points at "THETA" to point at "RROT"
-
-#### Ticket 2990
-The McLennan macro `MODE` has been replaced with `CMOD`, which is less generic. Make sure that any McLennans have their macros migrated. This is especially relevant for **IRIS** and **VESUVIO**
 
 ### ZOOM COMMISSIONING (Do not transfer until ZOOM commissioning)
 - Set up the `axes.cmd` file to point the sample changer at the correct PVs. An example is:
