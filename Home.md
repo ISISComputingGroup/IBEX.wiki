@@ -97,6 +97,11 @@ Instrument Details | Currently Running  | Notes
 [Return to Contents](#tocContents)
 
 <a name="tocSprintDemos"></a>
+
+## Installed Software
+
+[currently IBEX specific installed software](installed-software)
+
 ## Sprint Demos ##
 
 [Timetable for sprint demos](Timetable-for-sprint-demos)<br>
