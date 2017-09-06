@@ -142,6 +142,7 @@ The McLennan macro `MODE` has been replaced with `CMOD`, which is less generic. 
 | [#2469](https://github.com/ISISComputingGroup/IBEX/issues/2469)  | Minor | Add IOC for IEG |
 | [#2338](https://github.com/ISISComputingGroup/IBEX/issues/2338)  | Minor | Make stress rig IOC work against real hardware  |
 | [#2520](https://github.com/ISISComputingGroup/IBEX/issues/2520)  | Minor | Add LvDCOM IOC for engin-x collimators |
+| [#2521](https://github.com/ISISComputingGroup/IBEX/issues/2521)  | Minor | Added engin-x collimator step scan script (add extra argument to genie_python waitfor) |
 
 Change Types: 
 
