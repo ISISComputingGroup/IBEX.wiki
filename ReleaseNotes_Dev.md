@@ -21,7 +21,6 @@
 | ------ | ----  | ------------- |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
-| [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2508](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Set PVs by string in Genie Python  |
 | [#2334](https://github.com/ISISComputingGroup/IBEX/issues/2334)  | Minor | Add OPI for slit set with a single degree of freedom |
 | [#2531](https://github.com/ISISComputingGroup/IBEX/issues/2531)  | Patch | Fix modbus excessive logging on disconnect (for SKF choppers) |
@@ -75,6 +74,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 
 Change Types: 
 
