@@ -2,7 +2,7 @@ Machine | MySql Version
 ------- | -------------
 ALF     | 5.7.17
 HRPD    | 5.7.17
-IMAT	| 
+IMAT	| 5.7.17
 IRIS	| 5.7.17
 LARMOR	|
 MUONFE	|
