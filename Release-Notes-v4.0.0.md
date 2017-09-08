@@ -24,6 +24,12 @@
   * In the following file: `\\NDXALF\c$\Instrument\Settings\config\NDXALF\configurations\galil\axes.cmd`, edit line 2 to contain `AXIS=RROT` instead of `AXIS=THETA`
   * In the "Jaws and Goniometer" component, change the block that points at "THETA" to point at "RROT"
 
+## LARMOR
+
+- Update following synoptics making the target of the rotating bench the rotating bench, M macro is 0401:
+    - Larmor
+    - Larmor_Base_Changer_Julabo
+
 # All instruments
 
 ## Ticket 2990
