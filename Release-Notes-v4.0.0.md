@@ -95,7 +95,7 @@ The McLennan macro `MODE` has been replaced with `CMOD`, which is less generic. 
 | [#2315](https://github.com/ISISComputingGroup/IBEX/issues/2315)  | Major | Changed ActiveMQ port |
 | [#2461](https://github.com/ISISComputingGroup/IBEX/issues/2461)  | Minor | Add mark and space parity options |
 | [#2416](https://github.com/ISISComputingGroup/IBEX/issues/2416)  | Minor | VISAdrv additional options |
-| [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect |
+| [#2103](https://github.com/ISISComputingGroup/IBEX/issues/2103)  | Minor | FINS PLC auto reconnect and less logging on disconnect |
 |  [#2314](https://github.com/ISISComputingGroup/IBEX/issues/2314) | Minor | Update PV names on the rotating sample changer so that they don't throw errors from scripts. |
 |  [#2169](https://github.com/ISISComputingGroup/IBEX/issues/2169) | Minor| Nagios check for web dashboard |
 | [#2413](https://github.com/ISISComputingGroup/IBEX/issues/2413)  | Patch | Fixed bug where view would crash if the GUI started pointing at a PROCESSING DAE |
