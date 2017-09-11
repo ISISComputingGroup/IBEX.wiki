@@ -44,8 +44,8 @@ Instrument Details | Currently Running  | Notes
 [[ALF|ALF-Instrument-Details]]                   | [3.2.0](Release-Notes-v3.2.0) | None |
 [[HRPD|HRPD-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
-[[IRIS|IRIS-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | TPG300_02 fixed [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063). Currently has LKSH336_01 HEATERn:OUTPUT.PREC set to 3. Kiethley 2400 IOCs have been cannibalized to read DC current from a Kiethley 2000 on short notice. |
-[[LARMOR|LARMOR-Instrument-Details]]             | [3.2.0](Release-Notes-v3.2.0) | None |
+[[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
+[[LARMOR|LARMOR-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [3.1.0](Release-Notes-v3.1.0) | This is currently using a version from a build to aid with testing motion control requirements, and a hot fix for the Genesys PSUs to ensure connection. This will not be updated to 3.2.0 but will be updated to the next release version after that. Upgrade MySQL to MySQL 5.6.latest before upgrading to next version of IBEX (see [#2171](https://github.com/ISISComputingGroup/IBEX/issues/2171)) |
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [3.2.0](Release-Notes-v3.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. Also has (https://github.com/ISISComputingGroup/EPICS-motor/pull/11) applied. Has hotfixes for [#2289](https://github.com/ISISComputingGroup/IBEX/issues/2289) and [#2999](https://github.com/ISISComputingGroup/IBEX/issues/299) |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
