@@ -30,6 +30,11 @@
     - Larmor
     - Larmor_Base_Changer_Julabo
 
+## Engin-X
+
+- Ensure your local version of `C:\Instrument\Apps\EPICS\support\motorExtensions\master` is up to date (`git pull`, `make clean uninstall && make`) with the latest master
+- Copy `C:\Instrument\Apps\EPICS\support\motorExtensions\master\db\enginxjawset.db` into the equivalent location on NDXENGINX
+
 # All instruments
 
 ## Ticket 2990
