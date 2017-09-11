@@ -51,11 +51,11 @@ Instrument Details | Currently Running  | Notes
 [[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | [3.2.1](Release-Notes-v3.2.1) | Has hotfixes [#2173 ioc](https://github.com/ISISComputingGroup/EPICS-ioc/pull/140), [#2173 motor](https://github.com/ISISComputingGroup/EPICS-motor/pull/11), [ticket 2236](https://github.com/ISISComputingGroup/IBEX/issues/2236) and [ticket 2322](https://github.com/ISISComputingGroup/IBEX/issues/2322) and [ticket 2326](https://github.com/ISISComputingGroup/IBEX/issues/2326)  |
 SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
+[[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
  **Test**                 |||
- DEMO                     | Latest build on 31st May 2017 | None |
- NDXTEST1                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
- NDXTEST2                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
- HRPDTEST                 | [3.2.0](Release-Notes-v3.2.0)| config not pushed to git |
+ DEMO                     | [4.0.0](Release-Notes-v4.0.0) | None |
+ NDXTEST1                 | Unknown | config not pushed to git |
+ NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
 [[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
@@ -66,7 +66,6 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
 [[ENGIN-X|ENGIN-X-Instrument-Details]]             | *not currently running IBEX* | None |
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
 [[MAPS|MAPS-Instrument-Details]]             | *not currently running IBEX* | None |
-[[MERLIN|MERLIN-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
 [[POLREF|POLREF-Instrument-Details]]             | *not currently running IBEX* | None |
