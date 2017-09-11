@@ -34,6 +34,7 @@
 
 - Ensure your local version of `C:\Instrument\Apps\EPICS\support\motorExtensions\master` is up to date (`git pull`, `make clean uninstall && make`) with the latest master
 - Copy `C:\Instrument\Apps\EPICS\support\motorExtensions\master\db\enginxjawset.db` into the equivalent location on NDXENGINX
+- Remember to document this hotfix on the page at https://github.com/ISISComputingGroup/IBEX/wiki once deployed
 
 # All instruments
 
