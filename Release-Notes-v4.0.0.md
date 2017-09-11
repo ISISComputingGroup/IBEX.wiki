@@ -36,6 +36,10 @@
 - Copy `C:\Instrument\Apps\EPICS\support\motorExtensions\master\db\enginxjawset.db` into the equivalent location on NDXENGINX
 - Remember to document this hotfix on the page at https://github.com/ISISComputingGroup/IBEX/wiki once deployed
 
+## MuonFE
+
+- Upgrade db password
+
 # All instruments
 
 ## Ticket 2990
