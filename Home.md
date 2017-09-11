@@ -42,7 +42,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [3.2.0](Release-Notes-v3.2.0) | None |
-[[HRPD|HRPD-Instrument-Details]]                 | See notes | Has EPICS clean win7 x64 build 1569, client build 74 |
+[[HRPD|HRPD-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | TPG300_02 fixed [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063). Currently has LKSH336_01 HEATERn:OUTPUT.PREC set to 3. Kiethley 2400 IOCs have been cannibalized to read DC current from a Kiethley 2000 on short notice. |
 [[LARMOR|LARMOR-Instrument-Details]]             | [3.2.0](Release-Notes-v3.2.0) | None |
