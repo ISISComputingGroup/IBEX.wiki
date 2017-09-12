@@ -40,6 +40,10 @@
 
 - Upgrade db password
 
+## Sans2D
+
+- Add start_ibex_inst.bat to startup on windows start menu
+
 # All instruments
 
 ## Ticket 2990
