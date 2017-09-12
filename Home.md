@@ -49,7 +49,7 @@ Instrument Details | Currently Running  | Notes
 [[MUONFE|MUON-Front-End-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
 [[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. |
-[[ZOOM|ZOOM-Instrument-Details]]                 | [3.2.0](Release-Notes-v3.2.0) | None |
+[[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | None |
 SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
 [[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
@@ -59,7 +59,7 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
  NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
-[[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC| None |
+[[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC using release 4.0.0 | None |
 [[LET|LET-Instrument-Details]] | *not currently running IBEX* but using EPICS for the SKFCHOPPER IOC| None |
 **Not Running** |||
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
