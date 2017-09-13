@@ -17,14 +17,15 @@ ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed SKF Disk Chopper note](#not
 ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
 ISIS | TBD | Disk Chopper | TBD |  | [see ISIS Chopper note](#noteISISChopper) |
 ??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
-??? | ??? | 2 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+ISIS | TBD | Collimator | TBD |  | [see Oscillating Radial Collimator note](#noteORC) |
+N/A | N/A | N/A |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+??? | He3 insert | Cryogenic System | ??? | | [see He3 Insert note](#noteHe3Insert)
+ISIS | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
+ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#noteFurnace)
 ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
-??? | ??? | Heater | RS-232 | | controlled via Eurotherm
-ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
-Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -46,26 +47,40 @@ LET currently has 1 ISIS chopper.  Need to discover whether this is a Mk2 or Mk3
 ##### Note: Motion Controller #####
 Provide information about motion controllers here.
 
+<a name="noteORC"></a>
+##### Note: Oscillating Radial Collimator #####
+LET specific oscillating radial collimator.  Controlled by special program downloaded into Galil.
+
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-Provide information about Jaw sets here.
+Apparently, LET has no jaws.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC (same PLC that controls the Fermi Chopper Lift).
 
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+
+<a name="noteOrangeCryostat"></a>
+##### Note: Orange Cryostat #####
+Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Eurotherm controlled.
+
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
-<a name="noteMcLennan"></a>
-##### Note: McLennan #####
-1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
-   1. Typically used to rotate sample (about vertical axis) into position and hold for periods of several minutes to several hours before moving on to next measurement.<br>
+<a name="noteHe3Insert"></a>
+##### Note: He3 Insert #####
+What is a He3 insert and how is it controlled?
 
-<a name="noteNeocera"></a>
-##### Note: Neocera #####
-Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+<a name="noteFurnace"></a>
+##### Note: ISIS High temperature furnace #####
+Controlled via Eurotherm.
+
 
 ## LET SECI Configs ##
 LET has a number of SECI configurations, which need to be migrated.
