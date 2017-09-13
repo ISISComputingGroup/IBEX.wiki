@@ -41,13 +41,13 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
-[[ALF|ALF-Instrument-Details]]                   | [3.2.0](Release-Notes-v3.2.0) | None |
-[[ENGINX|ENGIN-X-Instrument-Details]]                   | [4.0.0](Release-Notes-v4.0.0) | None |
+[[ALF|ALF-Instrument-Details]]                   | [4.0.0](Release-Notes-v4.0.0) | None |
+[[ENGINX|ENGIN-X-Instrument-Details]]            | [4.0.0](Release-Notes-v4.0.0) | None |
 [[HRPD|HRPD-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
-[[MUONFE|MUON-Front-End-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
+[[MUONFE|MUON-Front-End-Instrument-Details]]     | [4.0.0](Release-Notes-v4.0.0) | None |
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
 [[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
