@@ -59,8 +59,8 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
  NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
-[[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC using release 4.0.0 | None |
-[[LET|LET-Instrument-Details]] | [4.0.0](Release-Notes-v4.0.0) *not currently running IBEX* but using EPICS for the SKFCHOPPER IOC| None |
+[[SANS2D|SANS2D-Instrument-Details]] | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | None |
+[[LET|LET-Instrument-Details]] | *running mini-inst IBEX* for the SKFCHOPPER IOC currently running [4.0.0](Release-Notes-v4.0.0) | None |
 **Not Running** |||
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[EMMA|EMMA-Instrument-Details]]             | *not currently running IBEX* | None |
