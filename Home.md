@@ -42,7 +42,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [4.0.0](Release-Notes-v4.0.0) | None |
-[[ENGINX|ENGIN-X-Instrument-Details]]            | [4.0.0](Release-Notes-v4.0.0) | Client is on release 4.0.0_enginx_hotfix server is 4.0.0 with the master version of `C:\Instrument\Apps\EPICS\support\motorExtensions\master\db\enginxjawset.db` |
+[[ENGINX|ENGIN-X-Instrument-Details]]            | [4.0.0](Release-Notes-v4.0.0) | Client is on release 4.0.0_enginx_hotfix server is 4.0.0 with the master version of `EPICS\support\motorExtensions\master\db\enginxjawset.db` |
 [[HRPD|HRPD-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
