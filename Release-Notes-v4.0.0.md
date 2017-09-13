@@ -29,6 +29,7 @@
 - Update following synoptics making the target of the rotating bench the rotating bench, M macro is 0401:
     - Larmor
     - Larmor_Base_Changer_Julabo
+- require CAEN hotfix https://github.com/ISISComputingGroup/IBEX/issues/2603
 
 ## Engin-X
 
@@ -43,6 +44,7 @@
 ## Sans2D
 
 - Add start_ibex_inst.bat to startup on windows start menu
+- require CAEN hotfix https://github.com/ISISComputingGroup/IBEX/issues/2603
 
 # All instruments
 
