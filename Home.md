@@ -60,7 +60,7 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
 **Part Running** |||
 [[HIFI_CRYOMAG|HIFI_CRYOMAG-Instrument-Details]] | *not currently running IBEX* but using EPICS for lvDCOM | None |
 [[SANS2D|SANS2D-Instrument-Details]] | *not currently running IBEX* but using EPICS for the CAEN IOC using release 4.0.0 | None |
-[[LET|LET-Instrument-Details]] | *not currently running IBEX* but using EPICS for the SKFCHOPPER IOC| None |
+[[LET|LET-Instrument-Details]] | [4.0.0](Release-Notes-v4.0.0) *not currently running IBEX* but using EPICS for the SKFCHOPPER IOC| None |
 **Not Running** |||
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[EMMA|EMMA-Instrument-Details]]             | *not currently running IBEX* | None |
