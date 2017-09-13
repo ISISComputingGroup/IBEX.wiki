@@ -18,7 +18,7 @@
 | [#2508](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Set PVs by string in Genie Python  |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
-| [#2574](https://github.com/ISISComputingGroup/IBEX/issues/2574) | Patch | Improve handling of configuration version control |
+
 Change Types: 
 
 * Major - Backward compatible breaking change
@@ -74,6 +74,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2522](https://github.com/ISISComputingGroup/IBEX/issues/2522)  | Minor | Added engin-x collimator continuous scan script |
 | [#2334](https://github.com/ISISComputingGroup/IBEX/issues/2334)  | Minor | Add OPI for slit set with a single degree of freedom |
 | [#2563](https://github.com/ISISComputingGroup/IBEX/issues/2563) | Patch | Fix dragging and dropping synoptic elements |
+| [#2574](https://github.com/ISISComputingGroup/IBEX/issues/2574) | Patch | Improve handling of configuration version control |
 
 Change Types: 
 
