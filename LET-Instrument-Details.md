@@ -13,10 +13,9 @@ The equipment listed below is used on LET. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | TBD | T0 Chopper | TBD |  | [see T0 Chopper note](#noteT0Chopper) |
-ISIS | TBD | Disk Chopper | TBD |  | [see Disk Chopper note](#noteDiskChopper) |
-FZJ | TBD | Fermi Chopper | TBD |  | [see Fermi Chopper note](#noteFermiChopper) |
-??? | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
+ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed SKF Disk Chopper note](#noteHSSKFChopper) |
+ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
+ISIS | TBD | Disk Chopper | TBD |  | [see ISIS Chopper note](#noteISISChopper) |
 ??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
 ??? | ??? | 2 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
@@ -31,21 +30,17 @@ Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/
 ##### Note: DAE #####
 Main Detector banks + several fixed monitors.
 
-<a name="noteT0Chopper"></a>
-##### Note: LET T0 Chopper #####
-Check to see what types of chopper are used on LET.
+<a name="noteHSSKFChopper"></a>
+##### Note: High-Speed SKF Disk Chopper #####
+LET currently has 2 high-speed SKF choppers (same as IMAT).  These are currently controlled using a mini-IBEX system.
 
-<a name="noteDiskChopper"></a>
-##### Note: LET Disk Chopper #####
-Check to see what types of chopper are used on LET.
+<a name="noteHSAstriumChopper"></a>
+##### Note: High-Speed Astrium Disk Chopper #####
+LET currently has 2 high-speed Astrium choppers.  These are due to be replaced by 2 new SKF choppers with 9-12 months (from September 2017).
 
-<a name="noteFermiChopper"></a>
-##### Note: LET Fermi Chopper #####
-Check to see what types of chopper are used on LET.
-
-<a name="noteFermiLift"></a>
-##### Note: LET Fermi Chopper Lift #####
-Check to see what types of chopper are used on LET.
+<a name="noteISISChopper"></a>
+##### Note: ISIS Disk Chopper #####
+LET currently has 1 ISIS chopper.  Need to discover whether this is a Mk2 or Mk3 chopper.
 
 <a name="noteMotCtrl"></a>
 ##### Note: Motion Controller #####
