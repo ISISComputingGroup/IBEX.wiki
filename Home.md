@@ -65,9 +65,9 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
 **Not Running** |||
 [[CHIPIR|CHIPIR-Instrument-Details]]             | *not currently running IBEX* | None |
 [[EMMA|EMMA-Instrument-Details]]             | *not currently running IBEX* | None |
-[[ENGIN-X|ENGIN-X-Instrument-Details]]             | *not currently running IBEX* | None |
 [[GEM|GEM-Instrument-Details]]             | *not currently running IBEX* | None |
 [[MAPS|MAPS-Instrument-Details]]             | *not currently running IBEX* | None |
+[[LET|LET-Instrument-Details]]             | *not currently running IBEX* | None |
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
 [[POLREF|POLREF-Instrument-Details]]             | *not currently running IBEX* | None |
