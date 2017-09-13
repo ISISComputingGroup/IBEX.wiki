@@ -42,7 +42,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [3.2.0](Release-Notes-v3.2.0) | None |
-[[ENGINX|ENGINX-Instrument-Details]]                   | [4.0.0](Release-Notes-v4.0.0) | None |
+[[ENGINX|ENGIN-X-Instrument-Details]]                   | [4.0.0](Release-Notes-v4.0.0) | None |
 [[HRPD|HRPD-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
