@@ -94,7 +94,7 @@ Documentation on the Lakeshore 336 IOC setup can be found [here](https://github.
 
 <a name="noteFurnace"></a>
 ##### Note: ISIS High temperature furnace #####
-Need to know which make/model.
+Controlled via Eurotherm.
 
 <a name="noteMKS"></a>
 ##### Note: MKS PDR2000 Pressure Transducer #####
