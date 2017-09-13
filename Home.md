@@ -47,7 +47,7 @@ Instrument Details | Currently Running  | Notes
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[LARMOR|LARMOR-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | None |
-[[MUONFE|MUON-Front-End-Instrument-Details]]     | [4.0.0](Release-Notes-v4.0.0) | None |
+[[MUONFE|MUON-Front-End-Instrument-Details]]     | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) |
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
 [[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
