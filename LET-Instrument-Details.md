@@ -25,7 +25,8 @@ Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford In
 ??? | He3 insert | Cryogenic System | ??? | | [see He3 Insert note](#noteHe3Insert)
 ISIS | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#noteFurnace)
-ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
+ISIS | | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
+ISIS | 9T | Magnet | ??? | | [see 9T Magnet note](#note9TMagnet)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -81,6 +82,9 @@ What is a He3 insert and how is it controlled?
 ##### Note: ISIS High temperature furnace #####
 Controlled via Eurotherm.
 
+<a name="note9TMagnet"></a>
+##### Note: ISIS 9T Chopper Magnet #####
+[ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
 
 ## LET SECI Configs ##
 LET has a number of SECI configurations, which need to be migrated.
