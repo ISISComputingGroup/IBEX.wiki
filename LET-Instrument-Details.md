@@ -63,7 +63,7 @@ Apparently, LET has no jaws.
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
 
-1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
 2. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
 <a name="noteOrangeCryostat"></a>
