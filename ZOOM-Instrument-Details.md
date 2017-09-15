@@ -49,6 +49,7 @@ OMRON |  | PLC | Ethernet | FINS, #217 |[see OMRON PLC note](#noteOMRON)
 [PI](http://www.physikinstrumente.com/en/index.php) | Rotation Stage | Nano-positioning Rotation Stage | RS232 |  |[see Physik Instrument note](#notePI_Nano)
 [Bio-Logic](http://www.bio-logic.info/) |  | Stopped Flow Cell | RS232 |  |[see BioLogic note](#noteBioLogic)
  | 17T Cryomag | Super conducting magnet | RS232 |  |
+Oxford Instruments | 7.5T Magnet | Super conducting magnet | RS232 |  | [see 7.5T Magnet note](#note7p5TMagnet)
 [Scientific Magnetics](http://www.scientificmagnetics.co.uk/) |  | 3 Axis Super conducting magnet & VTI | RS232 |  |[see Scientific Magnetics note](#noteSciMag)
 [Lakeshore](http://www.lakeshore.com/Pages/Home.aspx) | All models at ISIS |  | TBC |  |[see Lakeshore note](#noteLakeshore)
  | Syringe Pumps|  | RS232 |  |[see Syringe Pumps note](#noteSyringePumps)
@@ -340,7 +341,6 @@ Location: TBC<br>
 Due: Day 1<br>
 As used on: Many instruments<br>
 
-
 <a name="noteTJumpCell"></a>
 ##### Note: T-JumpCell #####
 Location: TBC<br>
@@ -374,3 +374,7 @@ There are VIs for this<br>
 Model: TBC<br>
 Location: TBC<br>
 Details of [Closed-Cycle Refrigerators](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/) at ISIS.
+
+<a name="note7p5TMagnet"></a>
+##### Note: 7.5T Magnet #####
+Model: [7.5T Magnet](https://www.isis.stfc.ac.uk/Pages/75T-Magnet.aspx)
