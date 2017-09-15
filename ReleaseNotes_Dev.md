@@ -14,7 +14,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
-| [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 
@@ -76,6 +75,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2574](https://github.com/ISISComputingGroup/IBEX/issues/2574) | Patch | Improve handling of configuration version control |
 | [#2508](https://github.com/ISISComputingGroup/IBEX/issues/2508)  | Patch | Set PVs by string in Genie Python  |
 | [#2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) | Minor | Fixed a bug in danfysik 8800 where power pv was incorrectly reporting |
+| [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 
 Change Types: 
 
