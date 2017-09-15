@@ -53,7 +53,7 @@ Instrument Details | Currently Running  | Notes
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | None |
 SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
-[[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | Hotfix to prevent Fermi Chopper giving excessive log messages |
+[[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | [Hotfix to prevent fermi chopper giving errors](https://github.com/ISISComputingGroup/EPICS/commit/4cf2c0ef510670311c6a590dd4572ab7ea48d7b9) |
  **Test**                 |||
  DEMO                     | [4.0.0](Release-Notes-v4.0.0) | None |
  NDXTEST1                 | Unknown | config not pushed to git |
