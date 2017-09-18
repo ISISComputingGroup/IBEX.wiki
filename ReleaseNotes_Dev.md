@@ -78,6 +78,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) | Minor | Fixed a bug in danfysik 8800 where power pv was incorrectly reporting |
 | [#2437](https://github.com/ISISComputingGroup/IBEX/issues/2437)  | Minor | Add IOC for X-Y Beamstop |
 | [#2292](https://github.com/ISISComputingGroup/IBEX/issues/2292)  | Minor | Moved edit screens button on Device Screens panel |
+| [#2465](https://github.com/ISISComputingGroup/IBEX/issues/2465)  | Minor | Changed Eurotherm to ramp in Kelvin per minute |
 
 Change Types: 
 
