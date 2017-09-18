@@ -42,7 +42,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [[ALF|ALF-Instrument-Details]]                   | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
-[[ENGINX|ENGIN-X-Instrument-Details]]            | [4.0.0](Release-Notes-v4.0.0) | Client is on release 4.0.0_enginx_hotfix server is 4.0.0 with the master version of `enginxjawset.db` in `EPICS\support\motorExtensions\master\db` <br\> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
+[[ENGINX|ENGIN-X-Instrument-Details]]            | [4.0.0](Release-Notes-v4.0.0) | Client is on release 4.0.0_enginx_hotfix server is 4.0.0 with the master version of `enginxjawset.db` in `EPICS\support\motorExtensions\master\db`  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[HRPD|HRPD-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
