@@ -52,7 +52,7 @@ Instrument Details | Currently Running  | Notes
 [[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[POLARIS|POLARIS-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
-SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
+SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | [Hotfix to prevent fermi chopper giving errors](https://github.com/ISISComputingGroup/EPICS/commit/4cf2c0ef510670311c6a590dd4572ab7ea48d7b9)   <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
  **Test**                 |||
  DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
