@@ -49,7 +49,7 @@ Instrument Details | Currently Running  | Notes
 [[LARMOR|LARMOR-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603) <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)|
 [[MUONFE|MUON-Front-End-Instrument-Details]]     | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)|
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)|
-[[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. |
+[[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
 [[POLARIS|POLARIS-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | None |
 SELAB | [4.0.0](Release-Notes-v4.0.0) | None|
