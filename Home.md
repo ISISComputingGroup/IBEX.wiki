@@ -47,7 +47,7 @@ Instrument Details | Currently Running  | Notes
 [[IMAT|IMAT-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | om.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[IRIS|IRIS-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[LARMOR|LARMOR-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603) Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)|
-[[MUONFE|MUON-Front-End-Instrument-Details]]     | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) |
+[[MUONFE|MUON-Front-End-Instrument-Details]]     | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)|
 [[VESUVIO|VESUVIO-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)|
 [[RIKENFE|RIKEN-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. |
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | None |
