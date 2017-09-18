@@ -16,6 +16,7 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
+| [#2571](https://github.com/ISISComputingGroup/IBEX/issues/2571) | Minor | Fix drag and drop (remove hack) |
 
 Change Types: 
 
