@@ -24,8 +24,6 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
 ISIS | Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | [see SANDALS Sample Changer note](#noteSampleChanger)
 
-From time-to-time, SANDALS has also used magnets, gas handling and high-pressure systems, but not frequently.
-
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + fixed monitors.
@@ -41,7 +39,7 @@ SANDALS has N four-blade jaws.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-SANDALS does not need to control the vacuum system, but it does need to be able to view and log vacuum gauge readings.
+What level of control/monitoring of the vacuum system does SANDALS need?
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
