@@ -23,6 +23,8 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
    |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
 ISIS | Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | [see SANDALS Sample Changer note](#noteSampleChanger)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -61,6 +63,11 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
 <a name="noteISISFurnaces"></a>
 ##### Note: ISIS Furnaces #####
 More information on [IRIS Furnaces](https://www.isis.stfc.ac.uk/Pages/High-temperature.aspx).  Furnaces are controlled via a temperature controller (e.g. Eurotherm), so nothing on the furnace itself for IBEX to control.
+
+<a name="noteWaterBath"></a>
+##### Note: Water Bath #####
+SANDALS uses two types of water bath, both Julabo models: FP-50 and FP-52.
+See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
 
 ## SANDALS SECI Configs ##
 Document information about SANDALS SECI configs here.
