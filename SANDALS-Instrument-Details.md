@@ -64,6 +64,12 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
 ##### Note: ISIS Furnaces #####
 More information on [IRIS Furnaces](https://www.isis.stfc.ac.uk/Pages/High-temperature.aspx).  Furnaces are controlled via a temperature controller (e.g. Eurotherm), so nothing on the furnace itself for IBEX to control.
 
+<a name="noteSampleChanger"></a>
+##### Note: SANDALS Sample Changer #####
+The SANDALS sample changer can hold up to 15 samples.  It uses a custom controller (i.e. not a Galil).
+May need to create a custom stream-driver to handle this device.
+NIMROD has the same type of sample changer but, in this case, is controlled by a Galil.
+
 <a name="noteWaterBath"></a>
 ##### Note: Water Bath #####
 SANDALS uses two types of water bath, both Julabo models: FP-50 and FP-52.
