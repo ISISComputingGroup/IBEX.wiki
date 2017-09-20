@@ -12,23 +12,17 @@ The equipment listed below is used on SANDALS. Please add new information (e.g. 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk2 Chopper | Chopper | RS-232 | see [#2130](https://github.com/ISISComputingGroup/IBEX/issues/2130) | [see Chopper note](#noteChopper)
+ISIS | ??? | Chopper | RS-232 |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-??? |  | 5 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-??? |  | 1 x 4-blade jaws |  |  | "Beamscraper" Jaws [see Jaws note](#noteJaws)
-ISIS | Collimator | Oscillating Radial |  |   | [see Collimator note](#noteCollimator)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Dilution Fridge (Kelvinox) | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
    |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
 ISIS | SANDALS-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | Similar to POLARIS sample changer. See [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173)
-MKS | PDR2000 | Pressure Transducer | RS-232 | | see [#1406](https://github.com/ISISComputingGroup/IBEX/issues/1406) and [#1620](https://github.com/ISISComputingGroup/IBEX/issues/1620)
+ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | [see SANDALS Sample Changer note](#noteSampleChanger)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | see [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
-
 
 From time-to-time, SANDALS has also used magnets, gas handling and high-pressure systems, but not frequently.
 
@@ -38,25 +32,12 @@ Main Detector banks + fixed monitors.
 
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
-3 choppers: 2 double-disk and one T0 chopper.<br>
-Choppers are ISIS Mk2 choppers.  Mk2 choppers have a serial interface (not Ethernet like Mk3).
-
-<a name="noteCollimator"></a>
-##### Note: Oscillating Radial Collimator #####
-The oscillating radial collimator is currently driven by a McLennan system, controlled via a custom controller at present. At some point this controller is going to be replaced by a Galil system, but this will not be done by September 2017.
+N choppers: N-1 double-disk and one T0 chopper.<br>
+Choppers are ISIS Mk-X choppers.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-SANDALS has 5 four-blade jaws and one bespoke set of jaws (called the "beam-scraper").<br>
-For the "beam-scraper" jaws - see #[2138](https://github.com/ISISComputingGroup/IBEX/issues/2138)<br>
-The 5 four-blade jaws were due to be replaced with Galil driven units during summer 2017.  However, as of May 2017, the upgrade has been postponed:<br>
-`
-From Ivan da Silva:
-Finally, due to other instrument works’ priorities, the SANDALS works for replacing the jaws will not be carried out during the next summer shutdown, but during winter 2017/2018.
-Then, for 2017/02 cycle we will be still using the same jaws sets as for now. In principle, we will start using the new jaws on cycle 2017/04 (Feb-Apr 2018).
-`<br>
-Therefore, all jaws on SANDALS will continue to be controlled by LinMot controllers until, at least, cycle 2017/04.
-Confirmed by Nick Webb (04-07-2017): new SANDALS jaws, controlled by Galil, will be installed in November 2017.
+SANDALS has N four-blade jaws.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
@@ -73,8 +54,7 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
 1. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
    1. Are these the Heliox and ITC devices?
    1. The Heliox device has a sorption insert (is that relevant to the control system?)
-1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
-   1. [Kelvinox dilution fridge](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/kelvinox-dilution-fridge/kelvinox-dilution-fridge13981.html)
+1. Does SANDALS use Dilution fridge?
 
 <a name="noteCCR"></a>
 ##### Note: Closed Cycle Refrigerators #####
@@ -82,17 +62,7 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 <a name="noteISISFurnaces"></a>
 ##### Note: ISIS Furnaces #####
-More information on [IRIS Furnaces](http://www.isis.stfc.ac.uk/sample-environment/high-temperature/standard-furnaces/standard-furnaces13745.html).  SANDALS uses:
-
-1. SANDALS Furnace
-1. RAL 4 Furnace
-1. Low temperature furnace
-
-Furnaces are controlled via a temperature controller (e.g. Eurotherm), so nothing on the furnace itself for IBEX to control.
-
-<a name="noteMcLennan"></a>
-##### Note: McLennan #####
-[see Collimator note](#noteCollimator)
+More information on [IRIS Furnaces](https://www.isis.stfc.ac.uk/Pages/High-temperature.aspx).  Furnaces are controlled via a temperature controller (e.g. Eurotherm), so nothing on the furnace itself for IBEX to control.
 
 ## SANDALS SECI Configs ##
 Document information about SANDALS SECI configs here.
