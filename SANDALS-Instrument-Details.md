@@ -48,15 +48,15 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
 
-1. Orange Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
-1. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+1. Orange Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
+1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.
    1. Are these the Heliox and ITC devices?
    1. The Heliox device has a sorption insert (is that relevant to the control system?)
 1. Does SANDALS use Dilution fridge?
 
 <a name="noteCCR"></a>
 ##### Note: Closed Cycle Refrigerators #####
-[CCRs](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/closed-cycle-refrigerators-ccrs8446.html). Not directly computer-controlled  - controlled via Eurotherm.
+[CCRs](https://www.isis.stfc.ac.uk/Pages/Closed-Cycle-refrigerators,-CCRs.aspx). Not directly computer-controlled  - controlled via Eurotherm.
 
 <a name="noteISISFurnaces"></a>
 ##### Note: ISIS Furnaces #####
