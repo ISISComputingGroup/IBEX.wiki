@@ -53,7 +53,7 @@ Instrument Details | Currently Running  | Notes
 [[ZOOM|ZOOM-Instrument-Details]]                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [[POLARIS|POLARIS-Instrument-Details]]           | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
-[[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | [Hotfix to prevent fermi chopper giving errors](https://github.com/ISISComputingGroup/EPICS/commit/4cf2c0ef510670311c6a590dd4572ab7ea48d7b9)   <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
+[[MERLIN|MERLIN-Instrument-Details]]             | [4.0.0](Release-Notes-v4.0.0) | [Hotfix to prevent fermi chopper giving errors](https://github.com/ISISComputingGroup/EPICS/commit/4cf2c0ef510670311c6a590dd4572ab7ea48d7b9)   <br/>[Hotfix for setting delay on fermi chopper](https://github.com/ISISComputingGroup/EPICS-ioc/commit/97053994ce78dd635af14a3f7f1fec82ed60a2d4)   <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
  **Test**                 |||
  DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
  NDXTEST1                 | Unknown | config not pushed to git |
