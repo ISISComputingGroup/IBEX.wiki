@@ -70,6 +70,7 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.co
 [[OSIRIS|OSIRIS-Instrument-Details]]             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
 [[POLREF|POLREF-Instrument-Details]]             | *not currently running IBEX* | None |
+[[SANDALS|SANDALS-Instrument-Details]]             | *not currently running IBEX* | None |
 
 [Return to Contents](#tocContents)
 
