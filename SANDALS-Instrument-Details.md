@@ -20,7 +20,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
    |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
-ISIS | SANDALS-Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
+ISIS | Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | [see SANDALS Sample Changer note](#noteSampleChanger)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | see [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
