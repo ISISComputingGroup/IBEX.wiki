@@ -65,7 +65,9 @@ Apparently, LET has no jaws.
 ##### Note: Oxford Instruments #####
 
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
-2. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
+   * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
+   * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
+1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
 <a name="noteOrangeCryostat"></a>
 ##### Note: Orange Cryostat #####
