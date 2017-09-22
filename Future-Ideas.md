@@ -22,6 +22,7 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [Mantid-IBEX Interactions](#tocMantidIBEX)
 1. [Configs trump Globals.txt](#tocGlobalsTrump)
 1. [IBEX status board](#tocIBEXStatus) 
+1. [Location of SE Equipment](#toSELoc)
 
 
 <a name="tocEPICSreadonly"></a>
@@ -100,5 +101,14 @@ With the potential of getting a large screen in the new office it would be usefu
 * What percentage of the blocks are disconnected/alarmed?
 
 This would be a small project, ideal for a graduate/apprentice placement.
+
+<br>[Return to Contents](#tocContents)
+
+<a name="toSELoc"></a>
+## Provide some method of knowing where SE kit is running
+This is very much concept, and much refinement would be needed
+The idea would be to add some form of registration code to the st.cmd for each IOC that would verify which device was on the other end if at all possible (e.g. via serial numbers or IDs).
+There would then be a PV in an SE:IDN namespace which would mimic appropriate IN:NAME PVs - potentially where applicable (which is incredibly rare!) allowing write access to certain SE computers.
+This could also check for the connected device when starting the IOC, and inform SE/Computing that an instrument has tried starting an IOC for that piece of equipment, but it was missing, which would allow for requests to restart the IOC to be generated if the monitoring is vital (e.g. Helium Levels) - where and how this message would be sent is to be confirmed.
 
 <br>[Return to Contents](#tocContents)
