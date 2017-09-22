@@ -16,7 +16,6 @@
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
-| [#2621](https://github.com/ISISComputingGroup/IBEX/issues/2621) | Minor | Remove warning on first access of block in scripting window |
 
 
 Change Types: 
@@ -82,6 +81,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2465](https://github.com/ISISComputingGroup/IBEX/issues/2465)  | Minor | Changed Eurotherm to ramp in Kelvin per minute |
 | [#2564](https://github.com/ISISComputingGroup/IBEX/issues/2564)  | Minor | Load script now prints the time the script was last modified |
 | [#2571](https://github.com/ISISComputingGroup/IBEX/issues/2571) | Minor | Fix drag and drop (remove hack) |
+| [#2621](https://github.com/ISISComputingGroup/IBEX/issues/2621) | Minor | Remove warning on first access of block in scripting window |
 
 Change Types: 
 
