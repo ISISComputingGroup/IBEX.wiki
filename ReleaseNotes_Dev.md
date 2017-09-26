@@ -84,6 +84,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2564](https://github.com/ISISComputingGroup/IBEX/issues/2564)  | Minor | Load script now prints the time the script was last modified |
 | [#2571](https://github.com/ISISComputingGroup/IBEX/issues/2571) | Minor | Fix drag and drop (remove hack) |
 | [#2621](https://github.com/ISISComputingGroup/IBEX/issues/2621) | Minor | Remove warning on first access of block in scripting window |
+| [#2629](https://github.com/ISISComputingGroup/IBEX/issues/2629) | Minor | Correct magnitude error in Fermi Chopper phase delay setpoint |
 
 Change Types: 
 
