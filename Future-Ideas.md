@@ -86,8 +86,10 @@ We should work with Mantid and Instrument Scientists to find ways of using scrip
 <br>[Return to Contents](#tocContents)
 
 <a name="tocGlobalsTrump"></a>
-## Should globals.txt trump the configuration settings?
-Would it not be helpful for the configuration macros to trump globals.txt? The settings would then be more local to the configuration rather than hidden in globals.txt. If the macros are not configured, look in globals.txt. Configurations could be copied from instrument to instrument, for example, a particular Mclennan rotation stage
+## Should globals.txt trump the configuration settings, should configurations trump config-components?
+Would it not be helpful for the configuration macros to trump globals.txt? The settings would then be more local to the configuration rather than hidden in globals.txt. If the macros are not configured, look in globals.txt. Configurations could be copied from instrument to instrument, for example, a particular Mclennan rotation stage. 
+I would argue the other way, globals.txt is a place that you put settings you never want to change. The should be shown in the gui but the should trump configurations.
+We should also answer at the same time whether configurations should trump config-configurations or not. I think it should components should add common settings to a configuration but it is the configuration you are loading.
 
 <br>[Return to Contents](#tocContents)
 
