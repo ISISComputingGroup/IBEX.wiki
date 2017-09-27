@@ -87,6 +87,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2621](https://github.com/ISISComputingGroup/IBEX/issues/2621) | Minor | Remove warning on first access of block in scripting window |
 | [#2629](https://github.com/ISISComputingGroup/IBEX/issues/2629) | Minor | Correct magnitude error in Fermi Chopper phase delay setpoint |
 | [#2632](https://github.com/ISISComputingGroup/IBEX/issues/2632) | Minor | Update IEG errors |
+| [#2621](https://github.com/ISISComputingGroup/IBEX/issues/2632) | Minor | Update variable precision in Fermi Chopper |
 
 Change Types: 
 
