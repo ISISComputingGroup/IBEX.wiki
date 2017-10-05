@@ -19,6 +19,10 @@
 | [#2580](https://github.com/ISISComputingGroup/IBEX/issues/2580) | Patch | Allow dashes in PV names |
 | [#2548](https://github.com/ISISComputingGroup/IBEX/issues/2548) | Patch | Updated genie_python dependencies |
 | [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
+| [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
+| [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
+| [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
+| [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
 
 
 Change Types: 
