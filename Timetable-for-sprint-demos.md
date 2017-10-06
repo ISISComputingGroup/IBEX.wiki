@@ -8,7 +8,7 @@ HRPD                       | Adrian, Thomas        |
 IMAT                       | Matt                  | 
 IRIS                       | Dom                   |
 LARMOR                     |                       | 
-MERLIN                     |                       |
+MERLIN                     | Freddie               |
 MUONFE                     | Adrian                |
 POLARIS                    | Thomas                | 
 RIKENFE                    | /                     | Not needed
