@@ -1,3 +1,21 @@
+# Demos for current sprint (ending Oct 17)
+
+Instrument Scientists Team | IBEX Demo Team        | Date/Time
+-------------------------- | --------------------- | ---------------
+ALF                        |                       |
+ENGINX                     |                       |
+HRPD                       |                       |
+IMAT                       |                       | 
+IRIS                       |                       |
+LARMOR                     |                       | 
+MERLIN                     |                       | 
+MUONFE                     |                       |
+POLARIS                    |                       | 
+RIKENFE                    | /                     | Not needed
+VESUVIO                    |                       | 
+ZOOM                       | Kathryn               | Done
+
+
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
   
 Sprint demos will:
@@ -53,16 +71,4 @@ Sprint demo spreadsheet in SharePoint; below are highlights.
 - 2115 ENGIN-X / IMAT: Instron (Stress Rig): Emulator
 - 1865 IOC Inhibitor: IOC with SNL to disable record based on state
 - 2270 IOCTestingFramework
-
-# Last Demo 
-
-Instrument Scientists Team | IBEX Demo Team        | Date/Time
--------------------------- | --------------------- | ---------------
-ALF                        | Adrian, David, Gareth |
-IMAT                       | Tom, Thomas, Matt     | 25/4/17 (done)
-IRIS                       | Adrian, Matt, Chris   |
-LARMOR                     | Freddie, Tom          | 28/4/17 (done)
-MUONFE                     | John, Kathryn         | Not Updating this time
-VESUVIO                    | John, Dom, Morgan     | 5/5/17, 15:00
-ZOOM                       | Dom, Kathryn, Chris   | 27/4/17
 
