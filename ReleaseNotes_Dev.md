@@ -94,6 +94,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2621](https://github.com/ISISComputingGroup/IBEX/issues/2632) | Minor | Update variable precision in Fermi Chopper |
 | [#2656](https://github.com/ISISComputingGroup/IBEX/issues/2656) | Minor | Allow setting fermi chopper veto from script |
 | [#2665](https://github.com/ISISComputingGroup/IBEX/issues/2665) | Patch | Fix zoom plc writing |
+| [#628](https://github.com/ISISComputingGroup/IBEX/issues/628) | Minor | DAE has PV for sim mode rather than modifying title |
 
 Change Types: 
 
