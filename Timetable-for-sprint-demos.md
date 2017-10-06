@@ -3,12 +3,12 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       |
-ENGINX                     |                       | New instrument. Is a demo needed?
+ENGINX                     |                       | 
 HRPD                       | Adrian                |
 IMAT                       |                       | 
 IRIS                       |                       |
 LARMOR                     |                       | 
-MERLIN                     |                       | New instrument. Is a demo needed?
+MERLIN                     |                       |
 MUONFE                     |                       |
 POLARIS                    |                       | 
 RIKENFE                    | /                     | Not needed
