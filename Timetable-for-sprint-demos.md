@@ -3,10 +3,10 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       |
-ENGINX                     |                       | 
+ENGINX                     | Dom                   | 
 HRPD                       | Adrian                |
 IMAT                       |                       | 
-IRIS                       |                       |
+IRIS                       | Dom                   |
 LARMOR                     |                       | 
 MERLIN                     |                       |
 MUONFE                     | Adrian                |
