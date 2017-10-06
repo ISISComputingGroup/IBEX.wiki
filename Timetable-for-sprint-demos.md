@@ -4,13 +4,13 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       |
 ENGINX                     | Dom, Matt             | 
-HRPD                       | Adrian                |
+HRPD                       | Adrian, Thomas        |
 IMAT                       | Matt                  | 
 IRIS                       | Dom                   |
 LARMOR                     |                       | 
 MERLIN                     |                       |
 MUONFE                     | Adrian                |
-POLARIS                    |                       | 
+POLARIS                    | Thomas                | 
 RIKENFE                    | /                     | Not needed
 VESUVIO                    |                       | 
 ZOOM                       | Kathryn               | Done
