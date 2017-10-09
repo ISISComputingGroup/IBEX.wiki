@@ -23,6 +23,7 @@
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 | [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
+| [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 
 
 Change Types: 
