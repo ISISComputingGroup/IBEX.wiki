@@ -16,6 +16,7 @@
 | [#2631](https://github.com/ISISComputingGroup/IBEX/issues/2631) | Minor |  |
 | [#2629](https://github.com/ISISComputingGroup/IBEX/issues/2629) | Minor |  |
 | [#2628](https://github.com/ISISComputingGroup/IBEX/issues/2628) | Minor |  |
+| [#2656](https://github.com/ISISComputingGroup/IBEX/issues/2656) | Minor |  |
 
 
 Change Types: 
