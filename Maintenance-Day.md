@@ -7,6 +7,15 @@ Tasks to perform on the next maintenance day Oct 2017:
 ## Merlin
 
 - Move Database to var/mysql
+    - Open services.msc
+    - Ensure that the process is running under NETWORK SERVICE and copy the command line (screen shot)
+    - Open command line in admin mode
+    - Remove the old service: "C:\Program Files\MySQL\MySQL Server 5.7\bin\mysqld" --remove MySQL57
+    - Backup the data
+    - Move the data file from `C:\ProgramData\MySQL\data` to `C:\Instrument\Var\mysql\data`
+    - Create a new service: `"C:\Program Files\MySQL\MySQL Server 5.7\bin\mysqld" --install MySQL57 --defaults-file="C:\Instrument\Var\mysql\my.ini"
+    - Set the user running the service: LogOn tab -> This account to NETWORK SERVICE no password (this removes the notes and when you click start adds them back in)
+    - Start the service
 - Update to IBEX 4.1.0
 
 ## All Instruments
