@@ -4,6 +4,10 @@ Tasks to perform on the next maintenance day Oct 2017:
 
 - Check the connection of power supplies. They should all be on an connected. Sort them out if they are not.
 
+## LET
+
+- Update to IBEX 4.1.0
+
 ## All Instruments
 
 - MySql Logging
