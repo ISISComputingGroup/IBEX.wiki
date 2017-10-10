@@ -33,3 +33,9 @@ Tasks to perform on the next maintenance day Oct 2017:
         - [X] ZOOM
         - [ ] ENGINX (they use this)
     1. Restart the inst.
+
+
+
+## Prep
+
+ Email all instrument scientists and check is ok to restart ibex and mysql.
