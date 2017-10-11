@@ -19,7 +19,7 @@ Tasks to perform on the next maintenance day Oct 2017:
 - Update to IBEX 4.1.0
 
 ## All Instruments
-
+- Stop the instrument
 - MySql Logging
     1. Replace my.ini with current one in epics\SystemSetup (ENGIN-X only)
     1. Delete any existing xmy.ini files
