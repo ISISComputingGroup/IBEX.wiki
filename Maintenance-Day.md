@@ -17,6 +17,11 @@ Tasks to perform on the next maintenance day Oct 2017:
     - Set the user running the service: LogOn tab -> This account to NETWORK SERVICE no password (this removes the notes and when you click start adds them back in)
     - Start the service
 - Update to IBEX 4.1.0
+- Setup Collimator
+    - C:\Instrument\Settings\config\NDXMERLIN\configurations\galil\galilX.cmd beeds to be renamed to correct galil
+    - C:\Instrument\Settings\config\NDXMERLIN\configurations\galil\oscillatingCollimator.cmd update to be correct numbers:
+        - epicsEnvSet "CONTROLLER_NUMBER" "1"
+        - epicsEnvSet "MOTOR_NUMBER" "3"
 
 ## All Instruments
 - Stop the instrument
