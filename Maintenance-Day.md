@@ -21,7 +21,7 @@ Tasks to perform on the next maintenance day Oct 2017:
 ## All Instruments
 
 - MySql Logging
-    1. Replace my.ini with current one in epics\SystemSetup (done)
+    1. Replace my.ini with current one in epics\SystemSetup (ENGIN-X only)
     1. Delete any existing xmy.ini files
     2. Restart mysql service
     3. Delete any general.log and binary logs (Log-bin.*) in `Instrument\Var\MySQL\data`
