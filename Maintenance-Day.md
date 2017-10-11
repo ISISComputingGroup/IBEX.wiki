@@ -2,7 +2,7 @@ Tasks to perform on the next maintenance day Oct 2017:
 
 ## MuonFE
 
-- Check the connection of power supplies. They should all be on an connected. Sort them out if they are not.
+- Check the connection of power supplies. They should all be on an connected. Sort them out if they are not. (required hotfix https://github.com/ISISComputingGroup/EPICS-ioc/commit/4454ecf8f3f1d0bc324af6cf134c45ef5ef39ad0)
 
 ## Merlin
 
