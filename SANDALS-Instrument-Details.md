@@ -16,7 +16,7 @@ ISIS | ??? | Chopper | RS-232 |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | see [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -25,6 +25,9 @@ ISIS | Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | [see SANDALS Sample Changer note](#noteSampleChanger)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Haake | ??? | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#noteChell)
+Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -42,6 +45,7 @@ SANDALS has N four-blade jaws.
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 What level of control/monitoring of the vacuum system does SANDALS need?
+TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -74,6 +78,16 @@ NIMROD has the same type of sample changer but, in this case, is controlled by a
 ##### Note: Water Bath #####
 SANDALS uses two types of water bath, both Julabo models: FP-50 and FP-52.
 See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
+SANDALS has also used Haake water bath in the past.  Need to check if this is a continuing requirement.
+
+<a name="noteChell"></a>
+##### Note: Chell #####
+Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100).  See also [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827).
+
+<a name="noteKeithley"></a>
+##### Note: Keithley #####
+Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).   See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826).
+
 
 ## SANDALS SECI Configs ##
 Document information about SANDALS SECI configs here.
