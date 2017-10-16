@@ -22,7 +22,6 @@
 | [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
-| [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
 
@@ -98,6 +97,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2665](https://github.com/ISISComputingGroup/IBEX/issues/2665) | Patch | Fix zoom plc writing |
 | [#628](https://github.com/ISISComputingGroup/IBEX/issues/628) | Minor | DAE has PV for sim mode rather than modifying title |
 | [#2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) | Patch | Reduce number of times DB is polled to check that log file should be written |
+| [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
 
 Change Types: 
 
