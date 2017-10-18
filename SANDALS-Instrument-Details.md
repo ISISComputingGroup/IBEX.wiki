@@ -37,7 +37,8 @@ Main Detector banks + fixed monitors.
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
 SANDALS has no choppers.<br>
-A T0 chopper _might_ be installed on SANDALS at some point in the distant future (but there are no definite plans, so for all practical purposes there are no choppers on SANDALS).
+A T0 chopper _might_ be installed on SANDALS at some point in the distant future (but there are no definite plans, so for all practical purposes there are no choppers on SANDALS).<br>
+_**Note:**_ NIMROD does not have choppers either.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
