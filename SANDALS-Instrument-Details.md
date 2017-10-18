@@ -41,22 +41,21 @@ A T0 chopper _might_ be installed on SANDALS at some point in the distant future
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-SANDALS has a single set of jaws controlled by a Parker controller, which is not currently controlled by SECI.  There is no requirement to support the Parker system in IBEX, although it would be very convenient if such a thing were possible.
+SANDALS has a single set of jaws controlled by a [Parker controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Parker_Controller.jpg), which is not currently controlled by SECI.  There is no requirement to support the Parker system in IBEX, although it would be very convenient if such a thing were possible.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-The vacuum pressure on SANDALS is the pressure in the SANDALS tank/chamber itself.  SANDALS only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  The vacuum pressure is also displayed on a gauge mounted on the "fence" that surrounds SANDALS.
+The vacuum pressure on SANDALS is the pressure in the SANDALS tank/chamber itself.  SANDALS only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  The vacuum pressure is also displayed on [a gauge mounted on the "fence"](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_fence.jpg) that surrounds SANDALS.
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteVacuumPump"></a>
 ##### Note: Vacuum Pump #####
-SANDALS uses a vacuum pump (in conjunction with CCRs).  A TPG26x is used to measure the pressure.
-The vacuum tank pressure is the vacuum pressure on SANDALS.
+SANDALS uses a [vacuum pump](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Turbo_Pump.jpg) (in conjunction with CCRs).  A TPG26x is used to measure the pressure.
 TPG26x support was originally implemented via [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411), [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) and [#2578](https://github.com/ISISComputingGroup/IBEX/issues/2578)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Used to control temperature Orange Cryostat, CCR and Furnace devices.
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
@@ -67,11 +66,11 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
    1. Blue cryostat is very rarely used on SANDALS.
    1. Are these the Heliox and ITC devices?
    1. The Heliox device has a sorption insert (is that relevant to the control system?)
-1. Does SANDALS use Dilution fridge?
+1. SANDALS does not use Dilution fridges.
 
 <a name="noteCCR"></a>
 ##### Note: Closed Cycle Refrigerators #####
-   1. CCR is the most frequently used low-temperature device used in on SANDALS.
+   1. [CCR](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_CCR.jpg) is the most frequently used low-temperature device used in on SANDALS.
 [CCRs](https://www.isis.stfc.ac.uk/Pages/Closed-Cycle-refrigerators,-CCRs.aspx). Not directly computer-controlled  - controlled via Eurotherm.
 
 <a name="noteISISFurnaces"></a>
@@ -80,13 +79,13 @@ More information on [IRIS Furnaces](https://www.isis.stfc.ac.uk/Pages/High-tempe
 
 <a name="noteSampleChanger"></a>
 ##### Note: SANDALS Sample Changer #####
-The SANDALS sample changer can hold up to 15 samples.  It uses a custom controller (i.e. not a Galil).
+The [SANDALS sample changer](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Sample_Changer_bottom.jpg) can hold up to 15 samples.  It uses a custom controller (i.e. not a Galil) - see [SANDALS sample changer (top)](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Sample_Changer_top.jpg)
 May need to create a custom stream-driver to handle this device.
 NIMROD has the same type of sample changer but, in this case, is controlled by a Galil.
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Bath #####
-SANDALS uses two types of water bath, both Julabo models: FP-50 and FP-52.
+SANDALS uses two types of water bath, both Julabo models: FP-50 and [FP-52](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Julabo_FP52.jpg).  
 See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
 SANDALS uses the FP-52 model of Julabo most frequently (used in conjunction with the [Sample Changer](#noteSampleChanger)).  Sometimes SANDALS uses water as the coolant/heating medium; sometimes it uses oil or glycol as the coolant/heating medium (Julabo/Presto A40 device).  SANDALS has also used Haake water bath in the past, but none of the current instrument scientists know anything about this (so it might have been a one-off).
 
