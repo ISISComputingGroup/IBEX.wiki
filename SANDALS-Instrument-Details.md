@@ -97,7 +97,8 @@ Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
-Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).   See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826).
+Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).<br>
+See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826).
 
 ## SANDALS SECI Configs ##
 Document information about SANDALS SECI configs here.
