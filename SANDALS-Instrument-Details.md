@@ -12,11 +12,12 @@ The equipment listed below is used on SANDALS. Please add new information (e.g. 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | ??? | Chopper | RS-232 |     | [see Chopper note](#noteChopper)
+ISIS | N/A | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
+Pfeiffer | TPG26x | Vacuum Gauge | RS-232 | EPICS | [see Vacuum Pump note](#noteVacuumPump)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -35,17 +36,23 @@ Main Detector banks + fixed monitors.
 
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
-N choppers: N-1 double-disk and one T0 chopper.<br>
-Choppers are ISIS Mk-X choppers.
+SANDALS has no choppers.<br>
+A T0 chopper _might_ be installed on SANDALS at some point in the distant future (but there are no definite plans, so for all practical purposes there are no choppers on SANDALS).
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-SANDALS has N four-blade jaws.
+SANDALS has a single set of jaws controlled by a Parker controller, which is not currently controlled by SECI.  There is no requirement to support the Parker system in IBEX, although it would be very convenient if such a thing were possible.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-What level of control/monitoring of the vacuum system does SANDALS need?
+The vacuum pressure on SANDALS is the pressure in the SANDALS tank/chamber itself.  SANDALS only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  The vacuum pressure is also displayed on a gauge mounted on the "fence" that surrounds SANDALS.
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+
+<a name="noteVacuumPump"></a>
+##### Note: Vacuum Pump #####
+SANDALS uses a vacuum pump (in conjunction with CCRs).  A TPG26x is used to measure the pressure.
+The vacuum tank pressure is the vacuum pressure on SANDALS.
+TPG26x support was originally implemented via [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411), [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) and [#2578](https://github.com/ISISComputingGroup/IBEX/issues/2578)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -55,13 +62,16 @@ Used to control temperature Orange Cryostat, CCR and Furnace devices.
 ##### Note: Oxford Instruments #####
 
 1. Orange Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
+   1. Orange cryostat is used occasionally on SANDALS.
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.
+   1. Blue cryostat is very rarely used on SANDALS.
    1. Are these the Heliox and ITC devices?
    1. The Heliox device has a sorption insert (is that relevant to the control system?)
 1. Does SANDALS use Dilution fridge?
 
 <a name="noteCCR"></a>
 ##### Note: Closed Cycle Refrigerators #####
+   1. CCR is the most frequently used low-temperature device used in on SANDALS.
 [CCRs](https://www.isis.stfc.ac.uk/Pages/Closed-Cycle-refrigerators,-CCRs.aspx). Not directly computer-controlled  - controlled via Eurotherm.
 
 <a name="noteISISFurnaces"></a>
@@ -78,16 +88,16 @@ NIMROD has the same type of sample changer but, in this case, is controlled by a
 ##### Note: Water Bath #####
 SANDALS uses two types of water bath, both Julabo models: FP-50 and FP-52.
 See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
-SANDALS has also used Haake water bath in the past.  Need to check if this is a continuing requirement.
+SANDALS uses the FP-52 model of Julabo most frequently (used in conjunction with the [Sample Changer](#noteSampleChanger)).  Sometimes SANDALS uses water as the coolant/heating medium; sometimes it uses oil or glycol as the coolant/heating medium (Julabo/Presto A40 device).  SANDALS has also used Haake water bath in the past, but none of the current instrument scientists know anything about this (so it might have been a one-off).
 
 <a name="noteChell"></a>
 ##### Note: Chell #####
 Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100).  See also [#1827](https://github.com/ISISComputingGroup/IBEX/issues/1827).
+**Note:** also ask about Gas Panel/Baratron
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
 Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).   See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826).
-
 
 ## SANDALS SECI Configs ##
 Document information about SANDALS SECI configs here.
