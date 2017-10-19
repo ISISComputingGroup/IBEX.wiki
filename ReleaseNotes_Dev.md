@@ -25,6 +25,7 @@
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
+| [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
 
 Change Types: 
 
