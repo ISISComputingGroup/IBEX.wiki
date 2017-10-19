@@ -24,7 +24,7 @@
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
-
+| [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
 
 Change Types: 
 
