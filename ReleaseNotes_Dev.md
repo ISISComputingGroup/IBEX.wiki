@@ -23,7 +23,6 @@
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
-| [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
 
@@ -99,6 +98,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#628](https://github.com/ISISComputingGroup/IBEX/issues/628) | Minor | DAE has PV for sim mode rather than modifying title |
 | [#2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) | Patch | Reduce number of times DB is polled to check that log file should be written |
 | [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
+| [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
 
 Change Types: 
 
