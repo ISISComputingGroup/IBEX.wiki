@@ -20,7 +20,6 @@
 | [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
 | [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
-| [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
@@ -100,6 +99,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
 | [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
 | [#2345](https://github.com/ISISComputingGroup/IBEX/issues/2345) | Minor | Compress added git directory (added in previous release)  |
+| [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 
 Change Types: 
 
