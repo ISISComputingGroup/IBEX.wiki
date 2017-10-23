@@ -99,6 +99,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) | Patch | Reduce number of times DB is polled to check that log file should be written |
 | [#2594](https://github.com/ISISComputingGroup/IBEX/issues/2594) | Patch | Remove setpoint alarm from positioner |
 | [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
+| [#2345](https://github.com/ISISComputingGroup/IBEX/issues/2345) | Minor | Compress added git directory (added in previous release)  |
 
 Change Types: 
 
