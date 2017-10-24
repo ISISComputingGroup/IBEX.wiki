@@ -23,7 +23,6 @@
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
-| [#2577](https://github.com/ISISComputingGroup/IBEX/issues/2577) | Patch | Improve performance on configuration changes |
 
 Change Types: 
 
@@ -101,6 +100,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2624](https://github.com/ISISComputingGroup/IBEX/issues/2624) | Minor | Simplify version control on instrument config directories |
 | [#2345](https://github.com/ISISComputingGroup/IBEX/issues/2345) | Minor | Compress added git directory (added in previous release)  |
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
+| [#2577](https://github.com/ISISComputingGroup/IBEX/issues/2577) | Patch | Improve performance on configuration changes |
 
 Change Types: 
 
