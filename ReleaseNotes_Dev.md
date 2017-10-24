@@ -24,7 +24,6 @@
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
-| [#1335](https://github.com/ISISComputingGroup/IBEX/issues/1335) | Patch | Error conditions on change commands not shown to user |
 
 Change Types: 
 
@@ -104,6 +103,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 | [#2577](https://github.com/ISISComputingGroup/IBEX/issues/2577) | Patch | Improve performance on configuration changes |
 | [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
+| [#1335](https://github.com/ISISComputingGroup/IBEX/issues/1335) | Patch | Error conditions on change commands not shown to user |
 
 Change Types: 
 
