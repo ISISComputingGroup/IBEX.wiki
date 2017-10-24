@@ -18,7 +18,6 @@
 | [#2580](https://github.com/ISISComputingGroup/IBEX/issues/2580) | Patch | Allow dashes in PV names |
 | [#2548](https://github.com/ISISComputingGroup/IBEX/issues/2548) | Patch | Updated genie_python dependencies |
 | [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
-| [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
@@ -101,6 +100,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2345](https://github.com/ISISComputingGroup/IBEX/issues/2345) | Minor | Compress added git directory (added in previous release)  |
 | [#2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) | Minor | Don't start iocs on mini inst |
 | [#2577](https://github.com/ISISComputingGroup/IBEX/issues/2577) | Patch | Improve performance on configuration changes |
+| [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
 
 Change Types: 
 
