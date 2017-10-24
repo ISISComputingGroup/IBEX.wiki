@@ -7,6 +7,8 @@
 
 ## Changes to make on specific instruments when releasing
 
+- Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
+
 ### All instruments
 
 ## Summary of all changes
