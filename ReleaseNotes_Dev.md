@@ -23,6 +23,7 @@
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
+| [#2604](https://github.com/ISISComputingGroup/IBEX/issues/2604) | Minor | Purple border around blocks when underlying PV is in INVALID state |
 
 Change Types: 
 
