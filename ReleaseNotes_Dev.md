@@ -18,12 +18,10 @@
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 | [#2580](https://github.com/ISISComputingGroup/IBEX/issues/2580) | Patch | Allow dashes in PV names |
-| [#2548](https://github.com/ISISComputingGroup/IBEX/issues/2548) | Patch | Updated genie_python dependencies |
 | [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
-| [#2604](https://github.com/ISISComputingGroup/IBEX/issues/2604) | Minor | Purple border around blocks when underlying PV is in INVALID state |
 
 Change Types: 
 
@@ -105,6 +103,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2307](https://github.com/ISISComputingGroup/IBEX/issues/2307) | Minor | Make proper errors appear if gui doesn't understand configuration |
 | [#1335](https://github.com/ISISComputingGroup/IBEX/issues/1335) | Patch | Error conditions on change commands not shown to user |
 | [#2296](https://github.com/ISISComputingGroup/IBEX/issues/2296) | Minor | Table of motors now shows useful description for each axis |
+| [#2604](https://github.com/ISISComputingGroup/IBEX/issues/2604) | Minor | Purple border around blocks when underlying PV is in INVALID state |
+| [#2548](https://github.com/ISISComputingGroup/IBEX/issues/2548) | Patch | Updated genie_python dependencies |
 
 Change Types: 
 
