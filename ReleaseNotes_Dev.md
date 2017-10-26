@@ -17,7 +17,6 @@
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
-| [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
 
@@ -105,6 +104,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2548](https://github.com/ISISComputingGroup/IBEX/issues/2548) | Patch | Updated genie_python dependencies |
 | [#2580](https://github.com/ISISComputingGroup/IBEX/issues/2580) | Patch | Allow dashes in PV names |
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
+| [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
+| [#2712](https://github.com/ISISComputingGroup/IBEX/issues/2712) | Patch | Allow passing parameters to genie_python.bat |
 
 Change Types: 
 
