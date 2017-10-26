@@ -68,7 +68,10 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 ## All instruments
 
-## Summary of all changes
+- [#2477](https://github.com/ISISComputingGroup/IBEX/issues/2477)
+   * This is make the dataweb stop working so you must release a new version of the dataweb. This means the roll out needs to be to all instruments that appear on the dataweb
+
+
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
@@ -106,6 +109,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2660](https://github.com/ISISComputingGroup/IBEX/issues/2660) | Minor | Add missing fermi chopper parameters |
 | [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
 | [#2712](https://github.com/ISISComputingGroup/IBEX/issues/2712) | Patch | Allow passing parameters to genie_python.bat |
+| [#2477](https://github.com/ISISComputingGroup/IBEX/issues/2477) | Minor | Update the archive engine to use Json |
 
 Change Types: 
 
