@@ -69,8 +69,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 ## All instruments
 
 - [#2477](https://github.com/ISISComputingGroup/IBEX/issues/2477)
-   * This is make the dataweb stop working so you must release a new version of the dataweb. This means the roll out needs to be to all instruments that appear on the dataweb
-
+   * This is make the dataweb stop working so you must release a new version of the dataweb. This means the roll out needs to be to all instruments that appear on the dataweb.
+   * The dataweb fails when trying to get RUNDURATION_PD, if you fix this then block will be missing because the alarm signal has gone from OK to blank so the `block_raw.split(None, 3)` return 3 instead of 4 elements and the channel is ignored.
 
 
 | Ticket | Type  | Change |
