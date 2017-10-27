@@ -19,6 +19,7 @@
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
+| [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695) | Patch | Make Keithley 2400 terminator configurable |
 
 Change Types: 
 
