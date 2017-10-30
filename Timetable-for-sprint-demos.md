@@ -8,8 +8,8 @@ HRPD                       | Adrian, Thomas        |
 IMAT                       | Matt                  | 
 IRIS                       | Dom                   |
 LARMOR                     |                       | 
-MERLIN                     | Freddie               |
-MUONFE                     | Adrian                |
+MERLIN                     | Freddie, Tom          | 
+MUONFE                     | Adrian, Tom           |
 POLARIS                    | Thomas                | 
 RIKENFE                    | /                     | Not needed
 VESUVIO                    |                       | 
