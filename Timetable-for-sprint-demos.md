@@ -7,7 +7,7 @@ ENGINX                     | Dom, Matt             |
 HRPD                       | Adrian, Thomas        | 09:00, 30/10/17
 IMAT                       | Matt                  | 
 IRIS                       | Dom                   |
-LARMOR                     |                       | 
+LARMOR                     | John                  | 
 MERLIN                     | Freddie, Tom          | 
 MUONFE                     | Adrian, Tom           | 14:00, 30/10/17
 POLARIS                    | Thomas                | 
