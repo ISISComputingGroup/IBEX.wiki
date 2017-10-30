@@ -8,7 +8,7 @@ HRPD                       | Adrian, Thomas        | 09:00, 30/10/17
 IMAT                       | Matt                  | 
 IRIS                       | Dom                   |
 LARMOR                     | John                  | 
-MERLIN                     | Freddie, Tom          | 
+MERLIN                     | Freddie, Tom          | 15:00, 31/10/17
 MUONFE                     | Adrian, Tom           | 14:00, 30/10/17
 POLARIS                    | Thomas                | 
 RIKENFE                    | /                     | Not needed
