@@ -5,6 +5,12 @@
 
 # Changes in software but still on a branch
 
+
+## Polaris
+
+Ticket2695 - In the component keithley_voltage, set the IEOS and OEOS macros to be `\\r` (note the double backslash).
+
+
 ## Changes to make on specific instruments when releasing
 
 - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
