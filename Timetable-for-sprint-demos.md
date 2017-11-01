@@ -5,7 +5,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 ALF                        |                       |
 ENGINX                     | Dom, Matt             | 
 HRPD                       | Adrian, Thomas        | 09:00, 30/10/17
-IMAT                       | Matt                  | 
+IMAT                       | Matt, David           | 11:00, 07/11/17
 IRIS                       | Dom                   |
 LARMOR                     | John                  | 
 MERLIN                     | Freddie, Tom          | 15:00, 31/10/17
