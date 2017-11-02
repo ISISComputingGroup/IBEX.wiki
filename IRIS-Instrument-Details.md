@@ -1,4 +1,11 @@
 This page collects information that will be useful for the implementation of the new control system on IRIS.
+
+## Online info
+
+* [Instrument Scientists](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx#IRIS)
+* https://www.isis.stfc.ac.uk/Pages/iris.aspx
+* [Beam Line Manual](https://www.isis.stfc.ac.uk/Pages/irisman.pdf)
+
 ## Background & Timeline ##
 IRIS is a long etsablished intrument at ISIS, on TS1. The [IRIS](http://www.isis.stfc.ac.uk/instruments/iris/iris4691.html) web page describes the background to the instrument.  A schematic layout of IRIS is shown in ​[this diagram](http://www.isis.stfc.ac.uk/images/instruments/iris-/iris-schematic4923.jpg).<br>
 IRIS shares a port with [OSIRIS](http://www.isis.stfc.ac.uk/instruments/osiris/osiris4667.html). We may need to have a way of sharing information between the IRIS and OSIRIS control systems. It might also be worth migrating IRIS and ​OSIRIS to IBEX at the same time. 
