@@ -2,7 +2,7 @@ This page collects information that will be useful for the implementation of the
 
 ## Online info
 
-* [Instrument Scientists](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx#IRIS)
+* [Instrument Scientists](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx) IRIS row
 * https://www.isis.stfc.ac.uk/Pages/iris.aspx
 * [Beam Line Manual](https://www.isis.stfc.ac.uk/Pages/irisman.pdf)
 
