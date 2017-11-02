@@ -64,7 +64,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 ### Polaris
 
-Ticket2695 - In the component keithley_voltage, set the IEOS and OEOS macros to be `\\r` (note the double backslash).
+- [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695)
+    * In the component keithley_voltage, set the IEOS and OEOS macros to be `\\r` (note the double backslash).
 
 ### MUONFE
 
