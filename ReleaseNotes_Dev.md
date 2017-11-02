@@ -5,12 +5,6 @@
 
 # Changes in software but still on a branch
 
-
-## Polaris
-
-Ticket2695 - In the component keithley_voltage, set the IEOS and OEOS macros to be `\\r` (note the double backslash).
-
-
 ## Changes to make on specific instruments when releasing
 
 - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
@@ -25,7 +19,7 @@ Ticket2695 - In the component keithley_voltage, set the IEOS and OEOS macros to 
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
-| [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695) | Patch | Make Keithley 2400 terminator configurable |
+
 
 Change Types: 
 
@@ -67,6 +61,11 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
+
+### Polaris
+
+Ticket2695 - In the component keithley_voltage, set the IEOS and OEOS macros to be `\\r` (note the double backslash).
+
 ### MUONFE
 
 - [Ticket 2334](https://github.com/ISISComputingGroup/IBEX/issues/2334): The muon_front_end OPI has been removed in favour of a single slit set OPI.
@@ -117,6 +116,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2627](https://github.com/ISISComputingGroup/IBEX/issues/2627) | Minor | Added a configuration checker |
 | [#2712](https://github.com/ISISComputingGroup/IBEX/issues/2712) | Patch | Allow passing parameters to genie_python.bat |
 | [#2477](https://github.com/ISISComputingGroup/IBEX/issues/2477) | Minor | Update the archive engine to use Json |
+| [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695) | Patch | Make Keithley 2400 terminator configurable |
 
 Change Types: 
 
