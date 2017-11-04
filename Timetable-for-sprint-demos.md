@@ -12,7 +12,7 @@ MERLIN                     | Freddie, Tom          | 15:00, 31/10/17
 MUONFE                     | Adrian, Tom           | 14:00, 30/10/17
 POLARIS                    | Thomas, Freddie       | 
 RIKENFE                    | /                     | Not needed
-VESUVIO                    | Tom,                  | 
+VESUVIO                    | Tom, Gareth           | 
 ZOOM                       | Kathryn               | Done
 
 
