@@ -118,6 +118,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2712](https://github.com/ISISComputingGroup/IBEX/issues/2712) | Patch | Allow passing parameters to genie_python.bat |
 | [#2477](https://github.com/ISISComputingGroup/IBEX/issues/2477) | Minor | Update the archive engine to use Json |
 | [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695) | Patch | Make Keithley 2400 terminator configurable |
+| [#2639](https://github.com/ISISComputingGroup/IBEX/issues/2639) | Patch | Enhanced deployment script for instruments. Now prompts for SECI shortcut cleanup |
 
 Change Types: 
 
