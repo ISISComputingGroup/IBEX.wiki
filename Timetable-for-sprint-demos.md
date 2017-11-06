@@ -2,12 +2,12 @@
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
-ALF                        |                       |
+ALF                        | John                  |
 ENGINX                     | Dom, Matt, Sam        | 10:30, 08/11/17
 HRPD                       | Adrian, Thomas        | 09:00, 30/10/17
 IMAT                       | Matt, David           | 11:00, 07/11/17
 IRIS                       | Dom, Tom              |
-LARMOR                     | John, Chris           | 
+LARMOR                     | Adrian, Chris         | 
 MERLIN                     | Freddie, Tom          | 15:00, 31/10/17
 MUONFE                     | Adrian, Tom           | 14:00, 30/10/17
 POLARIS                    | Thomas, Freddie       | 
