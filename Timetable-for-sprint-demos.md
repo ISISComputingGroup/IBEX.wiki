@@ -2,7 +2,7 @@
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
-ALF                        | John                  |
+ALF                        | John, Adrian                  |
 ENGINX                     | Dom, Matt, Sam        | 10:30, 08/11/17
 HRPD                       | Adrian, Thomas        | 09:00, 30/10/17
 IMAT                       | Matt, David           | 11:00, 07/11/17
