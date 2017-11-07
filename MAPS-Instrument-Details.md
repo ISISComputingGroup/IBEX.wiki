@@ -37,10 +37,8 @@ T0 is an ISIS Mk2 chopper.
 
 <a name="noteDiskChopper"></a>
 ##### Note: MAPS Disk Chopper #####
-User needs the ability to change speed & phase settings.  Also provide the ability to park the disc.<br>
-Disk Chopper is an ISIS Mk2 chopper.<br>
-At present, scientists often have to press a button on the chopper electronics crate before they can change the settings.  It would be helpful if this was no longer the case (i.e. design IOC to eliminate this extra step, if possible).
-We believe this "button" is the local vs computer-control switch.  If set to local, the chopper can only be controlled by the control panel on the crate.  If set to computer-control, IBEX can control the chopper.  Unfortunately, the chopper control system does not serve up the state of the local vs computer-control switch.
+User needs the ability to change speed & phase settings.<br>
+Disk Chopper is an ISIS Mk3 chopper.
 
 <a name="noteFermiChopper"></a>
 ##### Note: MAPS Fermi Chopper #####
