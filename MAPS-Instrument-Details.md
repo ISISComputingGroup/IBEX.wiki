@@ -12,7 +12,7 @@ The equipment listed below is used on MAPS. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | MK2| T0 Chopper | RS232 |  | [see T0 Chopper note](#noteT0Chopper) |
+ISIS | MK3| T0 Chopper | RS232 |  | [see T0 Chopper note](#noteT0Chopper) |
 ISIS | MK3 | Disk Chopper | Ethernet |  | [see Disk Chopper note](#noteDiskChopper) |
 FZJ | Digital Drive | Fermi Chopper | Ethernet |  | [see Fermi Chopper note](#noteFermiChopper) |
 ??? | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
@@ -33,12 +33,12 @@ Main Detector banks + several fixed monitors.
 <a name="noteT0Chopper"></a>
 ##### Note: MAPS T0 Chopper #####
 T0 chopper is generally operated in read-only mode (i.e. visiting scientists should **_never_** change its settings).<br>
-T0 is an ISIS Mk2 chopper.
+T0 is an ISIS MK3 chopper.
 
 <a name="noteDiskChopper"></a>
 ##### Note: MAPS Disk Chopper #####
 User needs the ability to change speed & phase settings.<br>
-Disk Chopper is an ISIS Mk3 chopper.
+Disk Chopper is an ISIS MK3 chopper.
 
 <a name="noteFermiChopper"></a>
 ##### Note: MAPS Fermi Chopper #####
