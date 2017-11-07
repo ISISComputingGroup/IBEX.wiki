@@ -44,10 +44,10 @@ We believe this "button" is the local vs computer-control switch.  If set to loc
 
 <a name="noteFermiChopper"></a>
 ##### Note: MAPS Fermi Chopper #####
-The fermi chopper is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS (therefore unique, although very similar to models installed on MAPS and MARI).  A copy of the communications manual (PDF) is [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Communications%20Protocol.pdf) and the operating manual [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Operating%20Manual.pdf).<br>
-The control program will need to include various safety-critical condition monitoring routines (e.g. overspeed, bearing voltage out-of-range).  There are some aspects of the control system which are specific to MAPS and will need to be incorporated into the IOC.  Ideally, they would be modular (e.g. macro, configuration file) so that the main program would be compatible between the three systems (MERLIN, MAPS, MARI).  David Keymer wrote the original VIs, which are a useful reference.<br>
+The fermi chopper controller is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS and believed to be a prototype being developed by both institutions.  A copy of the manual (PDF) is [here](\\ISIS\Shares\ISIS_Experimental_Controls\Manuals\FZJ_Digital_Drive_Fermi_Chopper\FZJ_Digital_Drive_Fermi_Chopper_Manual_20160108.pdf).<br>
+The control program will need to include various safety-critical condition monitoring routines (e.g. overspeed, bearing voltage out-of-range).  See manual for more details.<br>
 The Fermi chopper on MAPS is primarily controlled via scripts.  Scripts are used to calculate the speed & phase, based on the energy and frequency (this calculation could be folded into IOC).  The OPI should merely display the energy, frequency, speed & phase, not allow the user to change them. <br>
-Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
+Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
 
 <a name="noteFermiLift"></a>
 ##### Note: MAPS Fermi Chopper Lift #####
