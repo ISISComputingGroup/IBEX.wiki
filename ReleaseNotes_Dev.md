@@ -21,6 +21,7 @@
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
 | [#2633](https://github.com/ISISComputingGroup/IBEX/issues/2633) | Patch | Prevent Mk3 chopper crash on error by fixing overflow |
 | [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
+| [#2693](https://github.com/ISISComputingGroup/IBEX/issues/2693) | Patch | Prevent Keithley crash with disconnected sensors |
 
 
 Change Types: 
