@@ -12,9 +12,9 @@ The equipment listed below is used on MAPS. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | TBD | T0 Chopper | TBD |  | [see T0 Chopper note](#noteT0Chopper) |
-ISIS | TBD | Disk Chopper | TBD |  | [see Disk Chopper note](#noteDiskChopper) |
-FZJ | TBD | Fermi Chopper | TBD |  | [see Fermi Chopper note](#noteFermiChopper) |
+ISIS | MK2| T0 Chopper | RS232 |  | [see T0 Chopper note](#noteT0Chopper) |
+ISIS | MK3 | Disk Chopper | Ethernet |  | [see Disk Chopper note](#noteDiskChopper) |
+FZJ | Digital Drive | Fermi Chopper | Ethernet |  | [see Fermi Chopper note](#noteFermiChopper) |
 ??? | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
 LINMOT | TBD | Motion Controller | RS232 | EPICS | [see LinMot note](#noteLinMot) | 
 HEASON? | ??? | 2 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
