@@ -2,6 +2,8 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 EMMA is an instrument at ISIS, on TS1 and used primarily for test purposes. The primary users of EMMA are the sample environment team and the detector team.  There appears to be no web pages (or other material) describing the background to the instrument.
 
+Instrument scientist contact is Jeffrey Sykora
+
 ## Control System ##
 EMMA will migrate from the SECI control system to the IBEX control system in summer 2017.
 
