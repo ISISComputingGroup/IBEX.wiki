@@ -44,7 +44,7 @@ We believe this "button" is the local vs computer-control switch.  If set to loc
 
 <a name="noteFermiChopper"></a>
 ##### Note: MAPS Fermi Chopper #####
-The fermi chopper controller is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS and believed to be a prototype being developed by both institutions.  A copy of the manual (PDF) is [here](\\ISIS\Shares\ISIS_Experimental_Controls\Manuals\FZJ_Digital_Drive_Fermi_Chopper\FZJ_Digital_Drive_Fermi_Chopper_Manual_20160108.pdf).<br>
+The fermi chopper controller is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS and believed to be a prototype being developed by both institutions.  A copy of the manual (PDF) is in the shared area.<br>
 The control program will need to include various safety-critical condition monitoring routines (e.g. overspeed, bearing voltage out-of-range).  See manual for more details.<br>
 The Fermi chopper on MAPS is primarily controlled via scripts.  Scripts are used to calculate the speed & phase, based on the energy and frequency (this calculation could be folded into IOC).  The OPI should merely display the energy, frequency, speed & phase, not allow the user to change them. <br>
 Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  Talk with the instrument scientist about what is important when we design the IOC & OPI(s).
