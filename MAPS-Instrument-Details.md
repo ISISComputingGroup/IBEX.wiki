@@ -12,12 +12,11 @@ The equipment listed below is used on MAPS. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | MK3| T0 Chopper | RS232 |  | [see T0 Chopper note](#noteT0Chopper) |
-ISIS | MK3 | Disk Chopper | Ethernet |  | [see Disk Chopper note](#noteDiskChopper) |
-FZJ | Digital Drive | Fermi Chopper | Ethernet |  | [see Fermi Chopper note](#noteFermiChopper) |
+ISIS | MK3| T0 Chopper | N/C |  | [see T0 Chopper note](#noteT0Chopper) |
+ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#noteDiskChopper) |
+FZJ | Digital Drive | Fermi Chopper | Ethernet | TBD | [see Fermi Chopper note](#noteFermiChopper) |
 ??? | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
-LINMOT | TBD | Motion Controller | RS232 | EPICS | [see LinMot note](#noteLinMot) | 
-HEASON? | ??? | 2 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+LINMOT Jaws | TBD | Motion Controller | RS232 | EPICS | [see LinMot note](#noteLinMot) | 
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
@@ -55,11 +54,7 @@ Given the above, the requirement that "The Fermi chopper must not be operated (i
 
 <a name="noteLinMot"></a>
 ##### Note: LinMot #####
-LinMots are used to drive the jaws.
-
-<a name="noteJaws"></a>
-##### Note: Jaws #####
-There are two 4-blade sets: one named "fermi" and the other "sample" which relate to their positions in the beamline..  Jaws are driven by LinMots.<br>
+LinMots are used to drive the jaws.  There are two 4-blade sets: one named "fermi" and the other "sample" which relate to their positions in the beamline.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
