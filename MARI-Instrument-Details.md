@@ -1,7 +1,7 @@
 This page collects information that will be useful for the implementation of the IBEX control system on MARI.
 
 ## Background & Timeline ##
-MARI is a chopper spectrometer on TS1 at ISIS. The [MARI](http://www.isis.stfc.ac.uk/instruments/mari/) web page describes the background to the instrument.
+MARI is a chopper spectrometer on TS1 at ISIS. The [MARI](https://www.isis.stfc.ac.uk/Pages/mari.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 MARI will migrate from the SECI control system to the IBEX control system.
