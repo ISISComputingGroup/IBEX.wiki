@@ -17,6 +17,9 @@ ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#noteDisk
 FZJ | Analogue Drive | Fermi Chopper | RS232 | EPICS | [see Fermi Chopper note](#noteFermiChopper) |
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat | Cryogenic System | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#noteOxfordInstruments)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS| | Transmission Monitor | via McLennan | | [see Transmission Monitor note](#noteTransmissionMonitor)
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
@@ -49,6 +52,13 @@ Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Eurotherms are in use on MARI.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
+2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
+3. Triton: Cryogen-Free Dilution Fridge
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
