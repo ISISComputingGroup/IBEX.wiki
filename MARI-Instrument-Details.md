@@ -14,15 +14,11 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | MK3| T0 Chopper | N/C |  | [see T0 Chopper note](#noteT0Chopper) |
 ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#noteDiskChopper) |
-FZJ | Digital Drive | Fermi Chopper | Ethernet | TBD | [see Fermi Chopper note](#noteFermiChopper) |
-??? | TBD | Fermi Chopper Lift | TBD |  | [see Fermi Chopper Lift note](#noteFermiLift) |
-LINMOT Jaws | TBD | Motion Controller | RS232 | EPICS | [see LinMot note](#noteLinMot) | 
+FZJ | Analogue Drive | Fermi Chopper | RS232 | EPICS | [see Fermi Chopper note](#noteFermiChopper) |
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-ISIS| | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
-??? | ??? | Heater | RS-232 | | controlled via Eurotherm
-ISIS | RAL | Furnaces | N/A | | controlled via Eurotherm
+ISIS| | Transmission Monitor | via McLennan | | [see Transmission Monitor note](#noteTransmissionMonitor)
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
 
 <a name="noteDAE"></a>
@@ -41,30 +37,33 @@ Disk Chopper is an ISIS MK3 chopper.
 
 <a name="noteFermiChopper"></a>
 ##### Note: MARI Fermi Chopper #####
-
-<a name="noteLinMot"></a>
-##### Note: LinMot #####
-LinMots are used to drive the jaws.  There are two 4-blade sets: one named "fermi" and the other "sample" which relate to their positions in the beamline.
+The fermi chopper is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS (therefore unique, although very similar to models installed on MAPS and MERLIN).  A copy of the communications manual (PDF) is [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Communications%20Protocol.pdf) and the operating manual [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Operating%20Manual.pdf).<br>
+The control program will need to include various safety-critical condition monitoring routines (e.g. overspeed, bearing voltage out-of-range).  There are some aspects of the control system which are specific to MARI and will need to be incorporated into the IOC.  Ideally, they would be modular (e.g. macro, configuration file) so that the main program would be compatible between the three systems (MERLIN, MAPS, MARI).  David Keymer wrote the original VIs, which are a useful reference.<br>
+The Fermi chopper on MARI is primarily controlled via scripts.  Scripts are used to calculate the frequency & phase, based on the energy (longer-term this calculation could be folded into IOC).  The OPI should merely display the frequency & phase, not allow the user to change them. <br>
+Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s). <br>
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
-[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC (same PLC that controls the Fermi Chopper Lift).
+[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC.
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-Eurotherms in use on MAPS.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
+Eurotherms are in use on MARI.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
-1. One McLennan is used to control the rotating centre-stick, McLennan-Newport Rotation Stage
-   1. Typically used to rotate sample (about vertical axis) into position and hold for periods of several minutes to several hours before moving on to next measurement.<br>
+Controls the transmission monitor, rotation stage and CCR.
+
+<a name="noteTransmissionMonitor"></a>
+##### Note: Transmission Monitor #####
+A transmission monitor is mounted on a single axis motion stage and is controlled by a Mclennan PM600.
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
 Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
 ## MARI SECI Configs ##
-MAPS has a number of SECI configurations, which need to be migrated.
+MARI has a number of SECI configurations, which need to be migrated.
 
 ## MARI Genie Scripts ##
 Critical OpenGenie scripts for initialisation and focussing.
@@ -72,5 +71,4 @@ Critical OpenGenie scripts for initialisation and focussing.
 MARI has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
 
 ## MARI Notes ##
-Add any notes about special items of equipment, setup or conditions on MAPS that might impact the deployment and configuration of IBEX.
-
+Add any notes about special items of equipment, setup or conditions on MARI that might impact the deployment and configuration of IBEX.
