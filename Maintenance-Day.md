@@ -1,15 +1,15 @@
 Tasks to perform on the next cycle shutdown day:
 
-### Routine tasks
+## Routine tasks
 
-## All instruments
+### All instruments
 
 1. Update calibrations directory
 
-### Special for Next Shutdown
+## Special for Next Shutdown
 
-## All instruments
+### All instruments
 
-## IRIS
+### IRIS
 
 1. Make sure all files are committed to settings repository
