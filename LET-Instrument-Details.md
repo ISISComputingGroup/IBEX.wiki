@@ -17,7 +17,7 @@ ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed SKF Disk Chopper note](#not
 ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
 ISIS | TBD | Disk Chopper | TBD |  | [see ISIS Chopper note](#noteISISChopper) |
 ??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
-ISIS | TBD | Collimator | TBD |  | [see Oscillating Radial Collimator note](#noteORC) |
+ISIS | TBD | Collimator | TBD | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | [see Oscillating Radial Collimator note](#noteORC) |
 N/A | N/A | N/A |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
