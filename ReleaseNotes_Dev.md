@@ -19,7 +19,6 @@
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
-| [#2633](https://github.com/ISISComputingGroup/IBEX/issues/2633) | Patch | Prevent Mk3 chopper crash on error by fixing overflow |
 | [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
@@ -124,6 +123,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695) | Patch | Make Keithley 2400 terminator configurable |
 | [#2639](https://github.com/ISISComputingGroup/IBEX/issues/2639) | Patch | Enhanced deployment script for instruments. Now prompts for SECI shortcut cleanup |
 | [#2693](https://github.com/ISISComputingGroup/IBEX/issues/2693) | Patch | Prevent Keithley crash with disconnected sensors |
+| [#2633](https://github.com/ISISComputingGroup/IBEX/issues/2633) | Patch | Prevent Mk3 chopper crash on error by fixing overflow |
 
 Change Types: 
 
