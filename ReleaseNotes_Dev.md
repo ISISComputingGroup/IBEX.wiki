@@ -23,6 +23,7 @@
 | [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
+| [#2605](https://github.com/ISISComputingGroup/IBEX/issues/2605) | Minor | Remote/Local light for MK3Chopper |
 
 Change Types: 
 
