@@ -22,7 +22,7 @@
 | [#2633](https://github.com/ISISComputingGroup/IBEX/issues/2633) | Patch | Prevent Mk3 chopper crash on error by fixing overflow |
 | [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
-
+| [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 
 Change Types: 
 
