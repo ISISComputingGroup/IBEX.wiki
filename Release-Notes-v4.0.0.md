@@ -41,6 +41,7 @@
 
 - Upgrade db password
 - hotfix https://github.com/ISISComputingGroup/EPICS-ioc/commit/4454ecf8f3f1d0bc324af6cf134c45ef5ef39ad0
+- hotfix https://github.com/ISISComputingGroup/IBEX/issues/2770
 
 ## Sans2D
 
