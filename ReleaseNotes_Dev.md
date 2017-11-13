@@ -124,6 +124,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2639](https://github.com/ISISComputingGroup/IBEX/issues/2639) | Patch | Enhanced deployment script for instruments. Now prompts for SECI shortcut cleanup |
 | [#2693](https://github.com/ISISComputingGroup/IBEX/issues/2693) | Patch | Prevent Keithley crash with disconnected sensors |
 | [#2633](https://github.com/ISISComputingGroup/IBEX/issues/2633) | Patch | Prevent Mk3 chopper crash on error by fixing overflow |
+| [#2758](https://github.com/ISISComputingGroup/IBEX/issues/2758) | Patch | Limit IEG pressure reading to be > 0 and tweak OPI |
 
 Change Types: 
 
