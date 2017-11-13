@@ -9,6 +9,10 @@
 
 - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
 
+### IRIS
+
+- Ticket 2605: Check that the MK3 Chopper IOC correctly identifies and displays in the GUI when the chopper is switched between remote and local mode.
+
 ### All instruments
 
 ## Summary of all changes
