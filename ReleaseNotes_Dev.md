@@ -134,6 +134,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | Patch | Add support for Oscillating Collimator (LET) |
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
+| [#2778](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Add MUONFE to web dashboard |
 
 Change Types: 
 
