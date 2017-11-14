@@ -26,7 +26,6 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2605](https://github.com/ISISComputingGroup/IBEX/issues/2605) | Minor | Remote/Local light for MK3Chopper |
-| [#2780](https://github.com/ISISComputingGroup/IBEX/issues/2780) | Minor | Added tooltips to icons in table of motors |
 | [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 
 Change Types: 
@@ -135,6 +134,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#1343](https://github.com/ISISComputingGroup/IBEX/issues/1343) | Minor | Fix send_sms and and send_email and send_alert (for slack) |
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
 | [#2778](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Add MUONFE to web dashboard |
+| [#2780](https://github.com/ISISComputingGroup/IBEX/issues/2780) | Minor | Added tooltips to icons in table of motors |
 
 Change Types: 
 
