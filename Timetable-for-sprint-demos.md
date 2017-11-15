@@ -10,7 +10,7 @@ IRIS                       | Dom, Tom              |
 LARMOR                     | Adrian, Chris         | 
 MERLIN                     | Freddie, Tom          | 15:00, 31/10/17
 MUONFE                     | Adrian, Tom           | 14:00, 30/10/17
-POLARIS                    | Thomas, Freddie       | 
+POLARIS                    | Thomas, Freddie       | 14:00, 08/11/17
 RIKENFE                    | /                     | Not needed
 VESUVIO                    | Tom, Gareth           | 
 ZOOM                       | Kathryn               | Done
