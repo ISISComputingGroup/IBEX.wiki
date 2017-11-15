@@ -67,6 +67,10 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 # Changes merged into master
 
+###JSON_Bourne
+- [#2734](https://github.com/ISISComputingGroup/IBEX/issues/2734)
+    * Include a link to report bugs on the Webdashboard.
+
 ## Changes to make on specific instruments when releasing
 
 ### Polaris
