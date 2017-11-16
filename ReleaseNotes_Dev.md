@@ -9,11 +9,7 @@
 
 - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
 
-### IRIS
-
-- Ticket 2605: Check that the MK3 Chopper IOC correctly identifies and displays in the GUI when the chopper is switched between remote and local mode.
-
-### All instruments
+### All instrumentsgit co
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
 
@@ -25,7 +21,6 @@
 | [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
-| [#2605](https://github.com/ISISComputingGroup/IBEX/issues/2605) | Minor | Remote/Local light for MK3Chopper |
 | [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 
 Change Types: 
@@ -84,12 +79,15 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
   * Remove the synoptic called "slits"
   * In the MuonFE synoptic, change the "momentum slits" item to refer to the new OPI
 
+### IRIS
+
+- Ticket 2605: Check that the MK3 Chopper IOC correctly identifies and displays in the GUI when the chopper is switched between remote and local mode.
+
 ## All instruments
 
 - [#2477](https://github.com/ISISComputingGroup/IBEX/issues/2477)
    * This is make the dataweb stop working so you must release a new version of the dataweb. This means the roll out needs to be to all instruments that appear on the dataweb.
    * The dataweb fails when trying to get RUNDURATION_PD, if you fix this then block will be missing because the alarm signal has gone from OK to blank so the `block_raw.split(None, 3)` return 3 instead of 4 elements and the channel is ignored.
-
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
@@ -139,6 +137,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2579](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Make synoptic editor more user friendly |
 | [#2778](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Add MUONFE to web dashboard |
 | [#2780](https://github.com/ISISComputingGroup/IBEX/issues/2780) | Minor | Added tooltips to icons in table of motors |
+| [#2605](https://github.com/ISISComputingGroup/IBEX/issues/2605) | Minor | Remote/Local light for MK3Chopper |
 
 Change Types: 
 
