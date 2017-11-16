@@ -23,6 +23,7 @@
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 | [#2503](https://github.com/ISISComputingGroup/IBEX/issues/2503) | Patch | Fixed handling of attempts to name a group "Other" |
+
 Change Types: 
 
 * Major - Backward compatible breaking change
