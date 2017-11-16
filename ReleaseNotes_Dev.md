@@ -62,10 +62,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 # Changes merged into master
 
-##JSON_Bourne
-- [#2734](https://github.com/ISISComputingGroup/IBEX/issues/2734)
-    * Include a link to report bugs on the Webdashboard.
-
 ## Changes to make on specific instruments when releasing
 
 ### Polaris
@@ -138,6 +134,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2778](https://github.com/ISISComputingGroup/IBEX/issues/2579) | Minor | Add MUONFE to web dashboard |
 | [#2780](https://github.com/ISISComputingGroup/IBEX/issues/2780) | Minor | Added tooltips to icons in table of motors |
 | [#2605](https://github.com/ISISComputingGroup/IBEX/issues/2605) | Minor | Remote/Local light for MK3Chopper |
+| [#2734](https://github.com/ISISComputingGroup/IBEX/issues/2734) | Minor | Include a link to report bugs on the Webdashboard |
 
 Change Types: 
 
