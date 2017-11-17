@@ -23,6 +23,7 @@
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
+| [#2785](https://github.com/ISISComputingGroup/IBEX/issues/2785) | Minor | Added MISS and RCNT fields to archive |
 
 Change Types: 
 
