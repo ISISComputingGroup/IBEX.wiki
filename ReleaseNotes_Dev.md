@@ -21,7 +21,6 @@
 | [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
-| [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
 | [#2718](https://github.com/ISISComputingGroup/IBEX/issues/2718) | Minor | Add access security to Mk3 Chopper |
 | [#2365](https://github.com/ISISComputingGroup/IBEX/issues/2365) | Minor | Add support for emma's fermi chopper lift |
@@ -143,6 +142,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2734](https://github.com/ISISComputingGroup/IBEX/issues/2734) | Minor | Include a link to report bugs on the Webdashboard |
 | [#2503](https://github.com/ISISComputingGroup/IBEX/issues/2503) | Patch | Fixed handling of attempts to name a group "Other" |
 | [#2785](https://github.com/ISISComputingGroup/IBEX/issues/2785) | Minor | Added MISS and RCNT fields to archive |
+| [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 
 Change Types: 
 
