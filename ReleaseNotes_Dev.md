@@ -142,6 +142,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2734](https://github.com/ISISComputingGroup/IBEX/issues/2734) | Minor | Include a link to report bugs on the Webdashboard |
 | [#2503](https://github.com/ISISComputingGroup/IBEX/issues/2503) | Patch | Fixed handling of attempts to name a group "Other" |
 | [#2785](https://github.com/ISISComputingGroup/IBEX/issues/2785) | Minor | Added MISS and RCNT fields to archive |
+| [#2748](https://github.com/ISISComputingGroup/IBEX/issues/2748) | Patch | Fixed error in `genie_python` `plot_spectrum` |
 
 Change Types: 
 
