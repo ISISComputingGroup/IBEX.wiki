@@ -26,7 +26,6 @@
 | [#2365](https://github.com/ISISComputingGroup/IBEX/issues/2365) | Minor | Add support for emma's fermi chopper lift |
 | [#2687](https://github.com/ISISComputingGroup/IBEX/issues/2687) | Minor | Allow selection of "absolute counts" Y axis in spectra plots. |
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
-| [#2748](https://github.com/ISISComputingGroup/IBEX/issues/2748) | Patch | Fixed error in `genie_python` `plot_spectrum` |
 
 Change Types: 
 
@@ -143,6 +142,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2503](https://github.com/ISISComputingGroup/IBEX/issues/2503) | Patch | Fixed handling of attempts to name a group "Other" |
 | [#2785](https://github.com/ISISComputingGroup/IBEX/issues/2785) | Minor | Added MISS and RCNT fields to archive |
 | [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
+| [#2748](https://github.com/ISISComputingGroup/IBEX/issues/2748) | Patch | Fixed error in `genie_python` `plot_spectrum` |
 
 Change Types: 
 
