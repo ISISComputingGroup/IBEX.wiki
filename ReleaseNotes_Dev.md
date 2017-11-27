@@ -18,7 +18,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
@@ -143,6 +142,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2785](https://github.com/ISISComputingGroup/IBEX/issues/2785) | Minor | Added MISS and RCNT fields to archive |
 | [#1197](https://github.com/ISISComputingGroup/IBEX/issues/1197) | Minor | Added generic sample stack OPI |
 | [#2748](https://github.com/ISISComputingGroup/IBEX/issues/2748) | Patch | Fixed error in `genie_python` `plot_spectrum` |
+| [#2653](https://github.com/ISISComputingGroup/IBEX/issues/2653) | Minor | Eurotherm: Ramp is disabled when no sensor is connected |
 
 Change Types: 
 
