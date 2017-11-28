@@ -25,6 +25,7 @@
 | [#2687](https://github.com/ISISComputingGroup/IBEX/issues/2687) | Minor | Allow selection of "absolute counts" Y axis in spectra plots. |
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
+| [#2776](https://github.com/ISISComputingGroup/IBEX/issues/2776) | Minor | Allow any number of user PVs. |
 
 Change Types: 
 
