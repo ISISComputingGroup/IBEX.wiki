@@ -39,36 +39,3 @@ MUONFE                     | Kathryn, (Tom?)       | 19/6/17 15:00
 POLARIS                    | Tom, Matt             | 19/6/17 11:00-11:30
 VESUVIO                    | Tom, Matt             | 21/6/17 13:30-14:00
 ZOOM                       | Kathryn, Tom          | 9/6/17 14:00
-
-# Change List which could be demoed
-
-Sprint demo spreadsheet in SharePoint; below are highlights.
-
-## Definitely Mention
-- 2170, 2172 Test and Deploy new version of IBEX (3.2.0)
-- 2264 GUI: Right click edit block has duplicate block name error
-- 2295 Web Dashboard: Display error message when IBEX offline
-- Still working on 1968 Spectra not updating
-- Nearly done 2054 GUI: Add run diagnostics 2 page
-
-## Definitely Mention for XX and maybe others
-### Vesuvio
-
-- 2299 Motor: Lin mots and Mclenans do report motors are moving
-- 2289 IOC: McLennan reverse home and limit not working on Vesuvio
-
-### POLARIS
-
-- 2322 CCD100: Fix read of values
-
-### LARMOR
-
- - Not in this release, as it is configuration only, but the Danfysik is now set up and working in a way that means that CURR and CURR:SP read and set the correct values
-
-## Maybe Mention
-- 2195 Python module path with genie_python loadscript
-- 2111 ENGIN-X / IMAT: Instron (Stress Rig): IOC - Rig Commands
-- 2115 ENGIN-X / IMAT: Instron (Stress Rig): Emulator
-- 1865 IOC Inhibitor: IOC with SNL to disable record based on state
-- 2270 IOCTestingFramework
-
