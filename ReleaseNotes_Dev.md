@@ -23,7 +23,6 @@
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
-| [#2784](https://github.com/ISISComputingGroup/IBEX/issues/2784) | Patch | Fixed a bug in the oscillating collimator where velocities were not correctly set on the hardware |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 
 Change Types: 
@@ -147,6 +146,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2365](https://github.com/ISISComputingGroup/IBEX/issues/2365) | Minor | Add support for emma's fermi chopper lift |
 | [#2776](https://github.com/ISISComputingGroup/IBEX/issues/2776) | Minor | Allow any number of user PVs. |
 | [#2687](https://github.com/ISISComputingGroup/IBEX/issues/2687) | Minor | Allow selection of "absolute counts" Y axis in spectra plots. |
+| [#2784](https://github.com/ISISComputingGroup/IBEX/issues/2784) | Patch | Fixed a bug in the oscillating collimator where velocities were not correctly set on the hardware |
 
 Change Types: 
 
