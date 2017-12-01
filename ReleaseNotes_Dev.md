@@ -24,6 +24,7 @@
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
+| [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 
 Change Types: 
 
