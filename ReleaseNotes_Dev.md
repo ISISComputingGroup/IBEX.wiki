@@ -88,6 +88,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
    * This is make the dataweb stop working so you must release a new version of the dataweb. This means the roll out needs to be to all instruments that appear on the dataweb.
    * The dataweb fails when trying to get RUNDURATION_PD, if you fix this then block will be missing because the alarm signal has gone from OK to blank so the `block_raw.split(None, 3)` return 3 instead of 4 elements and the channel is ignored.
 
+- Ticket 2787: The way the Galils load DBs has changed significantly. Make sure the configuration upgrade script is run and that any configurations with Galils correctly load the expected Galil. 
+
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
@@ -148,6 +150,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2776](https://github.com/ISISComputingGroup/IBEX/issues/2776) | Minor | Allow any number of user PVs. |
 | [#2687](https://github.com/ISISComputingGroup/IBEX/issues/2687) | Minor | Allow selection of "absolute counts" Y axis in spectra plots. |
 | [#2784](https://github.com/ISISComputingGroup/IBEX/issues/2784) | Patch | Fixed a bug in the oscillating collimator where velocities were not correctly set on the hardware |
+| [#2787](https://github.com/ISISComputingGroup/IBEX#2787) | Major | Galils now load dbs in a much more standard way |
 
 Change Types: 
 
