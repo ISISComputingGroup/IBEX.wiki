@@ -25,6 +25,7 @@
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
+| [#2607](https://github.com/ISISComputingGroup/IBEX#2607) | Minor | Created Galil specific OPI |
 
 Change Types: 
 
