@@ -26,6 +26,7 @@
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
+| [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) | Minor | Add support for the GEM oscillating radial collimator |
 
 Change Types: 
 
