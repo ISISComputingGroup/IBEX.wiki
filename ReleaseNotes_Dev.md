@@ -25,7 +25,6 @@
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
-| [#2607](https://github.com/ISISComputingGroup/IBEX#2607) | Minor | Created Galil specific OPI |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
 
 Change Types: 
@@ -153,6 +152,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2687](https://github.com/ISISComputingGroup/IBEX/issues/2687) | Minor | Allow selection of "absolute counts" Y axis in spectra plots. |
 | [#2784](https://github.com/ISISComputingGroup/IBEX/issues/2784) | Patch | Fixed a bug in the oscillating collimator where velocities were not correctly set on the hardware |
 | [#2787](https://github.com/ISISComputingGroup/IBEX#2787) | Major | Galils now load dbs in a much more standard way. (This is not backward compatible in that the all configurations will need to be updated, it is backward compatible with old GUIs) |
+| [#2607](https://github.com/ISISComputingGroup/IBEX#2607) | Minor | Created Galil specific OPI |
 
 Change Types: 
 
