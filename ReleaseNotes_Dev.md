@@ -155,6 +155,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2787](https://github.com/ISISComputingGroup/IBEX#2787) | Major | Galils now load dbs in a much more standard way. (This is not backward compatible in that the all configurations will need to be updated, it is backward compatible with old GUIs) |
 | [#2607](https://github.com/ISISComputingGroup/IBEX#2607) | Minor | Created Galil specific OPI |
 | [#2820](https://github.com/ISISComputingGroup/IBEX#2820) | Patch | Runcontrol periodically checks it is in the correct state |
+| [#2086](https://github.com/ISISComputingGroup/IBEX#2086) | Patch | Read multiple bytes from serial |
 
 Change Types: 
 
