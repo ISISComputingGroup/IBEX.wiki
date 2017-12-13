@@ -63,11 +63,11 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.co
 [SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
 [LET](LET-Instrument-Details) | *running mini-inst IBEX* for the SKFCHOPPER IOC currently running [4.0.0](Release-Notes-v4.0.0) | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) |
 [MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-1680  | Using the BUILD to avoid the need to apply the hotfixes |
+[MAPS](MAPS-Instrument-Details) | *running mini-inst IBEX* for the FZJ DD FERMI CHOPPER IOC currently running [4.1.0](Release-Notes-v4.1.0) |
 **Not Running** |||
 [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 [EMMA](EMMA-Instrument-Details)             | *not currently running IBEX* | None |
 [GEM](GEM-Instrument-Details)             | *not currently running IBEX* | None |
-[MAPS](MAPS-Instrument-Details)             | *not currently running IBEX* | None |
 [OSIRIS](OSIRIS-Instrument-Details)             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
 [POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
