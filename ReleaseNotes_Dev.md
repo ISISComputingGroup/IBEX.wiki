@@ -26,6 +26,7 @@
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
 | [#2149](https://github.com/ISISComputingGroup/IBEX/issues/2149) | Minor | Add ability to see currently executing script and line in NICOS scripting |
+| [#2769](https://github.com/ISISComputingGroup/IBEX/issues/2769) | Minor | Shutter status is now on web dashboard |
 
 Change Types: 
 
