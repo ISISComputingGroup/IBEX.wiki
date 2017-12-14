@@ -23,7 +23,6 @@
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
-| [#2149](https://github.com/ISISComputingGroup/IBEX/issues/2149) | Minor | Add ability to see currently executing script and line in NICOS scripting |
 | [#2769](https://github.com/ISISComputingGroup/IBEX/issues/2769) | Minor | Shutter status is now on web dashboard |
 
 Change Types: 
@@ -161,6 +160,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2691](https://github.com/ISISComputingGroup/IBEX/issues/2691) | Minor | Add warning for lowlimit/highlimit swap |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
+| [#2149](https://github.com/ISISComputingGroup/IBEX/issues/2149) | Minor | Add ability to see currently executing script and line in NICOS scripting |
 
 Change Types: 
 
