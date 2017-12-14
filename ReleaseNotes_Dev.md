@@ -21,7 +21,6 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
-| [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
@@ -157,6 +156,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2607](https://github.com/ISISComputingGroup/IBEX#2607) | Minor | Created Galil specific OPI |
 | [#2820](https://github.com/ISISComputingGroup/IBEX#2820) | Patch | Runcontrol periodically checks it is in the correct state |
 | [#2086](https://github.com/ISISComputingGroup/IBEX#2086) | Patch | Read multiple bytes from serial |
+| [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 
 Change Types: 
 
