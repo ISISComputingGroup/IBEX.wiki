@@ -25,7 +25,6 @@
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
-| [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) | Minor | Add support for the GEM oscillating radial collimator |
 | [#2149](https://github.com/ISISComputingGroup/IBEX/issues/2149) | Minor | Add ability to see currently executing script and line in NICOS scripting |
 
 Change Types: 
@@ -158,6 +157,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2086](https://github.com/ISISComputingGroup/IBEX#2086) | Patch | Read multiple bytes from serial |
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 | [#2825](https://github.com/ISISComputingGroup/IBEX/issues/2825) | Minor | Message in drop down for DAE tables now points users to the correct location.  |
+| [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) | Minor | Add support for the GEM oscillating radial collimator |
 
 Change Types: 
 
