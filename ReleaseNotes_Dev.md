@@ -21,7 +21,6 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
-| [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
@@ -161,6 +160,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) | Minor | Add support for the GEM oscillating radial collimator |
 | [#2789](https://github.com/ISISComputingGroup/IBEX/issues/2789) | Minor | Added ability to lock axes behind manager mode |
 | [#2691](https://github.com/ISISComputingGroup/IBEX/issues/2691) | Minor | Add warning for lowlimit/highlimit swap |
+| [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Make E4 build run on maven+jenkins. |
 
 Change Types: 
 
