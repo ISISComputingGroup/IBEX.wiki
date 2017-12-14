@@ -159,6 +159,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
 | [#2825](https://github.com/ISISComputingGroup/IBEX/issues/2825) | Minor | Message in drop down for DAE tables now points users to the correct location.  |
 | [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) | Minor | Add support for the GEM oscillating radial collimator |
+| [#2789](https://github.com/ISISComputingGroup/IBEX/issues/2789) | Minor | Added ability to lock axes behind manager mode |
 
 Change Types: 
 
