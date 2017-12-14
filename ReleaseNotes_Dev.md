@@ -26,7 +26,6 @@
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 | [#2663](https://github.com/ISISComputingGroup/IBEX/issues/2663) | Minor | Log Plotter Perspective E4 Migration |
 | [#2149](https://github.com/ISISComputingGroup/IBEX/issues/2149) | Minor | Add ability to see currently executing script and line in NICOS scripting |
-| [#2691](https://github.com/ISISComputingGroup/IBEX/issues/2691) | Minor | Add warning for lowlimit/highlimit swap |
 
 Change Types: 
 
@@ -160,6 +159,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2825](https://github.com/ISISComputingGroup/IBEX/issues/2825) | Minor | Message in drop down for DAE tables now points users to the correct location.  |
 | [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) | Minor | Add support for the GEM oscillating radial collimator |
 | [#2789](https://github.com/ISISComputingGroup/IBEX/issues/2789) | Minor | Added ability to lock axes behind manager mode |
+| [#2691](https://github.com/ISISComputingGroup/IBEX/issues/2691) | Minor | Add warning for lowlimit/highlimit swap |
 
 Change Types: 
 
