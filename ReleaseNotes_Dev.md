@@ -157,6 +157,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2820](https://github.com/ISISComputingGroup/IBEX#2820) | Patch | Runcontrol periodically checks it is in the correct state |
 | [#2086](https://github.com/ISISComputingGroup/IBEX#2086) | Patch | Read multiple bytes from serial |
 | [#2643](https://github.com/ISISComputingGroup/IBEX/issues/2643) | Patch | Fix threading issue causing DAE buttons to be greyed out in setup. |
+| [#2825](https://github.com/ISISComputingGroup/IBEX/issues/2825) | Minor | Message in drop down for DAE tables now points users to the correct location.  |
 
 Change Types: 
 
