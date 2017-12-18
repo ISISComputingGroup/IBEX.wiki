@@ -161,6 +161,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2149](https://github.com/ISISComputingGroup/IBEX/issues/2149) | Minor | Add ability to see currently executing script and line in NICOS scripting |
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
+| [#2723](https://github.com/ISISComputingGroup/IBEX#2723) | Minor | Add infrastructure to journal parser to put run information into IBEX database |
 
 Change Types: 
 
