@@ -21,7 +21,6 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
-| [#2769](https://github.com/ISISComputingGroup/IBEX/issues/2769) | Minor | Shutter status is now on web dashboard |
 
 Change Types: 
 
@@ -162,6 +161,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) | Minor | Script to support Keithley 2420 being used on Polaris |
 | [#2803](https://github.com/ISISComputingGroup/IBEX#2803) | Minor | genie_python is now compatible with Python 2 and 3 |
 | [#2723](https://github.com/ISISComputingGroup/IBEX#2723) | Minor | Add infrastructure to journal parser to put run information into IBEX database |
+| [#2769](https://github.com/ISISComputingGroup/IBEX/issues/2769) | Minor | Shutter status is now on web dashboard |
 
 Change Types: 
 
