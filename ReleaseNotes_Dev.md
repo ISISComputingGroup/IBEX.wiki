@@ -21,6 +21,7 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
+| [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
 
 Change Types: 
 
