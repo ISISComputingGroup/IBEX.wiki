@@ -22,7 +22,7 @@
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
 | [#2697](https://github.com/ISISComputingGroup/IBEX/issues/2697) | Minor | Added script to get all motor params |
-| [#2755](https://github.com/ISISComputingGroup/IBEX/issues/2755) | Minor | Fixed bug where only 'other' blocks could be added to synoptics |
+
 
 Change Types: 
 
@@ -165,6 +165,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2723](https://github.com/ISISComputingGroup/IBEX#2723) | Minor | Add infrastructure to journal parser to put run information into IBEX database |
 | [#2769](https://github.com/ISISComputingGroup/IBEX/issues/2769) | Minor | Shutter status is now on web dashboard |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
+| [#2755](https://github.com/ISISComputingGroup/IBEX/issues/2755) | Minor | Fixed bug where only 'other' blocks could be added to synoptics |
 
 Change Types: 
 
