@@ -168,6 +168,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2769](https://github.com/ISISComputingGroup/IBEX/issues/2769) | Minor | Shutter status is now on web dashboard |
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
 | [#2755](https://github.com/ISISComputingGroup/IBEX/issues/2755) | Minor | Fixed bug where only 'other' blocks could be added to synoptics |
+| [#2191](https://github.com/ISISComputingGroup/IBEX/issues/2191) | Minor | Galil will now reconnect in sync mode if Galil controller stops sending UDP DR packets |
 
 Change Types: 
 
