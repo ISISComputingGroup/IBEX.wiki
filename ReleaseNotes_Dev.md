@@ -24,6 +24,7 @@
 | [#2697](https://github.com/ISISComputingGroup/IBEX/issues/2697) | Minor | Added script to get all motor params |
 | [#2839](https://github.com/ISISComputingGroup/IBEX/issues/2839) | Minor | Number of flows in CCD100 OPI changes depending on number of macros defined |
 | [#2843](https://github.com/ISISComputingGroup/IBEX/issues/2843) | Patch | The generic sample stack OPI no longer generates two of the same label for similarly named axes |
+| [#2796](https://github.com/ISISComputingGroup/IBEX/issues/2796) | Minor | The unit tests for the database server now run without needing a database |
 
 
 Change Types: 
