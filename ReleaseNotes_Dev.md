@@ -23,7 +23,6 @@
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
 | [#2697](https://github.com/ISISComputingGroup/IBEX/issues/2697) | Minor | Added script to get all motor params |
 | [#2839](https://github.com/ISISComputingGroup/IBEX/issues/2839) | Minor | Number of flows in CCD100 OPI changes depending on number of macros defined |
-| [#2843](https://github.com/ISISComputingGroup/IBEX/issues/2843) | Patch | The generic sample stack OPI no longer generates two of the same label for similarly named axes |
 | [#2796](https://github.com/ISISComputingGroup/IBEX/issues/2796) | Minor | The unit tests for the database server now run without needing a database |
 
 
@@ -170,6 +169,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2397](https://github.com/ISISComputingGroup/IBEX/issues/2397) | Minor | Add support for SKF MB350 chopper |
 | [#2755](https://github.com/ISISComputingGroup/IBEX/issues/2755) | Minor | Fixed bug where only 'other' blocks could be added to synoptics |
 | [#2191](https://github.com/ISISComputingGroup/IBEX/issues/2191) | Minor | Galil will now reconnect in sync mode if Galil controller stops sending UDP DR packets |
+| [#2843](https://github.com/ISISComputingGroup/IBEX/issues/2843) | Patch | The generic sample stack OPI no longer generates two of the same label for similarly named axes |
 
 Change Types: 
 
