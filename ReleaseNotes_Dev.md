@@ -21,9 +21,7 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
-| [#2839](https://github.com/ISISComputingGroup/IBEX/issues/2839) | Minor | Number of flows in CCD100 OPI changes depending on number of macros defined |
-| [#2845](https://github.com/ISISComputingGroup/IBEX/issues/2845) | Minor | `genie_python` no longer hangs on `None` input to `waitfor` commands |
-
+| [#2839](https://github.com/ISISComputingGroup/IBEX/issues/2839) | Minor | Number of flows in CCD100 OPI changes depending on number of macros |
 
 Change Types: 
 
@@ -171,6 +169,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2843](https://github.com/ISISComputingGroup/IBEX/issues/2843) | Patch | The generic sample stack OPI no longer generates two of the same label for similarly named axes |
 | [#2796](https://github.com/ISISComputingGroup/IBEX/issues/2796) | Minor | The unit tests for the database server now run without needing a database |
 | [#2697](https://github.com/ISISComputingGroup/IBEX/issues/2697) | Minor | Added script to get all motor params |
+| [#2845](https://github.com/ISISComputingGroup/IBEX/issues/2845) | Minor | `genie_python` no longer hangs on `None` input to `waitfor` commands |
 
 Change Types: 
 
