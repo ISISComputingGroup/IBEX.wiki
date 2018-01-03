@@ -170,6 +170,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2796](https://github.com/ISISComputingGroup/IBEX/issues/2796) | Minor | The unit tests for the database server now run without needing a database |
 | [#2697](https://github.com/ISISComputingGroup/IBEX/issues/2697) | Minor | Added script to get all motor params |
 | [#2845](https://github.com/ISISComputingGroup/IBEX/issues/2845) | Minor | `genie_python` no longer hangs on `None` input to `waitfor` commands |
+| [#2760](https://github.com/ISISComputingGroup/IBEX/issues/2760) | Minor | Send reset before every move on McLennans |
 
 Change Types: 
 
