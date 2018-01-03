@@ -22,6 +22,7 @@
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
 | [#2419](https://github.com/ISISComputingGroup/IBEX/issues/2419) | Minor | Display current PVPrefix in Help -> About |
+| [#2657](https://github.com/ISISComputingGroup/IBEX/issues/2657) | Minor | Display simulation mode indicator in banner |
 
 Change Types: 
 
