@@ -21,7 +21,7 @@
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
-| [#2657](https://github.com/ISISComputingGroup/IBEX/issues/2657) | Minor | Display simulation mode indicator in banner |
+
 | [#2692](https://github.com/ISISComputingGroup/IBEX/issues/2692) | Minor | Merge the master branch of the configurations repository into the local branch on instrument update. |
 
 Change Types: 
@@ -174,6 +174,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2760](https://github.com/ISISComputingGroup/IBEX/issues/2760) | Minor | Send reset before every move on McLennans |
 | [#2839](https://github.com/ISISComputingGroup/IBEX/issues/2839) | Minor | Number of flows in CCD100 OPI changes depending on number of macros |
 | [#2419](https://github.com/ISISComputingGroup/IBEX/issues/2419) | Minor | Display current PVPrefix in Help -> About |
+| [#2657](https://github.com/ISISComputingGroup/IBEX/issues/2657) | Minor | Display simulation mode indicator in banner |
+| [#2659](https://github.com/ISISComputingGroup/IBEX/issues/2659) | Minor | Add DAE simulation mode to dataweb. |
 
 Change Types: 
 
