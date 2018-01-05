@@ -22,6 +22,7 @@
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
 | [#2692](https://github.com/ISISComputingGroup/IBEX/issues/2692) | Minor | Merge the master branch of the configurations repository into the local branch on instrument update. |
+| [#2644](https://github.com/ISISComputingGroup/IBEX/issues/2644) | Patch | Add check for double colons in PVs to the PV Validator |
 
 Change Types: 
 
