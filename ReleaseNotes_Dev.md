@@ -22,7 +22,6 @@
 | [#2566](https://github.com/ISISComputingGroup/IBEX/issues/2566) | Minor | Logging produces a file continuously while logging is on |
 | [#2727](https://github.com/ISISComputingGroup/IBEX/issues/2727) | Minor | Add `waitfor_raw_frames` command to genie.py |
 | [#2692](https://github.com/ISISComputingGroup/IBEX/issues/2692) | Minor | Merge the master branch of the configurations repository into the local branch on instrument update. |
-| [#2644](https://github.com/ISISComputingGroup/IBEX/issues/2644) | Patch | Add check for double colons in PVs to the PV Validator |
 | [#646](https://github.com/ISISComputingGroup/EPICS-ioc/pull/210) | Minor | Lakeshore460 IOC/Emulator/OPI/Test Files |
 | [#2846](https://github.com/ISISComputingGroup/IBEX/issues/2846) | Patch | Allow large numbers (over 2**31) to be entered in waitfor commands |
 
@@ -178,6 +177,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2419](https://github.com/ISISComputingGroup/IBEX/issues/2419) | Minor | Display current PVPrefix in Help -> About |
 | [#2657](https://github.com/ISISComputingGroup/IBEX/issues/2657) | Minor | Display simulation mode indicator in banner |
 | [#2659](https://github.com/ISISComputingGroup/IBEX/issues/2659) | Minor | Add DAE simulation mode to dataweb. |
+| [#2644](https://github.com/ISISComputingGroup/IBEX/issues/2644) | Patch | Add check for double colons in PVs to the PV Validator |
 
 Change Types: 
 
