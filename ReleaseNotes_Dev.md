@@ -25,6 +25,8 @@
 | [#646](https://github.com/ISISComputingGroup/EPICS-ioc/pull/210) | Minor | Lakeshore460 IOC/Emulator/OPI/Test Files |
 | [#2846](https://github.com/ISISComputingGroup/IBEX/issues/2846) | Patch | Allow large numbers (over 2**31) to be entered in waitfor commands |
 | [#2824](https://github.com/ISISComputingGroup/IBEX/issues/2824) | Patch | Fix blockserver crash when many synoptics |
+| [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
+| [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 
 Change Types: 
 
