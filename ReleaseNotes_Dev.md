@@ -24,7 +24,6 @@
 | [#2692](https://github.com/ISISComputingGroup/IBEX/issues/2692) | Minor | Merge the master branch of the configurations repository into the local branch on instrument update. |
 | [#646](https://github.com/ISISComputingGroup/EPICS-ioc/pull/210) | Minor | Lakeshore460 IOC/Emulator/OPI/Test Files |
 | [#2846](https://github.com/ISISComputingGroup/IBEX/issues/2846) | Patch | Allow large numbers (over 2**31) to be entered in waitfor commands |
-| [#2824](https://github.com/ISISComputingGroup/IBEX/issues/2824) | Patch | Fix blockserver crash when many synoptics |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 
@@ -181,6 +180,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2657](https://github.com/ISISComputingGroup/IBEX/issues/2657) | Minor | Display simulation mode indicator in banner |
 | [#2659](https://github.com/ISISComputingGroup/IBEX/issues/2659) | Minor | Add DAE simulation mode to dataweb. |
 | [#2644](https://github.com/ISISComputingGroup/IBEX/issues/2644) | Patch | Add check for double colons in PVs to the PV Validator |
+| [#2824](https://github.com/ISISComputingGroup/IBEX/issues/2824) | Patch | Fix blockserver crash when many synoptics |
+
 
 Change Types: 
 
