@@ -27,6 +27,7 @@
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
+| [#2844](https://github.com/ISISComputingGroup/IBEX/issues/2844) | Minor | Fixed script for upgrading galil macros |
 
 Change Types: 
 
