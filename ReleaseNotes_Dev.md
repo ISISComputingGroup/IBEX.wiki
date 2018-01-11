@@ -26,6 +26,7 @@
 | [#2846](https://github.com/ISISComputingGroup/IBEX/issues/2846) | Patch | Allow large numbers (over 2**31) to be entered in waitfor commands |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
+| [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 
 Change Types: 
 
