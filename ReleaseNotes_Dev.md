@@ -27,7 +27,6 @@
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
-| [#2844](https://github.com/ISISComputingGroup/IBEX/issues/2844) | Minor | Fixed script for upgrading galil macros |
 
 Change Types: 
 
@@ -183,7 +182,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2659](https://github.com/ISISComputingGroup/IBEX/issues/2659) | Minor | Add DAE simulation mode to dataweb. |
 | [#2644](https://github.com/ISISComputingGroup/IBEX/issues/2644) | Patch | Add check for double colons in PVs to the PV Validator |
 | [#2824](https://github.com/ISISComputingGroup/IBEX/issues/2824) | Patch | Fix blockserver crash when many synoptics |
-
+| [#2844](https://github.com/ISISComputingGroup/IBEX/issues/2844) | Minor | Fixed script for upgrading galil macros |
 
 Change Types: 
 
