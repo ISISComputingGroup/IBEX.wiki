@@ -31,7 +31,7 @@
 | [#2667](https://github.com/ISISComputingGroup/IBEX/issues/2667) | Patch | Add alarms to instron IOC |
 | [#2527](https://github.com/ISISComputingGroup/IBEX/issues/2527) | Patch | Default synoptic no longer says "(recommended)". There is a new button in the synoptic perspective for loading the default synoptic for the current configuration. The default synoptic for a configuration is also now `-- NONE --` if no default synoptic was selected at creation |
 | [#2447](https://github.com/ISISComputingGroup/IBEX/issues/2447) | Patch | Removing IOCs from the active configuration stops them. |
-
+| [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 
 Change Types: 
 
