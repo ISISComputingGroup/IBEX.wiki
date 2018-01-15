@@ -192,6 +192,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2466](https://github.com/ISISComputingGroup/IBEX/issues/2466) | Patch | Add error message for nonexistent blocks in waitfor |
 | [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Minor | The synoptic preview screen has been removed. It has been superseded by the device screens view |
 | [#1897](https://github.com/ISISComputingGroup/IBEX/issues/1897) | Patch | Open motor OPIs now close on changing instrument |
+| [#2014](https://github.com/ISISComputingGroup/IBEX/issues/2014) | Patch | Default synoptics can now be deleted |
 
 Change Types: 
 
