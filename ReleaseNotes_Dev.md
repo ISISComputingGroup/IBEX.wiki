@@ -29,6 +29,7 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1992](https://github.com/ISISComputingGroup/IBEX/issues/1992) | Patch | allow opening device screens on disconnected instrument |
 | [#2667](https://github.com/ISISComputingGroup/IBEX/issues/2667) | Patch | Add alarms to instron IOC |
+| [#2527](https://github.com/ISISComputingGroup/IBEX/issues/2527) | Patch | Default synoptic no longer says "(recommended)". There is a new button in the synoptic perspective for loading the default synoptic for the current configuration. The default synoptic for a configuration is also now "-- NONE --" if no default synoptic was selected at creation |
 
 
 Change Types: 
