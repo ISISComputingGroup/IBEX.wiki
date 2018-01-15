@@ -28,7 +28,6 @@
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1992](https://github.com/ISISComputingGroup/IBEX/issues/1992) | Patch | allow opening device screens on disconnected instrument |
-| [#2466](https://github.com/ISISComputingGroup/IBEX/issues/2466) | Patch | Add error message for nonexistent blocks in waitfor |
 | [#2667](https://github.com/ISISComputingGroup/IBEX/issues/2667) | Patch | Add alarms to instron IOC |
 
 
@@ -188,6 +187,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2824](https://github.com/ISISComputingGroup/IBEX/issues/2824) | Patch | Fix blockserver crash when many synoptics |
 | [#2844](https://github.com/ISISComputingGroup/IBEX/issues/2844) | Minor | Fixed script for upgrading galil macros |
 | [#2762](https://github.com/ISISComputingGroup/IBEX/issues/2762) | patch | Graph of heater output on Eurotherm has correct number of points |
+| [#2466](https://github.com/ISISComputingGroup/IBEX/issues/2466) | Patch | Add error message for nonexistent blocks in waitfor |
 
 Change Types: 
 
