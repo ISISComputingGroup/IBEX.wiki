@@ -27,6 +27,9 @@
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
+| [#1992](https://github.com/ISISComputingGroup/IBEX/issues/1992) | Patch | allow opening device screens on disconnected instrument |
+| [#2466](https://github.com/ISISComputingGroup/IBEX/issues/2466) | Patch | Add error message for nonexistent blocks in waitfor |
+| [#2667](https://github.com/ISISComputingGroup/IBEX/issues/2667) | Patch | Add alarms to instron IOC |
 
 
 Change Types: 
