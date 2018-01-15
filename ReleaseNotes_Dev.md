@@ -29,7 +29,6 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1992](https://github.com/ISISComputingGroup/IBEX/issues/1992) | Patch | allow opening device screens on disconnected instrument |
 | [#2667](https://github.com/ISISComputingGroup/IBEX/issues/2667) | Patch | Add alarms to instron IOC |
-| [#2447](https://github.com/ISISComputingGroup/IBEX/issues/2447) | Patch | Removing IOCs from the active configuration stops them. |
 | [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 
 Change Types: 
@@ -193,6 +192,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#1897](https://github.com/ISISComputingGroup/IBEX/issues/1897) | Patch | Open motor OPIs now close on changing instrument |
 | [#2014](https://github.com/ISISComputingGroup/IBEX/issues/2014) | Patch | Default synoptics can now be deleted |
 | [#2527](https://github.com/ISISComputingGroup/IBEX/issues/2527) | Patch | Default synoptic no longer says "(recommended)". There is a new button in the synoptic perspective for loading the default synoptic for the current configuration. The default synoptic for a configuration is also now `-- NONE --` if no default synoptic was selected at creation |
+| [#2447](https://github.com/ISISComputingGroup/IBEX/issues/2447) | Patch | Removing IOCs from the active configuration stops them. |
 
 Change Types: 
 
