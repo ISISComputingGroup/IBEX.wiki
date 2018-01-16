@@ -29,7 +29,6 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
-| [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Minor | The synoptic preview screen has been removed. It has been superseded by the device screens view |
 
 
 Change Types: 
