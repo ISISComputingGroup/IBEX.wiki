@@ -29,7 +29,7 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
-
+| [#2749](https://github.com/ISISComputingGroup/IBEX/issues/2749) | Minor | Make MAX_OUPUT appear on medium interest PVs in GUI. |
 
 Change Types: 
 
