@@ -29,6 +29,7 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
+| [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Minor | The synoptic preview screen has been removed. It has been superseded by the device screens view |
 
 
 Change Types: 
@@ -188,7 +189,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2844](https://github.com/ISISComputingGroup/IBEX/issues/2844) | Minor | Fixed script for upgrading galil macros |
 | [#2762](https://github.com/ISISComputingGroup/IBEX/issues/2762) | patch | Graph of heater output on Eurotherm has correct number of points |
 | [#2466](https://github.com/ISISComputingGroup/IBEX/issues/2466) | Patch | Add error message for nonexistent blocks in waitfor |
-| [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Minor | The synoptic preview screen has been removed. It has been superseded by the device screens view |
 | [#1897](https://github.com/ISISComputingGroup/IBEX/issues/1897) | Patch | Open motor OPIs now close on changing instrument |
 | [#2014](https://github.com/ISISComputingGroup/IBEX/issues/2014) | Patch | Default synoptics can now be deleted |
 | [#2527](https://github.com/ISISComputingGroup/IBEX/issues/2527) | Patch | Default synoptic no longer says "(recommended)". There is a new button in the synoptic perspective for loading the default synoptic for the current configuration. The default synoptic for a configuration is also now `-- NONE --` if no default synoptic was selected at creation |
