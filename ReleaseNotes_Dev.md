@@ -29,7 +29,6 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
-| [#2749](https://github.com/ISISComputingGroup/IBEX/issues/2749) | Minor | Make MAX_OUPUT appear on medium interest PVs in GUI. |
 
 Change Types: 
 
@@ -194,6 +193,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2447](https://github.com/ISISComputingGroup/IBEX/issues/2447) | Patch | Removing IOCs from the active configuration stops them. |
 | [#2667](https://github.com/ISISComputingGroup/IBEX/issues/2667) | Patch | Add alarms to instron IOC |
 | [#1992](https://github.com/ISISComputingGroup/IBEX/issues/1992) | Patch | allow opening device screens on disconnected instrument |
+| [#2749](https://github.com/ISISComputingGroup/IBEX/issues/2749) | Minor | Make MAX_OUPUT appear on medium interest PVs in GUI. |
 
 Change Types: 
 
