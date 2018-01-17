@@ -95,6 +95,22 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 - Ticket 2787: The way the Galils load DBs has changed significantly. Make sure the configuration upgrade script is run and that any configurations with Galils correctly load the expected Galil. 
 
+## Summary of all changes
+
+### _NOTE:_ After the below list has been cleared following the coming release (Jan 2018), start sorting completed tickets into the following categories.
+
+Relevant for users:
+- Features
+- Devices
+- User Interface
+- Performance
+- Other 
+
+Irrelevant for users:
+- Backend
+- Development related
+
+
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
