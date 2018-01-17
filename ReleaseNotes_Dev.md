@@ -106,9 +106,9 @@ Relevant for users:
 - Performance
 - Other 
 
-Irrelevant for users:
+Relevant for developers:
 - Backend
-- Development related
+- Development process
 
 
 | Ticket | Type  | Change |
