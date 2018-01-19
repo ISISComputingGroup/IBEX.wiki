@@ -24,7 +24,6 @@
 | [#2692](https://github.com/ISISComputingGroup/IBEX/issues/2692) | Minor | Merge the master branch of the configurations repository into the local branch on instrument update. |
 | [#646](https://github.com/ISISComputingGroup/EPICS-ioc/pull/210) | Minor | Lakeshore460 IOC/Emulator/OPI/Test Files |
 | [#2846](https://github.com/ISISComputingGroup/IBEX/issues/2846) | Patch | Allow large numbers (over 2**31) to be entered in waitfor commands |
-| [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
@@ -213,6 +212,7 @@ Relevant for developers:
 | [#1332](https://github.com/ISISComputingGroup/IBEX/issues/1332) | Patch | Changes to run state are now validated before execution. Invalid changes (e.g. paused to beginning) are discarded prior to execution |
 | [#2848](https://github.com/ISISComputingGroup/IBEX/issues/2848) | Patch | Fix IOC Tests and System Tests |
 | [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
+| [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 
 Change Types: 
 
