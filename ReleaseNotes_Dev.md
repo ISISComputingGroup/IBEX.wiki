@@ -27,7 +27,6 @@
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added missing parts in Beam Status perspective |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
-| [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Patch | E4: Fixed connection to Alarm Server |
 
@@ -213,6 +212,7 @@ Relevant for developers:
 | [#2749](https://github.com/ISISComputingGroup/IBEX/issues/2749) | Minor | Make MAX_OUPUT appear on medium interest PVs in GUI. |
 | [#1332](https://github.com/ISISComputingGroup/IBEX/issues/1332) | Patch | Changes to run state are now validated before execution. Invalid changes (e.g. paused to beginning) are discarded prior to execution |
 | [#2848](https://github.com/ISISComputingGroup/IBEX/issues/2848) | Patch | Fix IOC Tests and System Tests |
+| [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907) | Patch | Fixed issue with activating tab on SKF G5 OPI |
 
 Change Types: 
 
