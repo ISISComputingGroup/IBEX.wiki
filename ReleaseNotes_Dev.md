@@ -26,6 +26,7 @@
 | [#2812](https://github.com/ISISComputingGroup/IBEX/issues/2812) | Minor | E4: Added scrollbars to all DAE perspective views |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
+| [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840) | Minor | Add extra controls to Mercury iTC |
 
 Change Types: 
 
