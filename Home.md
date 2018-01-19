@@ -74,6 +74,8 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.co
 [POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
 [SANDALS](SANDALS-Instrument-Details)             | *not currently running IBEX* | None |
 [MARI](MARI-Instrument-Details)             | *not currently running IBEX* | None |
+[OFFSPEC](OFFSPEC-Instrument-Details)             | *not currently running IBEX* | None |
+
 
 [Return to Contents](#tocContents)
 
