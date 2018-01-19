@@ -212,6 +212,7 @@ Relevant for developers:
 | [#1992](https://github.com/ISISComputingGroup/IBEX/issues/1992) | Patch | allow opening device screens on disconnected instrument |
 | [#2749](https://github.com/ISISComputingGroup/IBEX/issues/2749) | Minor | Make MAX_OUPUT appear on medium interest PVs in GUI. |
 | [#1332](https://github.com/ISISComputingGroup/IBEX/issues/1332) | Patch | Changes to run state are now validated before execution. Invalid changes (e.g. paused to beginning) are discarded prior to execution |
+| [#2848](https://github.com/ISISComputingGroup/IBEX/issues/2848) | Patch | Fix IOC Tests and System Tests |
 
 Change Types: 
 
