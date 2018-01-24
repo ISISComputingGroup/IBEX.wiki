@@ -30,20 +30,6 @@
 
 ## Summary of all changes
 
-### _NOTE:_ After the below list has been cleared following the coming release (Jan 2018), start sorting completed tickets into the following categories.
-
-Relevant for users:
-- Features
-- Devices
-- User Interface
-- Performance
-- Other 
-
-Relevant for developers:
-- Backend
-- Development process
-
-
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |  [#1672](https://github.com/ISISComputingGroup/IBEX/issues/1672) | Patch | Hide groups containing only hidden blocks |
