@@ -84,7 +84,7 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.co
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
-| V4.2.0  | 24-01-2018 | [2b8747c](https://github.com/ISISComputingGroup/EPICS/tree/V4.2.0) | [7589f76](https://github.com/ISISComputingGroup/ibex_gui/tree/V4.2.0) | [b62d57c](https://github.com/ISISComputingGroup/genie_python/tree/V4.2.0)   | [Release Notes v4.2.0](Release-Notes-v4.2.0) | 
+| V4.2.0  | 24-01-2018 | [2b8747c](https://github.com/ISISComputingGroup/EPICS/tree/v4.2.0) | [7589f76](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.2.0) | [b62d57c](https://github.com/ISISComputingGroup/genie_python/tree/v4.2.0)   | [Release Notes v4.2.0](Release-Notes-v4.2.0) | 
 | V4.1.0 RC1 | 10-10-2017 | [f9f7726](https://github.com/ISISComputingGroup/EPICS/tree/V4.1.0) | [7d85726](https://github.com/ISISComputingGroup/ibex_gui/tree/V4.1.0) | [99c005f](https://github.com/ISISComputingGroup/genie_python/tree/V4.1.0)  | [Release Notes v4.1.0](Release-Notes-v4.1.0) | 
 | V4.0.1 RC1 | 17-09-2017 | [00401a0](https://github.com/ISISComputingGroup/EPICS/tree/00401a0) | - | -  | [Release Notes v4.0.0](Release-Notes-v4.0.0) | 
 | V4.0.0 | 11-09-2017 | [207ce46](https://github.com/ISISComputingGroup/EPICS/tree/v4.0.0_RC2) | [ed4d74c](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.0.0) | [4e0d850](https://github.com/ISISComputingGroup/genie_python/tree/v4.0.0)  | [Release Notes v4.0.0](Release-Notes-v4.0.0) | 
