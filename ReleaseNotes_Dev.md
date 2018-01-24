@@ -163,7 +163,7 @@ Relevant for developers:
 | [#2776](https://github.com/ISISComputingGroup/IBEX/issues/2776) | Minor | Allow any number of user PVs. |
 | [#2687](https://github.com/ISISComputingGroup/IBEX/issues/2687) | Minor | Allow selection of "absolute counts" Y axis in spectra plots. |
 | [#2784](https://github.com/ISISComputingGroup/IBEX/issues/2784) | Patch | Fixed a bug in the oscillating collimator where velocities were not correctly set on the hardware |
-| [#2787](https://github.com/ISISComputingGroup/IBEX#2787) | Major | Galils now load dbs in a much more standard way. (This is not backward compatible in that the all configurations will need to be updated, it is backward compatible with old GUIs) |
+| [#2787](https://github.com/ISISComputingGroup/IBEX#2787) | Minor | Galils now load dbs in a much more standard way. (This is not backward compatible in that the all configurations will need to be updated, it is backward compatible with old GUIs) |
 | [#2607](https://github.com/ISISComputingGroup/IBEX#2607) | Minor | Created Galil specific OPI |
 | [#2820](https://github.com/ISISComputingGroup/IBEX#2820) | Patch | Runcontrol periodically checks it is in the correct state |
 | [#2086](https://github.com/ISISComputingGroup/IBEX#2086) | Patch | Read multiple bytes from serial |
