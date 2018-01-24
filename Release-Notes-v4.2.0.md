@@ -1,3 +1,8 @@
+# Dependencies
+
+- MySQL 5.7.17
+- JRE 1.8.0 update 161
+
 ## Changes to make on specific instruments when releasing
 
 ### Polaris
