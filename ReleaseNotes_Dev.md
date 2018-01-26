@@ -78,6 +78,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#646](https://github.com/ISISComputingGroup/IBEX/issues/646) | Minor | Lakeshore 460 IOC/emulator/OPI/tests |
+| [#2567](https://github.com/ISISComputingGroup/IBEX/issues/2567) | Minor | SKF G5 Chopper: removed rounding error on angle when parking |
 
 ### Interfaces
 
