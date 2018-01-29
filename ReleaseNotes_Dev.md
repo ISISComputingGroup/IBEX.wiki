@@ -20,7 +20,6 @@
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
-| [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840) | Minor | Add extra controls to Mercury iTC |
 | [#2900](https://github.com/ISISComputingGroup/IBEX/issues/2900) | Minor | Added an empty Journal Viewer perspective |
 
 Change Types: 
@@ -79,6 +78,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#646](https://github.com/ISISComputingGroup/IBEX/issues/646) | Minor | Lakeshore 460 IOC/emulator/OPI/tests |
 | [#2567](https://github.com/ISISComputingGroup/IBEX/issues/2567) | Minor | SKF G5 Chopper: removed rounding error on angle when parking |
+| [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840) | Minor | Add extra controls to Mercury iTC |
 
 ### Interfaces
 
