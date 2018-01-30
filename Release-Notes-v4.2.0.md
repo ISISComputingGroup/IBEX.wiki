@@ -142,6 +142,7 @@
 | [#2846](https://github.com/ISISComputingGroup/IBEX/issues/2846) | Patch | Allow large numbers (over 2**31) to be entered in waitfor commands |
 | [#2683](https://github.com/ISISComputingGroup/IBEX/issues/2683) | Minor | Eurotherm: Setpoint can be sent that is the same as the previous value after a sensor change |
 | [#2707](https://github.com/ISISComputingGroup/IBEX/issues/2707) | Minor | Add support for Sandals sample changer and SM300 motor |
+| [#2802](https://github.com/ISISComputingGroup/IBEX/issues/2802) | Minor | Fix waveform generator for the stress rig |
 
 Change Types: 
 
