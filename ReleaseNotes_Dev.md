@@ -20,7 +20,7 @@
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
-| [#2900](https://github.com/ISISComputingGroup/IBEX/issues/2900) | Minor | Added an empty Journal Viewer perspective |
+| [#2828](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Add IOC for Triton dilution fridge |
 
 Change Types: 
 
@@ -71,6 +71,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2900](https://github.com/ISISComputingGroup/IBEX/issues/2900) | Minor | Added an empty Journal Viewer perspective |
 
 ### Devices
 
