@@ -22,6 +22,7 @@
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
 | [#2828](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Add IOC for Triton dilution fridge |
 | [#2694](https://github.com/ISISComputingGroup/IBEX/issues/2694) | Minor | Modify web dashboard style |
+| [#2138](https://github.com/ISISComputingGroup/IBEX/issues/2138) | Minor | Added GEM beamscrapper jaws |
 
 Change Types: 
 
