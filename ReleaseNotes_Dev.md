@@ -21,6 +21,7 @@
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
 | [#2828](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Add IOC for Triton dilution fridge |
+| [#2694](https://github.com/ISISComputingGroup/IBEX/issues/2694) | Minor | Modify web dashboard style |
 
 Change Types: 
 
