@@ -55,6 +55,7 @@ Instrument Details | Currently Running  | Notes
 [POLARIS](POLARIS-Instrument-Details)           | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Change KHLY2400 terminator from `\r\n` to `\r` <br/> Maintenance day (no config changes) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743) |
 SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [MERLIN](MERLIN-Instrument-Details)             | [4.1.0](Release-Notes-v4.1.0) | Missed hot fix and adapt 4.1.0 [2676](https://github.com/ISISComputingGroup/IBEX/issues/2676) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Maintenance day (no config changes) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743) <br/> Switch off araccess |
+[SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | None |
  **Test**                 |||
  DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
  NDXTEST1                 | Unknown | config not pushed to git |
@@ -65,7 +66,6 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.co
 [LET](LET-Instrument-Details) | *running mini-inst IBEX* for the SKFCHOPPER IOC currently running [4.0.0](Release-Notes-v4.0.0) | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) |
 [MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-1680  | Using the BUILD to avoid the need to apply the hotfixes |
 [MAPS](MAPS-Instrument-Details) | *running mini-inst IBEX* for the FZJ DD FERMI CHOPPER IOC currently running [4.1.0](Release-Notes-v4.1.0) |
-[SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | None |
 **Not Running** |||
 [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 [EMMA](EMMA-Instrument-Details)             | *not currently running IBEX* | None |
