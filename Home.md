@@ -54,7 +54,7 @@ Instrument Details | Currently Running  | Notes
 [ZOOM](ZOOM-Instrument-Details)                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) <br/> Has hadnwritten db file changes as a hotfix, should be captrued by the changes in [2665](https://github.com/ISISComputingGroup/IBEX/issues/2665) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Maintenance day (no config changes) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743) <br/> Switch off araccess |
 [POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | - |
 SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
-[MERLIN](MERLIN-Instrument-Details)             | [4.1.0](Release-Notes-v4.1.0) | Missed hot fix and adapt 4.1.0 [2676](https://github.com/ISISComputingGroup/IBEX/issues/2676) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Maintenance day (no config changes) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743) <br/> Switch off araccess |
+[MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | - |
 [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | None |
  **Test**                 |||
  DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
