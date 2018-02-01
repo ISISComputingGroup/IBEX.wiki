@@ -44,7 +44,7 @@ Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) | - |
 [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | - |
-[HRPD](HRPD-Instrument-Details)                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612)  <br/> Update Mysql Config (mysql not restarted) [2637](https://github.com/ISISComputingGroup/IBEX/issues/2637) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Maintenance day (no config changes) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743)  <br/> Switch off araccess|
+[HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
 [IMAT](IMAT-Instrument-Details)                 | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) <br/> Update Mysql Config (mysql not restarted) [2637](https://github.com/ISISComputingGroup/IBEX/issues/2637) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Maintenance day (no config changes) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743) <br/> Switch off araccess|
 [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
 [LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | |
