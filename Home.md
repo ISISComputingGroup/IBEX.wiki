@@ -43,6 +43,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 Instrument Details | Currently Running  | Notes
 ------------------ | ---------------------------------------------- | -------------
 [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) | - |
+[EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
 [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | - |
 [HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
 [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
@@ -68,7 +69,6 @@ SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.co
 [MAPS](MAPS-Instrument-Details) | *running mini-inst IBEX* for the FZJ DD FERMI CHOPPER IOC currently running [4.1.0](Release-Notes-v4.1.0) |
 **Not Running** |||
 [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
-[EMMA](EMMA-Instrument-Details)             | *not currently running IBEX* | None |
 [GEM](GEM-Instrument-Details)             | *not currently running IBEX* | None |
 [OSIRIS](OSIRIS-Instrument-Details)             | *not currently running IBEX* | None |
  WISH                        | *not currently running IBEX* | None |
