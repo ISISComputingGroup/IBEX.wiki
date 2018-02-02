@@ -49,7 +49,7 @@ Instrument Details | Currently Running  | Notes
 [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
 [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
 [LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | - |
-[MUONFE](MUON-Front-End-Instrument-Details)     | [4.0.0](Release-Notes-v4.0.0) | Has a hotfix for [2592](https://github.com/ISISComputingGroup/IBEX/issues/2592) <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) <br/> Decrease ARACCESS period [2672](https://github.com/ISISComputingGroup/IBEX/issues/2672) <br/> Maintenance day (synoptic change) [2743](https://github.com/ISISComputingGroup/IBEX/issues/2743) <br/> Switch off araccess|
+[MUONFE](MUON-Front-End-Instrument-Details)     | [4.2.0](Release-Notes-v4.2.0) | - |
 [VESUVIO](VESUVIO-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
 [RIKENFE](RIKEN-Instrument-Details)           | [4.0.0](Release-Notes-v4.0.0) | Has MySQL 5.7.19 instead of 5.7.17. <br/> Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 [ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
