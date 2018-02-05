@@ -191,7 +191,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1263](https://github.com/ISISComputingGroup/IBEX/issues/1263) | Minor | Add a get_version() command to genie python and display the current version on startup. |
 |  [#1904](https://github.com/ISISComputingGroup/IBEX/issues/1904) | Major | Changed the Kepco OPI to the new style and modified it's macro to take the full IOC name (e.g. KEPCO_01) rather than just it's numeric identifier (e.g. 01). |
 |  [#1810](https://github.com/ISISComputingGroup/IBEX/issues/1810) | Patch | Fixed a bug allowing users to save device screens with a blank (non-existent) target OPI. |
-|  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tydied up OPIs macros and descriptions that can be set via the synoptic. |
+|  [#1289](https://github.com/ISISComputingGroup/IBEX/issues/1289) | Minor | Tidied up OPIs macros and descriptions that can be set via the synoptic. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Added a throttle to the Eurotherm IOC read PVs so that using extra sensors does not result in timeouts. |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Eurotherm set points can now be  greater than 99.99 |
 |  [#1903](https://github.com/ISISComputingGroup/IBEX/issues/1903) | Minor | Fixed an issue with the Eurotherm IOC whereby small negative values were not read correctly |
@@ -208,7 +208,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1969](https://github.com/ISISComputingGroup/IBEX/issues/1969) | Patch | Minor rework of the ordering of queries sent to the Eurotherm |
 |  [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826) | Minor | Added Keithley 2400 Source Meter IOC, OPI and emulator |
 |  [#1990](https://github.com/ISISComputingGroup/IBEX/issues/1990) | Minor | Add galil special move command for MUONFE |
-|  [#2011](https://github.com/ISISComputingGroup/IBEX/issues/2011) | Minor | Rename Keithly |
+|  [#2011](https://github.com/ISISComputingGroup/IBEX/issues/2011) | Minor | Rename Keithley |
 
 
 # What components have been changed
@@ -219,7 +219,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 1. Blockserver
 1. McLennan
 1. Eurotherm
-1. IOC started in parrallel on load
+1. IOC started in parallel on load
 1. Motor logging
 1. FINS
 1. SKFChopper
