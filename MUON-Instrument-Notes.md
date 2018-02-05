@@ -10,7 +10,7 @@ Muon instruments can be thought of as comprising a mix of "normal" devices and "
 1. Muon instruments use the ISISCP in a different way.  Need to discuss with Freddie to understand how.  The difference may arise via custom features of OpenGENIE.  Do these need to be replicated in genie_python?
    * ISISICP: BEGIN command
    * may only affect the BEGIN command in OpenGENIE (i.e. when using command console; DAE UI might behave as normal)
-   * user gets asked some extra questions whne using BEGIN command on muon instruments
+   * user gets asked some extra questions when using BEGIN command on muon instruments
    * there might be other "special" OpenGENIE commands for Muons
 1. Muon instruments have their own ScriptBuilder (originally written by Matt Clarke in C#).  Need to consider the extent to which the existing ScriptBuilder meets the needs of the Muons group.
 1. Muon instruments use Beam Cameras (scintillating material which flashes when stuck by a muon - conventional camera collects the light flash).  use for "spot" finding (i.e. the "spot" is the beam).  Could create an EPICS driver (areaDetector), could lvDCOM or could run "stand-alone".
@@ -21,10 +21,10 @@ Muon instruments can be thought of as comprising a mix of "normal" devices and "
 1. Specialist Equipment:
    * RF equipment: has its own collection of VIs (ask Gareth).
    * NMR & Lasers (used on HIFI, VIs are stored on HIFI)
-      * NMR is from a 3rd party system (was oprovided with LabVIEW drivers)
+      * NMR is from a 3rd party system (was provided with LabVIEW drivers)
    * "zero" field system - feedback system used to mantain a constant magnetic field
       * Uses cDAQS And Kepcos
-1. May need to consider moving all 3 muon instruments simultaneoulsy.
+1. May need to consider moving all 3 muon instruments simultaneously.
 1. MUSR may be upgraded in 2018?  or 2019?
 1. There are 2 SECI instruments on the RIKEN beamline - ARGUS & CHRONUS.
    * these interact with the RIKEN control system
