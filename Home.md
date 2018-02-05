@@ -40,41 +40,41 @@ The [[Instrument Network Summary|Instrument-Network Summary]] page summarises in
 ## Instrument Information ##
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
-Instrument Details | Currently Running  | Notes
------------------- | ---------------------------------------------- | -------------
-[ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) | - |
-[EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-[ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | - |
-[HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-[IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-[IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-[LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | Install numpy_mkl [2932](https://github.com/ISISComputingGroup/IBEX/issues/2932) |
-[MUONFE](MUON-Front-End-Instrument-Details)     | [4.2.0](Release-Notes-v4.2.0) | Precision and limits [2935](https://github.com/ISISComputingGroup/IBEX/issues/2935) |
-[VESUVIO](VESUVIO-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
-[RIKENFE](RIKEN-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has MySQL 5.7.19 instead of 5.7.17. |
-[ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-[POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | - |
-SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
-[MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | - |
-[SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | None |
+[Release Group](Release-Group) | Instrument Details | Currently Running  | Notes
+----- | ------------------ | ---------------------------------------------- | -------------
+A | [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | Install numpy_mkl [2932](https://github.com/ISISComputingGroup/IBEX/issues/2932) |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.2.0](Release-Notes-v4.2.0) | Precision and limits [2935](https://github.com/ISISComputingGroup/IBEX/issues/2935) |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
+A | [RIKENFE](RIKEN-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has MySQL 5.7.19 instead of 5.7.17. |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | - |
+A | SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
+A | [MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | None |
  **Test**                 |||
- DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
- NDXTEST1                 | Unknown | config not pushed to git |
- NDXTEST2                 | Unknown | config not pushed to git |
+. | DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
+. | NDXTEST1                 | Unknown | config not pushed to git |
+. | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running** |||
-[HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
-[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
-[LET](LET-Instrument-Details) | *running mini-inst IBEX* for the SKFCHOPPER IOC currently running [4.2.0](Release-Notes-v4.2.0) | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 158, 251 and 98 in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) |
-[MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-1680  | Using the BUILD to avoid the need to apply the hotfixes |
-[MAPS](MAPS-Instrument-Details) | *running mini-inst IBEX* for the FZJ DD FERMI CHOPPER IOC currently running [4.1.0](Release-Notes-v4.1.0) |
+1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
+1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
+1 |[LET](LET-Instrument-Details) | *running mini-inst IBEX* for the SKFCHOPPER IOC currently running [4.2.0](Release-Notes-v4.2.0) | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 158, 251 and 98 in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586) |
+1 |[MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-1680  | Using the BUILD to avoid the need to apply the hotfixes |
+1 |[MAPS](MAPS-Instrument-Details) | *running mini-inst IBEX* for the FZJ DD FERMI CHOPPER IOC currently running [4.1.0](Release-Notes-v4.1.0) |
 **Not Running** |||
-[CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
-[GEM](GEM-Instrument-Details)             | *not currently running IBEX* | None |
-[OSIRIS](OSIRIS-Instrument-Details)             | *not currently running IBEX* | None |
- WISH                        | *not currently running IBEX* | None |
-[POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
-[MARI](MARI-Instrument-Details)             | *not currently running IBEX* | None |
-[OFFSPEC](OFFSPEC-Instrument-Details)             | *not currently running IBEX* | None |
+. | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
+. | [GEM](GEM-Instrument-Details)             | *not currently running IBEX* | None |
+. | [OSIRIS](OSIRIS-Instrument-Details)             | *not currently running IBEX* | None |
+. | WISH                        | *not currently running IBEX* | None |
+. | [POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
+. | [MARI](MARI-Instrument-Details)             | *not currently running IBEX* | None |
+. | [OFFSPEC](OFFSPEC-Instrument-Details)             | *not currently running IBEX* | None |
 
 
 [Return to Contents](#tocContents)
