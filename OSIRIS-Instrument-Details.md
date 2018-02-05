@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the new control system on OSIRIS.
 ## Background & Timeline ##
-OSIRIS is a long etsablished intrument at ISIS, on TS1. The [OSIRIS](http://www.isis.stfc.ac.uk/instruments/osiris/osiris4667.html) web page describes the background to the instrument.  A schematic layout of OSIRIS is shown in ​[this diagram](http://www.isis.stfc.ac.uk/images/instruments/osiris/osiris-design-6096.jpg).<br>
+OSIRIS is a long established intrument at ISIS, on TS1. The [OSIRIS](http://www.isis.stfc.ac.uk/instruments/osiris/osiris4667.html) web page describes the background to the instrument.  A schematic layout of OSIRIS is shown in ​[this diagram](http://www.isis.stfc.ac.uk/images/instruments/osiris/osiris-design-6096.jpg).<br>
 OSIRIS shares a port with [IRIS](http://www.isis.stfc.ac.uk/instruments/iris/iris4691.html). We may need to have a way of sharing information between the IRIS and OSIRIS control systems. It might also be worth migrating IRIS and ​OSIRIS to IBEX at the same time. 
 
 ## Control System ##
