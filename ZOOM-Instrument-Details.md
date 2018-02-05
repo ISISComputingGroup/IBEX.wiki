@@ -328,7 +328,7 @@ As used on: SANS2D, LOQ<br>
 Model: Rheometer<br>
 Location: TBC<br>
 As used on: SANS2D<br>
-Currently controlled from a seperate PC<br>
+Currently controlled from a separate PC<br>
 
 <a name="noteCouette"></a>
 ##### Note: ISIS Couette Cell #####
