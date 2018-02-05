@@ -1,3 +1,3 @@
 A release group describes those instruments we would release together. An instruments release group is shown in the main instrument table.
 
-Currently there is a single release group which is released to.
+Currently there are two release groups one for full instruments (A) and one for mini-insts (1).
