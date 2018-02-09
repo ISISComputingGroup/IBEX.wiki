@@ -46,7 +46,7 @@ A | [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2
 A | [EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
-A | [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) [home routine fix](https://github.com/ISISComputingGroup/EPICS-galil/pull/18)|
 A | [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | Install numpy_mkl [2932] (https://github.com/ISISComputingGroup/IBEX/issues/2932) [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.2.0](Release-Notes-v4.2.0) | Precision and limits [2935] (https://github.com/ISISComputingGroup/IBEX/issues/2935) [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
