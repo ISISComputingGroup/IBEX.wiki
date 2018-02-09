@@ -33,6 +33,8 @@ Making `instrument\apps\epics` read-only on deployment
 
 <a name="tocEclipseV4"></a>
 ## Moving to Eclipse v4 ##
+_(In Progress)_
+
 We would like to take advantage of new features in CS-Studio 4.  However, CS-Studio 4 requires the use of Eclipse v4.  The current architecture of the IBEX client is not well-suited to make the process of migrating from Eclipse 3 to Eclipse 4 a straightforward process. We need to consider how best to achieve this migration.
 
 <br>[Return to Contents](#tocContents)
@@ -94,15 +96,21 @@ We should also answer at the same time whether configurations should trump confi
 <br>[Return to Contents](#tocContents)
 
 <a name="tocIBEXStatus"></a>
-## Develop a status board showing all instruments
-With the potential of getting a large screen in the new office it would be useful from a support POV to see the status of all IBEX instruments at a glance. IMHO, during cycle, this would be more useful than build status'. Some information that this could show for each instrument (depending on presentability/space constraints):
-* Is the Blockserver running?
+## Improve IBEX status board
+The IBEX status board that is visible on the big screen in the office currently only displays the status of the blockserver for each instrument. This could be developed futher to show additional information for each instrument. Some ideas:
 * Is the DAE running?
 * Is NICOS running?
 * Is the dataweb running?
 * What percentage of the blocks are disconnected/alarmed?
 
-This would be a small project, ideal for a graduate/apprentice placement.
+Suitable project for graduate/apprentice placements.
+
+<br>[Return to Contents](#tocContents)
+<a name="tocIBEXStatus"></a>
+## Motor status board
+There has been interest from the Motors group in regards to a dashboard visualizing the status of all motors in ISIS, similar to the IBEX instrument overview. This would first require clarifying the requirements with the motors group (i.e. what type of events/conditions should be flagged up).
+
+Suitable project for graduate/apprentice placements.
 
 <br>[Return to Contents](#tocContents)
 
