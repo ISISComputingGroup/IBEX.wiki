@@ -54,7 +54,7 @@ A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.2.0](Release-Notes-v4.2
 A | [RIKENFE](RIKEN-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has MySQL 5.7.19 instead of 5.7.17. [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
-A | SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
+A | SELAB | [4.2.0](Release-Notes-v4.2.0) | [load_script fix] |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
  **Test**                 |||
