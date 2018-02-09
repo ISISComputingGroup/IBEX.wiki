@@ -42,21 +42,21 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | Install numpy_mkl [2932](https://github.com/ISISComputingGroup/IBEX/issues/2932) |
-A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.2.0](Release-Notes-v4.2.0) | Precision and limits [2935](https://github.com/ISISComputingGroup/IBEX/issues/2935) |
-A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. |
-A | [RIKENFE](RIKEN-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has MySQL 5.7.19 instead of 5.7.17. |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | - |
+A | [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [HRPD](HRPD-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [IMAT](IMAT-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [LARMOR](LARMOR-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | Install numpy_mkl [2932] (https://github.com/ISISComputingGroup/IBEX/issues/2932) [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.2.0](Release-Notes-v4.2.0) | Precision and limits [2935] (https://github.com/ISISComputingGroup/IBEX/issues/2935) [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has pressure calibration `VesPres.txt` on. Check if can delete if not don't delete this text. [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [RIKENFE](RIKEN-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | Has MySQL 5.7.19 instead of 5.7.17. [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
 A | SELAB | [4.0.0](Release-Notes-v4.0.0) |  Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
-A | [MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | - |
-A | [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | None |
+A | [MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
+A | [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) |
  **Test**                 |||
 . | DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 . | NDXTEST1                 | Unknown | config not pushed to git |
