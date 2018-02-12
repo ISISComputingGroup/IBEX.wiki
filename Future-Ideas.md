@@ -97,7 +97,7 @@ We should also answer at the same time whether configurations should trump confi
 
 <a name="tocIBEXStatus"></a>
 ## Improve IBEX status board
-The IBEX status board that is visible on the big screen in the office currently only displays the status of the blockserver for each instrument. This could be developed futher to show additional information for each instrument. Some ideas:
+The IBEX status board that is visible on the big screen in the office currently only displays the status of the blockserver for each instrument. This could be developed further to show additional information for each instrument. Some ideas:
 * Is the DAE running?
 * Is NICOS running?
 * Is the dataweb running?
