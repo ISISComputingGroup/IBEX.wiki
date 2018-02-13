@@ -27,6 +27,7 @@
 | [#2957](https://github.com/ISISComputingGroup/IBEX/issues/2957) | Patch | Fix genie_python load_script for scripts containing python 2 style print statements |
 | [#2859](https://github.com/ISISComputingGroup/IBEX/issues/2859) | Minor | Add GEM jaws manager screen |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
+| [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2893) | Ninor | Add Oxford Instruments ILM 200 series |
 
 Change Types: 
 
