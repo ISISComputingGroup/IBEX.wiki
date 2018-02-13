@@ -77,8 +77,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#2900](https://github.com/ISISComputingGroup/IBEX/issues/2900) | Minor | Added an empty Journal Viewer perspective |
-| [#2901](https://github.com/ISISComputingGroup/IBEX/issues/2901) | Minor | Added connection status indicator to journal viewer perspective |
+| [#2900](https://github.com/ISISComputingGroup/IBEX/issues/2900) | Minor | Journal Viewer: empty perspective |
+| [#2901](https://github.com/ISISComputingGroup/IBEX/issues/2901) | Minor | Journal Viewer: connection status indicator |
 | [#2902](https://github.com/ISISComputingGroup/IBEX/issues/2902) | Minor | Journal viewer: add manual refresh |
 | [#2903](https://github.com/ISISComputingGroup/IBEX/issues/2903) | Minor | Journal viewer: extract and see data |
 
@@ -91,6 +91,12 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840) | Minor | Add extra controls to Mercury iTC |
 | [#2831](https://github.com/ISISComputingGroup/IBEX/issues/2831) | Minor | Galil no longer autosaves if given the wrong macros |
 | [#2943](https://github.com/ISISComputingGroup/IBEX/issues/2943) | Patch | Make MK3 chopper reconnect in more cases |
+
+### UI
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+| [#2948](https://github.com/ISISComputingGroup/IBEX/issues/2948) | Patch | Fixed DAE Tables displayed in IBEX client going out of sync |
 
 ### Interfaces
 
