@@ -26,7 +26,6 @@
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2957](https://github.com/ISISComputingGroup/IBEX/issues/2957) | Patch | Fix genie_python load_script for scripts containing python 2 style print statements |
 | [#2859](https://github.com/ISISComputingGroup/IBEX/issues/2859) | Minor | Add GEM jaws manager screen |
-| [#2903](https://github.com/ISISComputingGroup/IBEX/issues/2903) | Minor | Journal viewer: extract and see data |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
 
 Change Types: 
@@ -81,6 +80,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2900](https://github.com/ISISComputingGroup/IBEX/issues/2900) | Minor | Added an empty Journal Viewer perspective |
 | [#2901](https://github.com/ISISComputingGroup/IBEX/issues/2901) | Minor | Added connection status indicator to journal viewer perspective |
 | [#2902](https://github.com/ISISComputingGroup/IBEX/issues/2902) | Minor | Journal viewer: add manual refresh |
+| [#2903](https://github.com/ISISComputingGroup/IBEX/issues/2903) | Minor | Journal viewer: extract and see data |
 
 ### Devices
 
