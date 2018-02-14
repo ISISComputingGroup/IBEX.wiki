@@ -8,17 +8,17 @@ We'd like to enhance our user testing. Ask whether instrument scientists would b
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        |                       | 
-EMMA                       |                       | 
+EMMA                       | Dom                   | 
 ENGINX                     | Adrian                | 
 HRPD                       |                       | 
 IMAT                       |                       | 
 IRIS                       |                       |
-LARMOR                     |                       | 
+LARMOR                     | Dom                   | 
 MERLIN                     |                       | 
 MUONFE                     |                       | 
 POLARIS                    | Adrian                | 
 RIKENFE                    | Not needed            | Not needed
-SANDALS                    |                       | 
+SANDALS                    | Dom                   | 
 VESUVIO                    |                       | 
 ZOOM                       | Adrian                | 
 
