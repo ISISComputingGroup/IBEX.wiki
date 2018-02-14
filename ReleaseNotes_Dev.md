@@ -22,7 +22,6 @@
 | [#2828](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Add IOC for Triton dilution fridge |
 | [#2138](https://github.com/ISISComputingGroup/IBEX/issues/2138) | Minor | Added GEM beamscraper jaws |
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
-| [#2813](https://github.com/ISISComputingGroup/IBEX/issues/2813) | Minor | Add riken changeover logic (COORD IOC) |
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2957](https://github.com/ISISComputingGroup/IBEX/issues/2957) | Patch | Fix genie_python load_script for scripts containing python 2 style print statements |
 | [#2859](https://github.com/ISISComputingGroup/IBEX/issues/2859) | Minor | Add GEM jaws manager screen |
@@ -115,6 +114,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
+| [#2813](https://github.com/ISISComputingGroup/IBEX/issues/2813) | Minor | Add riken changeover logic (COORD IOC) |
 
 ### Development process
 
