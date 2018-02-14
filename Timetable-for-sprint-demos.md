@@ -1,4 +1,41 @@
-# Demos for current sprint (ending Oct 17)
+# Demos for current sprint (ending February 2018)
+
+## Specific topics to cover
+We'd like to enhance our user testing. Ask whether instrument scientists would be willing to be shadowed by a member of the IBEX team and, if so, when a convenient time might be when they use IBEX most heavily.
+
+## Timetable
+
+Instrument Scientists Team | IBEX Demo Team        | Date/Time
+-------------------------- | --------------------- | ---------------
+ALF                        |                       | 
+EMMA                       |                       | 
+ENGINX                     | Adrian                | 
+HRPD                       |                       | 
+IMAT                       |                       | 
+IRIS                       |                       |
+LARMOR                     |                       | 
+MERLIN                     |                       | 
+MUONFE                     |                       | 
+POLARIS                    | Adrian                | 
+RIKENFE                    | Not needed            | Not needed
+SANDALS                    |                       | 
+VESUVIO                    |                       | 
+ZOOM                       | Adrian                | 
+
+
+Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
+  
+Sprint demos will:
+
+- Illustrate the changes made to IBEX during a sprint to instrument scientists
+- Get feedback on these changes 
+- Encourage instrument scientists to share experiences with IBEX, positive and negative, with the IBEX team
+
+There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
+
+## Previous sprints/releases
+
+### October 2017
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
@@ -15,18 +52,7 @@ RIKENFE                    | /                     | Not needed
 VESUVIO                    | Tom, Gareth           | 
 ZOOM                       | Kathryn               | Done
 
-
-Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
-  
-Sprint demos will:
-
-- Illustrate the changes made to IBEX during a sprint to instrument scientists
-- Get feedback on these changes 
-- Encourage instrument scientists to share experiences with IBEX, positive and negative, with the IBEX team
-
-There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
-
-The timetable for the sprint ending May 2017 is:
+### May 2017
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
