@@ -12,13 +12,15 @@ Some of the instruments contain additional equipment:
 
 ## POLREF Overview
 
-![Sketch of POLREF](instruments/POLREF_sketch.png)
 
 _POLREF_ can be run in polarized or non-polarized mode. Furthermore, it can be run in horizontal or vertical mode. This refers to the _sample_ orientation, i.e. the _detector_ would be in vertical / horizontal mode respectively. If in horizontal mode, the detector moves up and down to coincide with the angle of the sample. If in vertical mode, the bench the detector is mounted on slides around the sample area on a circular path.
 
 Most of the time, the instrument is run in polarized and horizontal mode. Mounting a flat sample vertically requires extensive and laborious changes to the setup of the sample stack. When it is run in vertical mode, then usually with a block sample the beam passes through (rather than a flat one) which does not require these changes.
 
 ### Details on the setup:
+
+![Sketch of POLREF](instruments/POLREF_sketch.png)
+
 - The main area of interest is inside the blockhouse (beyond Monitor 2)
 - The beam enters the blockhouse at a natural (downward) angle of 2.3°
 - All jaws are adjustable in both height and angle. They want to be centered and perpendicular to the beam path as this allows the beam to be shaped more sharply. Each pair of jaws (e.g. north & south) is slightly offset to avoid collisions.
