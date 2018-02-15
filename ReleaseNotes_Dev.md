@@ -27,7 +27,7 @@
 | [#2859](https://github.com/ISISComputingGroup/IBEX/issues/2859) | Minor | Add GEM jaws manager screen |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2893) | Minor | Add Oxford Instruments ILM 200 series |
-| [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Add pagination to journal viewer |
+| [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
 
 Change Types: 
 
