@@ -1,5 +1,3 @@
-_work in progress_
-
 _For an introduction to Reflectometry, see [this document](placeholder). It was written for the Mantid team in the context of data reduction but contains a good, brief introduction to the fundamentals of the technique as well as information on some of the differences between the various ISIS reflectometers._
 
 Reflectometry is a technique where you shoot a beam at a flat sample at an angle and study the reflected neutron beam to gather insights about the properties of the surface or boundary between media. There are currently 5 reflectometry instruments at ISIS (in order of increasing complexity): _CRISP_, _INTER_, _SURF_, _POLREF_ and _OFFSPEC_. The basic setup of a reflectometry experiment is as follows:
@@ -18,10 +16,10 @@ _POLREF_ can be run in polarized or non-polarized mode. Furthermore, it can be r
 
 Most of the time, the instrument is run in polarized and horizontal mode. Mounting a flat sample vertically requires extensive and laborious changes to the setup of the sample stack. When it is run in vertical mode, then usually with a block sample the beam passes through (rather than a flat one) which does not require these changes.
 
-Details on the setup:
-- The main area of interest is inside the blockhouse (beyond monitor 2)
+### Details on the setup:
+- The main area of interest is inside the blockhouse (beyond Monitor 2)
 - The beam enters the blockhouse at a natural (downward) angle of 2.3°
-- All jaws are adjustable in both height and angle. They want to be centered and perpendicular to the beam path as this allows the beam to be shaped more sharply. Each pair of jaws is slightly offset to avoid collisions.
+- All jaws are adjustable in both height and angle. They want to be centered and perpendicular to the beam path as this allows the beam to be shaped more sharply. Each pair of jaws (e.g. north & south) is slightly offset to avoid collisions.
 - The first set of polarizers consists of:
     - a frame overlap mirror (or FOM) designed to filter out noise in the form of slow neutrons from previous pulses
     - a current sheet which aligns the spin of all neutrons along the same axis
@@ -32,31 +30,62 @@ Details on the setup:
 
 ### The alignment process on POLREF
 
-The most important task by far while aligning the beamline is _scanning_, i.e. taking measurements of beam intensity at regular intervals within a range of values along an axis. This is performed multiple times for multiple axes for each beamline component individually, and takes up the bulk of the time needed to align the instrument. The alignment is fine-tuned iteratively to within a 5-10 micron level of precision.
+Vaguely, the process the alignment process the scientists followed was: 
+1. Aligning slit 1
+1. Roughly aligning slit 4 to check the detector is in the right place
+1. Go up the beamline, individually aligning slit 2, 3 and 4 to precision
+1. Go up the beamline, individually aligning the polarisers and sample
 
-Apart from the scan range / step size, each scan requires 3 elements: the axis to be scanned (e.g. slit 2 gap) and two monitors, one before and after the component in question, in order to scale the results. The result comes in form of a graph, in which the scientists will look for different things depending on the axis:
+The most important task by far while aligning the beamline is _scanning_, i.e. taking measurements of beam intensity at regular intervals within a range of values along an axis. This is performed multiple times for multiple axes for each beamline component individually, and takes up the bulk of the time needed to align the instrument. The alignment is fine-tuned iteratively to a very fine level of precision (within 5-10 microns). The exact order in which things are aligned can vary and a lot of it comes down to experience of the scientist, knowing which bits depend on what and which values are established to be correctly aligned.
+
+Apart from the scan range / step size, each scan requires 3 elements: the axis to be scanned (e.g. slit 2 gap) and two monitors, one before and after the component in question, in order to scale the results. The result comes in form of a graph, in which the scientists will look for different features depending on the axis.
 
 #### Slits
-- Scan for the zero point along the slit's vertical gap: this is the point where the graph for the intensity crosses the x axis (noise notwithstanding).
-- Center vertically: with a small slit, scan the height axis. This will produce a bell curve, the center point of which is the vertical center.
-- As above for the slit angle. The center of the bell curve is at a 90° angle.
+The goal for the slits is: centered and at a 90° angle with regards to the beam
+1. To be calibrate the actual point 0 for the vertical gap (as the jaws can overlap): Scan along the slits vgap (opening it gradually) and look for the point where the graph for the intensity crosses the x axis (noise notwithstanding).
+1. To be centered vertically: with a small slit, scan the vertical position axis. This will produce a bell curve, the center point of which is the vertical center.
+1. To be perpendicular to the beam: As 2. but for the phi axis. At the center of the bell curve, the slit is at a 90° angle.
 
-This is performed iteratively
+This is performed iteratively:
 - Per axis: first, a coarse scan will be performed to find the general shape of the graph, followed by a more precise scan of the area of interest
-- Per slit. For example, the vgap zero point of will be different if the slit was not at a 90° angle with regards to the beam initially, due to the slits being slightly offset. The _exact_ order in which things are aligned varies and a lot of it has to do with experience / judgement of the scientist.
+- Per slit, as these parameters affect each other. For example, the vgap zero point of will be different if the slit was not at a 90° angle with regards to the beam initially, due to the slits being slightly offset.
 
+#### Polarisers / Sample
+The goal for these components is to find the position where they are level and in the center of the beam (cutting the bottom half out). This is done by 
+- Scanning along the vertical position of the component to find the beam center
+- Scanning along the tilt axis. This will provide a parabolic intensity curve with an upwards bump in the bottom. The highest point of this bump is the level position.
+Again, this needs to be done iteratively. For example, if the vertical point in step 1 was found with a slightly tilted component, this point would be below the actual beam center
 
 #### Other tools
-- binary LEDs counting neutrons 
-- There is a laser mounted on the beamline to assist with alignment of components, however the final fine tuning is done with neutrons as the laser will not be 100% accurately tuned to the beam path.
+- There is a display of binary LEDs in the instrument cabin that show a live count of neutrons reaching the detector. The scientists use this to quickly assess the level of beam that is reaching the detector during scans.
+- There is a laser mounted on the beamline to assist with the alignment of components, however the final fine-tuning is done with the neutrons themselves as the laser will not be 100% accurately tuned to the beam path.
 
-### Requirements 1: Must-have
-- Top level views with high information density (POLREF dashboard, Motors table Level of detail, setpoints)
-- worried about drilling down many levels
-- Ability to scan blocks + visualise scan
-- ability to plot multiple blocks in logplotter
+### Requirements:
 
-### Requirements 2: Improvements
+The scientists have two kinds of requirements: The first kind are must-haves, i.e. 
 
-- generic scan command with multi axis support
-- live view (raw pixel data fine)
+#### Must-have:
+These are SECI features the scientists deem essential to control the beamline. _IBEX_ must be able to match these for them to consider making the switch:
+
+- Top level views with a high information density showing the state of the instrument at a glance. This is because it is hard to keep the state of the whole instrument in one's head, particularly for visiting users with no previous experience _POLREF_. This includes:
+    - A motors table that provides the richness of the one provided in _SECI_ regarding the level of detail of its diagnostics. The scientists expressed worry about having to drill down several levels into individual motors to find the information they need, which they deem an unacceptable troubleshooting approach.
+    - An instrument dashboard similar to the VI they currently use in SECI for this purpose [(screenshot)](placeholder). It should not be a problem to develop an OPI equivalent to this.
+    - There may be other VIs this applies to, need to check.
+- A logplotter that allows them to plot multiple blocks in the same graph.
+- The ability to scan blocks and pick out the required values from a resultant graph.
+
+### Improvements:
+
+These are features the scientists expressed a desire for that would make their lives easier:
+
+- A generic scan command with multi-axis support. Some of the axes they scan are composite axes (such as the `vgap` being a composite of `jaws_north` and `jaws_south`). This needs to account for peculiarities of the axes, for example the values of the south jaws axis are inverted.
+- A better way to pick values from the graphs. Currently this requires switching between multiple windows, for example to pick out the center of a scan from a bell curve the scientists have to:
+    1. Run the scan from the scripting window
+    1. Switch to the graph window.
+    1. Hover with their mouse over the starting point of the curve and press "x" to add a label with the x-position on top of the graph (note that this may be illegible e.g. if the graph goes across it)
+    1. Do the same for the end point of the curve
+    1. Switch to a calculator window, manually enter the values, calculate the difference etc. to find the center point
+    1. Switch back to the scripting window and set the result as a new center point.
+- The scientists envision a solution where in the graphing window, they can just pick the value they want or drag across it to select a range, which automatically gets fed back into the scripting window as a value.
+- The scientists suggested that there is a lot of scope for speeding up the scanning itself, citing for example arbitrary wait times in the `waitfor_move` command
+- Some sort of live view for the neutrons coming in provided by the DAE. They said they don't need anything fancy, just the raw pixel data would do.
