@@ -89,3 +89,4 @@ These are features the scientists expressed a desire for that would make their l
 - The scientists envision a solution where in the graphing window, they can just pick the value they want or drag across it to select a range, which automatically gets fed back into the scripting window as a value.
 - The scientists suggested that there is a lot of scope for speeding up the scanning itself, citing for example arbitrary wait times in the `waitfor_move` command
 - Some sort of live view for the neutrons coming in provided by the DAE. They said they don't need anything fancy, just the raw pixel data would do.
+- Sometimes when a Galil motor dies (e.g. when tripping a bumpstrip), the encoder is killed first leading to the position having slightly "jumped" when it comes back online, requiring re-alignment.
