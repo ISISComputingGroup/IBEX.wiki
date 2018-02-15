@@ -47,7 +47,7 @@ Apart from the scan range / step size, each scan requires 3 elements: the axis t
 
 ### Slits
 The goal for the slits is: centered and at a 90° angle with regards to the beam
-1. To be calibrate the actual point 0 for the vertical gap (as the jaws can overlap): Scan along the slits vgap (opening it gradually) and look for the point where the graph for the intensity crosses the x axis (noise notwithstanding).
+1. To calibrate to the actual point 0 for the vertical gap (as the jaws can overlap): Scan along the slits vgap (opening it gradually) and look for the point where the graph for the intensity crosses the x axis (noise notwithstanding).
 1. To be centered vertically: with a small slit, scan the vertical position axis. This will produce a bell curve, the center point of which is the vertical center.
 1. To be perpendicular to the beam: As 2. but for the phi axis. At the center of the bell curve, the slit is at a 90° angle.
 
