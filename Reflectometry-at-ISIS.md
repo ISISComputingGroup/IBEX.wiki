@@ -28,21 +28,33 @@ Details on the setup:
     - a reflection polarizer which filters out all spin-down neutrons. **Important to note:** the reflection polarizer introduces a slight angle to the beam that passes through, which all subsequent beamline equipment has to adhere to!
 - This is followed by a flipper which can be turned off or on depending on whether the user wants spin-up or spin-down neutrons at the sample point.
 - Everything past the sample point sits on a movable bench which is driven by 2 pairs of motors on the front/back corners of the bench in order to lift and angle it. Additionally the bench slides forwards and backwards as the detectors have to maintain a fixed distance to the sample. The pivot point of the bench is roughly 2/3rds of the way to the back of the bench. As such, motion calculations are fairly complex.
-- There is a laser mounted on the beamline to assist with alignment of components, however the final fine tuning is done with neutrons as the laser will not be 100% accurately tuned to the beam path.
+- Generally, beamline components on _POLREF_ do not need to move in a synchronized fashion as there is no risk of collision (in contrast to the more tightly packed _OFFSPEC_ for example). **Exception:** There is a beam guide installed on Slit 3 which may collide with the sample stack.
 
 ### The alignment process on POLREF
 
-The most important task by far while aligning the beamline is _scanning_, i.e. taking measurements of beam intensity at regular intervals within a range of values along an axis. The  This is performed multiple times for each beamline component and takes up the bulk of the time needed for alignment of the instrument. This is done to within a 5-10 micron level of precision.
+The most important task by far while aligning the beamline is _scanning_, i.e. taking measurements of beam intensity at regular intervals within a range of values along an axis. This is performed multiple times for multiple axes for each beamline component individually, and takes up the bulk of the time needed to align the instrument. The alignment is fine-tuned iteratively to within a 5-10 micron level of precision.
 
-Apart from the scan range / step size, each scan requires 3 elements: the axis to be scanned (e.g. slit 2 gap) and two monitors, one before and after the component in question, in order to scale the results.
+Apart from the scan range / step size, each scan requires 3 elements: the axis to be scanned (e.g. slit 2 gap) and two monitors, one before and after the component in question, in order to scale the results. The result comes in form of a graph, in which the scientists will look for different things depending on the axis:
 
-- Scanning, scanning, scanning
-- "rifle sight"
-- a lot of judgement involved
+#### Slits
+- Scan for the zero point along the slit's vertical gap: this is the point where the graph for the intensity crosses the x axis (noise notwithstanding).
+- Center vertically: with a small slit, scan the height axis. This will produce a bell curve, the center point of which is the vertical center.
+- As above for the slit angle. The center of the bell curve is at a 90° angle.
+
+This is performed iteratively
+- Per axis: first, a coarse scan will be performed to find the general shape of the graph, followed by a more precise scan of the area of interest
+- Per slit. For example, the vgap zero point of will be different if the slit was not at a 90° angle with regards to the beam initially, due to the slits being slightly offset. The _exact_ order in which things are aligned varies and a lot of it has to do with experience / judgement of the scientist.
+
+
+#### Other tools
+- binary LEDs counting neutrons 
+- There is a laser mounted on the beamline to assist with alignment of components, however the final fine tuning is done with neutrons as the laser will not be 100% accurately tuned to the beam path.
 
 ### Requirements 1: Must-have
 - Top level views with high information density (POLREF dashboard, Motors table Level of detail, setpoints)
+- worried about drilling down many levels
 - Ability to scan blocks + visualise scan
+- ability to plot multiple blocks in logplotter
 
 ### Requirements 2: Improvements
 
