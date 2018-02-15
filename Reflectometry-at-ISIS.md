@@ -67,7 +67,7 @@ Again, this needs to be done iteratively. For example, if the vertical point in 
 
 ## Requirements:
 
-The scientists have two kinds of requirements: The first kind are must-haves, i.e. 
+The scientists have two kinds of requirements: 
 
 ### Must-have:
 These are SECI features the scientists deem essential to control the beamline. _IBEX_ must be able to match these for them to consider making the switch:
