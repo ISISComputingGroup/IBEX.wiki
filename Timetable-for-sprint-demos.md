@@ -12,14 +12,14 @@ EMMA                       | Dom                   |
 ENGINX                     | Adrian                | 
 HRPD                       |                       | 
 IMAT                       |                       | 
-IRIS                       |                       |
+IRIS                       | Thomas                |
 LARMOR                     | Dom                   | 
-MERLIN                     |                       | 
+MERLIN                     | Thomas                | 
 MUONFE                     |                       | 
 POLARIS                    | Adrian                | 
 RIKENFE                    | Not needed            | Not needed
 SANDALS                    | Dom                   | 
-VESUVIO                    |                       | 
+VESUVIO                    | Thomas                | 
 ZOOM                       | Adrian                | 
 
 
