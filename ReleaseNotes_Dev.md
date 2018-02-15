@@ -27,6 +27,7 @@
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2893) | Minor | Add Oxford Instruments ILM 200 series |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
+| [#2929](https://github.com/ISISComputingGroup/IBEX/issues/2929) | Patch | Fixed EMMA-A webdashboard |
 
 Change Types: 
 
