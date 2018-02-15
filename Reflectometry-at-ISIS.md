@@ -83,7 +83,7 @@ These are SECI features the scientists deem essential to control the beamline. _
 
 These are features the scientists expressed a desire for that would make their lives easier:
 
-- A generic scan command with multi-axis support. Some of the axes they scan are composite axes (such as the `vgap` being a composite of `jaws_north` and `jaws_south`). This needs to account for peculiarities of the axes, for example the values of the south jaws axis are inverted. Their current solution are custom VIs that convert composite axes 
+- A generic scan command with multi-axis support. Some of the axes they scan are composite axes (such as the `vgap` being a composite of `jaws_north` and `jaws_south`). This needs to account for peculiarities of the axes, for example the values of the south jaws axis are inverted. Their current solution are custom VIs that convert between a composite axis and the underlying single axes. 
 - A better way to pick values from the graphs. Currently this requires switching between multiple windows, for example to pick out the center of a scan from a bell curve the scientists have to:
     1. Run the scan from the scripting window
     1. Switch to the graph window.
@@ -91,8 +91,8 @@ These are features the scientists expressed a desire for that would make their l
     1. Do the same for the end point of the curve
     1. Switch to a calculator window, manually enter the values, calculate the difference etc. to find the center point
     1. Switch back to the scripting window and set the result as a new center point.
-- The scientists envision a solution where in the graphing window, they can just pick the value they want or drag across it to select a range, which automatically gets fed back into the scripting window as a value.
+- The scientists envision a solution where in the graphing window, they can just pick the value they want or drag across it to select a range, so that the values are automatically fed back into the scripting window.
 - The scientists suggested that there is a lot of scope for speeding up the scanning itself, citing for example arbitrary wait times in the `waitfor_move` command
 - Some sort of live view for the neutrons coming in provided by the DAE. They said they don't need anything fancy, just the raw pixel data would do.
-- Sometimes when a Galil motor dies (e.g. when tripping a bumpstrip), the encoder is killed first leading to the position having slightly "jumped" when it comes back online, requiring re-alignment.
+- Occasionally, when a Galil motor dies (e.g. when tripping a bumpstrip), the encoder is killed first leading to the position having slightly "jumped" when it comes back online, requiring re-alignment.
 - Support for continuous scanning (rather than scanning in steps). The scientists say there are many factors that make this extremely complex to implement, but it is what they would like to see at some point in the future.
