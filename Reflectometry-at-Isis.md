@@ -1,7 +1,5 @@
 _work in progress_
 
-# Reflectometry at ISIS
-
 _For an introduction to Reflectometry, see [this document](placeholder). It was written for the Mantid team in the context of data reduction but contains a good, brief introduction to the fundamentals of the technique as well as information on some of the differences between the various ISIS reflectometers._
 
 Reflectometry is a technique where you shoot a beam at a flat sample at an angle and study the reflected neutron beam to gather insights about the properties of the surface or boundary between media. There are currently 5 reflectometry instruments at ISIS (in order of increasing complexity): _CRISP_, _INTER_, _SURF_, _POLREF_ and _OFFSPEC_. The basic setup of a reflectometry experiment is as follows:
