@@ -3,6 +3,7 @@ _For an introduction to Reflectometry, see [this document](instruments/Mantid_re
 Reflectometry is a technique where you shoot a beam at a flat sample at an angle and study the reflected neutron beam to gather insights about the properties of the surface or boundary between media. There are currently 5 reflectometry instruments at ISIS (in order of increasing complexity): _CRISP_, _INTER_, _SURF_, _POLREF_ and _OFFSPEC_. The basic setup of a reflectometry experiment is as follows:
 
 ![Setup of a reflectometry experiment](instruments/reflectometry_basic.jpg)
+
 With an incident angle of θ on the sample, detectors need to be at 2θ relative to the incident beam. Detectors on the beamlines move around to coincide with the angle of the sample. At this time, _CRISP_, _INTER_ and _SURF_ use point detectors while _POLREF_ and _OFFSPEC_ use 1D (linear) detectors. 2D (area) detectors are planned for the future. 
 
 Some of the instruments contain additional equipment:
@@ -11,7 +12,8 @@ Some of the instruments contain additional equipment:
 
 ## POLREF Overview
 
-(diagram from slides or make own)
+![Sketch of POLREF](instruments/POLREF_sketch.png)
+
 _POLREF_ can be run in polarized or non-polarized mode. Furthermore, it can be run in horizontal or vertical mode. This refers to the _sample_ orientation, i.e. the _detector_ would be in vertical / horizontal mode respectively. If in horizontal mode, the detector moves up and down to coincide with the angle of the sample. If in vertical mode, the bench the detector is mounted on slides around the sample area on a circular path.
 
 Most of the time, the instrument is run in polarized and horizontal mode. Mounting a flat sample vertically requires extensive and laborious changes to the setup of the sample stack. When it is run in vertical mode, then usually with a block sample the beam passes through (rather than a flat one) which does not require these changes.
@@ -69,7 +71,7 @@ These are SECI features the scientists deem essential to control the beamline. _
 
 - Top level views with a high information density showing the state of the instrument at a glance. This is because it is hard to keep the state of the whole instrument in one's head, particularly for visiting users with no previous experience _POLREF_. This includes:
     - A motors table that provides the richness of the one provided in _SECI_ regarding the level of detail of its diagnostics. The scientists expressed worry about having to drill down several levels into individual motors to find the information they need, which they deem an unacceptable troubleshooting approach.
-    - An instrument dashboard similar to the VI they currently use in SECI for this purpose [(screenshot)](placeholder). It should not be a problem to develop an OPI equivalent to this.
+    - An instrument dashboard similar to the VI they currently use in SECI for this purpose [(screenshot)](instrument/POLREFFrontPanelSECI.jpg). It should not be a problem to develop an OPI equivalent to this.
     - There may be other VIs this applies to, need to check.
 - A logplotter that allows them to plot multiple blocks in the same graph.
 - The ability to scan blocks and pick out the required values from a resultant graph.
