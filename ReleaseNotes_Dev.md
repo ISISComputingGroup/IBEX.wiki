@@ -25,7 +25,6 @@
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
-| [#2929](https://github.com/ISISComputingGroup/IBEX/issues/2929) | Patch | Fixed EMMA-A webdashboard |
 
 Change Types: 
 
@@ -130,6 +129,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2694](https://github.com/ISISComputingGroup/IBEX/issues/2694) | Minor | Modify web dashboard style |
+| [#2929](https://github.com/ISISComputingGroup/IBEX/issues/2929) | Patch | Fixed EMMA-A webdashboard |
 
 Change Types: 
 
