@@ -74,7 +74,7 @@ These are SECI features the scientists deem essential to control the beamline. _
 
 - Top level views with a high information density showing the state of the instrument at a glance. This is because it is hard to keep the state of the whole instrument in one's head, particularly for visiting users with no previous experience _POLREF_. This includes:
     - A motors table that provides the richness of the one provided in _SECI_ regarding the level of detail of its diagnostics. The scientists expressed worry about having to drill down several levels into individual motors to find the information they need, which they deem an unacceptable troubleshooting approach.
-    - An instrument dashboard similar to the VI they currently use in SECI for this purpose [(screenshot)](instrument/POLREFFrontPanelSECI.jpg). It should not be a problem to develop an OPI equivalent to this.
+    - An instrument dashboard similar to the VI they currently use in SECI for this purpose [(screenshot)](instruments/POLREFFrontPanelSECI.jpg). It should not be a problem to develop an OPI equivalent to this.
     - There may be other VIs this applies to, need to check.
 - A logplotter that allows them to plot multiple blocks in the same graph.
 - The ability to scan blocks and pick out the required values from a resultant graph.
