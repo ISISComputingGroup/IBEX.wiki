@@ -7,20 +7,20 @@ We'd like to enhance our user testing. Ask whether instrument scientists would b
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
-ALF                        |                       | 
-EMMA                       | Dom                   | 
-ENGINX                     | Adrian                | 
-HRPD                       |                       | 
-IMAT                       | Freddie               | 
-IRIS                       | Thomas                |
-LARMOR                     | Dom                   | 
-MERLIN                     | Thomas                | 
-MUONFE                     | Freddie               | 
-POLARIS                    | Adrian                | 
+ALF                        | John, Eilidh          | 
+EMMA                       | John, David           | 
+ENGINX                     | Adrian, Aidan         | 
+HRPD                       | Tom, Eilidh           | 
+IMAT                       | Freddie, Kathryn      | 
+IRIS                       | Tom, David            |
+LARMOR                     | Dom, Kathryn          | 
+MERLIN                     | Thomas, Aidan         | 
+MUONFE                     | Freddie, Aidan        | 
+POLARIS                    | Adrian, Eilidh        | 
 RIKENFE                    | Not needed            | Not needed
-SANDALS                    | Dom                   | 
-VESUVIO                    | Thomas                | 
-ZOOM                       | Adrian                | 
+SANDALS                    | Dom, Gareth           | 
+VESUVIO                    | Thomas, Gareth        | 
+ZOOM                       | John, Kathryn         | 
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
