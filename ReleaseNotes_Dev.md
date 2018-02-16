@@ -23,7 +23,6 @@
 | [#2138](https://github.com/ISISComputingGroup/IBEX/issues/2138) | Minor | Added GEM beamscraper jaws |
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
-| [#2859](https://github.com/ISISComputingGroup/IBEX/issues/2859) | Minor | Add GEM jaws manager screen |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2893) | Minor | Add Oxford Instruments ILM 200 series |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
@@ -93,6 +92,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2831](https://github.com/ISISComputingGroup/IBEX/issues/2831) | Minor | Galil no longer autosaves if given the wrong macros |
 | [#2943](https://github.com/ISISComputingGroup/IBEX/issues/2943) | Patch | Make MK3 chopper reconnect in more cases |
 | [#2759](https://github.com/ISISComputingGroup/IBEX/issues/2759) | Minor | IOC for MAPS fermi chopper |
+| [#2859](https://github.com/ISISComputingGroup/IBEX/issues/2859) | Minor | Add GEM jaws manager screen |
 
 ### UI
 
