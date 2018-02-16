@@ -92,6 +92,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840) | Minor | Add extra controls to Mercury iTC |
 | [#2831](https://github.com/ISISComputingGroup/IBEX/issues/2831) | Minor | Galil no longer autosaves if given the wrong macros |
 | [#2943](https://github.com/ISISComputingGroup/IBEX/issues/2943) | Patch | Make MK3 chopper reconnect in more cases |
+| [#2759](https://github.com/ISISComputingGroup/IBEX/issues/2759) | Minor | IOC for MAPS fermi chopper |
 
 ### UI
 
