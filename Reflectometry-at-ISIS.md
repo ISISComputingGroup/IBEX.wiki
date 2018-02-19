@@ -4,7 +4,7 @@ Reflectometry is a technique where you shoot a beam at a flat sample at an angle
 
 ![Setup of a reflectometry experiment](instruments/reflectometry_basic.jpg)
 
-With an incident angle of θ on the sample, detectors need to be at 2θ relative to the incident beam. Detectors on the beamlines move around to coincide with the angle of the sample. At this time, _CRISP_, _INTER_ and _SURF_ use point detectors while _POLREF_ and _OFFSPEC_ use 1D (linear) detectors. 2D (area) detectors are planned for the future. 
+With an incident angle of `θ` on the sample, detectors need to be at `2θ` relative to the incident beam. Detectors on the beamlines move around to coincide with the angle of the sample. At this time, _CRISP_, _INTER_ and _SURF_ use point detectors while _POLREF_ and _OFFSPEC_ use 1D (linear) detectors. 2D (area) detectors are planned for the future. 
 
 Some of the instruments contain additional equipment:
 * Non-polarizing supermirrors: _SURF_ and _INTER_ are optimized for liquid samples, which cannot be angled. Instead, these instruments are equipped with supermirrors to change the angle of the incident beam.
