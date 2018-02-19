@@ -57,6 +57,7 @@ A | [POLARIS](POLARIS-Instrument-Details)           | [4.2.0](Release-Notes-v4.2
 A | SELAB | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930)  |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) |
 A | [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) |
+A | [GEM](GEM-Instrument-Details)             | EPICS Clean Build 1791 | None |
  **Test**                 |||
 . | DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
 . | NDXTEST1                 | Unknown | config not pushed to git |
@@ -69,7 +70,6 @@ A | [SANDALS](SANDALS-Instrument-Details)             | [4.2.0](Release-Notes-v4
 1 |[MAPS](MAPS-Instrument-Details) | *running mini-inst IBEX* for the FZJ DD FERMI CHOPPER IOC currently running [4.1.0](Release-Notes-v4.1.0) |
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
-. | [GEM](GEM-Instrument-Details)             | *not currently running IBEX* | None |
 . | [OSIRIS](OSIRIS-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
 . | [POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
