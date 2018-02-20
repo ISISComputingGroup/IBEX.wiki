@@ -20,7 +20,7 @@ POLARIS                    | Adrian, Eilidh        |
 RIKENFE                    | Not needed            | Not needed
 SANDALS                    | Dom, Gareth           | 
 VESUVIO                    | Thomas, Gareth        | 
-ZOOM                       | John, Kathryn         | 
+ZOOM                       | John, Kathryn         | 14:00, 28/2/18
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
