@@ -9,14 +9,14 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        | John, Eilidh          | 
 EMMA                       | John, David           | 
-ENGINX                     | Adrian, Aidan         | 
+ENGINX                     | Adrian, Aidan         |  15:00, 28/2/18
 HRPD                       | Tom, Eilidh           | 
 IMAT                       | Freddie, Kathryn      | 
 IRIS                       | Tom, David            |
 LARMOR                     | Dom, Kathryn          | 
 MERLIN                     | Thomas, Aidan         | 
 MUONFE                     | Freddie, Aidan        | 
-POLARIS                    | Adrian, Eilidh        | 
+POLARIS                    | Adrian, Eilidh        | 14:00, 27/2/18
 RIKENFE                    | Not needed            | Not needed
 SANDALS                    | Dom, Gareth           | 
 VESUVIO                    | Thomas, Gareth        | 
