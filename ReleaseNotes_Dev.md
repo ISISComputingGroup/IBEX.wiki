@@ -22,7 +22,7 @@
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
-| [#2828](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Adjustments to GEM Oscillating Radial Collimator following commissioning |
+| [#2808](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Adjustments to GEM Oscillating Radial Collimator following commissioning |
 
 Change Types: 
 
