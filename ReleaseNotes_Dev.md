@@ -117,6 +117,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#2836](https://github.com/ISISComputingGroup/IBEX/issues/2836) | Minor | add additional serial port diagnostics |
 | [#2813](https://github.com/ISISComputingGroup/IBEX/issues/2813) | Minor | Add riken changeover logic (COORD IOC) |
+| [#2980](https://github.com/ISISComputingGroup/IBEX/issues/2980) | Patch | Remove excess git logging from blockserver |
 
 ### Development process
 
