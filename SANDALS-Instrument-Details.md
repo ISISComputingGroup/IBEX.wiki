@@ -84,7 +84,7 @@ The [SANDALS sample changer](http://www.facilities.rl.ac.uk/isis/computing/ICPdi
 May need to create a custom stream-driver to handle this device.
 NIMROD has the same type of sample changer but, in this case, is controlled by a Galil.
 
-The SM300 that the sample changer uses has had [issues](https://github.com/ISISComputingGroup/IBEX/issues/2992) in the past if software flow control is enabled. The SM300 communicates with non-ascii characters. If mistimed or misinterpreted, these can interrupt traffic with the device. Flow control has been disabled in the associated (https://github.com/ISISComputingGroup/EPICS-ioc/pull/237)[pull request]
+The SM300 that the sample changer uses has had [issues](https://github.com/ISISComputingGroup/IBEX/issues/2992) in the past if software flow control is enabled. The SM300 communicates with non-ascii characters. If mistimed or misinterpreted, these can interrupt traffic with the device. Flow control has been disabled in the associated [pull request](https://github.com/ISISComputingGroup/EPICS-ioc/pull/237).
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Bath #####
