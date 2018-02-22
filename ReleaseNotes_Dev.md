@@ -18,7 +18,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
@@ -99,6 +98,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2948](https://github.com/ISISComputingGroup/IBEX/issues/2948) | Patch | Fixed DAE Tables displayed in IBEX client going out of sync |
+| [#1575](https://github.com/ISISComputingGroup/IBEX/issues/1575) | Patch | Add extra logging output on failure to load synoptic |
 
 ### Interfaces
 
