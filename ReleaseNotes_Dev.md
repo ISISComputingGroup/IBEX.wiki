@@ -22,7 +22,6 @@
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
-| [#2808](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Adjustments to GEM Oscillating Radial Collimator following commissioning |
 
 Change Types: 
 
@@ -93,6 +92,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2951](https://github.com/ISISComputingGroup/IBEX/issues/2951) | Patch | MERLIN Fermi chopper comms patch |
 | [#2138](https://github.com/ISISComputingGroup/IBEX/issues/2138) | Minor | Added GEM beamscraper jaws |
 | [#2828](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Add IOC for Triton dilution fridge |
+| [#2808](https://github.com/ISISComputingGroup/IBEX/issues/2828) | Minor | Adjustments to GEM Oscillating Radial Collimator following commissioning |
 
 ### UI
 
