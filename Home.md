@@ -84,6 +84,7 @@ A | [GEM](GEM-Instrument-Details)             | EPICS Clean Build 1791 and Clien
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V4.3.0  | 22-02-2018 | [`34df0d0`](https://github.com/ISISComputingGroup/EPICS/tree/Release_4.3.0) | [`8b0cd78`](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_4.3.0) | [`cdf18bc`](https://github.com/ISISComputingGroup/genie_python/tree/Release_4.3.0)   | [Release Notes v4.3.0](Release-Notes-v4.3.0) | 
 | V4.2.0  | 24-01-2018 | [`761d297c`](https://github.com/ISISComputingGroup/EPICS/tree/v4.2.0) | [`5d54efbf`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.2.0) | [`170d4a4a`](https://github.com/ISISComputingGroup/genie_python/tree/v4.2.0)   | [Release Notes v4.2.0](Release-Notes-v4.2.0) | 
 | V4.2.0 RC  | 24-01-2018 | [`2b8747c`](https://github.com/ISISComputingGroup/EPICS/tree/v4.2.0_RC) | [`7589f76`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.2.0RC) | [`170d4a4a`](https://github.com/ISISComputingGroup/genie_python/tree/v4.2.0)   | [Release Notes v4.2.0](Release-Notes-v4.2.0) | 
 | V4.1.0 RC1 | 10-10-2017 | [`f9f7726`](https://github.com/ISISComputingGroup/EPICS/tree/V4.1.0) | [`7d85726`](https://github.com/ISISComputingGroup/ibex_gui/tree/V4.1.0) | [`99c005f`](https://github.com/ISISComputingGroup/genie_python/tree/V4.1.0)  | [Release Notes v4.1.0](Release-Notes-v4.1.0) | 
