@@ -102,7 +102,7 @@ The IBEX status board that is visible on the big screen in the office currently 
 * Is NICOS running?
 * Is the dataweb running?
 * What percentage of the blocks are disconnected/alarmed?
-* Use one of the Raspberry Pi's in the office to drive it (instead of the screen's built in browser)
+* Use a Raspberry Pi from the office to drive it (instead of the screen's built in browser)
 
 Suitable project for graduate/apprentice placements.
 
