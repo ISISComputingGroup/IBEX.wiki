@@ -22,6 +22,7 @@
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
+| [#2939](https://github.com/ISISComputingGroup/IBEX/issues/2939) | Minor | Add a script for installing a release on a new instrument |
 
 Change Types: 
 
