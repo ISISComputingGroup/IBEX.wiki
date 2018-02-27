@@ -1,7 +1,11 @@
 # Dependencies
 
-- MySQL 5.7.21
-- JRE 1.8.0 update 161
+what | version | where | last updated/checked
+---- | ------- | ----- | --------------------
+MySQL | 5.7.21 | system | 	24-01-2018
+Java JRE | 1.8.0 update 161 | system | 	24-01-2018
+ActiveMQ | 5.10.0 | EPICS\ISIS\ActiveMQ | out of date
+EPICS | 3.15.5 | EPICS\base | ?
 
 # Changes in software but still on a branch
 
