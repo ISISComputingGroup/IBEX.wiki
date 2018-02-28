@@ -110,6 +110,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2939](https://github.com/ISISComputingGroup/IBEX/issues/2939) | Minor | Add a script for installing a release on a new instrument |
 
 ### Other
 
