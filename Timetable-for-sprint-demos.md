@@ -13,12 +13,12 @@ ENGINX                     | Adrian, Aidan         |  15:00, 28/2/18
 HRPD                       | Tom, Eilidh           | 
 IMAT                       | Freddie, Kathryn      | 
 IRIS                       | Tom, David            |
-LARMOR                     | Dom, Kathryn          | 
+LARMOR                     | Dom, Kathryn          | 11:00, 14/3/18
 MERLIN                     | Thomas, Aidan         | 
 MUONFE                     | Freddie, Aidan        | 
 POLARIS                    | Adrian, Eilidh        | 14:00, 27/2/18
 RIKENFE                    | Not needed            | Not needed
-SANDALS                    | Dom, Gareth           | 
+SANDALS                    | Dom, Gareth           | 15:00, 22/3/18
 VESUVIO                    | Thomas, Gareth        | 
 ZOOM                       | John, Kathryn         | 14:00, 28/2/18
 
