@@ -27,7 +27,7 @@ genie_python_3 packages | various | genie_python\package_builder\build_python_3.
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
-
+| [#2538](https://github.com/ISISComputingGroup/IBEX/issues/2538) | Minor | Show the NICOS output in the IBEX GUI |
 
 Change Types: 
 
