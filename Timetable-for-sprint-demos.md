@@ -14,7 +14,7 @@ HRPD                       | Tom, Eilidh           |
 IMAT                       | Freddie, Kathryn      | 
 IRIS                       | Tom, David            |
 LARMOR                     | Dom, Kathryn          | 11:00, 14/3/18
-MERLIN                     | Thomas, Aidan         | 
+MERLIN                     | Thomas, Aidan         | 15:30, 05/3/18
 MUONFE                     | Freddie, Aidan        | 
 POLARIS                    | Adrian, Eilidh        | 14:00, 27/2/18
 RIKENFE                    | Not needed            | Not needed
