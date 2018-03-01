@@ -25,7 +25,6 @@ genie_python_3 packages | various | genie_python\package_builder\build_python_3.
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
-| [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2538](https://github.com/ISISComputingGroup/IBEX/issues/2538) | Minor | Show the NICOS output in the IBEX GUI |
 
@@ -85,6 +84,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2992](https://github.com/ISISComputingGroup/IBEX/issues/2992) | Minor | Fix SANDALS SM300 (no flow control). |
+| [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 
 ### UI
 
@@ -111,6 +111,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2939](https://github.com/ISISComputingGroup/IBEX/issues/2939) | Minor | Add a script for installing a release on a new instrument |
+| [#2870](https://github.com/ISISComputingGroup/IBEX/issues/2870) | Minor | Add tests for motion set points |
 
 ### Other
 
