@@ -11,7 +11,7 @@ ALF                        | John, Eilidh          | 10:30, 28/2/18
 EMMA                       | John, David           | 
 ENGINX                     | Adrian, Aidan         |  15:00, 28/2/18
 HRPD                       | Tom, Eilidh           | 
-IMAT                       | Freddie, Kathryn      | 
+IMAT                       | Freddie, Kathryn      | 13:30, 08/3/18
 IRIS                       | Tom, David            |
 LARMOR                     | Dom, Kathryn          | 11:00, 14/3/18
 MERLIN                     | Thomas, Aidan         | 15:30, 05/3/18
