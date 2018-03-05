@@ -79,6 +79,7 @@ These are SECI features the scientists deem essential to control the beamline. _
 - The ability to set multiple setpoints for each component depending on the instrument mode (polarised, unpolarised, disabled) so users can easily switch between these via the front panel (see screenshot above).
 - A logplotter that allows them to plot multiple blocks in the same graph.
 - The ability to scan blocks and pick out the required values from a resultant graph.
+- In order to save time, users will often scan an axis and cut the run of the script short once they have enough information. Users should be able to stop a script midway without losing the collected data.
 
 ### Improvements:
 
@@ -97,3 +98,4 @@ These are features the scientists expressed a desire for that would make their l
 - Some sort of live view for the neutrons coming in provided by the DAE. They said they don't need anything fancy, just the raw pixel data would do.
 - Occasionally, when a Galil motor dies (e.g. when tripping a bumpstrip), the encoder is killed first leading to the position having slightly "jumped" when it comes back online, requiring re-alignment.
 - Support for continuous scanning (rather than scanning in steps). The scientists say there are many factors that make this extremely complex to implement, but it is what they would like to see at some point in the future.
+- Users often use the rich journal viewer application to check different variables against each other at a given timestamp, or to detect transients (drifts etc.). Since we want to cut down on the number of windows the user has to manage, we should think about the level of functionality our in-application journal viewer should provide.
