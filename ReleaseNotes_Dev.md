@@ -27,7 +27,6 @@ genie_python_3 packages | various | genie_python\package_builder\build_python_3.
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2538](https://github.com/ISISComputingGroup/IBEX/issues/2538) | Minor | Show the NICOS output in the IBEX GUI |
-| [#2990](https://github.com/ISISComputingGroup/IBEX/issues/2990) | Minor | Windows control characters in `genie_python` paths no longer prevent DAE tables from loading |
 | [#2905](https://github.com/ISISComputingGroup/IBEX/issues/2905) | Minor | Put journal viewer data into tabular form |
 
 Change Types: 
@@ -119,6 +118,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2990](https://github.com/ISISComputingGroup/IBEX/issues/2990) | Minor | Windows control characters in `genie_python` paths no longer prevent DAE tables from loading |
 
 Change Types: 
 
