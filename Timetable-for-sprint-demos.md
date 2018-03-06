@@ -19,7 +19,7 @@ MUONFE                     | Freddie, Aidan        |
 POLARIS                    | Adrian, Eilidh        | 14:00, 27/2/18
 RIKENFE                    | Not needed            | Not needed
 SANDALS                    | Dom, Gareth           | 15:00, 22/3/18
-VESUVIO                    | Thomas, Gareth        | 
+VESUVIO                    | Thomas, Gareth        | Scientists not available
 ZOOM                       | John, Kathryn         | 14:00, 28/2/18
 
 
