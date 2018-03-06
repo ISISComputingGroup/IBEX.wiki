@@ -28,6 +28,7 @@ genie_python_3 packages | various | genie_python\package_builder\build_python_3.
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2538](https://github.com/ISISComputingGroup/IBEX/issues/2538) | Minor | Show the NICOS output in the IBEX GUI |
 | [#2990](https://github.com/ISISComputingGroup/IBEX/issues/2990) | Minor | Windows control characters in `genie_python` paths no longer prevent DAE tables from loading |
+| [#2905](https://github.com/ISISComputingGroup/IBEX/issues/2905) | Minor | Put journal viewer data into tabular form |
 
 Change Types: 
 
