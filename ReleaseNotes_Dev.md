@@ -30,6 +30,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2538](https://github.com/ISISComputingGroup/IBEX/issues/2538) | Minor | Show the NICOS output in the IBEX GUI |
 | [#2905](https://github.com/ISISComputingGroup/IBEX/issues/2905) | Minor | Put journal viewer data into tabular form |
+| [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 
 Change Types: 
 
