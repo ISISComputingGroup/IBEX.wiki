@@ -109,6 +109,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2971](https://github.com/ISISComputingGroup/IBEX/issues/2971) | Patch | Fix disconnected monitor blocks |
 
 ### Development process
 
