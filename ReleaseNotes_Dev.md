@@ -31,6 +31,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2905](https://github.com/ISISComputingGroup/IBEX/issues/2905) | Minor | Put journal viewer data into tabular form |
 | [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
+| [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
 
 Change Types: 
 
