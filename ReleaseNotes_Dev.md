@@ -33,6 +33,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2542) | Minor | Can send pause/resume/stop commands to NICOS from GUI |
+| [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where macro values were appearing when they shouldn't. |
 
 Change Types: 
 
