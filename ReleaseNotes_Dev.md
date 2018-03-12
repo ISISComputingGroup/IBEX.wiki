@@ -34,6 +34,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2542) | Minor | Can send pause/resume/stop commands to NICOS from GUI |
 | [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where macro values were appearing when they shouldn't. |
+| [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
 
 Change Types: 
 
