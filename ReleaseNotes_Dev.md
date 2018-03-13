@@ -32,9 +32,9 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
-| [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2542) | Minor | Can send pause/resume/stop commands to NICOS from GUI |
 | [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where macro values were appearing when they shouldn't. |
 | [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
+| [#2889](https://github.com/ISISComputingGroup/IBEX/issues/2889) | Patch | Display units in log plotter perspective. |
 
 Change Types: 
 
@@ -88,6 +88,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
 | [#2905](https://github.com/ISISComputingGroup/IBEX/issues/2905) | Minor | Put journal viewer data into tabular form |
 | [#2541](https://github.com/ISISComputingGroup/IBEX/issues/2541) | Minor | Show the NICOS output in the IBEX GUI |
+| [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2542) | Minor | Can send pause/resume/stop commands to NICOS from GUI |
 
 ### Devices
 
