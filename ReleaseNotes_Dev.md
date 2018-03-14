@@ -32,7 +32,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
-| [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where IOC macro values were appearing in the GUI when they shouldn't. |
 | [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
 | [#2889](https://github.com/ISISComputingGroup/IBEX/issues/2889) | Patch | Display units in log plotter perspective. |
 
@@ -101,6 +100,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where IOC macro values were appearing in the GUI when they shouldn't. |
 
 ### Interfaces
 
