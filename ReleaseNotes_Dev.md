@@ -34,6 +34,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
 | [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005) | Minor | Add third KEPCO IOC |
 | [#3003](https://github.com/ISISComputingGroup/IBEX/issues/3003) | Minor | Add IP macro to HVCAEN |
+| [#2838](https://github.com/ISISComputingGroup/IBEX/issues/2838) | Minor | Individual interlocks for danfysiks |
 
 Change Types: 
 
