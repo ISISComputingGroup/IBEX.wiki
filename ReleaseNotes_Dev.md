@@ -26,7 +26,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
@@ -129,6 +128,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2939](https://github.com/ISISComputingGroup/IBEX/issues/2939) | Minor | Add a script for installing a release on a new instrument |
 | [#2870](https://github.com/ISISComputingGroup/IBEX/issues/2870) | Minor | Add tests for motion set points |
 | [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
+| [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 
 ### Other
 
