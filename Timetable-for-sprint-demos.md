@@ -8,7 +8,7 @@ We'd like to enhance our user testing. Ask whether instrument scientists would b
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 ALF                        | John, Eilidh          | 10:30, 28/2/18
-EMMA                       | John, David           | 
+EMMA                       | John, David           | 10:30, 22/3/18
 ENGINX                     | Adrian, Aidan         | 15:00, 28/2/18
 HRPD                       | Tom, Eilidh           | 10:30, 14/3/18
 IMAT                       | Freddie, Kathryn      | 13:30, 08/3/18
