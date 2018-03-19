@@ -30,6 +30,10 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#3003](https://github.com/ISISComputingGroup/IBEX/issues/3003) | Minor | Add IP macro to HVCAEN |
 | [#2838](https://github.com/ISISComputingGroup/IBEX/issues/2838) | Minor | Individual interlocks for danfysiks |
+| [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
+| [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
+| [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
+| [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 
 Change Types: 
 
