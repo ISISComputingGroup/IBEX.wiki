@@ -28,8 +28,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
-| [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
-| [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
 | [#3003](https://github.com/ISISComputingGroup/IBEX/issues/3003) | Minor | Add IP macro to HVCAEN |
 | [#2838](https://github.com/ISISComputingGroup/IBEX/issues/2838) | Minor | Individual interlocks for danfysiks |
 
@@ -103,6 +101,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where IOC macro values were appearing in the GUI when they shouldn't. |
 | [#2889](https://github.com/ISISComputingGroup/IBEX/issues/2889) | Patch | Display units in log plotter perspective. |
+| [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
 
 ### Interfaces
 
@@ -135,6 +134,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2990](https://github.com/ISISComputingGroup/IBEX/issues/2990) | Minor | Windows control characters in `genie_python` paths no longer prevent DAE tables from loading |
+| [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
+
 
 Change Types: 
 
