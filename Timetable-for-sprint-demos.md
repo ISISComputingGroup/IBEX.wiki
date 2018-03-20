@@ -12,7 +12,7 @@ EMMA                       | John, David           | 10:30, 22/3/18
 ENGINX                     | Adrian, Aidan         | 15:00, 28/2/18
 HRPD                       | Tom, Eilidh           | 10:30, 14/3/18
 IMAT                       | Freddie, Kathryn      | 13:30, 08/3/18
-IRIS                       | Tom, David            |
+IRIS                       | Tom, David            | 11:00, 29/03/18
 LARMOR                     | Dom, Kathryn          | 11:00, 14/3/18
 MERLIN                     | Thomas, Aidan         | 15:30, 05/3/18
 MUONFE                     | Freddie, Aidan        | 
