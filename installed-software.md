@@ -14,3 +14,4 @@ ENGINX	| 5.7.17
 NDWRENO | 5.7.20
 MAPS	| 5.7.17
 GEM	| 5.7.21
+NDW1032 (squish) | 5.7.17
