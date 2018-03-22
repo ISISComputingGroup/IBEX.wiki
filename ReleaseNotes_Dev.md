@@ -33,6 +33,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
+| [#2646](https://github.com/ISISComputingGroup/IBEX/issues/2646) | Minor | Eurotherm OPI: Prevent autofocus on toggle ramp button |
 
 Change Types: 
 
