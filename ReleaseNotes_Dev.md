@@ -32,7 +32,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
-| [#2646](https://github.com/ISISComputingGroup/IBEX/issues/2646) | Minor | Eurotherm OPI: Prevent autofocus on toggle ramp button |
 
 Change Types: 
 
@@ -107,6 +106,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where IOC macro values were appearing in the GUI when they shouldn't. |
 | [#2889](https://github.com/ISISComputingGroup/IBEX/issues/2889) | Patch | Display units in log plotter perspective. |
 | [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
+| [#2646](https://github.com/ISISComputingGroup/IBEX/issues/2646) | Minor | Eurotherm OPI: Prevent autofocus on toggle ramp button |
 
 ### Interfaces
 
