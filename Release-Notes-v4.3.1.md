@@ -34,6 +34,9 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005) | Minor | Add third KEPCO IOC |
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2642](https://github.com/ISISComputingGroup/IBEX/issues/2642) | Minor | Add Gamry |
+| [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915) | Minor | Create Triton IOC |
+| [#2943](https://github.com/ISISComputingGroup/IBEX/issues/2943) | Minor | MK3Chopper communication reconnect |
+| [#3037](https://github.com/ISISComputingGroup/IBEX/issues/3037) | Minor | BKHOFF non integer steps sent |
 
 ### UI
 
@@ -59,6 +62,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2971](https://github.com/ISISComputingGroup/IBEX/issues/2971) | Patch | Fix disconnected monitor blocks |
+| [#2750](https://github.com/ISISComputingGroup/IBEX/issues/2750) | Minor | Exception support in DAE |
 
 
 Change Types: 
