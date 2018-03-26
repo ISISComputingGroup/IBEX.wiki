@@ -33,6 +33,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
 | [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005) | Minor | Add third KEPCO IOC |
 | [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
+| [#2642](https://github.com/ISISComputingGroup/IBEX/issues/2642) | Minor | Add Gamry |
 
 ### UI
 
