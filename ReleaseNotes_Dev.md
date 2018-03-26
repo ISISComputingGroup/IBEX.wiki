@@ -83,19 +83,12 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#2904](https://github.com/ISISComputingGroup/IBEX/issues/2904) | Minor | Journal viewer: pagination |
-| [#2905](https://github.com/ISISComputingGroup/IBEX/issues/2905) | Minor | Put journal viewer data into tabular form |
-| [#2541](https://github.com/ISISComputingGroup/IBEX/issues/2541) | Minor | Show the NICOS output in the IBEX GUI |
-| [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2542) | Minor | Can send pause/resume/stop commands to NICOS from GUI |
 
 ### Devices
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2992](https://github.com/ISISComputingGroup/IBEX/issues/2992) | Minor | Fix SANDALS SM300 (no flow control). |
-| [#2914](https://github.com/ISISComputingGroup/IBEX/issues/2914) | Minor | Add PID table to triton |
-| [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005) | Minor | Add third KEPCO IOC |
-| [#2961](https://github.com/ISISComputingGroup/IBEX/issues/2961) | Minor | Galil homing routines now use the same acceleration as normal moves |
 | [#2838](https://github.com/ISISComputingGroup/IBEX/issues/2838) | Minor | Individual interlocks for danfysik 8000 |
 | [#3003](https://github.com/ISISComputingGroup/IBEX/issues/3003) | Patch | Add IP macro to HVCAEN |
 
@@ -104,10 +97,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#2222](https://github.com/ISISComputingGroup/IBEX/issues/2222) | Minor | Fix issue where IOC macro values were appearing in the GUI when they shouldn't. |
-| [#2889](https://github.com/ISISComputingGroup/IBEX/issues/2889) | Patch | Display units in log plotter perspective. |
-| [#2869](https://github.com/ISISComputingGroup/IBEX/issues/2869) | Patch | Make DAE simulation mode even more obvious |
-| [#2646](https://github.com/ISISComputingGroup/IBEX/issues/2646) | Minor | Eurotherm OPI: Prevent autofocus on toggle ramp button |
 
 ### Interfaces
 
@@ -123,7 +112,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#2971](https://github.com/ISISComputingGroup/IBEX/issues/2971) | Patch | Fix disconnected monitor blocks |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Patch | Reduced logging for repeated messages on stream devices |
 
 ### Development process
