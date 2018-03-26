@@ -32,6 +32,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
+| [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 
 Change Types: 
 
