@@ -35,6 +35,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
 | [#2922](https://github.com/ISISComputingGroup/IBEX/issues/2922) | Minor | Synoptics with only one component can show beam |
+| [#1306](https://github.com/ISISComputingGroup/IBEX/issues/1306) | Minor | PyDev Console keeps history across sessions |
 
 Change Types: 
 
