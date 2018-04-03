@@ -126,6 +126,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2870](https://github.com/ISISComputingGroup/IBEX/issues/2870) | Minor | Add tests for motion set points |
 | [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
+| [#2386](https://github.com/ISISComputingGroup/IBEX/issues/2386) | Minor | Upgrade Lewis. |
 
 ### Other
 
