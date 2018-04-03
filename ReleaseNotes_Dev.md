@@ -34,7 +34,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
-| [#2922](https://github.com/ISISComputingGroup/IBEX/issues/2922) | Minor | Synoptics with only one component can show beam |
 
 Change Types: 
 
@@ -100,7 +99,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#1306](https://github.com/ISISComputingGroup/IBEX/issues/1306) | Minor | PyDev Console keeps history across sessions |
+| [#1306](https://github.com/ISISComputingGroup/IBEX/issues/1306) | Patch | PyDev Console keeps history across sessions |
+| [#2922](https://github.com/ISISComputingGroup/IBEX/issues/2922) | Patch | Synoptics with only one component can show beam |
 
 ### Interfaces
 
