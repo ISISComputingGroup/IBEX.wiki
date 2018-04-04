@@ -7,7 +7,7 @@ IBEX is a client-server application which coordinates the activities of a number
 
 (i) The Instrument Control Program (ICP) controls the Data Acquisition Electronics (DAE), informing it when to start and stop data collection, including automatically suspending data collection temporarily if certain conditions (e.g. sample temperature or pressure, or synchronisation of the chopper) are not within user-defined limits. The ICP is also responsible for transferring the final data from the DAE to a file.
 
-(ii) the IBEX server is a collection of cooperating software components, based on the EPICS control-system framework (http://www.aps.anl.gov/epics/).  The primary components of the IBEX server are Input-Output Controllers (IOCs) and the Blockserver.  The IOCs control sample environment equipment and beamline components.  The Blockserver coordinates the activities of IOCs and other components, including the ICP and a data archiver.
+(ii) the IBEX server is a collection of cooperating software components, based on the EPICS control-system framework (http://www.aps.anl.gov/epics/).  The primary components of the IBEX server are Input-Output Controllers (IOCs) and the Blockserver.  The IOCs control sample environment equipment and beamline hardware devices.  The Blockserver coordinates the activities of IOCs and other components, including the ICP and a data archiver.
 
 (iii) The IBEX client is a graphical user interface program, which communicates with IBEX server and provides the primary means by which the experimenter can interact with the components of the IBEX server and the ICP to monitor and control an experiment.  The IBEX client also provides a simple scripting environment for running genie_python scripts.
 
