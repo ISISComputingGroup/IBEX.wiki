@@ -120,6 +120,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Patch | Reduced logging for repeated messages on stream devices |
+| [#2750](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Fix spectra freeze |
 
 ### Development process
 
