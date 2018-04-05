@@ -26,7 +26,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
@@ -96,6 +95,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2838](https://github.com/ISISComputingGroup/IBEX/issues/2838) | Minor | Individual interlocks for danfysik 8000 |
 | [#3003](https://github.com/ISISComputingGroup/IBEX/issues/3003) | Patch | Add IP macro to HVCAEN |
 | [#2642](https://github.com/ISISComputingGroup/IBEX/issues/2642) | Minor | Add Gamry. |
+| [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 
 
 ### UI
