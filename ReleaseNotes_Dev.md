@@ -26,7 +26,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#657](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | Keithey 2700 IOC/emulator/OPI/tests |
+| [#657](https://github.com/ISISComputingGroup/IBEX/issues/671) | Minor | Keithey 2700 IOC/emulator/OPI/tests |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
