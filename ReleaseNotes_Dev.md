@@ -33,7 +33,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
-| [#2983](https://github.com/ISISComputingGroup/IBEX/issues/2983) | Minor | Improve motionsetpoints |
 | [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 
@@ -96,6 +95,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3003](https://github.com/ISISComputingGroup/IBEX/issues/3003) | Patch | Add IP macro to HVCAEN |
 | [#2642](https://github.com/ISISComputingGroup/IBEX/issues/2642) | Minor | Add Gamry. |
 | [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
+| [#2983](https://github.com/ISISComputingGroup/IBEX/issues/2983) | Minor | Improve motionsetpoints |
 
 
 ### UI
