@@ -109,6 +109,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#1306](https://github.com/ISISComputingGroup/IBEX/issues/1306) | Patch | PyDev Console keeps history across sessions |
 | [#2922](https://github.com/ISISComputingGroup/IBEX/issues/2922) | Patch | Synoptics with only one component can show beam |
 | [#3001](https://github.com/ISISComputingGroup/IBEX/issues/3001) | Minor | Add additional logging on setting specific environment variable to analyse the behaviour of unexpected greyed out buttons |
+| [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow option to either add to existing plot or create a new plot when right clicking a block |
 
 ### Interfaces
 
