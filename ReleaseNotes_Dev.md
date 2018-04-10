@@ -29,7 +29,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#657](https://github.com/ISISComputingGroup/IBEX/issues/671) | Minor | Keithley 2700 IOC/emulator/OPI/tests |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
-| [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
@@ -149,6 +148,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#2990](https://github.com/ISISComputingGroup/IBEX/issues/2990) | Minor | Windows control characters in `genie_python` paths no longer prevent DAE tables from loading |
 | [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
+| [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
 
 
 Change Types: 
