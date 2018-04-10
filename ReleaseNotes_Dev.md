@@ -34,7 +34,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
-| [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 
 Change Types: 
@@ -133,6 +132,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2959](https://github.com/ISISComputingGroup/IBEX/issues/2959) | Minor | Add checking & warning for simulation mode in config and globals |
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2386](https://github.com/ISISComputingGroup/IBEX/issues/2386) | Minor | Upgrade Lewis. |
+| [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
 
 ### Other
 
