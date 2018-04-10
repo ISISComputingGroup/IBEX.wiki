@@ -36,6 +36,7 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
 | [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
+| [#2998](https://github.com/ISISComputingGroup/IBEX/issues/2998) | Minor | Removed flow control for LINMOT, added polling |
 
 Change Types: 
 
