@@ -97,6 +97,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2887](https://github.com/ISISComputingGroup/IBEX/issues/2887) | Minor | Display raw readback values in Lakeshore460 |
 | [#2983](https://github.com/ISISComputingGroup/IBEX/issues/2983) | Minor | Improve motionsetpoints |
 | [#2998](https://github.com/ISISComputingGroup/IBEX/issues/2998) | Minor | Removed flow control for LINMOT, added polling |
+| [#3086](https://github.com/ISISComputingGroup/IBEX/issues/3086) | Minor | Gem beamscraper jaw limits are now configurable |
+
 
 
 ### UI
