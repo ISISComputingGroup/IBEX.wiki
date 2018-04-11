@@ -39,7 +39,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3030](https://github.com/ISISComputingGroup/IBEX/issues/3030) | Patch | Changes for new triton software |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
-| [#3046](https://github.com/ISISComputingGroup/IBEX/issues/3046) | Minor | New development workflow for genie python. |
 
 Change Types: 
 
@@ -142,6 +141,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2942](https://github.com/ISISComputingGroup/IBEX/issues/2942) | Minor | Add a script which detects changes to DB files. |
 | [#2386](https://github.com/ISISComputingGroup/IBEX/issues/2386) | Minor | Upgrade Lewis. |
 | [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
+| [#3046](https://github.com/ISISComputingGroup/IBEX/issues/3046) | Minor | New development workflow for genie python. |
 
 ### Other
 
