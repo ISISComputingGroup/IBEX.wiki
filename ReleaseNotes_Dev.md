@@ -30,8 +30,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
-| [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
-| [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 | [#2202](https://github.com/ISISComputingGroup/IBEX/issues/2202) | Minor | Added polling for the mclennan's position |
@@ -39,7 +37,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3030](https://github.com/ISISComputingGroup/IBEX/issues/3030) | Patch | Changes for new triton software |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
-| [#3016](https://github.com/ISISComputingGroup/IBEX/issues/3016) | Patch | Created a script to push changes to the calibration files to all instruments |
 
 Change Types: 
 
@@ -90,6 +87,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 
 ### Devices
 
@@ -114,6 +112,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2922](https://github.com/ISISComputingGroup/IBEX/issues/2922) | Patch | Synoptics with only one component can show beam |
 | [#3001](https://github.com/ISISComputingGroup/IBEX/issues/3001) | Minor | Add additional logging on setting specific environment variable to analyse the behaviour of unexpected greyed out buttons |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow option to either add to existing plot or create a new plot when right clicking a block |
+| [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 
 ### Interfaces
 
@@ -143,6 +142,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2386](https://github.com/ISISComputingGroup/IBEX/issues/2386) | Minor | Upgrade Lewis. |
 | [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
 | [#3046](https://github.com/ISISComputingGroup/IBEX/issues/3046) | Minor | New development workflow for genie python. |
+| [#3016](https://github.com/ISISComputingGroup/IBEX/issues/3016) | Patch | Created a script to push changes to the calibration files to all instruments |
 
 ### Other
 
