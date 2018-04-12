@@ -33,7 +33,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 | [#2202](https://github.com/ISISComputingGroup/IBEX/issues/2202) | Minor | Added polling for the mclennan's position |
-| [#2878](https://github.com/ISISComputingGroup/IBEX/issues/2878) | Patch | Fix E4 beam status graph |
 | [#3030](https://github.com/ISISComputingGroup/IBEX/issues/3030) | Patch | Changes for new triton software |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
@@ -113,6 +112,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3001](https://github.com/ISISComputingGroup/IBEX/issues/3001) | Minor | Add additional logging on setting specific environment variable to analyse the behaviour of unexpected greyed out buttons |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow option to either add to existing plot or create a new plot when right clicking a block |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
+| [#2878](https://github.com/ISISComputingGroup/IBEX/issues/2878) | Patch | Fix E4 beam status graph |
 
 ### Interfaces
 
