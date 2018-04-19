@@ -35,6 +35,10 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
 | [#3087](https://github.com/ISISComputingGroup/IBEX/issues/3087) | Patch | Update E4 prototype to use Eclipse 4.6 (Oxygen) and CSS 4.5 |
+| [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
+| [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
+| [#3081](https://github.com/ISISComputingGroup/IBEX/issues/3081) | Patch | Shared python area: git hook to check committer is not spudulike |
+| [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105) | Minor | Couette cell IOC |
 
 Change Types: 
 
