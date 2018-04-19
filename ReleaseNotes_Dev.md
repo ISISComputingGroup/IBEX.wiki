@@ -37,7 +37,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#3087](https://github.com/ISISComputingGroup/IBEX/issues/3087) | Patch | Update E4 prototype to use Eclipse 4.6 (Oxygen) and CSS 4.5 |
 | [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
-| [#3081](https://github.com/ISISComputingGroup/IBEX/issues/3081) | Patch | Shared python area: git hook to check committer is not spudulike |
 | [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105) | Minor | Couette cell IOC |
 
 Change Types: 
@@ -148,6 +147,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3084](https://github.com/ISISComputingGroup/IBEX/issues/3084) | Minor | Additional COM port diagnostics |
 | [#3046](https://github.com/ISISComputingGroup/IBEX/issues/3046) | Minor | New development workflow for genie python. |
 | [#3016](https://github.com/ISISComputingGroup/IBEX/issues/3016) | Patch | Created a script to push changes to the calibration files to all instruments |
+| [#3081](https://github.com/ISISComputingGroup/IBEX/issues/3081) | Patch | Shared python area: git hook to check committer is not spudulike |
 
 ### Other
 
