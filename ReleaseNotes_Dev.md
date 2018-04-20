@@ -14,7 +14,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#657](https://github.com/ISISComputingGroup/IBEX/issues/671) | Minor | Keithley 2700 IOC/emulator/OPI/tests |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
@@ -90,6 +89,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2998](https://github.com/ISISComputingGroup/IBEX/issues/2998) | Minor | Removed flow control for LINMOT, added polling |
 | [#3086](https://github.com/ISISComputingGroup/IBEX/issues/3086) | Minor | Gem beamscraper jaw limits are now configurable |
 | [#2202](https://github.com/ISISComputingGroup/IBEX/issues/2202) | Minor | Added polling for the mclennan's position |
+| [#647](https://github.com/ISISComputingGroup/IBEX/issues/647) | Minor | Keithley 2700 IOC/emulator/OPI/tests |
 
 
 
