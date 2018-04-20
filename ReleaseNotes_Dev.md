@@ -1,15 +1,3 @@
-# Dependencies
-
-what | version | where | last updated/checked
----- | ------- | ----- | --------------------
-MySQL | 5.7.21 | system | 	24-01-2018
-Java JRE | 1.8.0 update 161 | system | 	24-01-2018
-ActiveMQ | 5.10.0 | EPICS\ISIS\ActiveMQ | out of date
-EPICS | 3.15.5 | EPICS\base | ?
-genie_python packages | various | genie_python\package_builder\build_python.bat | 9/2017
-genie_python_3 packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
-pydev | ? (6.3.1 for E4) | GUI as target | out of date (7/3/2014 for e4)
-pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 
 # Changes in software but still on a branch
 
@@ -31,7 +19,6 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
-| [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
 | [#3087](https://github.com/ISISComputingGroup/IBEX/issues/3087) | Patch | Update E4 prototype to use Eclipse 4.6 (Oxygen) and CSS 4.5 |
@@ -128,12 +115,13 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 
-### Back end
+### IBEX Server
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Patch | Reduced logging for repeated messages on stream devices |
-| [#2750](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Fix spectra freeze |
+| [#2750](https://github.com/ISISComputingGroup/IBEX/issues/2750) | Minor | Fix spectra freeze |
+| [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 
 ### Development process
 
@@ -163,3 +151,16 @@ Change Types:
 * Major - Backward compatible breaking change
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
+
+# Dependencies
+
+what | version | where | last updated/checked
+---- | ------- | ----- | --------------------
+MySQL | 5.7.21 | system | 	24-01-2018
+Java JRE | 1.8.0 update 161 | system | 	24-01-2018
+ActiveMQ | 5.10.0 | EPICS\ISIS\ActiveMQ | out of date
+EPICS | 3.15.5 | EPICS\base | ?
+genie_python packages | various | genie_python\package_builder\build_python.bat | 9/2017
+genie_python_3 packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
+pydev | ? (6.3.1 for E4) | GUI as target | out of date (7/3/2014 for e4)
+pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
