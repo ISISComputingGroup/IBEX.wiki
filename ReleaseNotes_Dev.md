@@ -24,6 +24,7 @@
 | [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
 | [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105) | Minor | Couette cell IOC |
+| [#2306](https://github.com/ISISComputingGroup/IBEX/issues/2306) | Patch | Fix synoptic greyed out on startup bug |
 
 Change Types: 
 
