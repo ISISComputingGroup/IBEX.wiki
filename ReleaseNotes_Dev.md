@@ -105,6 +105,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow option to either add to existing plot or create a new plot when right clicking a block |
 | [#2730](https://github.com/ISISComputingGroup/IBEX/issues/2730) | Minor | Allow plotting multiple PVs |
 | [#2878](https://github.com/ISISComputingGroup/IBEX/issues/2878) | Patch | Fix E4 beam status graph |
+| [#2882](https://github.com/ISISComputingGroup/IBEX/issues/2882) | Patch | Fix E4 scripting console reporting `CA_ADDR_LIST` as `null` |
 | [#3030](https://github.com/ISISComputingGroup/IBEX/issues/3030) | Patch | Changes for new triton software |
 
 ### Interfaces
