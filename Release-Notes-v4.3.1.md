@@ -15,6 +15,10 @@ pydev in E4 | 6.3.1 | GUI as target | 7/3/2014
 
 ## All instruments
 
+### IMAT
+
+Apply hotfix as per https://github.com/ISISComputingGroup/EPICS-ioc/pull/267 which was missed from [#3037](https://github.com/ISISComputingGroup/IBEX/issues/3037)
+
 ## IBEX changes
 
 ### Features
