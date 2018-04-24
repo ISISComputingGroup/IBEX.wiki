@@ -23,7 +23,6 @@
 | [#3087](https://github.com/ISISComputingGroup/IBEX/issues/3087) | Patch | Update E4 prototype to use Eclipse 4.6 (Oxygen) and CSS 4.5 |
 | [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
-| [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105) | Minor | Couette cell IOC |
 | [#2306](https://github.com/ISISComputingGroup/IBEX/issues/2306) | Patch | Fix synoptic greyed out on startup bug |
 | [#3095](https://github.com/ISISComputingGroup/IBEX/issues/3095) | Patch | Allow Beckhoff motor to define an axis and other motor extras. |
 
@@ -92,7 +91,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3086](https://github.com/ISISComputingGroup/IBEX/issues/3086) | Minor | Gem beamscraper jaw limits are now configurable |
 | [#2202](https://github.com/ISISComputingGroup/IBEX/issues/2202) | Minor | Added polling for the mclennan's position |
 | [#647](https://github.com/ISISComputingGroup/IBEX/issues/647) | Minor | Keithley 2700 IOC/emulator/OPI/tests |
-
+| [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105) | Minor | Couette cell IOC |
 
 
 ### UI
