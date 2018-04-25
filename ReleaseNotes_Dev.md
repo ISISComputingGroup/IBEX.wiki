@@ -124,6 +124,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Patch | Reduced logging for repeated messages on stream devices |
 | [#2750](https://github.com/ISISComputingGroup/IBEX/issues/2750) | Minor | Fix spectra freeze |
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
+| [#3036](https://github.com/ISISComputingGroup/IBEX/issues/3036) | Minor | Use interruptible sleep command in genie_python for nicos |
 
 ### Development process
 
