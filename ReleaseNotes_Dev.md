@@ -20,7 +20,6 @@
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
-| [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
 | [#3095](https://github.com/ISISComputingGroup/IBEX/issues/3095) | Patch | Allow Beckhoff motor to define an axis and other motor extras. |
 
@@ -90,6 +89,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2202](https://github.com/ISISComputingGroup/IBEX/issues/2202) | Minor | Added polling for the mclennan's position |
 | [#647](https://github.com/ISISComputingGroup/IBEX/issues/647) | Minor | Keithley 2700 IOC/emulator/OPI/tests |
 | [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105) | Minor | Couette cell IOC |
+| [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
 
 
 ### UI
