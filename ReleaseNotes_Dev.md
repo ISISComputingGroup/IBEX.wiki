@@ -23,7 +23,7 @@
 | [#3095](https://github.com/ISISComputingGroup/IBEX/issues/3095) | Patch | Allow Beckhoff motor to define an axis and other motor extras. |
 | [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
 | [#3133](https://github.com/ISISComputingGroup/IBEX/issues/3133) | Patch | Improved error message when beginning whilst running. |
-| [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3133) | Minor | Fix potential issues possibly leading to an accidental ramp. |
+| [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 
 Change Types: 
 
