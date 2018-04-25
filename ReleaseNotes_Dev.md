@@ -21,6 +21,7 @@
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
 | [#3095](https://github.com/ISISComputingGroup/IBEX/issues/3095) | Patch | Allow Beckhoff motor to define an axis and other motor extras. |
+| [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
 
 Change Types: 
 
