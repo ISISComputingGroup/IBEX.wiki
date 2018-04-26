@@ -25,6 +25,7 @@
 | [#3133](https://github.com/ISISComputingGroup/IBEX/issues/3133) | Patch | Improved error message when beginning whilst running. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2877](https://github.com/ISISComputingGroup/IBEX/issues/2877) | Minor | E4 - perspective switcher gets current perspective |
+| [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
 
 Change Types: 
 
