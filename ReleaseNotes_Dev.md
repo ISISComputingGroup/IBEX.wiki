@@ -24,6 +24,7 @@
 | [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
+| [#2892](https://github.com/ISISComputingGroup/IBEX/issues/2892) | Minor | E4 - Added tooltips to perspective buttons |
 
 Change Types: 
 
