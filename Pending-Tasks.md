@@ -1,6 +1,6 @@
 This is the Pending Tasks Page
 
-The purpose of this page is to document any tasks that doing on a specific date or time.  A typical pending task might be a small piece of mid-cycle work to finalise the installation & commissioning of a device on an instrument.  Use the table below to add new pending tasks.  When the task is done, it can be removed from the list.
+The purpose of this page is to document any tasks that need doing on a specific date or time.  A typical pending task might be a small piece of mid-cycle work to finalise the installation & commissioning of a device on an instrument.  Use the table below to add new pending tasks.  When the task is done, it can be removed from the list.
 
 ID | Date Required | Description | Ticket | Date Done |
 --- | ------------- | ------------- | ------------- | ------------- 
