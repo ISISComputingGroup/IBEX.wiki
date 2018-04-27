@@ -25,7 +25,8 @@
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
 | [#2892](https://github.com/ISISComputingGroup/IBEX/issues/2892) | Minor | E4 - Added tooltips to perspective buttons |
-
+| [#3129](https://github.com/ISISComputingGroup/IBEX/issues/3129) | Minor | Improve update time for DAE parameters |
+| [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
 Change Types: 
 
 * Major - Backward compatible breaking change
