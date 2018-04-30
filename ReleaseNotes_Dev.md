@@ -115,6 +115,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2877](https://github.com/ISISComputingGroup/IBEX/issues/2877) | Minor | E4 - perspective switcher gets current perspective |
 | [#3133](https://github.com/ISISComputingGroup/IBEX/issues/3133) | Patch | Improved error message when beginning whilst running. |
 | [#2892](https://github.com/ISISComputingGroup/IBEX/issues/2892) | Minor | E4 - Added tooltips to perspective buttons |
+| [#2875](https://github.com/ISISComputingGroup/IBEX/issues/2875) | Minor | E4 - Fix OPIs |
 
 ### Interfaces
 
