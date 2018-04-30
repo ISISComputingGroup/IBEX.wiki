@@ -24,7 +24,6 @@
 | [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
-| [#2892](https://github.com/ISISComputingGroup/IBEX/issues/2892) | Minor | E4 - Added tooltips to perspective buttons |
 | [#3129](https://github.com/ISISComputingGroup/IBEX/issues/3129) | Minor | Improve update time for DAE parameters |
 | [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
 Change Types: 
@@ -113,6 +112,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2540](https://github.com/ISISComputingGroup/IBEX/issues/2540) | Minor | Allowed NICOS queue to be viewed in UI |
 | [#2877](https://github.com/ISISComputingGroup/IBEX/issues/2877) | Minor | E4 - perspective switcher gets current perspective |
 | [#3133](https://github.com/ISISComputingGroup/IBEX/issues/3133) | Patch | Improved error message when beginning whilst running. |
+| [#2892](https://github.com/ISISComputingGroup/IBEX/issues/2892) | Minor | E4 - Added tooltips to perspective buttons |
 
 ### Interfaces
 
