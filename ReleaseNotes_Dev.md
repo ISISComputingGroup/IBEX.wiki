@@ -25,7 +25,6 @@
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
 | [#3129](https://github.com/ISISComputingGroup/IBEX/issues/3129) | Minor | Improve update time for DAE parameters |
 | [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
-| [#2884](https://github.com/ISISComputingGroup/IBEX/issues/2884) | Patch | Restore detector diagnostics enabling behaviour in E4 prototype |
 
 Change Types: 
 
@@ -116,6 +115,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3133](https://github.com/ISISComputingGroup/IBEX/issues/3133) | Patch | Improved error message when beginning whilst running. |
 | [#2892](https://github.com/ISISComputingGroup/IBEX/issues/2892) | Minor | E4 - Added tooltips to perspective buttons |
 | [#2875](https://github.com/ISISComputingGroup/IBEX/issues/2875) | Minor | E4 - Fix OPIs |
+| [#2884](https://github.com/ISISComputingGroup/IBEX/issues/2884) | Patch | Restore detector diagnostics enabling behaviour in E4 prototype |
 
 ### Interfaces
 
