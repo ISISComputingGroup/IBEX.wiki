@@ -26,6 +26,8 @@
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
 | [#3129](https://github.com/ISISComputingGroup/IBEX/issues/3129) | Minor | Improve update time for DAE parameters |
 | [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
+| [#2884](https://github.com/ISISComputingGroup/IBEX/issues/2884) | Patch | Restore detector diagnostics enabling behaviour in E4 prototype |
+
 Change Types: 
 
 * Major - Backward compatible breaking change
