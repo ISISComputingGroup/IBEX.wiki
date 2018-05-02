@@ -9,6 +9,14 @@
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
 
+### LARMOR
+
+(3010) In `configurations/banner.xml`, add a local PV called "Bump strip" pointing at `MOT:BUMP_STOP`. Check this appears in the spangle banner.
+
+### ZOOM
+
+(3010) In `configurations/banner.xml`, add a local PV called "Bump strips" pointing at `MOT:BUMPSTRIP:ANY`. Check this appears in the spangle banner.
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -25,6 +33,7 @@
 | [#3129](https://github.com/ISISComputingGroup/IBEX/issues/3129) | Minor | Improve update time for DAE parameters |
 | [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
+| [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 
 Change Types: 
 
