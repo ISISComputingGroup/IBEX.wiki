@@ -15,6 +15,8 @@
 
 ### ZOOM
 
+(3010) Copy the files from `motorextensions\master\settings\zoom_bump_strip` into `configurations\galil`
+
 (3010) In `configurations/banner.xml`, add a local PV called "Bump strips" pointing at `MOT:BUMPSTRIP:ANY`. Check this appears in the spangle banner.
 
 ## Summary of all changes
