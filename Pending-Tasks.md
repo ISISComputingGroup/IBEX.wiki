@@ -2,7 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 ID | Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 --- | ------------- | ------------------ | ------------- | ------------- | ------------- 
- 9 | Shutdown | ? | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| ? | 
+ 9 | Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| ? | 
  9 | Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2880)| Freddie? | 
  9 | Shutdown | Zoom/Larmor | Move HVCAEN macro from globals to config | None | ? | 
  9 | Shutdown | Merlin | Check MDEL is appropriate so that values aren't aliased in ORC | None | Tom Willemsen | 
