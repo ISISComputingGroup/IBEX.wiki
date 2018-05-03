@@ -36,7 +36,6 @@
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#3052](https://github.com/ISISComputingGroup/IBEX/issues/3052) | Minor | Add `get_instrument_name` and `get_instrument_py_name` to genie python |
-| [#2678](https://github.com/ISISComputingGroup/IBEX/issues/2678) | Minor | Inform the user that load() may not be the function they were expecting |
 
 Change Types: 
 
@@ -171,6 +170,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2990](https://github.com/ISISComputingGroup/IBEX/issues/2990) | Minor | Windows control characters in `genie_python` paths no longer prevent DAE tables from loading |
 | [#3029](https://github.com/ISISComputingGroup/IBEX/issues/3029) | Minor | Add script for monitoring EPICS archive rates |
 | [#2716](https://github.com/ISISComputingGroup/IBEX/issues/2716) | Minor | Ideas for sharing code between instrument scientists |
+| [#2678](https://github.com/ISISComputingGroup/IBEX/issues/2678) | Minor | Inform the user that load() may not be the function they were expecting |
 
 
 Change Types: 
