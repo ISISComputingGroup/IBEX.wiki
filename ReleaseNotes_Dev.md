@@ -36,6 +36,7 @@
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#3052](https://github.com/ISISComputingGroup/IBEX/issues/3052) | Minor | Add `get_instrument_name` and `get_instrument_py_name` to genie python |
+| [#2678](https://github.com/ISISComputingGroup/IBEX/issues/2678) | Minor | Inform the user that load() may not be the function they were expecting |
 
 Change Types: 
 
