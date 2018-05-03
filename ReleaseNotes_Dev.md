@@ -107,7 +107,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3074](https://github.com/ISISComputingGroup/IBEX/issues/3074) | Patch | Add aliases for external temperature setpoint on julabo |
 | [#3095](https://github.com/ISISComputingGroup/IBEX/issues/3095) | Patch | Allow Beckhoff motor to define an axis and other motor extras. |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
-
+| [#3121](https://github.com/ISISComputingGroup/IBEX/issues/3121) | Patch | Add ability to stop and show motion in the Beckhoff axes |
 
 ### UI
 
