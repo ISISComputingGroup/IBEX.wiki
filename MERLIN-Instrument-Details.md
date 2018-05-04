@@ -91,7 +91,7 @@ The Sample Changer is driven by a McLennan motor.  It is similar (but not identi
 
 <a name="noteORCollimator"></a>
 ##### Note: Oscillating Radial Collimator #####
-The Oscillating Radial Collimator (presumably) is driven by a Galil motor controller.  Oscillates at a fixed, low frequency - 0.2Hz.  A similar system is used on LET.<br>
+The Oscillating Radial Collimator (presumably) is driven by a Galil motor controller.  Oscillates at a fixed, low frequency - 0.2Hz.  A similar system is used on LET. The mounting radius is 284.00 mm<br>
 **Note: 31-07-2017:** The currently proposed design for the Oscillating Radial Collimator on MERLIN has been scrapped.  A new design will be created.  No need to progress this item until a new design is ready.
 
 <a name="noteSumitomo"></a>
