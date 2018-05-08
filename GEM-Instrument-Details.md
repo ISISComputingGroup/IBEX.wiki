@@ -44,6 +44,8 @@ Choppers are ISIS Mk2 choppers.  Mk2 choppers have a serial interface (not Ether
 ##### Note: Oscillating Radial Collimator #####
 The oscillating radial collimator is currently driven by a McLennan system, controlled via a custom controller at present. At some point this controller is going to be replaced by a Galil system, but this will not be done by September 2017.
 
+There have been instances where the collimator stops responding (see: https://github.com/ISISComputingGroup/IBEX/issues/3167). These cases present as the device responding to status requests, but not acting on requests to reinitialise or start the oscillator. In this case, the device has to be power-cycled. To do this, it must first be switched off via the front panel, then the power cable must be removed. Leave the device for several seconds before reconnecting and switching back on. If successful, the number of cycles should reset to zero.
+
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 GEM has 5 four-blade jaws and one bespoke set of jaws (called the "beam-scraper").<br>
