@@ -36,6 +36,7 @@
 | [#3052](https://github.com/ISISComputingGroup/IBEX/issues/3052) | Minor | Add `get_instrument_name` and `get_instrument_py_name` to genie python |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3100](https://github.com/ISISComputingGroup/IBEX/issues/3100) | Minor | TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout |
+| [#3157](https://github.com/ISISComputingGroup/IBEX/issues/3157) | Patch | Fix for spectra updating issue |
 
 Change Types: 
 
