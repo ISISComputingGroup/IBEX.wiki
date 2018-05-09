@@ -2,6 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 ID | Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 --- | ------------- | ------------------ | ------------- | ------------- | ------------- 
+ 13 | Shutdown | GEM | Autostart Mercury VI | [#3167](https://github.com/ISISComputingGroup/IBEX/issues/3167)| Adrian | 
  12 | Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| ? | 
  11 | Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2880)| Freddie? | 
  10 | Shutdown | Zoom/Larmor | Move HVCAEN macro from globals to config | None | ? | 
