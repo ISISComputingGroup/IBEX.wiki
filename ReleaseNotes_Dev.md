@@ -33,7 +33,6 @@
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
-| [#3100](https://github.com/ISISComputingGroup/IBEX/issues/3100) | Minor | TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout |
 | [#3157](https://github.com/ISISComputingGroup/IBEX/issues/3157) | Patch | Fix for spectra updating issue |
 
 Change Types: 
@@ -131,6 +130,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2875](https://github.com/ISISComputingGroup/IBEX/issues/2875) | Minor | E4 - Fix OPIs |
 | [#2884](https://github.com/ISISComputingGroup/IBEX/issues/2884) | Patch | Restore detector diagnostics enabling behaviour in E4 prototype |
 | [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
+| [#3100](https://github.com/ISISComputingGroup/IBEX/issues/3100) | Minor | TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout |
 
 ### Interfaces
 
