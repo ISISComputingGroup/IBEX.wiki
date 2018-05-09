@@ -107,6 +107,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3095](https://github.com/ISISComputingGroup/IBEX/issues/3095) | Patch | Allow Beckhoff motor to define an axis and other motor extras. |
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
 | [#3121](https://github.com/ISISComputingGroup/IBEX/issues/3121) | Patch | Add ability to stop and show motion in the Beckhoff axes |
+| [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
 
 ### UI
 
@@ -130,7 +131,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2875](https://github.com/ISISComputingGroup/IBEX/issues/2875) | Minor | E4 - Fix OPIs |
 | [#2884](https://github.com/ISISComputingGroup/IBEX/issues/2884) | Patch | Restore detector diagnostics enabling behaviour in E4 prototype |
 | [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
-| [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
 
 ### Interfaces
 
