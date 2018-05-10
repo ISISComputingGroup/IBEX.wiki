@@ -107,6 +107,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Patch | Add ability to set control mode on Julabo |
 | [#3121](https://github.com/ISISComputingGroup/IBEX/issues/3121) | Patch | Add ability to stop and show motion in the Beckhoff axes |
 | [#3130](https://github.com/ISISComputingGroup/IBEX/issues/3130) | Minor | Add additional event mode information PVs |
+| [#3103](https://github.com/ISISComputingGroup/IBEX/issues/3103) | Patch | Fix memory leak in MK3 Chopper IOC |
 
 ### UI
 
