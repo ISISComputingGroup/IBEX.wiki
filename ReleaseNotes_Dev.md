@@ -33,7 +33,7 @@
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
-| [#3157](https://github.com/ISISComputingGroup/IBEX/issues/3157) | Patch | Fix for spectra updating issue |
+
 
 Change Types: 
 
@@ -153,6 +153,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3064](https://github.com/ISISComputingGroup/IBEX/issues/3064) | Minor | Allow Galil recsim mode |
 | [#3036](https://github.com/ISISComputingGroup/IBEX/issues/3036) | Minor | Use interruptible sleep command in genie_python for nicos |
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
+| [#3157](https://github.com/ISISComputingGroup/IBEX/issues/3157) | Patch | Fix for spectra updating issue |
 
 ### Development process
 
