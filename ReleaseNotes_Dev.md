@@ -33,6 +33,7 @@
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
+| [#3002](https://github.com/ISISComputingGroup/IBEX/issues/3002) | Minor | The number of crates, slots and channels supported by the HV Caen OPI are now configurable via OPI macros. |
 
 
 Change Types: 
