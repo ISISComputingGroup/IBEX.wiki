@@ -26,7 +26,6 @@
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
-| [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
@@ -157,6 +156,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3036](https://github.com/ISISComputingGroup/IBEX/issues/3036) | Minor | Use interruptible sleep command in genie_python for nicos |
 | [#3138](https://github.com/ISISComputingGroup/IBEX/issues/3138) | Minor | reflect setting low level motor values in higher level |
 | [#3157](https://github.com/ISISComputingGroup/IBEX/issues/3157) | Patch | Fix for spectra updating issue |
+| [#2916](https://github.com/ISISComputingGroup/IBEX/issues/2916) | Minor | Reduce logging when disconnected |
 
 ### Development process
 
