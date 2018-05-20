@@ -35,7 +35,7 @@
 | [#3002](https://github.com/ISISComputingGroup/IBEX/issues/3002) | Minor | The number of crates, slots and channels supported by the HV Caen OPI are now configurable via OPI macros. |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
-
+| [#3188](https://github.com/ISISComputingGroup/IBEX/issues/3188) | Patch | Running genie python build deleted newly created site-packages/genie-python files not added to git. |
 
 Change Types: 
 
