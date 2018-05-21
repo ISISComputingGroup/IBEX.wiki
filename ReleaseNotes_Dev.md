@@ -5,6 +5,8 @@
 
 - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
 
+- Ticket 3004: Switch Iris sample changer configurations to use homing mode 3.
+
 ### All instruments
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
@@ -36,6 +38,7 @@
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
 | [#3188](https://github.com/ISISComputingGroup/IBEX/issues/3188) | Patch | Running genie python build deleted newly created site-packages/genie-python files not added to git. |
+| [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
 
 Change Types: 
 
