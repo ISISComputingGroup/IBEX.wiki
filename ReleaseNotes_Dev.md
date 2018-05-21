@@ -149,6 +149,12 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#3129](https://github.com/ISISComputingGroup/IBEX/issues/3129) | Minor | Improve update time for DAE parameters |
 
+### genie_python
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+| [#1188](https://github.com/ISISComputingGroup/IBEX/issues/1188) | Minor | Redirect error from PV disconnect to genie_python log |
+
 ### IBEX Server
 
 | Ticket | Type  | Change |
