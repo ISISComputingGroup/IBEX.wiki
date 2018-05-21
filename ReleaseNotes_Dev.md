@@ -37,7 +37,6 @@
 | [#3002](https://github.com/ISISComputingGroup/IBEX/issues/3002) | Minor | The number of crates, slots and channels supported by the HV Caen OPI are now configurable via OPI macros. |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
-| [#3188](https://github.com/ISISComputingGroup/IBEX/issues/3188) | Patch | Running genie python build deleted newly created site-packages/genie-python files not added to git. |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
 | [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined |
 
@@ -175,6 +174,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3046](https://github.com/ISISComputingGroup/IBEX/issues/3046) | Minor | New development workflow for genie python. |
 | [#3016](https://github.com/ISISComputingGroup/IBEX/issues/3016) | Patch | Created a script to push changes to the calibration files to all instruments |
 | [#3081](https://github.com/ISISComputingGroup/IBEX/issues/3081) | Patch | Shared python area: git hook to check committer is not spudulike |
+| [#3188](https://github.com/ISISComputingGroup/IBEX/issues/3188) | Patch | Running genie python build deleted newly created site-packages/genie-python files not added to git. |
 
 ### Other
 
