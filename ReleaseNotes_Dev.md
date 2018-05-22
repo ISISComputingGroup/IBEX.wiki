@@ -5,7 +5,7 @@
 
 - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
 
-- Ticket 3004: Switch Iris sample changer configurations to use homing mode 3.
+- Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
 
 ### All instruments
 
@@ -36,7 +36,7 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
-| [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
+| [#3077](https://github.com/ISISComputingGroup/IBEX/issues/3077) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
 | [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined |
 | [#3192](https://github.com/ISISComputingGroup/IBEX/issues/3192) | Patch | Fixed a bug where stop commands would not work with McLennan motors |
 
