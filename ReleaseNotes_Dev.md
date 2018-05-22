@@ -36,7 +36,6 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
-| [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined |
 
 Change Types: 
 
@@ -113,6 +112,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3103](https://github.com/ISISComputingGroup/IBEX/issues/3103) | Patch | Fix memory leak in MK3 Chopper IOC |
 | [#3192](https://github.com/ISISComputingGroup/IBEX/issues/3192) | Patch | Fixed a bug where stop commands would not work with McLennan motors |
 | [#3077](https://github.com/ISISComputingGroup/IBEX/issues/3077) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
+| [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined (Gamry, Kepco, LinMot, PIMot Schnider, SM300, SMC100) |
 
 ### UI
 
