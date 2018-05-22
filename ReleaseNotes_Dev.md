@@ -34,7 +34,6 @@
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
-| [#3002](https://github.com/ISISComputingGroup/IBEX/issues/3002) | Minor | The number of crates, slots and channels supported by the HV Caen OPI are now configurable via OPI macros. |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
@@ -137,6 +136,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2884](https://github.com/ISISComputingGroup/IBEX/issues/2884) | Patch | Restore detector diagnostics enabling behaviour in E4 prototype |
 | [#1320](https://github.com/ISISComputingGroup/IBEX/issues/1320) | Minor | Added column sorting on most tables in the GUI. |
 | [#3100](https://github.com/ISISComputingGroup/IBEX/issues/3100) | Minor | TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout |
+| [#3002](https://github.com/ISISComputingGroup/IBEX/issues/3002) | Minor | The number of crates, slots and channels supported by the HV Caen OPI are now configurable via OPI macros. |
 
 ### Interfaces
 
