@@ -8,4 +8,3 @@ ID | Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
  9 | Shutdown | Merlin | Check MDEL is appropriate so that values aren't aliased in ORC | None | Tom Willemsen | 
  8 | Shutdown | Merlin | Check that fermi chopper works and remove logic from instrument script | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Tom Willemsen | 
  7 | Shutdown | Sandals | Check that command to set internal/external mode on a julabo works with the hardware | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Tom Willemsen | 
- 4 | 22/05/2018 | Muon Front End| Slits controlled from IBEX  | [#1424](https://github.com/ISISComputingGroup/IBEX/issues/1424) | Kathryn Baker | 
