@@ -94,7 +94,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#3191](https://github.com/ISISComputingGroup/IBEX/issues/3191) | Minor | Beckhoff now autosaves parameters. |
 
 ### UI
 
