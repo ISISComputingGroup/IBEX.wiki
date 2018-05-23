@@ -37,6 +37,8 @@
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
+| [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments ITC IOC. |
+| [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments IPS IOC. |
 
 Change Types: 
 
