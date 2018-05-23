@@ -35,6 +35,8 @@
 | [#3192](https://github.com/ISISComputingGroup/IBEX/issues/3192) | Patch | Fixed a bug where stop commands would not work with McLennan motors |
 | [#3077](https://github.com/ISISComputingGroup/IBEX/issues/3077) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
 | [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined (Gamry, Kepco, LinMot, PIMot Schneider, SM300, SMC100) |
+| [#3191](https://github.com/ISISComputingGroup/IBEX/issues/3191) | Minor | Beckhoff now autosaves parameters. |
+| [#3127](https://github.com/ISISComputingGroup/IBEX/issues/3127) | Minor | Beckhoff now archives values like other motors. |
 
 ### UI
 
