@@ -1,7 +1,5 @@
 # Changes merged into master
 
-## Changes to make on specific instruments when releasing
-
 ## All instruments
 
 ## IBEX changes
