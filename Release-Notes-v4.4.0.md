@@ -34,7 +34,7 @@
 | [#3103](https://github.com/ISISComputingGroup/IBEX/issues/3103) | Patch | Fix memory leak in MK3 Chopper IOC |
 | [#3192](https://github.com/ISISComputingGroup/IBEX/issues/3192) | Patch | Fixed a bug where stop commands would not work with McLennan motors |
 | [#3077](https://github.com/ISISComputingGroup/IBEX/issues/3077) | Minor | Add homing mode for McLennan motors: constant velocity move and zero, mode 3 |
-| [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined (Gamry, Kepco, LinMot, PIMot Schnider, SM300, SMC100) |
+| [#3139](https://github.com/ISISComputingGroup/IBEX/issues/3139) | Patch | Verified flow control settings on existing IOCs where it is defined (Gamry, Kepco, LinMot, PIMot Schneider, SM300, SMC100) |
 
 ### UI
 
