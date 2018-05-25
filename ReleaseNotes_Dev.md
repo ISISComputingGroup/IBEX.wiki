@@ -11,16 +11,6 @@
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
 
-### LARMOR
-
-(3010) In `configurations/banner.xml`, add a local PV called "Bump strip" pointing at `MOT:BUMP_STOP`. Check this appears in the spangle banner.
-
-### ZOOM
-
-(3010) Copy the files from `motorextensions\master\settings\zoom_bump_strip` into `configurations\galil`
-
-(3010) In `configurations/banner.xml`, add a local PV called "Bump strips" pointing at `MOT:BUMPSTRIP:ANY`. Check this appears in the spangle banner.
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -32,7 +22,6 @@
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
-| [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
