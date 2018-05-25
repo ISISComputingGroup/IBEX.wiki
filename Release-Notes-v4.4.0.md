@@ -1,4 +1,14 @@
-# Changes merged into master
+# Changes to make on specific instruments
+
+## LARMOR
+
+(3010) In `configurations/banner.xml`, add a local PV called "Bump strip" pointing at `MOT:BUMP_STOP`. Check this appears in the spangle banner.
+
+## ZOOM
+
+(3010) Copy the files from `motorextensions\master\settings\zoom_bump_strip` into `configurations\galil`
+
+(3010) In `configurations/banner.xml`, add a local PV called "Bump strips" pointing at `MOT:BUMPSTRIP:ANY`. Check this appears in the spangle banner.
 
 ## All instruments
 
@@ -10,6 +20,7 @@
 | ------ | ------| ------------- |
 | [#2927](https://github.com/ISISComputingGroup/IBEX/issues/2927) | Minor | Genie_python command to set DAE simulation mode |
 | [#3052](https://github.com/ISISComputingGroup/IBEX/issues/3052) | Minor | Add `get_instrument_name` and `get_instrument_py_name` to genie python |
+| [#3010](https://github.com/ISISComputingGroup/IBEX/issues/3010) | Minor | Make spangle banner configurable and add bump strip statuses for zoom |
 
 ### Devices
 
