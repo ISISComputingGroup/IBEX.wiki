@@ -28,7 +28,6 @@
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments ITC IOC. |
 | [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments IPS IOC. |
-| [#2814](https://github.com/ISISComputingGroup/IBEX/issues/2814) | Minor | Add OPI for FZJ DD Fermi Chopper. |
 
 Change Types: 
 
@@ -88,6 +87,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 ### UI
 
 | Ticket | Type  | Change |
+| [#2814](https://github.com/ISISComputingGroup/IBEX/issues/2814) | Minor | Add OPI for FZJ DD Fermi Chopper. |
 | ------ | ------| ------------- |
 
 ### Interfaces
