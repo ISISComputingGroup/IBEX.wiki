@@ -43,7 +43,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [4.2.0](Release-Notes-v4.2.0) + client 4.3.1 | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) |
+A | [ALF](ALF-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) + client 4.3.1 | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.2.0](Release-Notes-v4.2.0) + client 4.3.1 | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) + [MK3 chopper hotfix](https://github.com/ISISComputingGroup/IBEX/issues/2943) + [Added fix for LINMOT slow write](https://github.com/ISISComputingGroup/IBEX/issues/2998) |
 A | [GEM](GEM-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
