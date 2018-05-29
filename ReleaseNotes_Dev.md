@@ -87,6 +87,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 ### UI
 
 | Ticket | Type  | Change |
+| ------ | ----  | ------------- |
 | [#2814](https://github.com/ISISComputingGroup/IBEX/issues/2814) | Minor | Add OPI for FZJ DD Fermi Chopper. |
 
 ### Interfaces
