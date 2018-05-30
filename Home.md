@@ -49,7 +49,7 @@ A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.4.0](Release-Notes-v4.4
 A | [GEM](GEM-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
 A | [IMAT](IMAT-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
-A | [IRIS](IRIS-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) |
+A | [IRIS](IRIS-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Put back motion setpoints](https://github.com/ISISComputingGroup/IBEX/issues/XXX) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
