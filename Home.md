@@ -44,7 +44,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4.0) |  |
-A | [EMMA](EMMA-Instrument-Details)                 | [4.2.0](Release-Notes-v4.4.0) |  |
+A | [EMMA](EMMA-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.4.0](Release-Notes-v4.4.0)|  |
 A | [GEM](GEM-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
