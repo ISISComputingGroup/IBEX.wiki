@@ -23,7 +23,6 @@
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart IOCs that need it |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
-| [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments ITC IOC. |
@@ -94,6 +93,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
+
 
 ### Performance
 
