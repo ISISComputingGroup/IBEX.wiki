@@ -60,7 +60,7 @@ A | SELAB | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [SANDALS](SANDALS-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | |
  **Test**                 |||
-. | DEMO                     | [4.0.0](Release-Notes-v4.0.0) | Update Com.dll [2612](https://github.com/ISISComputingGroup/IBEX/issues/2612) |
+. | DEMO                     | [4.4.0](Release-Notes-v4.4.0) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running** |||
