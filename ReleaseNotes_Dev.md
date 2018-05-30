@@ -27,6 +27,7 @@
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments ITC IOC. |
 | [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments IPS IOC. |
+| [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 
 Change Types: 
 
