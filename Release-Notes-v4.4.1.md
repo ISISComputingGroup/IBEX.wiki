@@ -13,7 +13,7 @@
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add Oxford Instruments ITC IOC. |
+| [#3189](https://github.com/ISISComputingGroup/IBEX/issues/3189) | Minor | Add Oxford Instruments ITC IOC. |
 
 ### UI
 
