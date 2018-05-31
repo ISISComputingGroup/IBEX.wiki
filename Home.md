@@ -50,7 +50,7 @@ A | [GEM](GEM-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4
 A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
 A | [IMAT](IMAT-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) |  |
-A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Put back motion setpoints](https://github.com/ISISComputingGroup/IBEX/issues/XXX) |
+A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
