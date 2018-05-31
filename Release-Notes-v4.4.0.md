@@ -89,7 +89,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#1188](https://github.com/ISISComputingGroup/IBEX/issues/1188) | Minor | Redirect error from PV disconnect to genie_python log |
 
 ### IBEX Server
 
