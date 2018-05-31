@@ -102,6 +102,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#1188](https://github.com/ISISComputingGroup/IBEX/issues/1188) | Minor | Redirect error from PV disconnect to genie_python log |
+
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 
 ### IBEX Server
