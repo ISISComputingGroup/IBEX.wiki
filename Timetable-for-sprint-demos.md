@@ -28,7 +28,7 @@ Items to discuss at a sprint review meeting
 - Allow option to either add to existing plot or create a new plot when right clicking a block
 - E4 updates
 - Fix synoptic greyed out on startup bug
-- NICOS imporvements, output in UI, start/stop/resume script, view queue
+- NICOS improvements, output in UI, start/stop/resume script, view queue
 - Added column sorting on most tables in the GUI.
 - TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout
 - Journal Viewer
@@ -44,6 +44,7 @@ Items to discuss at a sprint review meeting
 - Jaws reflect setting low level motor values in higher level
 
 ### Genie Python 
+
 - Inform the user that load() may not be the function they were expecting
 
 
