@@ -85,6 +85,7 @@ A | [SANDALS](SANDALS-Instrument-Details)             | [4.4.0](Release-Notes-v4
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V4.4.1  | 31-04-2018 | [`TBD`](https://github.com/ISISComputingGroup/EPICS/tree/Release_4.4.1) | [`TBD`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.4.1) | [`TBD`](https://github.com/ISISComputingGroup/genie_python/tree/Release_4.4.1) | [Release Notes v4.4.1](Release-Notes-v4.4.1) | 
 | V4.4.0  | 27-04-2018 | [`b628d67`](https://github.com/ISISComputingGroup/EPICS/tree/Release_4.4.0) | [`546960a`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.4.0) | [`730d531`](https://github.com/ISISComputingGroup/genie_python/tree/Release_4.4.0) | [Release Notes v4.4.0](Release-Notes-v4.4.0) | 
 | V4.3.2  | 27-04-2018 | - | [`4BFF25C`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.3.2) | - | [Release Notes v4.3.2](Release-Notes-v4.3.2) | 
 | V4.3.1  | 26-03-2018 | [`271e4cc`](https://github.com/ISISComputingGroup/EPICS/tree/v4.3.1) | [`70e68d9`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.3.1) | [`04BF0A4`](https://github.com/ISISComputingGroup/genie_python/tree/v4.3.1)   | [Release Notes v4.3.1](Release-Notes-v4.3.1) | 
