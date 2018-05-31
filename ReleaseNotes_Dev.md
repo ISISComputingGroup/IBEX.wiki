@@ -78,6 +78,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add support for Cryomagnet IPS |
 
 ### UI
 
