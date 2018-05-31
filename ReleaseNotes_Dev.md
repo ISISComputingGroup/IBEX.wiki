@@ -86,12 +86,14 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ----  | ------------- |
 | [#2814](https://github.com/ISISComputingGroup/IBEX/issues/2814) | Minor | Add OPI for FZJ DD Fermi Chopper. |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
+| [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
+| [#3183](https://github.com/ISISComputingGroup/IBEX/issues/3183) | Patch | Eurotherm sensors 2+ no longer has needless scrollbars. |
 
 ### Interfaces
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#3004](https://github.com/ISISComputingGroup/IBEX/issues/3004) | Minor | HV Caen status set to on/ramping up/down is now a macro. |
+
 
 
 ### Performance
