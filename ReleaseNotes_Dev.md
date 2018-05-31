@@ -79,6 +79,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add support for Cryomagnet IPS |
+| [#2856](https://github.com/ISISComputingGroup/IBEX/issues/2856) | Minor | Update the FZJ DD Fermi Chopper based on hardware testing |
 
 ### UI
 
