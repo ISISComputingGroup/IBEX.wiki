@@ -54,7 +54,7 @@ A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [4.2.0](Release-Notes-v4.2.0) + client 4.3.1 | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111)  + [home routine fix](https://github.com/ISISComputingGroup/EPICS-galil/pull/18) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) + CAEN number of channels in scripts [to fix](https://github.com/ISISComputingGroup/IBEX/issues/3002) + [MK3 chopper hotfix](https://github.com/ISISComputingGroup/IBEX/issues/2943) + [Collision Detection](https://github.com/ISISComputingGroup/IBEX/issues/2936)|
+A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | |
 A | [POLARIS](POLARIS-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0) | (DB not truncated) |
 A | SELAB | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930)  |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
