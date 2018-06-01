@@ -14,11 +14,15 @@
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#3189](https://github.com/ISISComputingGroup/IBEX/issues/3189) | Minor | Add Oxford Instruments ITC IOC. |
+| [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593) | Minor | Add support for Cryomagnet IPS |
+| [#2856](https://github.com/ISISComputingGroup/IBEX/issues/2856) | Minor | Update the FZJ DD Fermi Chopper based on hardware testing |
+
 
 ### UI
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#2814](https://github.com/ISISComputingGroup/IBEX/issues/2814) | Minor | Add OPI for FZJ DD Fermi Chopper. |
 
 ### Interfaces
 
