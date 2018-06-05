@@ -24,7 +24,6 @@
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
-| [#3232](https://github.com/ISISComputingGroup/IBEX/issues/3232) | Patch | Add switch TCB tables from python. | 
 
 Change Types: 
 
@@ -110,6 +109,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#1188](https://github.com/ISISComputingGroup/IBEX/issues/1188) | Minor | Redirect error from PV disconnect to genie_python log |
 
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
+| [#3232](https://github.com/ISISComputingGroup/IBEX/issues/3232) | Patch | Add switch TCB tables from python. | 
 
 ### IBEX Server
 
