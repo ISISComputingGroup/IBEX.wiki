@@ -24,6 +24,7 @@
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
+| [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3132) | Patch | DAE Run information tab, Period Duration now shows correct value. |
 
 Change Types: 
 
