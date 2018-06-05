@@ -51,7 +51,7 @@ A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4
 A | [IMAT](IMAT-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
 A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) <br/> [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
-A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.4.0](Release-Notes-v4.4.0) |  |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.4.0](Release-Notes-v4.4.0) | [Use user not rive values](https://github.com/ISISComputingGroup/IBEX/issues/3235) |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | |
