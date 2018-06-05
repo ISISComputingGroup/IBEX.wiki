@@ -24,7 +24,7 @@
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
-| [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3132) | Patch | DAE Run information tab, Period Duration now shows correct value. |
+| [#3186](https://github.com/ISISComputingGroup/IBEX/issues/3186) | Patch | Correct sort key in DAE detector diagnostics. |
 
 Change Types: 
 
@@ -88,6 +88,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3183](https://github.com/ISISComputingGroup/IBEX/issues/3183) | Patch | Eurotherm sensors 2+ no longer has needless scrollbars. |
+| [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3132) | Patch | DAE Run information tab, Period Duration now shows correct value. |
 
 ### Interfaces
 
