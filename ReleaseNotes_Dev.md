@@ -89,6 +89,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3183](https://github.com/ISISComputingGroup/IBEX/issues/3183) | Patch | Eurotherm sensors 2+ no longer has needless scrollbars. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3132) | Patch | DAE Run information tab, Period Duration now shows correct value. |
 | [#3186](https://github.com/ISISComputingGroup/IBEX/issues/3186) | Patch | Correct sort key in DAE detector diagnostics. |
+| [#2698](https://github.com/ISISComputingGroup/IBEX/issues/2698) | Patch | Edit synoptic macros in place. |
 
 ### Interfaces
 
