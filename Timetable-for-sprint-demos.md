@@ -6,7 +6,7 @@ Items to discuss at a sprint review meeting
 
 ### Features
 
-- Tasks needed for code sharing between groups and instruments.
+- Tasks needed for shared python areas.
 
 ### Devices
 
@@ -31,15 +31,13 @@ Items to discuss at a sprint review meeting
 - NICOS improvements, output in UI, start/stop/resume script, view queue
 - Added column sorting on most tables in the GUI.
 - TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout
-- Journal Viewer
-- Make DAE simulation mode even more obvious
 - Eurotherm OPI: Prevent autofocus on toggle ramp button
 - Display units in log plotter perspective.
 - Fix disconnected monitor blocks
 
 ### Server
 
-- Fix spectra freeze
+- Improve spectra freeze, fixed the underlying ioc but still needs fixing in the GUI
 - Reduced logging for repeated messages on stream devices
 - Jaws reflect setting low level motor values in higher level
 
