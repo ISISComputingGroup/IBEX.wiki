@@ -26,6 +26,3 @@ At present (June 2018), there are limited details about the hardware on the RIKE
 | | | Separator | ??? | | Separator PSUs are due to be replaced (no timescale yet) |
 | Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 | There are ~7 of these.  Assumed to have RS232 cards. |
 | Pfeiffer | TCP350 | Turbo Pump | TCP/IP | TCP350 | |
-| | | Valve Control | via PLC | | This is the monitoring of various valves |
-| Galil | DMC2280 | Motor Controller | Ethernet | EPICS | |
-
