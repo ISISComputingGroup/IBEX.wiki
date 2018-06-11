@@ -25,6 +25,7 @@
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
+| [#3244](https://github.com/ISISComputingGroup/IBEX/issues/3244) | Patch | Changed the URL for the MCR news display. |
 
 Change Types: 
 
