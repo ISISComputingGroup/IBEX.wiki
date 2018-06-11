@@ -15,7 +15,7 @@ Control of the RIKEN Front End hardware will be migrated to IBEX in a series of 
 | Mitsubishi PSU | No date yet | Part of cryogenics system.  May be controlled via its own dedicated PC. |
 
 ## Equipment ##
-At present (June 2018), there are limited details about the hardware on the RIKEN front end.  The table below capotures what we know.  It should be updated as we find out more.
+At present (June 2018), there are limited details about the hardware on the RIKEN front end.  The table below captures what we know.  It should be updated as we find out more.
 
 | Manufacturer | Model | Type | Connection | Driver | Notes |
 | --- | --- | --- | --- | --- | --- |
