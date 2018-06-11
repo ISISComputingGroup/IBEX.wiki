@@ -122,8 +122,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#2936](https://github.com/ISISComputingGroup/IBEX/issues/2936) | Patch | ZOOM: Employ the collision detection system to the baffle and detector trolley axes |
-| [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Maps: Analogue fermi chopper: communicate |
+| [#2936](https://github.com/ISISComputingGroup/IBEX/issues/2936) | Patch | ZOOM: Employ the collision detection system to the baffle and detector trolley axes. |
+| [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Analogue fermi chopper working on MAPS. |
 
 ### Other
 
