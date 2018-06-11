@@ -24,6 +24,7 @@
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
+| [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX |
 
 Change Types: 
 
@@ -52,7 +53,7 @@ This will point the first 7 PVs (JJ X-Ray movements) at galil controller 1 and t
 
 - When commissioning Julabo the read termination character may need to be set to be `\n` not `\r\n`.
 
-- For the FINS PLC Vacuum controller you should add a configuration file to `configuration\fins\`. The important points to change are the IP address and the `Q` macro, which is just the prefix to address the PLC by:
+- For the FINS PLC Vacuum controller, you should add a configuration file to `configuration\fins\`. The important points to change are the IP address and the `Q` macro, which is just the prefix to address the PLC by:
 ```
 #Init and connect
 finsUDPInit("PLC", "$(PLCIP=<ip-address>)", "TCP")
@@ -121,6 +122,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2936](https://github.com/ISISComputingGroup/IBEX/issues/2936) | Patch | ZOOM: Employ the collision detection system to the baffle and detector trolley axes |
+| [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Maps: Analogue fermi chopper: communicate |
 
 ### Other
 
