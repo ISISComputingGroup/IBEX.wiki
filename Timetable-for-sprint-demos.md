@@ -50,22 +50,29 @@ Items to discuss at a sprint review meeting
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
-ALF                        |                       | 
-EMMA                       |                       | 
-ENGINX                     |                       | 
-GEM                        |                       | 
-HRPD                       |                       | 
-IMAT                       |                       | 
-IRIS                       |                       | 
-LARMOR                     |                       | 
-MAPS                       |                       | 
-MERLIN                     |                       | 
-MUONFE                     |                       | 
-POLARIS                    |                       | 
-RIKENFE                    |                       | 
-SANDALS                    |                       | 
-VESUVIO                    |                       | 
-ZOOM                       |                       | 
+**Crystallography**        |                       |                
+&nbsp;&nbsp;&nbsp;ENGIN-X  |                       |
+&nbsp;&nbsp;&nbsp;GEM      |                       |
+&nbsp;&nbsp;&nbsp;HRPD     |                       |
+&nbsp;&nbsp;&nbsp;IMAT     |                       |
+&nbsp;&nbsp;&nbsp;POLARIS  |                       |
+&nbsp;&nbsp;&nbsp;SANDALS  |                       |
+**Excitations**            |                       |
+&nbsp;&nbsp;&nbsp;MAPS     |                       |
+&nbsp;&nbsp;&nbsp;MERLIN   |                       |
+**Large Scale Structures** |                       |
+&nbsp;&nbsp;&nbsp;LARMOR   |                       |
+&nbsp;&nbsp;&nbsp;ZOOM     |                       |
+**Molecular Spectroscopy** |                       |
+&nbsp;&nbsp;&nbsp;IRIS     |                       |
+&nbsp;&nbsp;&nbsp;VESUVIO  |                       |
+**Muons**                  |                       |
+&nbsp;&nbsp;&nbsp; _none yet_   |                       |
+**Other**                  |                       |
+&nbsp;&nbsp;&nbsp;ALF      |                       |
+&nbsp;&nbsp;&nbsp;EMMA     |                       |
+&nbsp;&nbsp;&nbsp;MUONFE   |                       |
+&nbsp;&nbsp;&nbsp;RIKENFE  |                       |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
