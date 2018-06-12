@@ -60,12 +60,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Oxford Instruments #####
 
 1. Orange Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
-   1. Orange cryostat is used occasionally on CRISP.
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.
-   1. Blue cryostat is very rarely used on CRISP.
-   1. Are these the Heliox and ITC devices?
-   1. The Heliox device has a sorption insert (is that relevant to the control system?)
-1. CRISP does not use Dilution fridges.
 
 <a name="noteCCR"></a>
 ##### Note: Closed Cycle Refrigerators #####
@@ -75,7 +70,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 <a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
 CRISP uses two types of water bath
-1. Julabo (which model(s))
+1. Julabo (which model(s)?)
 1. Grant Water Bath
 
 <a name="noteKeithley"></a>
