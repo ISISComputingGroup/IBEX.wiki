@@ -148,4 +148,4 @@ CRISP has the following devices under motion control:
 1. XYZ stage
 
 CRISP has the following item:
-LSS Scan calculator
+1. LSS Scan calculator (is this a script?)
