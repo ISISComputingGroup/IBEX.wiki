@@ -1,0 +1,151 @@
+This page collects information that will be useful for the implementation of the IBEX control system on CRISP.
+## Background & Timeline ##
+CRISP is a diffractometer instrument at ISIS, on TS1. The [CRISP](https://www.isis.stfc.ac.uk/Pages/CRISP.aspx) web page describes the background to the instrument.
+
+## Control System ##
+CRISP will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+
+## CRISP Equipment ##
+The equipment listed below is used on CRISP. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Oxford Instruments | Orange Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+   |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Keithley | 2000 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
+Keithley | 2602 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
+Hirst | GM05 | Gaussmeter | ??? | | [see Hirst note](#noteHirst)
+Hitachi | GM05 | Gaussmeter | ??? | | [see Hitachi note](#noteHitachi)
+Knauer | K-6  | Electric Valve Drive | ??? | | [see Knauer note](#noteKnauer)
+Knauer | 1050 | HPLC | ??? | | [see Knauer HPLC note](#noteKnauerHPLC)
+Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#noteNimaTrough)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
+Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
+WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
+WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
+??? | N6 | He3 Monitor | ??? | | [see He3 Monitor note](#noteHe3Monitor)
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+See multi-detector and single-detector below.
+
+<a name="noteChopper"></a>
+##### Note: Choppers #####
+CRISP has a Mk3 chopper.<br>
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Provide information about CRISP jaws.
+
+<a name="noteVacuum"></a>
+##### Note: Vacuum System #####
+TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/CRISP/CRISP_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Orange Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
+   1. Orange cryostat is used occasionally on CRISP.
+1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.
+   1. Blue cryostat is very rarely used on CRISP.
+   1. Are these the Heliox and ITC devices?
+   1. The Heliox device has a sorption insert (is that relevant to the control system?)
+1. CRISP does not use Dilution fridges.
+
+<a name="noteCCR"></a>
+##### Note: Closed Cycle Refrigerators #####
+   1. [CCR](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/CRISP/CRISP_CCR.jpg) is the most frequently used low-temperature device used in on CRISP.
+[CCRs](https://www.isis.stfc.ac.uk/Pages/Closed-Cycle-refrigerators,-CCRs.aspx). Not directly computer-controlled  - controlled via Eurotherm.
+
+<a name="noteWaterBath"></a>
+##### Note: Water Baths #####
+CRISP uses two types of water bath
+1. Julabo (which model(s))
+1. Grant Water Bath
+
+<a name="noteKeithley"></a>
+##### Note: Keithley #####
+Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).<br>
+See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826).
+
+<a name="noteHirst"></a>
+##### Note: Hirst #####
+Hirst GM05 gaussmeter meter.
+
+<a name="noteHitachi"></a>
+##### Note: Hitachi #####
+Hitachi L-7100 HPLC pump
+
+<a name="noteKnauer"></a>
+##### Note: Knauer #####
+Knauer K-6 Electric Valve Drive
+
+<a name="noteKnauerHPLC"></a>
+##### Note: Knauer HPLC #####
+Knauer HPLC 1050
+
+<a name="noteNimaTrough"></a>
+##### Note: Knauer HPLC #####
+Nima Trough
+
+<a name="noteThurlyby"></a>
+##### Note: Thurlby #####
+Thurlby EX355P PSU
+
+<a name="noteSyringePumps"></a>
+##### Note: Syringe Pumps #####
+1. Watson Marlow 323 Syringe Pump
+1. WPI Aladdin-1000 Syringe Pump
+1. WPI SP2xx Syringe Pump
+
+<a name="noteHe3Monitor"></a>
+##### Note: He3 Monitor #####
+He3 Monitor N6
+
+## CRISP SECI Configs ##
+Document information about CRISP SECI configs here.
+
+Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
+---------------------------------------|----------------------------------------------------|---------------|----------|
+CRISP_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
+CRISP_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
+
+## CRISP Genie Scripts ##
+Similarly, Document information about CRISP SECI Genie scripts here.
+
+## CRISP Notes ##
+CRISP has the following specialist panels:
+1. CRISP setup dialogue
+1. CRISP User Front Panel
+1. CRISP analyser stage
+1. INTER High Voltage
+1. SURF Galil analogue output
+1. SURF Galil DIO
+
+CRISP has the following devices under motion control:
+1. goniometer
+1. jaws & height
+1. jaws
+1. multi-detector
+1. single-detector
+1. supermirror
+1. tranmission monitor
+1. XYZ stage
+
+CRISP has the following item:
+LSS Scan calculator
