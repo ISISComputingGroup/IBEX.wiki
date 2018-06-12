@@ -23,7 +23,7 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Keithley | 2000 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
+Keithley | 2000 | Multimeter | RS-232 | | [see Keithley note](#noteKeithley)
 Keithley | 2602 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 Hirst | GM05 | Gaussmeter | ??? | | [see Hirst note](#noteHirst)
 Hitachi | GM05 | Gaussmeter | ??? | | [see Hitachi note](#noteHitachi)
@@ -58,7 +58,6 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Orange Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.  Orange cryostats are controlled via a temperature controller (e.g. Eurotherm), so nothing on the cryostat itself for IBEX to control.
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.
 
@@ -75,12 +74,12 @@ CRISP uses two types of water bath
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
-Experiments requiring source meter. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).<br>
-See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826).
+1.[Keithley 2000 Series Multi-Meter](https://uk.tek.com/tektronix-and-keithley-digital-multimeter/keithley-2000-series-6%C2%BD-digit-multimeter-scanning).  See also [#2460](https://github.com/ISISComputingGroup/IBEX/issues/2460).
+1. [Keithley 2600 Series Source Meter](https://uk.tek.com/keithley-source-measure-units/smu-2600b-series-sourcemeter).<br>
 
 <a name="noteHirst"></a>
 ##### Note: Hirst #####
-Hirst GM05 gaussmeter meter.
+[Hirst GM05 gaussmeter](http://www.hirst-magnetics.com/instruments/gm05_p1.shtml)
 
 <a name="noteHitachi"></a>
 ##### Note: Hitachi #####
@@ -88,11 +87,11 @@ Hitachi L-7100 HPLC pump
 
 <a name="noteKnauer"></a>
 ##### Note: Knauer #####
-Knauer K-6 Electric Valve Drive
+Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)
 
 <a name="noteKnauerHPLC"></a>
 ##### Note: Knauer HPLC #####
-Knauer HPLC 1050
+Knauer HPLC 1050 [Knauer HPLC 1050 discontinued](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161)
 
 <a name="noteNimaTrough"></a>
 ##### Note: Knauer HPLC #####
@@ -100,13 +99,14 @@ Nima Trough
 
 <a name="noteThurlyby"></a>
 ##### Note: Thurlby #####
-Thurlby EX355P PSU
+Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+[Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
 
 <a name="noteSyringePumps"></a>
 ##### Note: Syringe Pumps #####
-1. Watson Marlow 323 Syringe Pump
-1. WPI Aladdin-1000 Syringe Pump
-1. WPI SP2xx Syringe Pump
+1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
+1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
+1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.
 
 <a name="noteHe3Monitor"></a>
 ##### Note: He3 Monitor #####
