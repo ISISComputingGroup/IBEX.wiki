@@ -82,4 +82,4 @@ Critical OpenGenie scripts for initialisation and focussing.
 MARI has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
 
 ## MARI Notes ##
-Add any notes about special items of equipment, setup or conditions on MARI that might impact the deployment and configuration of IBEX.
+1. MARI has a custom script generator.
