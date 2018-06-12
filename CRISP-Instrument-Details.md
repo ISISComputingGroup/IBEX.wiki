@@ -74,7 +74,7 @@ CRISP uses two types of water bath
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
-1.[Keithley 2000 Series Multi-Meter](https://uk.tek.com/tektronix-and-keithley-digital-multimeter/keithley-2000-series-6%C2%BD-digit-multimeter-scanning).  See also [#2460](https://github.com/ISISComputingGroup/IBEX/issues/2460).
+1. [Keithley 2000 Series Multi-Meter](https://uk.tek.com/tektronix-and-keithley-digital-multimeter/keithley-2000-series-6%C2%BD-digit-multimeter-scanning).  See also [#2460](https://github.com/ISISComputingGroup/IBEX/issues/2460).
 1. [Keithley 2600 Series Source Meter](https://uk.tek.com/keithley-source-measure-units/smu-2600b-series-sourcemeter).<br>
 
 <a name="noteHirst"></a>
@@ -100,6 +100,7 @@ Nima Trough
 <a name="noteThurlyby"></a>
 ##### Note: Thurlby #####
 Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+
 [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
 
 <a name="noteSyringePumps"></a>
