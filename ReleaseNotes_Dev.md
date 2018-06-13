@@ -25,6 +25,8 @@
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
+| [#3227](https://github.com/ISISComputingGroup/IBEX/issues/3227) | Patch | Make web links perspective use web browser (fixes crash on disconnected network). |
+| [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
 
 Change Types: 
 
