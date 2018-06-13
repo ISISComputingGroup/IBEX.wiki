@@ -14,7 +14,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | N/A | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+??? |  | 2-axis jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG26x | Vacuum Gauge | RS-232 | EPICS | [see Vacuum Pump note](#noteVacuumPump)
@@ -43,6 +43,8 @@ _**Note:**_ NIMROD does not have choppers either.
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 SANDALS has a single set of jaws controlled by a [Parker controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Parker_Controller.jpg), which is not currently controlled by SECI.  There is no requirement to support the Parker system in IBEX, although it would be very convenient if such a thing were possible.
+
+It is proposed to replace the Parker controller with a Galil DMC4040 controller (see [#3259](https://github.com/ISISComputingGroup/IBEX/issues/3259)).
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
@@ -85,6 +87,8 @@ May need to create a custom stream-driver to handle this device.
 NIMROD has the same type of sample changer but, in this case, is controlled by a Galil.
 
 The SM300 that the sample changer uses has had [issues](https://github.com/ISISComputingGroup/IBEX/issues/2992) in the past if software flow control is enabled. The SM300 communicates with non-ascii characters. If mistimed or misinterpreted, these can interrupt traffic with the device. Flow control has been disabled in the associated [pull request](https://github.com/ISISComputingGroup/EPICS-ioc/pull/237).
+
+It is proposed to replace the SM300 controller with a Galil DMC4040 controller (see [#3259](https://github.com/ISISComputingGroup/IBEX/issues/3259)).
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Bath #####
