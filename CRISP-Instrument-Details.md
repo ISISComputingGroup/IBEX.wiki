@@ -22,6 +22,7 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
    |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Grant Instruments | ??? | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Keithley | 2000 | Multimeter | RS-232 | | [see Keithley note](#noteKeithley)
 Keithley | 2602 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
