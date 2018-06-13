@@ -70,7 +70,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Water Baths #####
 CRISP uses two types of water bath
 1. Julabo (which model(s)?)
-1. Grant Water Bath
+1. [Grant Water Bath](http://www2.grantinstruments.com/)
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
