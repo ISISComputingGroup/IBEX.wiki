@@ -140,7 +140,7 @@ CRISP has the following devices under motion control:
 1. multi-detector
 1. single-detector
 1. supermirror
-1. tranmission monitor
+1. transmission monitor
 1. XYZ stage
 
 CRISP has the following item:
