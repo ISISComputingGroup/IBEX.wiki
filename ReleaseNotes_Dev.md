@@ -25,7 +25,6 @@
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
-| [#3244](https://github.com/ISISComputingGroup/IBEX/issues/3244) | Patch | Changed the URL for the MCR news display. |
 
 Change Types: 
 
@@ -92,6 +91,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3132) | Patch | DAE Run information tab, Period Duration now shows correct value. |
 | [#3186](https://github.com/ISISComputingGroup/IBEX/issues/3186) | Patch | Correct sort key in DAE detector diagnostics. |
 | [#2698](https://github.com/ISISComputingGroup/IBEX/issues/2698) | Patch | Edit synoptic macros in place. |
+| [#3244](https://github.com/ISISComputingGroup/IBEX/issues/3244) | Patch | Changed the URL for the MCR news display. |
 
 ### Interfaces
 
