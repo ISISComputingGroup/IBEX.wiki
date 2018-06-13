@@ -34,7 +34,7 @@ Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
 WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
-??? | N6 | He3 Monitor | ??? | | [see He3 Monitor note](#noteHe3Monitor)
+??? | ??? | He3 Monitor | ??? | | [see He3 Monitor note](#noteHe3Monitor)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
