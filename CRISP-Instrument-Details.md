@@ -70,7 +70,8 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Water Baths #####
 CRISP uses two types of water bath
 1. Julabo (which model(s)?)
-1. [Grant Water Bath](http://www2.grantinstruments.com/)
+1. [Grant Water Bath](http://www2.grantinstruments.com/) (which model(s)?)
+1. Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
@@ -83,19 +84,21 @@ CRISP uses two types of water bath
 
 <a name="noteHitachi"></a>
 ##### Note: Hitachi #####
-Hitachi L-7100 HPLC pump
+Hitachi L-7100 HPLC pump.  Can't find L-7100 on Hitachi web-site (may be obsolete).  Check existing SECI VI for logic and manual.
 
 <a name="noteKnauer"></a>
 ##### Note: Knauer #####
-Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)
+Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
+K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
 
 <a name="noteKnauerHPLC"></a>
 ##### Note: Knauer HPLC #####
-Knauer HPLC 1050 [Knauer HPLC 1050 discontinued](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161)
+Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
 
 <a name="noteNimaTrough"></a>
-##### Note: Knauer HPLC #####
-Nima Trough
+##### Note: Nima Trough #####
+Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
+**Note:** NIMA Technologies Ltd no longer seem to be in business (their domain name is up for sale).
 
 <a name="noteThurlyby"></a>
 ##### Note: Thurlby #####
@@ -111,7 +114,7 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 
 <a name="noteHe3Monitor"></a>
 ##### Note: He3 Monitor #####
-He3 Monitor N6
+He3 Monitor
 
 ## CRISP SECI Configs ##
 Document information about CRISP SECI configs here.
