@@ -16,7 +16,6 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
@@ -93,6 +92,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2698](https://github.com/ISISComputingGroup/IBEX/issues/2698) | Patch | Edit synoptic macros in place. |
 | [#3244](https://github.com/ISISComputingGroup/IBEX/issues/3244) | Patch | Changed the URL for the MCR news display. |
 | [#3227](https://github.com/ISISComputingGroup/IBEX/issues/3227) | Patch | Make web links perspective use web browser (fixes crash on disconnected network). |
+| [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 
 ### Interfaces
 
