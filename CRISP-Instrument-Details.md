@@ -115,7 +115,7 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 
 <a name="noteHe3Monitor"></a>
 ##### Note: He3 Monitor #####
-He3 Monitor
+He3 Monitor is an obsolete piece of equipment.  It is no longer used.  No need to support it.
 
 ## CRISP SECI Configs ##
 Document information about CRISP SECI configs here.
