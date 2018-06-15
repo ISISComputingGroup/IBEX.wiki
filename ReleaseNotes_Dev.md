@@ -156,8 +156,10 @@ what | version | where | last updated/checked
 `genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
 `pydev` | ? (6.3.1 for E4) | GUI as target | out of date (7/3/2014 for e4)
 `pydev` in E4 | 6.3.1 | GUI as target | 7/3/2014
-`joda-time` | 2.10 | |
+`joda-time` | 2.10 | | TODO: Update in places not gui
+commons-codec  | 1.11  | | TODO: Update in places not gui
 `log4j` |   | |
 `jeromq-0.4.2.jar` | | |
 `opal-1.0.0.jar` | | |
 `swing2swt.jarq` | | |
+
