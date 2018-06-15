@@ -22,6 +22,7 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
 | [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
+| [#3205](https://github.com/ISISComputingGroup/ibex_gui/pull/704) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 
 Change Types: 
 
