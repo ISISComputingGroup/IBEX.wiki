@@ -2,7 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 ID | Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 --- | ------------- | ------------------ | ------------- | ------------- | ------------- 
-16 | 27/6/2018 (Maintenance day) | Merlin | chopper: keep speed in sync with speed setpoint | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Tom Willemsen |
+16 | 27/6/2018 (Maintenance day) | MERLIN | chopper: keep speed in sync with speed setpoint | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Tom Willemsen |
 15 | 27/6/2018 (Maintenance day) | Dataweb | Switch to new deploy process | [#2128](https://github.com/ISISComputingGroup/IBEX/issues/2128) | Dom Oram |
 14 | Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
  12 | Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
