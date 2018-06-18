@@ -147,19 +147,20 @@ Change Types:
 
 what | version | where | last updated/checked
 ---- | ------- | ----- | --------------------
-`MySQL` | 5.7.22 | system | 	2018-06-01
+`MySQL` | 5.7.22 | system | 2018-06-01
 `MySQL connector/j` | 5.1.46 | gui databases plugin and EPICS\ISIS\IocLogServer | 2018-06-01
 `Java JRE` | 1.8.0 update 171 | system | 	2018-06-01
-`ActiveMQ` | 5.15.4 | EPICS\ISIS\ActiveMQ and activemq plugin | 2018-06-01
-`EPICS` | 3.15.5 | EPICS\base | 2018-06-01 (latest stable)
-`genie_python` packages | various | genie_python\package_builder\build_python.bat | 9/2017
-`genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
+`ActiveMQ` | 5.15.4 | GUI, server | 2018-06-01
+`EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
+`joda-time` | 2.10 | GUI, sever | 2018-06-01
+`commons-codec`  | 1.11  | GUI, sever | 2018-06-01
+`log4j` | 2.3 | GUI | 2018-06-01
+`jeromq` | 0.4.2 | GUI | 2018-06-01 0.4.3 is unreleased
+`opal` | 1.0.0 | GUI | see ticket  #3270
 `pydev` | ? (6.3.1 for E4) | GUI as target | out of date (7/3/2014 for e4)
 `pydev` in E4 | 6.3.1 | GUI as target | 7/3/2014
-`joda-time` | 2.10 | | TODO: Update in places not gui
-commons-codec  | 1.11  | | TODO: Update in places not gui
-`log4j` |   | |
-`jeromq-0.4.2.jar` | | |
-`opal-1.0.0.jar` | | |
-`swing2swt.jarq` | | |
+`target platform` | various | GUI | not updated because getting E4 out
+`genie_python` packages | various | genie_python\package_builder\build_python.bat | 9/2017
+`genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
+
 
