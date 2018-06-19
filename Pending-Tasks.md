@@ -2,6 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 ID | Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 --- | ------------- | ------------------ | ------------- | ------------- | ------------- 
+17 | Shutdown | Riken and MAPS | Move mysql data to var |  [#3279](https://github.com/ISISComputingGroup/IBEX/issues/3279) | John Holt
 16 | 20/6/2018 (Maintenance day) | MERLIN | chopper: keep speed in sync with speed setpoint | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Tom Willemsen |
 15 | 27/6/2018 (Maintenance day) | Dataweb | Switch to new deploy process | [#2128](https://github.com/ISISComputingGroup/IBEX/issues/2128) | Dom Oram |
 14 | Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
