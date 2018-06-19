@@ -23,7 +23,6 @@
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
 | [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
-| [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new components to the DAE run information tab. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for an alignment laser that can be moved in and out of set positions. |
 
 Change Types: 
@@ -97,6 +96,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3227](https://github.com/ISISComputingGroup/IBEX/issues/3227) | Patch | Make web links perspective use web browser (fixes crash on disconnected network). |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Remove tick button on synoptic PVs. |
+| [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new components to the DAE run information tab. |
 
 ### Interfaces
 
