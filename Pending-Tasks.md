@@ -7,4 +7,3 @@ ID | Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 14 | Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
  12 | Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
  11 | Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2880)| Freddie? | 
- 7 | 27/6/2018 | SANDALS | Check that command to set internal/external mode on a julabo works with the hardware | [#3097](https://github.com/ISISComputingGroup/IBEX/issues/3097) | Tom Willemsen | 
