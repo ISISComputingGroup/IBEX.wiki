@@ -59,8 +59,8 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 &nbsp;&nbsp;&nbsp;POLARIS  |                       |
 &nbsp;&nbsp;&nbsp;SANDALS  |                       |
 **Excitations**            |                       |
-&nbsp;&nbsp;&nbsp;MAPS     |                       |
-&nbsp;&nbsp;&nbsp;MERLIN   |                       |
+&nbsp;&nbsp;&nbsp;MAPS     | Tom, Alistair         |
+&nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         |
 **Large Scale Structures** |                       |
 &nbsp;&nbsp;&nbsp;LARMOR   |                       |
 &nbsp;&nbsp;&nbsp;ZOOM     |                       |
