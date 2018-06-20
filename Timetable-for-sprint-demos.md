@@ -51,10 +51,11 @@ Items to discuss at a sprint review meeting
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
-&nbsp;&nbsp;&nbsp;ENGIN-X  |                       |
+&nbsp;&nbsp;&nbsp;ENGIN-X  | John, Rory            | 
+&nbsp;&nbsp;&nbsp;IMAT     | -                     |
+&nbsp;&nbsp;&nbsp;HRPD     | -                     |
+                           |                       |
 &nbsp;&nbsp;&nbsp;GEM      |                       |
-&nbsp;&nbsp;&nbsp;HRPD     |                       |
-&nbsp;&nbsp;&nbsp;IMAT     |                       |
 &nbsp;&nbsp;&nbsp;POLARIS  |                       |
 &nbsp;&nbsp;&nbsp;SANDALS  |                       |
 **Excitations**            |                       |
