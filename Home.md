@@ -49,11 +49,11 @@ A | [GEM](GEM-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4
 A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
 A | [IMAT](IMAT-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
-A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) <br/> [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
+A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) <br/> [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) <br/> [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [4.4.0](Release-Notes-v4.4.0) | [Use user not rive values](https://github.com/ISISComputingGroup/IBEX/issues/3235) |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0) | (DB not truncated) |
 A | SELAB | [4.2.0](Release-Notes-v4.2.0) | [load_script fix](https://github.com/ISISComputingGroup/genie_python/pull/111) + [Galil macro hotfix](https://github.com/ISISComputingGroup/EPICS-ioc/commit/5e662e676afb55c55c5a07546a046bd2bd846930) ** TODO after release [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229)** |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
