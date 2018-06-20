@@ -55,7 +55,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 &nbsp;&nbsp;&nbsp;IMAT     | -                     |
 &nbsp;&nbsp;&nbsp;HRPD     | -                     |
 &nbsp;&nbsp;&nbsp; -                   |                       |
-&nbsp;&nbsp;&nbsp;GEM      |                       |
+&nbsp;&nbsp;&nbsp;GEM      | Dom                   |
 &nbsp;&nbsp;&nbsp;POLARIS  |                       |
 &nbsp;&nbsp;&nbsp;SANDALS  |                       |
 **Excitations**            |                       |
