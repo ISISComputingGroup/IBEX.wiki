@@ -23,6 +23,7 @@
 | [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for an alignment laser that can be moved in and out of set positions. |
+| [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
 
 Change Types: 
 
