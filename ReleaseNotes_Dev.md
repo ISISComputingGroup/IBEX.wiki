@@ -23,6 +23,7 @@
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for an alignment laser that can be moved in and out of set positions. |
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
+| [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
 
 Change Types: 
 
