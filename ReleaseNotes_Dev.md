@@ -26,6 +26,7 @@
 | [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3156](https://github.com/ISISComputingGroup/IBEX/issues/3156) | Minor | E4: Improved perspective switcher aesthetics. |
+| [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 
 Change Types: 
 
