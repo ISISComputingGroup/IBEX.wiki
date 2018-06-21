@@ -27,6 +27,7 @@
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3156](https://github.com/ISISComputingGroup/IBEX/issues/3156) | Minor | E4: Improved perspective switcher aesthetics. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
+| [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch E4: Update to Java 8. |
 
 Change Types: 
 
