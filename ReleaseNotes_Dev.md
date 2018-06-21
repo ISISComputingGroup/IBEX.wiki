@@ -16,14 +16,13 @@
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
-| [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
 | [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for an alignment laser that can be moved in and out of set positions. |
-| [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
+| [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
 
 Change Types: 
 
@@ -82,6 +81,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
+| [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 
 ### UI
 
@@ -98,6 +98,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Remove tick button on synoptic PVs. |
 | [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new components to the DAE run information tab. |
+| [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
 
 ### Interfaces
 
