@@ -107,6 +107,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
 | [#3213](https://github.com/ISISComputingGroup/IBEX/issues/3213) | Patch | Added half second wait for manager mode PV. |
 | [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
+| [#3236](https://github.com/ISISComputingGroup/IBEX/issues/3236) | Patch | Matched the Slits' gap and position PVs displayed in the block and the synoptic display for the MUON_FE. |
+
 
 ### Interfaces
 
