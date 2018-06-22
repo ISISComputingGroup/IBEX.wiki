@@ -28,6 +28,7 @@
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 | [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
 | [#3017](https://github.com/ISISComputingGroup/IBEX/issues/3017) | Patch | GEM Jaws can be controlled individually with opi. |
+| [#3211](https://github.com/ISISComputingGroup/IBEX/issues/3211) | Patch | Added warning when trying to delete synoptic in current configuration. |
 
 Change Types: 
 
