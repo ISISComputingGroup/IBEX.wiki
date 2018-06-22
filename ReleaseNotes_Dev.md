@@ -24,7 +24,6 @@
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for an alignment laser that can be moved in and out of set positions. |
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
-| [#3156](https://github.com/ISISComputingGroup/IBEX/issues/3156) | Minor | E4: Improved perspective switcher aesthetics. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 | [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
 | [#3211](https://github.com/ISISComputingGroup/IBEX/issues/3211) | Patch | Added warning when trying to delete synoptic in current configuration. |
@@ -109,7 +108,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
 | [#3236](https://github.com/ISISComputingGroup/IBEX/issues/3236) | Patch | Matched the Slits' gap and position PVs displayed in the block and the synoptic display for the MUON_FE. |
 | [#3017](https://github.com/ISISComputingGroup/IBEX/issues/3017) | Patch | GEM Jaws can be controlled individually with opi. |
-
+| [#3156](https://github.com/ISISComputingGroup/IBEX/issues/3156) | Minor | E4: Improved perspective switcher aesthetics. |
 
 
 ### Interfaces
