@@ -87,6 +87,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
+| [#3275](https://github.com/ISISComputingGroup/IBEX/issues/3275) | Minor | Added support for SP2XX syringe pump |
 
 ### UI
 
@@ -110,7 +111,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3017](https://github.com/ISISComputingGroup/IBEX/issues/3017) | Patch | GEM Jaws can be controlled individually with opi. |
 | [#3156](https://github.com/ISISComputingGroup/IBEX/issues/3156) | Minor | E4: Improved perspective switcher aesthetics. |
 | [#3241](https://github.com/ISISComputingGroup/IBEX/issues/3241) | Minor | Added Ctrl+C to interrupt a script in the scripting perspective. |
-
 
 ### Interfaces
 
