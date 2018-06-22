@@ -23,7 +23,6 @@
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for an alignment laser that can be moved in and out of set positions. |
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
-| [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3156](https://github.com/ISISComputingGroup/IBEX/issues/3156) | Minor | E4: Improved perspective switcher aesthetics. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
@@ -105,6 +104,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new components to the DAE run information tab. |
 | [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
 | [#3213](https://github.com/ISISComputingGroup/IBEX/issues/3213) | Patch | Added half second wait for manager mode PV. |
+| [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
 
 ### Interfaces
 
