@@ -55,7 +55,7 @@ A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4
 A | [RIKENFE](RIKEN-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0) | (DB not truncated) |
-A | SELAB | [4.4.0](Release-Notes-v4.4.1) |  [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
+A | SELAB | [4.4.1](Release-Notes-v4.4.1) |  [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [SANDALS](SANDALS-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | |
 A | [MAPS](MAPS-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) | |
