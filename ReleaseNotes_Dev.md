@@ -28,6 +28,7 @@
 | [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
 | [#3211](https://github.com/ISISComputingGroup/IBEX/issues/3211) | Patch | Added warning when trying to delete synoptic in current configuration. |
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
+| [#3203](https://github.com/ISISComputingGroup/IBEX/issues/3203) | Minor | Added option to switch to new config when using save as in edit current config. |
 
 Change Types: 
 
