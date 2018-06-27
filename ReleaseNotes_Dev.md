@@ -29,6 +29,7 @@
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
+| [#3292](https://github.com/ISISComputingGroup/IBEX/issues/3292) | Minor | Added LED display to signal problem in interlock water flow for Danfysik 8800 OPI. |
 
 Change Types: 
 
