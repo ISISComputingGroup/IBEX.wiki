@@ -113,6 +113,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3241](https://github.com/ISISComputingGroup/IBEX/issues/3241) | Minor | Added Ctrl+C to interrupt a script in the scripting perspective. |
 | [#3203](https://github.com/ISISComputingGroup/IBEX/issues/3203) | Minor | Added option to switch to new config when using "save as" in edit current config. |
 | [#3211](https://github.com/ISISComputingGroup/IBEX/issues/3211) | Patch | Added warning when trying to delete synoptic in any configuration. |
+| [#2876](https://github.com/ISISComputingGroup/IBEX/issues/2876) | Patch | E4: Scripting perspective launches faster and more cleanly. |
 
 ### Interfaces
 
