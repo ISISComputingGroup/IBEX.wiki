@@ -61,7 +61,7 @@ A | [SANDALS](SANDALS-Instrument-Details)             | [4.4.0](Release-Notes-v4
 A | [MAPS](MAPS-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) | |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
  **Test**                 |||
-. | DEMO                     | [4.4.0](Release-Notes-v4.4.0) | |
+. | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running** |||
