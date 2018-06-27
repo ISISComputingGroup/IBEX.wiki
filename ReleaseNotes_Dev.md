@@ -27,7 +27,7 @@
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 | [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
-
+| [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 
 Change Types: 
 
