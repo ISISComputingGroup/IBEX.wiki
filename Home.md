@@ -85,7 +85,7 @@ A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
-| V4.4.3  | 26-06-2018 | [`TBD`](https://github.com/ISISComputingGroup/EPICS/tree/Release_4.4.3) | [`TBD`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.4.3) | [`TBD`](https://github.com/ISISComputingGroup/genie_python/tree/Release_4.4.3) | [Release Notes v4.4.3](Release-Notes-v4.4.3) | 
+| V4.4.3  | 26-06-2018 | - | [`91e9b0f`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.4.3) | - | [Release Notes v4.4.3](Release-Notes-v4.4.3) | 
 | V4.4.1  | 31-04-2018 | [`18ebf73`](https://github.com/ISISComputingGroup/EPICS/tree/Release_4.4.1) | [`a96b01a`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.4.1) | [`7fac7c5`](https://github.com/ISISComputingGroup/genie_python/tree/Release_4.4.1) | [Release Notes v4.4.1](Release-Notes-v4.4.1) | 
 | V4.4.0  | 27-04-2018 | [`b628d67`](https://github.com/ISISComputingGroup/EPICS/tree/Release_4.4.0) | [`546960a`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.4.0) | [`730d531`](https://github.com/ISISComputingGroup/genie_python/tree/Release_4.4.0) | [Release Notes v4.4.0](Release-Notes-v4.4.0) | 
 | V4.3.2  | 27-04-2018 | - | [`4BFF25C`](https://github.com/ISISComputingGroup/ibex_gui/tree/v4.3.2) | - | [Release Notes v4.3.2](Release-Notes-v4.3.2) | 
