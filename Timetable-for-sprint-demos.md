@@ -51,7 +51,7 @@ Items to discuss at a sprint review meeting
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
-&nbsp;&nbsp;&nbsp;ENGIN-X  | John, Rory            | 28 June 2018 11:00
+&nbsp;&nbsp;&nbsp;ENGIN-X  | John, Rory, Gareth    | 28 June 2018 11:00
 &nbsp;&nbsp;&nbsp;IMAT     | -                     |
 &nbsp;&nbsp;&nbsp;HRPD     | -                     |
 &nbsp;&nbsp;&nbsp; -       |                       |
