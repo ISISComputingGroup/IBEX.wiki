@@ -24,7 +24,6 @@
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
-| [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
@@ -117,6 +116,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3211](https://github.com/ISISComputingGroup/IBEX/issues/3211) | Patch | Added warning when trying to delete synoptic in any configuration. |
 | [#2876](https://github.com/ISISComputingGroup/IBEX/issues/2876) | Patch | E4: Scripting perspective launches faster and more cleanly. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for a device to move between one to three set points. |
+| [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
 
 ### Interfaces
 
