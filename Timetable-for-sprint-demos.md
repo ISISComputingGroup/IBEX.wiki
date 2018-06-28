@@ -55,9 +55,9 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 &nbsp;&nbsp;&nbsp;IMAT     | -                     |
 &nbsp;&nbsp;&nbsp;HRPD     | -                     |
 &nbsp;&nbsp;&nbsp; -       |                       |
-&nbsp;&nbsp;&nbsp;GEM      | Dom, Tom              |
-&nbsp;&nbsp;&nbsp;POLARIS  | Dom, Tom              |
-&nbsp;&nbsp;&nbsp;SANDALS  | Dom, Tom              |
+&nbsp;&nbsp;&nbsp;GEM      | Dom, Tom              | 6 July 2018 14:00
+&nbsp;&nbsp;&nbsp;POLARIS  | Dom, Tom              | 6 July 2018 14:00
+&nbsp;&nbsp;&nbsp;SANDALS  | Dom, Tom              | 6 July 2018 14:00
 **Excitations**            |                       |
 &nbsp;&nbsp;&nbsp;MAPS     | Tom, Alistair         | 2 July 2018 15:00
 &nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         | 2 July 2018 15:00
