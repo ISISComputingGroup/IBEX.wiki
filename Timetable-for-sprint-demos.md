@@ -59,9 +59,9 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 &nbsp;&nbsp;&nbsp;POLARIS  |                       |
 &nbsp;&nbsp;&nbsp;SANDALS  |                       |
 **Excitations**            |                       |
-&nbsp;&nbsp;&nbsp;MAPS     | Tom, Alistair         |
-&nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         |
-&nbsp;&nbsp;&nbsp;ALF      | Tom, Alistair         |
+&nbsp;&nbsp;&nbsp;MAPS     | Tom, Alistair         | 2 July 2018 15:00
+&nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         | 2 July 2018 15:00
+&nbsp;&nbsp;&nbsp;ALF      | Tom, Alistair         | 2 July 2018 15:00
 **Large Scale Structures** |                       |
 &nbsp;&nbsp;&nbsp;LARMOR   |                       |
 &nbsp;&nbsp;&nbsp;ZOOM     |                       |
