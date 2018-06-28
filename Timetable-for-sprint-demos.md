@@ -61,6 +61,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 **Excitations**            |                       |
 &nbsp;&nbsp;&nbsp;MAPS     | Tom, Alistair         |
 &nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         |
+&nbsp;&nbsp;&nbsp;ALF      | Tom, Alistair         |
 **Large Scale Structures** |                       |
 &nbsp;&nbsp;&nbsp;LARMOR   |                       |
 &nbsp;&nbsp;&nbsp;ZOOM     |                       |
@@ -70,7 +71,6 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 **Muons**                  |                       |
 &nbsp;&nbsp;&nbsp; _none yet_   |                       |
 **Other**                  |                       |
-&nbsp;&nbsp;&nbsp;ALF      |                       |
 &nbsp;&nbsp;&nbsp;EMMA     |                       |
 &nbsp;&nbsp;&nbsp;MUONFE   |                       |
 &nbsp;&nbsp;&nbsp;RIKENFE  |                       |
