@@ -117,10 +117,6 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.
 
 
-ISIS |  | Environment Monitor | ??? | | [see ISIS Environment Monitor note](#noteISISEnvironmentMonitor)
-
-
-
 ## INTER SECI Configs ##
 Document information about INTER SECI configs here.
 
