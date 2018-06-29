@@ -51,29 +51,18 @@ Items to discuss at a sprint review meeting
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
-&nbsp;&nbsp;&nbsp;ENGIN-X  | John, Rory, Gareth    | 28 June 2018 11:00
-&nbsp;&nbsp;&nbsp;IMAT     | -                     |
-&nbsp;&nbsp;&nbsp;HRPD     | -                     |
-&nbsp;&nbsp;&nbsp; -       |                       |
-&nbsp;&nbsp;&nbsp;GEM      | Dom, Tom              | 6 July 2018 14:00
-&nbsp;&nbsp;&nbsp;POLARIS  | Dom, Tom              | 6 July 2018 14:00
-&nbsp;&nbsp;&nbsp;SANDALS  | Dom, Tom              | 6 July 2018 14:00
+ENGIN-X/IMAT/HRPD          | John, Rory, Gareth    | 28 June 2018 11:00
+GEM/POLARIS/SANDALS        | Dom, Tom              | 6 July 2018 14:00
 **Excitations**            |                       |
-&nbsp;&nbsp;&nbsp;MAPS     | Tom, Alistair         | 2 July 2018 15:00
-&nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         | 2 July 2018 15:00
-&nbsp;&nbsp;&nbsp;ALF      | Tom, Alistair         | 2 July 2018 15:00
+MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
 **Large Scale Structures** |                       |
-&nbsp;&nbsp;&nbsp;LARMOR   | Freddie, Rory         |
-&nbsp;&nbsp;&nbsp;ZOOM     |                       |
+LARMOR/ZOOM                | Freddie, Rory         |
 **Molecular Spectroscopy** |                       |
-&nbsp;&nbsp;&nbsp;IRIS     |                       |
-&nbsp;&nbsp;&nbsp;VESUVIO  |                       |
+IRIS/VESUVIO               |                       |
 **Muons**                  |                       |
-&nbsp;&nbsp;&nbsp; _none yet_   |                       |
+_none yet_                 |                       |
 **Other**                  |                       |
-&nbsp;&nbsp;&nbsp;EMMA     |                       |
-&nbsp;&nbsp;&nbsp;MUONFE   |                       |
-&nbsp;&nbsp;&nbsp;RIKENFE  |                       |
+EMMA/MUONFE/RIKENFE        |                       |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
