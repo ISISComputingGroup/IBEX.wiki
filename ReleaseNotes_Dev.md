@@ -22,12 +22,10 @@
 | [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
-| [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
-| [#3292](https://github.com/ISISComputingGroup/IBEX/issues/3292) | Minor | Added LED display to signal problem in interlock water flow for Danfysik 8800 OPI. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
 
 Change Types: 
@@ -118,6 +116,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2876](https://github.com/ISISComputingGroup/IBEX/issues/2876) | Patch | E4: Scripting perspective launches faster and more cleanly. |
 | [#1909](https://github.com/ISISComputingGroup/IBEX/issues/1909) | Patch | Added an OPI for a device to move between one to three set points. |
 | [#3063](https://github.com/ISISComputingGroup/IBEX/issues/3063) | Patch | E4: Update to Java 8. |
+| [#3292](https://github.com/ISISComputingGroup/IBEX/issues/3292) | Minor | Added LED display to signal problem in interlock water flow for Danfysik 8800 OPI. |
+| [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 
 ### Interfaces
 
