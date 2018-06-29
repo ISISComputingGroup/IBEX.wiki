@@ -32,6 +32,7 @@ Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyrin
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
 WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
 Weeder | WTDAC-M | Analog Output Card | ??? | | [see Weeder note](#noteWeeder)
+ISIS |  | Environment Monitor | ??? | | [see ISIS Environment Monitor note](#noteISISEnvironmentMonitor)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -110,6 +111,15 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 <a name="noteWeeder"></a>
 ##### Note: Weeder #####
 1. [Weeder WTDAC-M](https://weedtech.com/wtdac-m.html) analog output card.
+
+<a name="noteISISEnvironmentMonitor"></a>
+##### Note: ISIS Environment Monitor #####
+1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.
+
+
+ISIS |  | Environment Monitor | ??? | | [see ISIS Environment Monitor note](#noteISISEnvironmentMonitor)
+
+
 
 ## INTER SECI Configs ##
 Document information about INTER SECI configs here.
