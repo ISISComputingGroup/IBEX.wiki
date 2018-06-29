@@ -89,6 +89,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#3275](https://github.com/ISISComputingGroup/IBEX/issues/3275) | Minor | Added support for SP2XX syringe pump |
+| [#3135](https://github.com/ISISComputingGroup/IBEX/issues/3135) | Patch | Remove confusing options from oscillating collimator (merlin) |
 
 ### UI
 
