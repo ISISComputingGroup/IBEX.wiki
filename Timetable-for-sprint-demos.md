@@ -58,7 +58,7 @@ MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
 **Large Scale Structures** |                       |
 LARMOR/ZOOM                | Freddie, Rory         |
 **Molecular Spectroscopy** |                       |
-IRIS/VESUVIO               | David, Alistair       | TBC
+IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
 **Muons**                  |                       |
 _none yet_                 |                       |
 **Other**                  |                       |
