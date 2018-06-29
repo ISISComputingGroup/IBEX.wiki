@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the IBEX control system on CRISP.
 ## Background & Timeline ##
-CRISP is a diffractometer instrument at ISIS, on TS1. The [CRISP](https://www.isis.stfc.ac.uk/Pages/CRISP.aspx) web page describes the background to the instrument.
+CRISP is a reflectometer instrument at ISIS, on TS1. The [CRISP](https://www.isis.stfc.ac.uk/Pages/CRISP.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 CRISP will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
