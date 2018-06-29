@@ -63,7 +63,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 &nbsp;&nbsp;&nbsp;MERLIN   | Tom, Alistair         | 2 July 2018 15:00
 &nbsp;&nbsp;&nbsp;ALF      | Tom, Alistair         | 2 July 2018 15:00
 **Large Scale Structures** |                       |
-&nbsp;&nbsp;&nbsp;LARMOR   |                       |
+&nbsp;&nbsp;&nbsp;LARMOR   | Freddie               |
 &nbsp;&nbsp;&nbsp;ZOOM     |                       |
 **Molecular Spectroscopy** |                       |
 &nbsp;&nbsp;&nbsp;IRIS     |                       |
