@@ -119,7 +119,8 @@ Model: all models at ISIS<br>
 
 <a name="noteKEPCO"></a>
 ##### Note: KEPCO #####
-Model: all models at ISIS<br>
+1. Model: all models at ISIS
+1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
 
 <a name="noteTektronix"></a>
 ##### Note: Tektronix #####
@@ -163,11 +164,14 @@ As used on: Many instruments<br>
 
 <a name="noteKnauer"></a>
 ##### Note: Knauer Electric Valve Drive  #####
+Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
+K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
 
 <a name="noteLinkam"></a>
 ##### Note: Linkam #####
 Location: TBC<br>
-There are VIs for this<br>
+There are VIs for this.<br>
+See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/) and tickets [#1106](https://github.com/ISISComputingGroup/IBEX/issues/1106), [#1496](https://github.com/ISISComputingGroup/IBEX/issues/1496), [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509).
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
