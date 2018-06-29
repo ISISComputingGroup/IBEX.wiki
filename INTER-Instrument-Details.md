@@ -1,4 +1,3 @@
-
 This page collects information that will be useful for the implementation of the IBEX control system on INTER.
 ## Background & Timeline ##
 INTER is a high-intensity chemical interfaces reflectometer instrument at ISIS, on TS2. The [INTER](https://www.isis.stfc.ac.uk/Pages/inter.aspx) web page describes the background to the instrument.
