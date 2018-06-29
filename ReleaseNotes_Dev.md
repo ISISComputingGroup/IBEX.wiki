@@ -27,6 +27,7 @@
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
+| [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKON FE digital I/O device. |
 
 Change Types: 
 
