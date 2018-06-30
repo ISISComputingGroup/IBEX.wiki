@@ -17,14 +17,14 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Aeroflex | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#noteAeroflex)
+Aeroflex | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note Aeroflex)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
 LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#noteOxfordICECube)
+ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note Oxford ICE Cube)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#noteCAEN)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -52,7 +52,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 <a name="noteAeroflex"></a>
 ##### Note: Aeroflex #####
-Aeroflex has been through a complicated series of ssales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.
+Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
