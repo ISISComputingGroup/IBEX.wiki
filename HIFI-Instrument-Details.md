@@ -17,14 +17,14 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Aeroflex | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note Aeroflex)
+Aeroflex | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-Aeroflex)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
 LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note Oxford ICE Cube)
+ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-Oxford-ICE-Cube)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#noteCAEN)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -50,7 +50,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/HIFI/HIFI_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="noteAeroflex"></a>
+<a name="note-Aeroflex"></a>
 ##### Note: Aeroflex #####
 Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.
 
@@ -72,7 +72,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
-<a name="noteOxfordICECube"></a>
+<a name="note-Oxford-ICE-Cube"></a>
 ##### Note: Oxford ICE Cube #####
 What is the Oxford ICE Cube ?
 
