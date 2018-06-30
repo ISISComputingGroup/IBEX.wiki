@@ -59,7 +59,7 @@ Similarly, Document information about INES SECI Genie scripts here.
 INES has the following specialist panels:
 1. INES IV
 1. GEM Jaws (**Note:** GEM has been upgraded and now has new jaws.  "GEM Jaws" may refer to the old GEM jaws.)
-1. Walter SE Rotacq2 (**Note:** What is this?)
+1. Walter SE `Rotacq2` (**Note:** What is this?)
 
 INES has the following devices under motion control:
 1. Goniometer
