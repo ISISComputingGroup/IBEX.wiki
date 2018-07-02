@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the IBEX control system on HIFI.
 ## Background & Timeline ##
-HIFI is a high-intensity chemical HIFIfaces reflectometer instrument at ISIS, on TS2. The [HIFI](https://www.isis.stfc.ac.uk/Pages/HIFI.aspx) web page describes the background to the instrument.
+HIFI is high magnetic-field muon instrument at ISIS, on TS1. The [HIFI](https://www.isis.stfc.ac.uk/Pages/HIFI.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 HIFI will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
