@@ -11,7 +11,6 @@ The equipment listed below is used on HIFI. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
@@ -33,10 +32,6 @@ Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
-
-<a name="noteChopper"></a>
-##### Note: Choppers #####
-HIFI has a Mk3 chopper.<br>
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
