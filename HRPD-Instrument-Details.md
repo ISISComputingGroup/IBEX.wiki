@@ -28,7 +28,7 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
 ??? | ??? | Pressure Transducer |  |  | [see Paris-Edinburgh Press note](#notePEPress)
 ??? | ??? | Helium Level Meter |  |  | [see He Level Meter note](#noteHeLM)
 ??? | ??? | Magnet| | | [see Magnets note](#noteMagnets)
-??? | ??? | Raman Spectrometer| | | [see mini-Raman Spectrometer note](#noteRamanSpect)
+B&WTek | i-Raman Plus | Raman Spectrometer| | | [see mini-Raman Spectrometer note](#noteRamanSpect)
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
@@ -102,7 +102,7 @@ See [magnets at ISIS](http://www.isis.stfc.ac.uk/sample-environment/high-magneti
 
 <a name="noteRamanSpect"></a>
 ##### Note: mini-Raman Spectrometer #####
-A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
+1. [B&W Tek i-Raman Plus](http://bwtek.com/products/i-raman-plus/) A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
 
 ## HRPD SECI Configs ##
 HRPD has numerous heritage SECI configurations only two of which are now used routinely.
