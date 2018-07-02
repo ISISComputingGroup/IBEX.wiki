@@ -39,22 +39,21 @@
 # General IBEX feedback
 
 - DAE tables not changing the first time, requires 2 or 3 attempts
-- Would like set_ei as a common script: set wiring tables from within set_ei
+- Would like set_ei as a common script: set wiring tables from within set_ei.
 - Log plotter: auto-scale. Find a way to disable auto-scale. This is removing custom formatting (e.g. grid lines) from the axes
-- Really like log plotter :)
+- Really like log plotter view - like the ability to customize the view a lot.
 
 # MAPS migration feedback
 
 - Impression is that it's gone very well
-- Even difficult users were happy! Users who hadn't used IBEX ever before
-- Double check with Ross
+- Even "difficult" users (who hadn't used IBEX ever before) were happy!
+- Double check with Ross as he was the main point of contact for the migration
 
 # Future migrations
 
-- LET are keen to migrate. Concern about choppers used:
+- LET are keen to migrate. Only concern is chopper support
   * Pair of astrium choppers
-  * SKF
-  * 
+  * SKF? This might already be using EPICS
 
 - MARI
-  * May need to be delayed due to external schedules slipping. Russel to talk to Kevin
+  * May need to be delayed due to external schedules slipping. Russell to talk to Kevin.
