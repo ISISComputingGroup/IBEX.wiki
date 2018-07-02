@@ -27,7 +27,6 @@
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
-| [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKON FE digital I/O device. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Minor | Fixed configuration saving issues. |
 | [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | Trimmed any leading or following white space from the user name and institute name in the experiment team table.|
 
@@ -91,6 +90,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
 | [#3275](https://github.com/ISISComputingGroup/IBEX/issues/3275) | Minor | Added support for SP2XX syringe pump |
 | [#3135](https://github.com/ISISComputingGroup/IBEX/issues/3135) | Patch | Remove confusing options from oscillating collimator (merlin) |
+| [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKON FE digital I/O device. |
 
 ### UI
 
