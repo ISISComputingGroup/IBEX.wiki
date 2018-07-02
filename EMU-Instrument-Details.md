@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the IBEX control system on EMU.
 ## Background & Timeline ##
-EMU is a high-intensity chemical EMUfaces reflectometer instrument at ISIS, on TS2. The [EMU](https://www.isis.stfc.ac.uk/Pages/EMU.aspx) web page describes the background to the instrument.
+EMU is a new 96-detector µSR spectrometer which is optimised for zero field and longitudinal field measurements at ISIS, on TS1. The [EMU](https://www.isis.stfc.ac.uk/Pages/EMU.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 EMU will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
