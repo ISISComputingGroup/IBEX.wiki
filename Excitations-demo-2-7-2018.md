@@ -4,7 +4,7 @@
 
 ### Done
 
-- Shared python area. Is `set_ei` a good candidate for a shared script?
+- Shared python area. Is `set_ei` a good candidate for a shared script?  -yes
 - 7.5 T magnet support
 - PID table for triton dilution fridge
 - MK3Chopper communication reconnect (without memory leak)
@@ -26,7 +26,7 @@
 
 - Format values the same way on the web dashboard as the GUI.
 - Changes to protect against 600Hz issue in MERLIN chopper driver
-- Changes to ensure speed setpoint gets accepted - ask if this is working OK on MERLIN and whether it should be made permanent
+- Changes to ensure speed setpoint gets accepted - ask if this is working OK on MERLIN and whether it should be made permanent  - yes provisionally, contact helen
 - Remove confusing options (mounting radius) from oscillating collimator
 - Eurotherm sensors 2+ no longer has needless scrollbars.
 - DAE Run information tab, Period Duration now shows correct value.
@@ -38,7 +38,23 @@
 
 # General IBEX feedback
 
-
+- DAE tables not changing the first time, requires 2 or 3 attempts
+- Would like set_ei as a common script: set wiring tables from within set_ei
+- Log plotter: auto-scale. Find a way to disable auto-scale. This is removing custom formatting (e.g. grid lines) from the axes
+- Really like log plotter :)
 
 # MAPS migration feedback
 
+- Impression is that it's gone very well
+- Even difficult users were happy! Users who hadn't used IBEX ever before
+- Double check with Ross
+
+# Future migrations
+
+- LET are keen to migrate. Concern about choppers used:
+  * Pair of astrium choppers
+  * SKF
+  * 
+
+- MARI
+  * May need to be delayed due to external schedules slipping. Russel to talk to Kevin
