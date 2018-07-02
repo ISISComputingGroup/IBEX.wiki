@@ -20,6 +20,7 @@
 - Display units in log plotter perspective.
 - Fix disconnected monitor blocks
 - Improve spectra freeze, fixed the underlying ioc but still needs fixing in the GUI
+  * Russell says he was going to bring this up; he is happy that we are working on it
 - Reduced logging for repeated messages on stream devices
 - Jaws reflect setting low level motor values in higher level
 - Inform the user that load() may not be the function they were expecting
