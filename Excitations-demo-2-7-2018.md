@@ -4,7 +4,7 @@
 
 ### Done
 
-- Shared python area
+- Shared python area. Is `set_ei` a good candidate for a shared script?
 - 7.5 T magnet support
 - PID table for triton dilution fridge
 - MK3Chopper communication reconnect (without memory leak)
