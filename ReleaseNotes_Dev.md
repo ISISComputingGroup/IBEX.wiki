@@ -29,7 +29,7 @@
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
 | [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKON FE digital I/O device. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Minor | Fixed configuration saving issues. |
-| [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | I trimmed any leading or following white space from the user name and institute name in the experiment team table.|
+| [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | Trimmed any leading or following white space from the user name and institute name in the experiment team table.|
 
 Change Types: 
 
