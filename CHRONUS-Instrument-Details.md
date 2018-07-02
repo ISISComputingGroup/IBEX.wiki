@@ -41,7 +41,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 <a name="noteKepco"></a>
 ##### Note: Kepco System #####
-1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.  The fact that there is a Kepco interface card tends to imply that there si a kepco power supply in the list of equipment on CHRONUS (but it does not seem to have been listed).
+1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.  The fact that there is a Kepco interface card tends to imply that there is a Kepco power supply in the list of equipment on CHRONUS (but it does not seem to have been listed).
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
