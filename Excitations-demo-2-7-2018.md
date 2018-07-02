@@ -26,14 +26,15 @@
 
 - Format values the same way on the web dashboard as the GUI.
 - Changes to protect against 600Hz issue in MERLIN chopper driver
-- Remove confusing options from oscillating collimator (merlin)
+- Changes to ensure speed setpoint gets accepted - ask if this is working OK on MERLIN and whether it should be made permanent
+- Remove confusing options (mounting radius) from oscillating collimator
 - Eurotherm sensors 2+ no longer has needless scrollbars.
 - DAE Run information tab, Period Duration now shows correct value.
 - Correct sort key in DAE detector diagnostics.
 - Make web links perspective use web browser (fixes crash on disconnected network).
 - Added Ctrl+C to interrupt a script in the scripting perspective.
-- Add switch TCB tables from python. (on MAPS already)
-- Analogue fermi chopper working on MAPS. (on MAPS already)
+- Allow switching between TCB tables & file from python (on MAPS already)
+- Changes for analogue fermi chopper on MAPS (on MAPS already)
 
 # General IBEX feedback
 
