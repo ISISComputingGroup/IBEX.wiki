@@ -8,7 +8,6 @@
 - 7.5 T magnet support
 - PID table for triton dilution fridge
 - MK3Chopper communication reconnect (without memory leak)
-
 - PyDev Console keeps history across sessions
 - Allow option to either add to existing plot or create a new plot when right clicking a block
 - E4 updates
@@ -18,14 +17,13 @@
 - Eurotherm OPI: Prevent autofocus on toggle ramp button
 - Display units in log plotter perspective.
 - Fix disconnected monitor blocks
-
 - Improve spectra freeze, fixed the underlying ioc but still needs fixing in the GUI
 - Reduced logging for repeated messages on stream devices
 - Jaws reflect setting low level motor values in higher level
-
 - Inform the user that load() may not be the function they were expecting
 
 ### Upcoming
+
 - Format values the same way on the web dashboard as the GUI.
 - Changes to protect against 600Hz issue in MERLIN chopper driver
 - Remove confusing options from oscillating collimator (merlin)
