@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the new control system on CHIPR.
 ## Background & Timeline ##
-CHIPIR is a new instrument at ISIS, on TS2. The [CHIPIR](http://www.isis.stfc.ac.uk/instruments/Chipir/) web page describes the background to the instrument.
+CHIPIR is a neutron instrument dedicated to the irradiation of microelectronics with atmospheric-like neutrons, on TS2. The [CHIPIR](https://www.isis.stfc.ac.uk/Pages/Chipir.aspx) web page describes the background to the instrument.
 
 It was originally intended that IBEX should be piloted on CHIPIR, but commissioning of the instrument has taken longer than expected and, therefore, this idea has been shelved.  Nevertheless, there is no reason why IBEX cannot be installed on CHIPIR at some future date.
 
@@ -26,6 +26,7 @@ ISIS |  | Collimator | [see Galil note](#noteGalil) |  | [see Collimator note](#
 ISIS |  | XYZ Table | [see Galil note](#noteGalil) |  | [see XYZ Table note](#noteXYZTable)
 ISIS |  | Pre-sample Table | [see Galil note](#noteGalil) |  | [see Pre-sample Table note](#notePreSampleTable)
 [ORTEC](http://www.ortec-online.com) | [Easy-NIM 928](http://www.ortec-online.com/Solutions/928-EASY-NIM.aspx) | MCA |  |  | [see ORTEC note](#noteOrtec)
+[SuperLogics](https://www.superlogics.com) | 8170 | |  |  | [see SuperLogics note](#noteSuperLogics)
 TBD  |  | Camera |  |  | [see Camera note](#noteCamera)
 
 <a name="noteGalil"></a>
@@ -77,7 +78,11 @@ Agilent has spun-off its electronic measurement business, which now trades as [K
 
 <a name="noteOrtec"></a>
 ##### Note: ORTEC Easy-NIM 928 #####
-High Performance, Multi-Function Nuclear MCA/Counter/Timer/Rate Meter.
+1. [High Performance, Multi-Function Nuclear MCA/Counter/Timer/Rate Meter](https://www.ortec-online.com/products/electronics/multichannel-analyzers-mca/basic-analog/928).
+
+<a name="noteSuperLogics"></a>
+##### Note: SuperLogics #####
+1. [8017/18/19 series - 8 Channel Analog Input Module, 16-Bit A/D Converter](https://www.superlogics.com/data-acquisition-99/data-acq-analog-input/analog-input-rs485/8017.html).  Copy of manual for [8017/18/19 series](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Chipir/Manuals%20for%20Equipment/Superlogics_8019R.pdf).
 
 <a name="noteCamera"></a>
 ##### Note: Camera #####
