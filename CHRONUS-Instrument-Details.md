@@ -11,7 +11,6 @@ The equipment listed below is used on CHRONUS. Please add new information (e.g. 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
@@ -27,10 +26,6 @@ Cryomagnetics | LM500| Liquid Cryogen Level Monitor | RS-232 | | [see Cryomagnet
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
-
-<a name="noteChopper"></a>
-##### Note: Choppers #####
-CHRONUS has a Mk3 chopper.<br>
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
@@ -53,7 +48,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/CHRONUS/CHRONUS_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 <a name="noteLakeshore"></a>
-##### Note: Cryomagnetics #####
+##### Note: Lakeshore #####
 
 1. [Model 332](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-332/Pages/Overview.aspx).  Model 332 has now been superseded by [Model 335](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-335/Pages/Overview.aspx).
 
@@ -68,8 +63,8 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
 <a name="noteCryomagnetics"></a>
-##### Note: Eurotherm #####
-1. LM500 model appears to have been superseded by [Model LM-510 Liquid Cryogen Monitor](https://www.cryomagnetics.com/products/model-lm-510-liquid-cryogen-monitor/).  [Manual for the LM500](http://www.cryomagnetics.com/manuals/LM-500c.pdf) is still available.
+##### Note: Cryomagnetics #####
+1. LM500 model appears to have been superseded by [Model LM-510 Liquid Cryogen Monitor](https://www.cryomagnetics.com/products/model-lm-510-liquid-cryogen-monitor/).  [Spec sheet for the LM500](http://www.cryomagnetics.com/manuals/LM-500c.pdf) is still available. See also spec sheets and manual on [ICPDiscussions](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FCryogenics&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence).
 
 
 ## CHRONUS SECI Configs ##
