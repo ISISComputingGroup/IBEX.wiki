@@ -1,0 +1,90 @@
+This page collects information that will be useful for the implementation of the IBEX control system on CHRONUS.
+## Background & Timeline ##
+CHRONUS is an instrument on the Japanese-owned RIKEN-RAL Muon Facility at ISIS, on TS1. The [CHRONUS](https://www.isis.stfc.ac.uk/Pages/CHRONUS.aspx) web page describes the background to the instrument.
+
+## Control System ##
+CHRONUS will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+
+## CHRONUS Equipment ##
+The equipment listed below is used on CHRONUS. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
+Kepco | BIT 4886 | I/F card | GPIB, RS-232 | | [see Kepco note](#noteKepco)
+LakeShore | 332 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Cryomagnetics | LM500| Liquid Cryogen Level Monitor | RS-232 | | [see Cryomagnetics note](#noteCryomagnetics)
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+See multi-detector and single-detector below.
+
+<a name="noteChopper"></a>
+##### Note: Choppers #####
+CHRONUS has a Mk3 chopper.<br>
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Provide information about CHRONUS jaws.
+
+<a name="noteVacuum"></a>
+##### Note: Vacuum System #####
+TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+
+<a name="noteKepco"></a>
+##### Note: Kepco System #####
+1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.  The fact that there is a Kepco interface card tends to imply that there si a kepco power supply in the list of equipment on CHRONUS (but it does not seem to have been listed).
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/CHRONUS/CHRONUS_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+
+<a name="noteLakeshore"></a>
+##### Note: Cryomagnetics #####
+
+1. [Model 332](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-332/Pages/Overview.aspx).  Model 332 has now been superseded by [Model 335](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-335/Pages/Overview.aspx).
+
+There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
+   * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
+   * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
+1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
+
+<a name="noteCryomagnetics"></a>
+##### Note: Eurotherm #####
+1. LM500 model appears to have been superseded by [Model LM-510 Liquid Cryogen Monitor](https://www.cryomagnetics.com/products/model-lm-510-liquid-cryogen-monitor/).  [Manual for the LM500](http://www.cryomagnetics.com/manuals/LM-500c.pdf) is still available.
+
+
+## CHRONUS SECI Configs ##
+Document information about CHRONUS SECI configs here.
+
+Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
+---------------------------------------|----------------------------------------------------|---------------|----------|
+CHRONUS_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
+CHRONUS_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
+
+## CHRONUS Genie Scripts ##
+Similarly, Document information about CHRONUS SECI Genie scripts here.
+
+## CHRONUS Notes ##
+CHRONUS has the following specialist panels:
+1. ARGUS zero field controller
+1. CHRONUS Danfysik
+1. MUON Zero field controller (magnetselected.vi)
