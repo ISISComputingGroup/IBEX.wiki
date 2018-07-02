@@ -26,7 +26,7 @@ ISIS |  | Collimator | [see Galil note](#noteGalil) |  | [see Collimator note](#
 ISIS |  | XYZ Table | [see Galil note](#noteGalil) |  | [see XYZ Table note](#noteXYZTable)
 ISIS |  | Pre-sample Table | [see Galil note](#noteGalil) |  | [see Pre-sample Table note](#notePreSampleTable)
 [ORTEC](http://www.ortec-online.com) | [Easy-NIM 928](http://www.ortec-online.com/Solutions/928-EASY-NIM.aspx) | MCA |  |  | [see ORTEC note](#noteOrtec)
-[SuperLogics](https://www.superlogics.com) | 8170 | |  |  | [see SuperLogics note](#noteSuperLogics)
+[SuperLogics](https://www.superlogics.com) | 8017 series | Data Acqusition |  |  | [see SuperLogics note](#noteSuperLogics)
 TBD  |  | Camera |  |  | [see Camera note](#noteCamera)
 
 <a name="noteGalil"></a>
