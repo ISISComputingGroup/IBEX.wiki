@@ -6,3 +6,4 @@ Shutdown | Riken and MAPS | Move mysql data to var |  [#3279](https://github.com
 Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
 Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
 Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2880)| Freddie? | 
+TBA | SANDALS | Add calibration file to configs for the eurotherm | [#3165](https://github.com/ISISComputingGroup/IBEX/issues/3165)| John | 
