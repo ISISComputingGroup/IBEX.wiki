@@ -1,10 +1,12 @@
-- Mention MERLIN disk getting full - need to trim database - ask scientists when is convenient
+- Mention MERLIN disk getting full - need to trim database - ask scientists when is convenient.
+  * _Adroja will email us when they are next changing users_
 
 # Changes to mention
 
 ### Done
 
-- Shared python area. Is `set_ei` a good candidate for a shared script?  -yes
+- Shared python area. Is `set_ei` a good candidate for a shared script?  
+  * _yes, `set_ei` would be good. Scientists need to talk about approach between themselves_
 - 7.5 T magnet support
 - PID table for triton dilution fridge
 - MK3Chopper communication reconnect (without memory leak)
@@ -26,7 +28,8 @@
 
 - Format values the same way on the web dashboard as the GUI.
 - Changes to protect against 600Hz issue in MERLIN chopper driver
-- Changes to ensure speed setpoint gets accepted - ask if this is working OK on MERLIN and whether it should be made permanent  - yes provisionally, contact helen
+- Changes to ensure speed setpoint gets accepted - ask if this is working OK on MERLIN and whether it should be made permanent  
+  * _Adroja says yes he has not seen any problems. Contact Helen if unsure._
 - Remove confusing options (mounting radius) from oscillating collimator
 - Eurotherm sensors 2+ no longer has needless scrollbars.
 - DAE Run information tab, Period Duration now shows correct value.
@@ -39,7 +42,7 @@
 # General IBEX feedback
 
 - DAE tables not changing the first time, requires 2 or 3 attempts
-- Would like set_ei as a common script: set wiring tables from within set_ei.
+- Would like `set_ei` as a common script: set wiring tables from within `set_ei`.
 - Log plotter: auto-scale. Find a way to disable auto-scale. This is removing custom formatting (e.g. grid lines) from the axes
 - Really like log plotter view - like the ability to customize the view a lot.
 
