@@ -17,7 +17,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Aeroflex | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-Aeroflex)
+Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-Aeroflex)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
@@ -51,8 +51,9 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/HIFI/HIFI_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 <a name="note-Aeroflex"></a>
-##### Note: Aeroflex #####
-Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.
+##### Note: Aeroflex/IFR #####
+Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a)
+
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
