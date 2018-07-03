@@ -23,7 +23,6 @@
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
-| [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
@@ -121,6 +120,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3292](https://github.com/ISISComputingGroup/IBEX/issues/3292) | Minor | Added LED display to signal problem in interlock water flow for Danfysik 8800 OPI. |
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | Trimmed any leading or following white space from the user name and institute name in the experiment team table.|
+| [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 
 ### Interfaces
 
