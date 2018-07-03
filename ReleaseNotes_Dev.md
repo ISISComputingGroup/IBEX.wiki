@@ -27,6 +27,7 @@
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Minor | Fixed configuration saving issues. |
+| [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a bad PV.  |
 
 Change Types: 
 
