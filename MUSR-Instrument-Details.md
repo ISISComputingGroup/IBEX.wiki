@@ -23,7 +23,6 @@ Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
 Gossen | 64D 42P | PSU | ??? | | [see Gossen note](#noteGossen)
 MetroLab | PT2025 | Teslameter | ??? | | [see MetroLab note](#noteMetroLab)
 
-
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
@@ -105,9 +104,12 @@ MUSR has the following specialist panels:
 1. MUON TRMC2
 1. MUSR Steering
 
-MUSR has the following motin control items:
+MUSR has the following motion control items:
 1. sample changer (2-axis)
 1. transmission monitor
+
+MUSR also has the following system:
+1. MUON Script Generator (muongui.exe)
 
 ## MUSR SECI Configs ##
 Document information about MUSR SECI configs here.
