@@ -12,7 +12,8 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS]
+Huber| SMC 9000 | Motion Controller | Ethernet |  |  | [see Huber note](#noteHuber)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
@@ -42,6 +43,12 @@ LOQ has an ISIS Mk3 chopper.<br>
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about LOQ jaws.
+
+<a name="noteHuber"></a>
+##### Note: Huber #####
+1. [Huber](http://www.xhuber.de/en/home/).
+1. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
+   * However, in terms of LOQ, Huber seems to refer to a sample stack.  Need to get to the bottom of this confusion.  I guess it is a Huber sample stack (how many axes?) controlled by a SMC 9000 controller.
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
