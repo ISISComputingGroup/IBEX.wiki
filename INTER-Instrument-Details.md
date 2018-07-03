@@ -74,7 +74,6 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 
 <a name="noteLinkam"></a>
 ##### Note: Linkam #####
-Location: TBC<br>
 There are VIs for this.<br>
 See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/) and tickets [#1106](https://github.com/ISISComputingGroup/IBEX/issues/1106), [#1496](https://github.com/ISISComputingGroup/IBEX/issues/1496), [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509).
 
