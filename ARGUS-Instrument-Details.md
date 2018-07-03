@@ -28,8 +28,6 @@ TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#
 LakeShore | 332 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-Oxford-ICE-Cube)
-[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#noteCAEN)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -99,14 +97,6 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
-
-<a name="note-Oxford-ICE-Cube"></a>
-##### Note: Oxford ICE Cube #####
-What is the Oxford ICE Cube ?
-
-<a name="noteCAEN"></a>
-##### Note: CAEN #####
-The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
