@@ -96,7 +96,8 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 
 <a name="noteOrdelaDetector"></a>
 ##### Note: Ordela Detector #####
-1. Data is acquired from the Ordela Detector by an [NI FieldPoint](http://sine.ni.com/nips/cds/view/p/lang/en/nid/1206) system.
+1. [ORDELA](http://www.ordela.com/) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
+1. Data is acquired from the Ordela Detector by an [NI FieldPoint](http://sine.ni.com/nips/cds/view/p/lang/en/nid/1206) device.
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
