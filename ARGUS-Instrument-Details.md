@@ -18,7 +18,6 @@ McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/e
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-Aeroflex)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#noteKepco)
@@ -60,10 +59,6 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/ARGUS/ARGUS_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
-
-<a name="note-Aeroflex"></a>
-##### Note: Aeroflex/IFR #####
-Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a)
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
