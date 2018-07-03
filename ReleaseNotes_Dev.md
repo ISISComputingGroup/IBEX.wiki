@@ -28,6 +28,8 @@
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Minor | Fixed configuration saving issues. |
 | [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a bad PV.  |
+| [#3238](https://github.com/ISISComputingGroup/IBEX/issues/3238) | Patch | Fix a GUI issue affecting spectra plots.  |
+| [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI.  |
 
 Change Types: 
 
@@ -150,6 +152,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | ------ | ------| ------------- |
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart GWBLOCK if needed |
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
+| [#1315](https://github.com/ISISComputingGroup/IBEX/issues/1315) | Minor | IBEX server will now restart if the computer reboots. |
 
 ### Development process
 
