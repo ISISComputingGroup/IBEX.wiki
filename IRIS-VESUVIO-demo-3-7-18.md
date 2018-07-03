@@ -6,6 +6,7 @@
 - Add PID table to triton
 - Galil homing routines now use the same acceleration as normal moves
 - MK3Chopper communication reconnect (without memory leak)
+- Julabo improvements, setting sensor control on setpoint (external/internal)
 - PyDev Console keeps history across sessions
 - Allow option to either add to existing plot or create a new plot when right clicking a block
 - E4 updates
@@ -16,3 +17,12 @@
 - Eurotherm OPI: Prevent autofocus on toggle ramp button
 - Display units in log plotter perspective.
 - Fix disconnected monitor blocks
+
+## Upcoming
+- Format values the same way on the web dashboard as the GUI.
+- Eurotherm sensors 2+ no longer has needless scrollbars.
+- DAE Run information tab, Period Duration now shows correct value.
+- Correct sort key in DAE detector diagnostics.
+- Make web links perspective use web browser (fixes crash on disconnected network).
+- Added Ctrl+C to interrupt a script in the scripting perspective.
+
