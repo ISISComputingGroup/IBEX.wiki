@@ -1,0 +1,122 @@
+This page collects information that will be useful for the implementation of the IBEX control system on MUSR.
+## Background & Timeline ##
+MUSR is a general purpose µSR spectrometer at ISIS, on TS1. However, the emphasis of the experimental work conducted is investigating magnetism and superconductivity.  The [MUSR](https://www.isis.stfc.ac.uk/Pages/MUSR.aspx) web page describes the background to the instrument.
+
+## Control System ##
+MUSR will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+
+## MUSR Equipment ##
+The equipment listed below is used on MUSR. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-Oxford-ICE-Cube)
+[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#noteCAEN)
+LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
+Gossen | 64D 42P | PSU | ??? | | [see Gossen note](#noteGossen)
+MetroLab | PT2025 | Teslameter | ??? | | [see MetroLab note](#noteMetroLab)
+
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+See multi-detector and single-detector below.
+
+<a name="noteChopper"></a>
+##### Note: Choppers #####
+MUSR has a Mk3 chopper.<br>
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Provide information about MUSR jaws.
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MUSR/EMU_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+
+<a name="note-Oxford-ICE-Cube"></a>
+##### Note: Oxford ICE Cube #####
+What is the Oxford ICE Cube ?
+
+<a name="noteCAEN"></a>
+##### Note: CAEN #####
+The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+
+1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
+   * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
+   * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
+1. Support for Mercury Temeperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
+
+<a name="noteLakeshore"></a>
+##### Note: LakeShore #####
+
+1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
+
+<a name="noteThurlby"></a>
+##### Note: Thurlby #####
+Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+
+[Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
+
+<a name="noteDanfysik"></a>
+##### Note: Danfysik #####
+Need to check if MUSR does use Danfysik 8000 or a different model of PSU.
+1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500.
+1. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+1. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
+
+<a name="noteGossen"></a>
+##### Note: Gossen #####
+1. [Gossen 64D 42P PSU](https://www.gossenmetrawatt.com/english/produkte/msp64d.htm)
+
+<a name="noteMetroLab"></a>
+##### Note: MetroLab #####
+1. [MetroLab PT2025](https://www.metrolab.com/products/pt2025/)
+
+
+## MUSR Notes ##
+MUSR has the following specialist panels:
+1. MUON Front End Magnet Monitoring (IOC)
+1. MUON Front End Control (IOC)
+1. MUSR Field Viewer (IOC)
+1. MUSR Lakeshore 340 (Custom Panel)
+   * See [see Lakeshore note](#noteLakeshore).  Check functionality against existing MUSR VI.
+1. MUSR MUON Jaws (IOC)
+1. MUSR CAEN (IOC)
+   * See [see CAEN note](#noteCAEN).  Check functionality against existing MUSR VI.
+1. MUSR Transverse Field (TTI EX355P or Gossen 64D 42P PSU)
+   * See [see Thurlby note](#noteThurlby).  Check functionality against existing MUSR VI.
+   * See [see Gossen note](#noteGossen).  Check functionality against existing MUSR VI.
+1. HIFI MetroLab PT2025
+   * See [see MetroLab note](#noteMetroLab).  Check functionality against existing MUSR VI.
+1. MUON Magnets - Danfysik
+   * See [see Danfysik note](#noteDanfysik).  Check functionality against existing MUSR VI.
+1. MUON Magnets - MUON Rotation Control
+1. MUON Magnets - Zero Field Controller
+1. MUON TRMC2
+1. MUSR Steering
+
+MUSR has the following motin control items:
+1. sample changer (2-axis)
+1. transmission monitor
+
+## MUSR SECI Configs ##
+Document information about MUSR SECI configs here.
+
+Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
+---------------------------------------|----------------------------------------------------|---------------|----------|
+EMU_place_holder1.conf                 | -                                                  | dd/mm/yyyy    | -        |
+EMU_place_holder2.conf                 | -                                                  | dd/mm/yyyy    | -        |
+
+## MUSR Genie Scripts ##
+Similarly, Document information about MUSR SECI Genie scripts here.
+
