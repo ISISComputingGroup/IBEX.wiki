@@ -26,3 +26,4 @@
 - Make web links perspective use web browser (fixes crash on disconnected network).
 - Added Ctrl+C to interrupt a script in the scripting perspective.
 
+# General IBEX Feedback
