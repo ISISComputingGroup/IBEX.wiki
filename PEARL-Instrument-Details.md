@@ -1,0 +1,114 @@
+This page collects information that will be useful for the implementation of the IBEX control system on PEARL.
+## Background & Timeline ##
+PEARL is a powder diffraction instrument on TS1 at ISIS, dedicated to high-pressure studies.  The [PEARL](http://www.isis.stfc.ac.uk/instruments/PEARL/PEARL.html) web page describes the background to the instrument.
+
+## Control System ##
+PEARL will migrate from the SECI control system to the IBEX control system.
+
+## PEARL Equipment ##
+The equipment listed below is used on PEARL. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#noteMk3Chopper) |
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
+[LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#noteLinMot) |
+??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+Oxford Instruments | ITC503 | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
+Sorensen | High-PT | PSU |  |  | [see Sorensen note](#noteSorensen)
+Pace | 5000 | Pressure Controller | RS-232 | #1827 | [see Pace note](#notePace)
+ISIS | PEARL | Pressure Cell Controller |  |  | [see Pressure Cell Controller note](#notePCController)
+ISIS | PEAL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#notePressTrans)
+ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#notePTController)
+ISIS | ??? | Cold Valve| | | [see Cold Valve note](#noteColdValve)
+
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+Main Detector banks + one working fixed monitor upstream of sample position.
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+PEARL uses Galil controllers.
+
+<a name="noteLinMot"></a>
+##### Note: LinMot #####
+PEARL uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
+[LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Jaws are driven by LinMot P0x-23 motors. 
+
+<a name="noteMk3Chopper"></a>
+##### Note: ISIS Mk3 Choppers #####
+PEARL has two ISIS Mk3 choppers.
+
+<a name="notePfeiffer"></a>
+##### Note: Pfeiffer #####
+
+1. [Model TPG 26x] (https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724), used on the furnace vacuum system 
+2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used on the tank/guide vacuum system 
+
+<a name="notePace"></a>
+##### Note: Pace #####
+1. [Pace 5000 Pneumatic Modular Pressure Controller](https://www.gemeasurement.com/test-calibration/controllers/pace-pneumatic-modular-pressure-controller)
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Three Eurotherms in use on PEARL.  Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
+
+<a name="noteSorensen"></a>
+##### Note: Sorensen #####
+Sorensen appear to have been taken over by [AMETEK](http://www.programmablepower.com/brands/sorensen.htm).<br>
+Document information about Sorensen device in use on PEARL here.  Check existing VIs.
+
+<a name="noteOxfordInstruments"></a>
+##### Note: Oxford Instruments #####
+1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
+
+<a name="notePressTrans"></a>
+##### Note: PEARL Pressure Transducer #####
+Document information about PEARL Pressure Transducer (MMP 200 or 210) device in use on PEARL here.
+
+<a name="notePCController"></a>
+##### Note: Pressure Cell Controller #####
+Document information about ISIS Pressure Cell Controller device in use on PEARL here.  Check existing VIs. 
+
+<a name="notePTController"></a>
+##### Note: PEARL Temperature Controller #####
+Document information about ISIS Temperature Controller device in use on PEARL here.  Check existing VIs. 
+1. Based in a [NI cDAQ 9181](http://www.ni.com/en-gb/support/model.cdaq-9181.html) device.
+
+<a name="noteColdValve"></a>
+##### Note: Cold Valve #####
+Document information about ISIS Cold Valve here. 
+
+## PEARL Notes ##
+PEARL has the following specialist panels:
+1. PEARL Alignment
+1. PEARL Beam Dimensions
+
+Compare with similar systems on GEM and POLARIS.
+
+PEARL has the following devices under motion control:
+1. Jaws
+1. Rotation stage
+1. XYZ stage
+
+Compare with similar systems on GEM and POLARIS.
+
+
+## PEARL SECI Configs ##
+Document information about PEARL SECI configs here.
+
+Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
+---------------------------------------|----------------------------------------------------|---------------|----------|
+PEARL_place_holder1.conf               | -                                                  | dd/mm/yyyy    | -        |
+PEARL_place_holder2.conf               | -                                                  | dd/mm/yyyy    | -        |
+
+## PEARL Genie Scripts ##
+Similarly, Document information about PEARL SECI Genie scripts here.
