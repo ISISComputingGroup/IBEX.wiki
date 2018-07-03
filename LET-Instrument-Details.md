@@ -16,7 +16,6 @@ ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 SKF | MB4150-G5 | Disk Chopper | Ethernet |  | [see High-Speed SKF Disk Chopper note](#noteHSSKFChopper) |
 Astrium | TBD | Disk Chopper | TBD | .NET | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
 ISIS | Mk3 | Disk Chopper | Ethernet | .NET | [see ISIS Chopper note](#noteISISChopper) |
-??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
 N/A | N/A | Jaws |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
@@ -49,10 +48,6 @@ LET currently has 2 high-speed Astrium choppers.  These are due to be replaced b
 <a name="noteISISChopper"></a>
 ##### Note: ISIS Disk Chopper #####
 LET currently has 1 Mk3 ISIS chopper.
-
-<a name="noteMotCtrl"></a>
-##### Note: Motion Controller #####
-Provide information about motion controllers here.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
