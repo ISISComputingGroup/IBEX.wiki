@@ -13,8 +13,8 @@ The equipment listed below is used on LET. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-SKF | MB4150-G5 | Disk Chopper | Ethernet | .NET | [see High-Speed SKF Disk Chopper note](#noteHSSKFChopper) |
-Astrium | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
+SKF | MB4150-G5 | Disk Chopper | Ethernet |  | [see High-Speed SKF Disk Chopper note](#noteHSSKFChopper) |
+Astrium | TBD | Disk Chopper | TBD | .NET | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
 ISIS | Mk3 | Disk Chopper | Ethernet | .NET | [see ISIS Chopper note](#noteISISChopper) |
 ??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
 N/A | N/A | Jaws |  |  | [see Jaws note](#noteJaws)
@@ -38,8 +38,9 @@ Main Detector banks + several fixed monitors.
 <a name="noteHSSKFChopper"></a>
 ##### Note: High-Speed SKF Disk Chopper #####
 LET currently has 2 high-speed SKF choppers (same as IMAT).  These are currently controlled using a mini-IBEX system.
-1. [SKF MB4150-G5 Chopper](http://www.skf.com/uk/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html)
-   1. [MBScope](http://www.skf.com/uk/products/magnetic-systems/software-downloads/MBScope-Beamline-software.html) software for SKF magnetic bearing choppers.
+1. SKF G5 choppers also used on IMAT (see [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907)).
+   * [SKF MB4150-G5 Chopper](http://www.skf.com/uk/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html)
+   * [MBScope](http://www.skf.com/uk/products/magnetic-systems/software-downloads/MBScope-Beamline-software.html) software for SKF magnetic bearing choppers.
 
 <a name="noteHSAstriumChopper"></a>
 ##### Note: High-Speed Astrium Disk Chopper #####
