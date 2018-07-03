@@ -13,21 +13,23 @@ The equipment listed below is used on LET. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed SKF Disk Chopper note](#noteHSSKFChopper) |
-ISIS | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
-ISIS | TBD | Disk Chopper | TBD |  | [see ISIS Chopper note](#noteISISChopper) |
+SKF | MB4150-G5 | Disk Chopper | Ethernet | .NET | [see High-Speed SKF Disk Chopper note](#noteHSSKFChopper) |
+Astrium | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
+ISIS | Mk3 | Disk Chopper | Ethernet | .NET | [see ISIS Chopper note](#noteISISChopper) |
 ??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
-ISIS | TBD | Collimator | TBD | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | [see Oscillating Radial Collimator note](#noteORC) |
 N/A | N/A | N/A |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 ??? | ??? | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-??? | He3 insert | Cryogenic System | ??? | | [see He3 Insert note](#noteHe3Insert)
+ISIS | ??? | He3 Flipper |  | | [see He3 Flipper Notes](#noteHe3Flipper)
 ISIS | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#noteOrangeCryostat)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#noteFurnace)
 ISIS | | Sample Changer | via McLennan | | [see Sample Changer note](#noteSampleChanger)
 ISIS | 9T | Magnet | ??? | | [see 9T Magnet note](#note9TMagnet)
+ISIS | ORC | Collimator | via Galil | | [see LET Notes](#noteLETNotes)
+ISIS | ??? | Sample Changer | via Galil | | [see LET Notes](#noteLETNotes)
+ISIS | ??? | Rotation Stage | via McLennan | | [see LET Notes](#noteLETNotes)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -36,6 +38,8 @@ Main Detector banks + several fixed monitors.
 <a name="noteHSSKFChopper"></a>
 ##### Note: High-Speed SKF Disk Chopper #####
 LET currently has 2 high-speed SKF choppers (same as IMAT).  These are currently controlled using a mini-IBEX system.
+1. [SKF MB4150-G5 Chopper](http://www.skf.com/uk/products/magnetic-systems/magnetic-systems-applications/neutron-chopper-instrumentation/index.html)
+   1. [MBScope](http://www.skf.com/uk/products/magnetic-systems/software-downloads/MBScope-Beamline-software.html) software for SKF magnetic bearing choppers.
 
 <a name="noteHSAstriumChopper"></a>
 ##### Note: High-Speed Astrium Disk Chopper #####
@@ -43,15 +47,11 @@ LET currently has 2 high-speed Astrium choppers.  These are due to be replaced b
 
 <a name="noteISISChopper"></a>
 ##### Note: ISIS Disk Chopper #####
-LET currently has 1 ISIS chopper.  Need to discover whether this is a Mk2 or Mk3 chopper.
+LET currently has 1 Mk3 ISIS chopper.
 
 <a name="noteMotCtrl"></a>
 ##### Note: Motion Controller #####
 Provide information about motion controllers here.
-
-<a name="noteORC"></a>
-##### Note: Oscillating Radial Collimator #####
-LET specific oscillating radial collimator.  Controlled by special program downloaded into Galil.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
@@ -69,17 +69,13 @@ Apparently, LET has no jaws.
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
-<a name="noteOrangeCryostat"></a>
-##### Note: Orange Cryostat #####
-Orange Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Low-Temperature-Cryostats.aspx) to be determined.  Eurotherm controlled.
-
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
-<a name="noteHe3Insert"></a>
-##### Note: He3 Insert #####
-What is a He3 insert and how is it controlled?
+<a name="noteHe3Flipper"></a>
+##### Note: He3 Flipper #####
+1. In development.  Check with scientists & cryogenics team.
 
 <a name="noteFurnace"></a>
 ##### Note: ISIS High temperature furnace #####
@@ -89,11 +85,17 @@ Controlled via Eurotherm.
 ##### Note: ISIS 9T Chopper Magnet #####
 [ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
 
+<a name="noteLETNotes"></a>
+## LET Notes ##
+LET has the following specialist systems:
+1. LET specific oscillating radial collimator.  Controlled by special program downloaded into Galil.
+   1. See [2535](https://github.com/ISISComputingGroup/IBEX/issues/2535)
+1. LET sample changer
+1. LET rotation stage
+
 ## LET SECI Configs ##
 LET has a number of SECI configurations, which need to be migrated.
 
 ## LET Genie Scripts ##
 LET has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
 
-## LET Notes ##
-Add any notes about special items of equipment, setup or conditions on LET that might impact the deployment and configuration of IBEX.
