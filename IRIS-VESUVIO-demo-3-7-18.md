@@ -1,6 +1,7 @@
 # Changes to mention
 - New homing modes for the McLennan, constant velocity move and zero
     - When can we test this homing behaviour on VESUVIO?
+    - 16th of July (out of cycle) is good for VESIUVIO instrument scientists to test Ticket 3210
 - Improve Motion Set Points
     - Raise error on invalid setpoints, in position only when within tolerance of set point
 - Add PID table to triton
@@ -27,3 +28,6 @@
 - Added Ctrl+C to interrupt a script in the scripting perspective.
 
 # General IBEX Feedback
+- There will be a new GALIL foil changer on VESUVIO
+- IBEX spectra are not plotting properly and aren't being used by the instrument scientists
+- The VESUVIO PV IN:VESUVIO:DAE:VETOPC (shown in a VESUVIO block) which calculates the percentage of vetoed frames is not being calculated properly, and displays negative values when VESUVIO is STOPPED is displayed
