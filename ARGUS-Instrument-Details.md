@@ -1,4 +1,3 @@
-
 This page collects information that will be useful for the implementation of the IBEX control system on ARGUS.
 ## Background & Timeline ##
 ARGUS is a general purpose muon spectrometer at ISIS, on TS1. The [ARGUS](https://www.isis.stfc.ac.uk/Pages/argus.aspx) web page describes the background to the instrument.
@@ -25,8 +24,8 @@ Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#noteKepco)
 Kepco | BIT 4886 | I/F card | GPIB, RS-232 | | [see Kepco note](#noteKepco)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Danfysik | 8000 | PSU | RS232 | DFKPS | Created, some outstanding changes needed.  See #1208 for comms settings. |
-TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | Created, setup required |
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik) |
+TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#noteGenesys) |
 LakeShore | 332 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
@@ -81,6 +80,18 @@ ARGUS uses Julabo water baths
 Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
 
 [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
+
+<a name="noteDanfysik"></a>
+##### Note: Danfysik #####
+1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500.
+1. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+1. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
+
+<a name="noteGenesys"></a>
+##### Note: TDK Lambda Genesys #####
+1. [TDK Lambda Genesys Power Supplies](https://uk.tdk-lambda.com/products/programmable-power-supplies/).
+1. [Safety, User and Programming Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+1. See also [#983](https://github.com/ISISComputingGroup/IBEX/issues/983), [#2276](https://github.com/ISISComputingGroup/IBEX/issues/2276), [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)
 
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
