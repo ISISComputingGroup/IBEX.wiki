@@ -17,7 +17,7 @@ SKF | MB4150-G5 | Disk Chopper | Ethernet | .NET | [see High-Speed SKF Disk Chop
 Astrium | TBD | Disk Chopper | TBD |  | [see High-Speed Astrium Disk Chopper note](#noteHSAstriumChopper) |
 ISIS | Mk3 | Disk Chopper | Ethernet | .NET | [see ISIS Chopper note](#noteISISChopper) |
 ??? | TBD | Motion Controller | RS232 | EPICS | [see Motion Controller note](#noteMotCtrl) | 
-N/A | N/A | N/A |  |  | [see Jaws note](#noteJaws)
+N/A | N/A | Jaws |  |  | [see Jaws note](#noteJaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#notePfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
