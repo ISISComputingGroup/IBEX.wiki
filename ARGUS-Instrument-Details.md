@@ -23,7 +23,7 @@ Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#noteKepco)
 Kepco | BIT 4886 | I/F card | GPIB, RS-232 | | [see Kepco note](#noteKepco)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik) |
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
 TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#noteGenesys) |
 LakeShore | 332 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
