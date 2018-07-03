@@ -30,4 +30,10 @@
 # General IBEX Feedback
 - There will be a new GALIL foil changer on VESUVIO
 - IBEX spectra are not plotting properly and aren't being used by the instrument scientists
-- The VESUVIO PV IN:VESUVIO:DAE:VETOPC (shown in a VESUVIO block) which calculates the percentage of vetoed frames is not being calculated properly, and displays negative values when VESUVIO is STOPPED is displayed
+- The VESUVIO PV `IN:VESUVIO:DAE:VETOPC` (shown in a VESUVIO block) which calculates the percentage of vetoed frames is not being calculated properly, and displays negative values when a new Run is initiated
+- Users of Python scripts can become frustrated when scripts fail due to bugs which would be caught by opengenie before the scripts run in earnest. Perhaps a syntax checker, or Mock framework would aid this.
+- IBEX on NDXVESUVIO has become noticeably slow (a few seconds) when changing perspectives
+- When there is an unknown issue with a device, it is unclear when it would be beneficial to attempt an IOC reboot and when to look elsewhere for the problem.
+- An unverified issue with a Eurotherm which keept its setpoint when the type of sensor is switched. This meant that a sample at 300K measured by the first sensor engaged a heater when a second type of sensor was installed on the same sample, when the setpoint was 300K
+- Window splitting in the IBEX GUI has occurs more often, which is undesirable
+    - In one case, when switching from a 'plot by log' window to the script window spawned a split screen, which obscured the script completely. This meant that the script could not be changed without also losing the plot parameters.
