@@ -1,0 +1,82 @@
+This page collects information that will be useful for the implementation of the IBEX control system on TOSCA.
+## Background & Timeline ##
+TOSCA is an indirect geometry spectrometer, on TS1. The [TOSCA](https://www.isis.stfc.ac.uk/Pages/TOSCA.aspx) web page describes the background to the instrument.
+
+## Control System ##
+TOSCA will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+
+## TOSCA Equipment ##
+The equipment listed below is used on TOSCA. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+MKS | PDR2000 | Pressure Transducer | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS  note](#noteMKS )
+LakeShore | 218 | Temperature Monitor | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
+ISIS | TOSCA | Helium Gauge |  |  |[see Helium Gauge note](#noteHeliumGauge)
+
+<a name="noteDAE"></a>
+##### Note: DAE #####
+See multi-detector and single-detector below.
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
+
+<a name="noteLinMot"></a>
+##### Note: LinMot #####
+TOSCA uses LinMot P0x-23 motors to move its jaws, controlled by LinMot drives.<br>
+[LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Provide information about TOSCA jaws.
+
+<a name="noteVacuum"></a>
+##### Note: Vacuum System #####
+TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/TOSCA/TOSCA_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+
+<a name="noteLakeshore"></a>
+##### Note: LakeShore #####
+
+1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
+
+There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
+
+<a name="noteHeliumGauge"></a>
+##### Note: Helium Gauge #####
+1. ISIS Helium Gauge for TOSCA - check existing VI.
+
+
+## TOSCA Notes ##
+TOSCA has the following specialist panels/systems:
+1. MAPS CCR (PM600)
+1. TOSCA Helium Level Gauge
+   * See [Helium Gauge](#noteHeliumGauge) note
+1. TOSCA New Sample Changer (PM600)
+1. Rotating Centre Stick (PM600)
+
+
+TOSCA has the following devices under motion control:
+1. XYZ stage
+
+## TOSCA SECI Configs ##
+Document information about TOSCA SECI configs here.
+
+Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
+---------------------------------------|----------------------------------------------------|---------------|----------|
+TOSCA_place_holder1.conf                 | -                                                  | dd/mm/yyyy    | -        |
+TOSCA_place_holder2.conf                 | -                                                  | dd/mm/yyyy    | -        |
+
+## TOSCA Genie Scripts ##
+Similarly, Document information about TOSCA SECI Genie scripts here.
