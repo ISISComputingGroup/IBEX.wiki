@@ -142,18 +142,6 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: ISIS Environment Monitor #####
 1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.
 
-
-## OFFSPEC SECI Configs ##
-Document information about OFFSPEC SECI configs here.
-
-Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
----------------------------------------|----------------------------------------------------|---------------|----------|
-OFFSPEC_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
-OFFSPEC_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
-
-## OFFSPEC Genie Scripts ##
-Similarly, Document information about OFFSPEC SECI Genie scripts here.
-
 ## OFFSPEC Notes ##
 OFFSPEC has the following specialist panels/systems:
 1. OFFSPEC High Level
@@ -180,3 +168,15 @@ OFFSPEC has the following devices under motion control:
 1. point detector
 1. Polarizer
 1. reflectometer sample stack
+
+## OFFSPEC SECI Configs ##
+Document information about OFFSPEC SECI configs here.
+
+Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
+---------------------------------------|----------------------------------------------------|---------------|----------|
+OFFSPEC_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
+OFFSPEC_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
+
+## OFFSPEC Genie Scripts ##
+Similarly, Document information about OFFSPEC SECI Genie scripts here.
+
