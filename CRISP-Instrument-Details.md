@@ -101,7 +101,7 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
 Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
 **Note:** NIMA Technologies Ltd no longer seem to be in business (their domain name is up for sale).
 
-<a name="noteThurlyby"></a>
+<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
 
