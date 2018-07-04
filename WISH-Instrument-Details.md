@@ -27,7 +27,7 @@ Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford I
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Teslatron |  | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-[Stanford RS](http://www.thinksrs.com/) | SR850 | PSU |  |  | [see Stanford RS note](#noteStanfordRS)
+[Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#noteStanfordRS)
 Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#noteTektronix)
 
 <a name="noteDAE"></a>
