@@ -77,11 +77,13 @@ SXD has the following specialist panels/systems:
 1. SXD Atto Cube
    * see [see Atto Cube note](#noteAttoCube)
 1. SXD Jaws (Linmot)
-1. SXD CCR (PM600)
 1. SXD Centre Stick (PM600)
 1. SXD Compact Focussing Device (PM600)
 1. SXD Furnace (PM600)
+   * This implies that a Furnace is in use - check that it can be controlled via a Eurotherm.
+1. SXD CCR (PM600)
 1. SXD PE CCR (PM600)
+   * These two items imply that CCRs are in use - check that they can be controlled via a Eurotherm.
 1. SXD Keithley Source (Keithley 2410)
 1. Parma Sample Changer (PM600)
 
