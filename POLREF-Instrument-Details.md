@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the IBEX control system on POLREF.
 ## Background & Timeline ##
-POLREF is a general purpose muon spectrometer at ISIS, on TS1. The [POLREF](https://www.isis.stfc.ac.uk/Pages/polref.aspx) web page describes the background to the instrument.
+POLREF is a general purpose polarised neutron reflectometer, on TS2. The [POLREF](https://www.isis.stfc.ac.uk/Pages/polref.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 POLREF will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
