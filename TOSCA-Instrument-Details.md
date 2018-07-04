@@ -44,7 +44,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 
-1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx): Monitors temperature of Analyser Banks
+1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx)
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
