@@ -17,7 +17,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 [McLennan](http://www.mclennan.co.uk/) | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
 Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#noteOxfordInstruments)
-[LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
+[LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
 Thurlby | TSX-1820P | PSU | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Thurlby%20Thandar%20Instruments%20%28TTi%29) | [see Thurlby note](#noteThurlby)
 ISIS | Exchange Gas Controller | All models at ISIS | RS-232 | | [see Exchange Gas Controller note](#noteExchangeGas)
