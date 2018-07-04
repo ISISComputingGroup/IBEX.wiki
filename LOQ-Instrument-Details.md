@@ -27,7 +27,7 @@ Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
 Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
-NI |  | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
+ORDELA |  | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
 ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer note](#noteSampleChanger)
 ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
 
