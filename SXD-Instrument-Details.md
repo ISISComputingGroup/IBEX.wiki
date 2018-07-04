@@ -65,6 +65,7 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/d
 <a name="noteAttoCube"></a>
 ##### Note: Atto Cube #####
 1. [AttoCube](http://www.attocube.com/) - check existing VI.
+1. There are existing [EPICS drivers](https://epics.anl.gov/modules/manufacturer.php#attocube) for attocube devices.
 
 <a name="noteHeliumGauge"></a>
 ##### Note: Helium Gauge #####
