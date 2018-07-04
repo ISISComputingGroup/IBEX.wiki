@@ -57,7 +57,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SURF/SURF_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SURF/SURF_Eurotherms.jpg) are used to control temperature.
 
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
