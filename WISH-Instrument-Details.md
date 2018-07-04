@@ -29,7 +29,7 @@ Oxford Instruments | Teslatron |  | RS-232 | | [see Oxford Instruments note](#no
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 [Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#noteStanfordRS)
 Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#noteTektronix)
-Keithley | 6517B | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
+Keithley | 6517B | Electrometer | RS-232 | | [see Keithley note](#noteKeithley)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
