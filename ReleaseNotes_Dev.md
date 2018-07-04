@@ -107,7 +107,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3244](https://github.com/ISISComputingGroup/IBEX/issues/3244) | Patch | Changed the URL for the MCR news display. |
 | [#3227](https://github.com/ISISComputingGroup/IBEX/issues/3227) | Patch | Make web links perspective use web browser (fixes crash on disconnected network). |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
-| [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Remove tick button on synoptic PVs. |
+| [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed tick button on synoptic PVs. |
 | [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new components to the DAE run information tab. |
 | [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
 | [#3213](https://github.com/ISISComputingGroup/IBEX/issues/3213) | Patch | Added half second wait for manager mode PV. |
