@@ -53,6 +53,7 @@ The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 1
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
+   * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Support for Mercury Temeperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
 
 <a name="noteLakeshore"></a>
