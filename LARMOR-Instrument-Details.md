@@ -143,7 +143,8 @@ Model: Stopped Flow Cell<br>
 
 <a name="noteSciMag"></a>
 ##### Note: Scientific Magnetics #####
-Model: 3 Axis Super conducting magnet & VTI<br>
+1. [Scientific Magnetics](http://www.scientificmagnetics.co.uk/)
+1. Model: 3 Axis Super conducting magnet & VTI (see [#1398](https://github.com/ISISComputingGroup/IBEX/issues/1398)).
 
 <a name="noteLakeshore"></a>
 ##### Note: Lakeshore #####
