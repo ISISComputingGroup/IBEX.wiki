@@ -29,6 +29,7 @@ Oxford Instruments | Teslatron |  | RS-232 | | [see Oxford Instruments note](#no
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 [Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#noteStanfordRS)
 Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#noteTektronix)
+Keithley | 6517B | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -97,12 +98,19 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/d
 1. [SR850 lock-in amplifier](http://www.thinksrs.com/products/sr850.html)
 1. There are existing [EPICS drivers](https://epics.anl.gov/modules/manufacturer.php#Stanford%20Research) for Stanford devices.
 
+##### Note: Keithley #####
+1. [Keithley 6500 Series Electrometers](https://uk.tek.com/keithley-low-level-sensitive-and-specialty-instruments/keithley-high-resistance-low-current-electrom).
+   * [Keithley 6517B DataSheet]https://uk.tek.com/datasheet/high-resistance-low-current-electrometers-series-6500-6430/model-6517b-electrometer-high-r)
+   * See also [Keithley 6517B Reference Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FKeithley&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence)
+1. There are existing [EPICS drivers](https://epics.anl.gov/modules/manufacturer.php#Keithley) for Keithley devices.
+
 
 ## WISH Notes ##
 WISH has the following specialist panels/systems:
 1. Rotating CCR (PM600)
 1. GEM Beamline Jaws (PM341)
    * check existing VI on WISH (GEM has been upgraded since orginal system was written)
+   * PM341 is a McLennan model
 1. GEM Jaws (Linmot)
    * check existing VI on WISH (GEM has been upgraded since orginal system was written)
 1. GEM ORC
@@ -112,6 +120,7 @@ WISH has the following specialist panels/systems:
 1. PEARL Pressure Transducer
 1. PEARL Pressure Cell Controller
 1. POLARIS Sample Changer
+   * See [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173)
 1. WISH Jaws
 1. WISH Lakeshore 370
 1. WISH Oscillating Radial Collimator (Galil)
@@ -127,8 +136,8 @@ Document information about WISH SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-HIFI_place_holder1.conf                | -                                                  | dd/mm/yyyy    | -        |
-HIFI_place_holder2.conf                | -                                                  | dd/mm/yyyy    | -        |
+WISH_place_holder1.conf                | -                                                  | dd/mm/yyyy    | -        |
+WISH_place_holder2.conf                | -                                                  | dd/mm/yyyy    | -        |
 
 ## WISH Genie Scripts ##
 Similarly, Document information about WISH SECI Genie scripts here.
