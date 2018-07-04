@@ -29,11 +29,6 @@ See multi-detector and single-detector below.
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
-<a name="noteLinMot"></a>
-##### Note: LinMot #####
-TOSCA uses LinMot P0x-23 motors to move its jaws, controlled by LinMot drives.<br>
-[LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
-
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about TOSCA jaws.
