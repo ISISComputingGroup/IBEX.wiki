@@ -3,7 +3,7 @@ This page collects information that will be useful for the implementation of the
 SANS2D is a general purpose muon spectrometer at ISIS, on TS1. The [SANS2D](https://www.isis.stfc.ac.uk/Pages/SANS2D.aspx) web page describes the background to the instrument.
 
 ## Mini-IBEX on SANS2D ##
-This section contains relating to the mini-IBEX server on SANS2D.  This information can be deleted once SANDS2D has migrated to a full IBEX server.
+This section contains relating to the mini-IBEX server on SANS2D.  This information can be deleted once SANS2D has migrated to a full IBEX server.
 
 SANS2D is a SECI instrument, but uses the IBEX interactions for dealing with the CAEN HV.
 As such, it has some setup which is not automated, but is needed to function correctly.
