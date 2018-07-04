@@ -63,6 +63,7 @@ Apparently, LET has no jaws.
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
+   * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
 <a name="noteEurotherm"></a>
