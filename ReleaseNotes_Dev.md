@@ -29,6 +29,7 @@
 | [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a bad PV.  |
 | [#3238](https://github.com/ISISComputingGroup/IBEX/issues/3238) | Patch | Fix a GUI issue affecting spectra plots.  |
 | [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI.  |
+| [#3272](https://github.com/ISISComputingGroup/IBEX/issues/3272) | Patch | Blockserver rechecks if settings branch is allowed each time  |
 
 Change Types: 
 
