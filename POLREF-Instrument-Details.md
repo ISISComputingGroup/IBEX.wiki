@@ -66,6 +66,7 @@ Support for McLennan devices is well established (see [#1099](https://github.com
 ##### Note: Newport #####
 1. [Newport SMC100](https://www.newport.com/f/smc100-single-axis-dc-or-stepper-motion-controller)
 1. EPICS drivers for [Newport devices](https://epics.anl.gov/modules/manufacturer.php#Newport)
+1. See also [#824](https://github.com/ISISComputingGroup/IBEX/issues/824)
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
