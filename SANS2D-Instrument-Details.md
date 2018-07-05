@@ -39,8 +39,6 @@ Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#noteHitachi)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#noteKepco)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
-LakeShore | 327 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
-LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
 [Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#noteLinkam)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
@@ -123,14 +121,6 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
 1. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
-
-<a name="noteLakeshore"></a>
-##### Note: LakeShore #####
-
-1. [Model 327](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Pages/default.aspx).  Model 327 is not listed.  Is it an obsolete model, or should it be Model-372?
-1. [Model 460](https://www.lakeshore.com/products/Gaussmeters/Model-460-3-Channel-Gaussmeter/Pages/Overview.aspx).
-
-There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
