@@ -51,7 +51,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 <a name="noteHeliumGauge"></a>
 ##### Note: Helium Gauge #####
-1. ISIS Helium Gauge for TOSCA - check existing VI.  May have been superseded by Helium level meters (see [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530).  Check first.
+1. ISIS Helium Gauge for TOSCA - check existing VI.  May have been superseded by Helium level meters (see [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530)).  Check first.
 
 ## TOSCA Notes ##
 TOSCA has the following specialist panels/systems:
