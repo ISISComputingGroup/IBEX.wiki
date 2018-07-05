@@ -28,7 +28,6 @@
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
 | [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a bad PV.  |
 | [#3238](https://github.com/ISISComputingGroup/IBEX/issues/3238) | Patch | Fix a GUI issue affecting spectra plots.  |
-| [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI.  |
 | [#3272](https://github.com/ISISComputingGroup/IBEX/issues/3272) | Patch | Blockserver rechecks if settings branch is allowed each time  |
 
 Change Types: 
@@ -99,7 +98,6 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#2872](https://github.com/ISISComputingGroup/IBEX/issues/2872) | Minor | In the E4 prototype, parts can no longer be minimised/maximised and the instrument status and blocks parts can no longer be closed. |
-| [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3183](https://github.com/ISISComputingGroup/IBEX/issues/3183) | Patch | Eurotherm sensors 2+ no longer has needless scrollbars. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3132) | Patch | DAE Run information tab, Period Duration now shows correct value. |
 | [#3186](https://github.com/ISISComputingGroup/IBEX/issues/3186) | Patch | Correct sort key in DAE detector diagnostics. |
@@ -126,6 +124,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | Trimmed any leading or following white space from the user name and institute name in the experiment team table.|
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Patch| Fixed configuration saving issues. |
+| [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI.  |
 
 ### Interfaces
 
