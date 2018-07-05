@@ -46,7 +46,7 @@ A | [ALF](ALF-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4
 A | [EMMA](EMMA-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.4.0](Release-Notes-v4.4.0)|  |
 A | [GEM](GEM-Instrument-Details)                   | [4.4.0](Release-Notes-v4.4.0) |  |
-A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
+A | [HRPD](HRPD-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) also hotfixed with https://github.com/ISISComputingGroup/EPICS-isisdae/pull/37 for intermediate shutter |
 A | [IMAT](IMAT-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | Client 4.4.3 <br/> [Syringe Pump IOC](https://github.com/ISISComputingGroup/IBEX/issues/3275) |
 A | [IRIS](IRIS-Instrument-Details)                 | [4.4.0](Release-Notes-v4.4.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
 A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) <br/> [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) <br/> [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
