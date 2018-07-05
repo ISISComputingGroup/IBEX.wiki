@@ -2,7 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-9/07/2018 or 10/07/2018 | SANDALS | Add calibration file to configs for the eurotherm | [#3165](https://github.com/ISISComputingGroup/IBEX/issues/3165)| John | 
+9/07/2018 2pm | SANDALS | Add calibration file to configs for the eurotherm | [#3165](https://github.com/ISISComputingGroup/IBEX/issues/3165)| John | 
 Shutdown | Riken and MAPS | Move mysql data to var |  [#3279](https://github.com/ISISComputingGroup/IBEX/issues/3279) | John Holt
 Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
 Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
