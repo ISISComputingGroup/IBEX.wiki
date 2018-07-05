@@ -56,7 +56,7 @@ GEM/POLARIS/SANDALS        | Dom, Tom              | 6 July 2018 14:00
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
 **Large Scale Structures** |                       |
-LARMOR/ZOOM                | Freddie, Rory         | 9 July 11:30
+LARMOR/ZOOM                | Freddie, Rory         | 9 July 2018 11:30
 **Molecular Spectroscopy** |                       |
 IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
 **Muons**                  |                       |
