@@ -51,8 +51,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 <a name="noteHeliumGauge"></a>
 ##### Note: Helium Gauge #####
-1. ISIS Helium Gauge for TOSCA - check existing VI.
-
+1. ISIS Helium Gauge for TOSCA - check existing VI.  May have been superseded by Helium level meters (see [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530).  Check first.
 
 ## TOSCA Notes ##
 TOSCA has the following specialist panels/systems:
@@ -71,8 +70,8 @@ Document information about TOSCA SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-TOSCA_place_holder1.conf                 | -                                                  | dd/mm/yyyy    | -        |
-TOSCA_place_holder2.conf                 | -                                                  | dd/mm/yyyy    | -        |
+TOSCA_place_holder1.conf               | -                                                  | dd/mm/yyyy    | -        |
+TOSCA_place_holder2.conf               | -                                                  | dd/mm/yyyy    | -        |
 
 ## TOSCA Genie Scripts ##
 Similarly, Document information about TOSCA SECI Genie scripts here.
