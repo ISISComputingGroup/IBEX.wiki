@@ -27,7 +27,6 @@
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
 | [#3238](https://github.com/ISISComputingGroup/IBEX/issues/3238) | Patch | Fix a GUI issue affecting spectra plots.  |
-| [#3272](https://github.com/ISISComputingGroup/IBEX/issues/3272) | Patch | Blockserver rechecks if settings branch is allowed each time  |
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
 
 Change Types: 
@@ -154,6 +153,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3089](https://github.com/ISISComputingGroup/IBEX/issues/3089) | Minor | On config change, only restart GWBLOCK if needed |
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#1315](https://github.com/ISISComputingGroup/IBEX/issues/1315) | Minor | IBEX server will now restart if the computer reboots. |
+| [#3272](https://github.com/ISISComputingGroup/IBEX/issues/3272) | Patch | Blockserver rechecks if settings branch is allowed each time  |
 
 ### Development process
 
