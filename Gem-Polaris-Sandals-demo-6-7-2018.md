@@ -37,7 +37,7 @@
 
 # General IBEX feedback
 
-- Graphing: set same scale, plot is fixed. If set new x range then y range auto scales.
-- Alarms not updating - still getting alarms for an IOC which has been stopped.
+- Graphing: When setting a new x range then y range auto scales.
+- Alarms not updating - still getting alarms for an IOC which has been stopped - Eurotherm on SANDALS
 - Like the new set of scripts on SANDALS
-- Most users know python on GEM (but not on sandals)
+- Most users know python on GEM (but not on SANDALS)
