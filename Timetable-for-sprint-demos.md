@@ -59,8 +59,6 @@ MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
 LARMOR/ZOOM                | Freddie, Rory         | 9 July 2018 11:30
 **Molecular Spectroscopy** |                       |
 IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
-**Muons**                  |                       |
-_none yet_                 |                       |
 **Other**                  |                       |
 EMMA/MUONFE/RIKENFE        |                       |
 
