@@ -8,7 +8,6 @@
 - Improve Motion Set Points (raise error on invalid setpoints, in position only when within tolerance of set point)
 - Add PID table to triton
 - Galil homing routines now use the same acceleration as normal moves
-- MK3Chopper communication reconnect (without memory leak)
 - PyDev Console keeps history across sessions
 - Allow option to either add to existing plot or create a new plot when right clicking a block
 - E4 updates [further presentation about E4 to follow]
