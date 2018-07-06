@@ -24,14 +24,13 @@
 ### Upcoming
 
 - Fix bugs potentially leading to frozen spectra
-- Format values the same way on the web dashboard as the GUI.
+- Format small numbers in scientific notation on web dashboard
 - Read in ISIS calibration files which can contain metadata including units. Allows us to run the eurotherm with sensor calibrated in degrees Celsius.
 - Eurotherm sensors 2+ no longer has needless scrollbars.
-- DAE Run information tab, Period Duration now shows correct value.
 - GEM Jaws can be controlled individually with opi.
 - Added Ctrl+C to interrupt a script in the scripting perspective.
 - Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws.
-- Redirect error from PV disconnect to genie_python log
+- Remove "virtual circuit disconnect" error in genie_python console.
 - Allow float values in waitfor_time()
 
 # General IBEX feedback
