@@ -32,6 +32,8 @@
 - Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws.
 - Remove "virtual circuit disconnect" error in genie_python console.
 - Allow float values in waitfor_time()
+- Trimmed any leading or following white space from the user name and institute name in the experiment team table.
+
 
 # General IBEX feedback
 
