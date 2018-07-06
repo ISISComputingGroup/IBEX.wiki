@@ -26,7 +26,6 @@
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#2835](https://github.com/ISISComputingGroup/IBEX/issues/2835) | Minor | Auto selects first device screens macro. |
 | [#3293](https://github.com/ISISComputingGroup/IBEX/issues/3293) | Minor | Added option to copy blocks when editing a configuration. |
-| [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a bad PV.  |
 | [#3238](https://github.com/ISISComputingGroup/IBEX/issues/3238) | Patch | Fix a GUI issue affecting spectra plots.  |
 | [#3272](https://github.com/ISISComputingGroup/IBEX/issues/3272) | Patch | Blockserver rechecks if settings branch is allowed each time  |
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
@@ -125,7 +124,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | Trimmed any leading or following white space from the user name and institute name in the experiment team table.|
 | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Patch| Fixed configuration saving issues. |
-| [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI.  |
+| [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI. |
+| [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a block pointing at a setpoint.  |
 
 ### Interfaces
 
