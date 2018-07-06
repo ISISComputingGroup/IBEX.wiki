@@ -6,7 +6,6 @@
 - 7.5T magnet
 - Julabo: allow setting external/internal mode
 - Improve Motion Set Points (raise error on invalid setpoints, in position only when within tolerance of set point)
-- Add PID table to triton
 - Galil homing routines now use the same acceleration as normal moves
 - PyDev Console keeps history across sessions
 - Allow option to either add to existing plot or create a new plot when right clicking a block
