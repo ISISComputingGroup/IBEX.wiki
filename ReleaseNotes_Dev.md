@@ -26,6 +26,7 @@
 | [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#3238](https://github.com/ISISComputingGroup/IBEX/issues/3238) | Patch | Fix a GUI issue affecting spectra plots.  |
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
+| [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 
 Change Types: 
 
