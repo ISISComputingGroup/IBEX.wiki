@@ -28,7 +28,7 @@
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
-
+| [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Patch | Disallowed opening OPIs from synoptic preview. |
 
 Change Types: 
 
