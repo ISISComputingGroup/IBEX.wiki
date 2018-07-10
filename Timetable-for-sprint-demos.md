@@ -60,7 +60,7 @@ LARMOR/ZOOM                | Freddie, Rory         | 9 July 2018 11:30
 **Molecular Spectroscopy** |                       |
 IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
 **Other**                  |                       |
-EMMA/MUONFE/RIKENFE        | John, Kathryn         | 17 July 2018 @ 15:30
+EMMA/MUONFE/RIKENFE        | John, Kathryn         | 18 July 2018 @ 15:00
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
