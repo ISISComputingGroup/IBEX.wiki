@@ -29,6 +29,7 @@
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
 | [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Patch | Disallowed opening OPIs from synoptic preview. |
+| [#2008](https://github.com/ISISComputingGroup/IBEX/issues/2008) | Patch | Changed motor OPI to new style. |
 
 Change Types: 
 
