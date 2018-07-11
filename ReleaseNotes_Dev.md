@@ -32,6 +32,7 @@
 | [#2008](https://github.com/ISISComputingGroup/IBEX/issues/2008) | Patch | Changed motor OPI to new style. |
 | [#3286](https://github.com/ISISComputingGroup/IBEX/issues/3286) | Patch | E4: keyboard shortcuts to interrupt scripts and change perspectives. |
 | [#3294](https://github.com/ISISComputingGroup/IBEX/issues/3294) | Patch | Disabled SPMG buttons on motor OPI and restricted motor details to manager. |
+| [#3033](https://github.com/ISISComputingGroup/IBEX/issues/3033) | Patch | . |
 
 Change Types: 
 
