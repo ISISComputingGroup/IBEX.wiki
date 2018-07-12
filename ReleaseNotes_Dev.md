@@ -31,7 +31,6 @@
 | [#2008](https://github.com/ISISComputingGroup/IBEX/issues/2008) | Patch | Changed motor OPI to new style. |
 | [#3286](https://github.com/ISISComputingGroup/IBEX/issues/3286) | Patch | E4: keyboard shortcuts to interrupt scripts and change perspectives. |
 | [#3294](https://github.com/ISISComputingGroup/IBEX/issues/3294) | Patch | Disabled SPMG buttons on motor OPI and restricted motor details to manager. |
-| [#3033](https://github.com/ISISComputingGroup/IBEX/issues/3033) | Patch | genie_python: Add a decorator to check the runstate. |
 
 Change Types: 
 
@@ -152,6 +151,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3020](https://github.com/ISISComputingGroup/IBEX/issues/3020) | Patch | Allow float values in waitfor_time() |
 | [#3232](https://github.com/ISISComputingGroup/IBEX/issues/3232) | Patch | Add switch TCB tables from python. | 
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
+| [#3033](https://github.com/ISISComputingGroup/IBEX/issues/3033) | Patch | genie_python: Check the current run state before sending run state commands to DAE (e.g. do not allow `g.pause()` if already paused). |
 
 ### IBEX Server
 
