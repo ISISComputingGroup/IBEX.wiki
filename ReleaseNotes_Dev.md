@@ -94,6 +94,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3135](https://github.com/ISISComputingGroup/IBEX/issues/3135) | Patch | Remove confusing options from oscillating collimator (merlin) |
 | [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKON FE digital I/O device. |
 | [#2279](https://github.com/ISISComputingGroup/IBEX/issues/2279) | Minor | Read in ISIS calibration files which can contain metadata including units. Allows us to run the eurotherm with sensor calibrated in degrees Celsius. |
+| [#3162](https://github.com/ISISComputingGroup/IBEX/issues/3162) | Patch | Made the Beckhoff simulator run on windows. | 
 
 ### UI
 
