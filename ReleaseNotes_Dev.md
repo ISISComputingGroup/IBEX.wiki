@@ -7,8 +7,6 @@
 
 - Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
 
-- Ticket 3268: The synoptics of ZOOM and LARMOR need to be updated so that the channels and slots are configurable and set to the correct values. On LARMOR, ``Monitor 3`` needs to have slot 0 and channel 2, and ``Monitor 4`` should have slot 0 and channel 4. The instrument scientists on ZOOM said that the synoptic is out of date, as five monitors are currently used on the beamline (whereas the synoptic display only has one). They think that ``Monitor`` in the synoptic perspective should have slot 4 channel 22, but they're not sure. They also said that they would update the synoptic perspective to display all monitors.
-
 ### All instruments
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
@@ -25,7 +23,6 @@
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
-| [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
 | [#3286](https://github.com/ISISComputingGroup/IBEX/issues/3286) | Patch | E4: keyboard shortcuts to interrupt scripts and change perspectives. |
@@ -71,6 +68,8 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 # Changes merged into master
 
 ## Changes to make on specific instruments when releasing
+
+- Ticket 3268: The synoptics of ZOOM and LARMOR need to be updated so that the channels and slots are configurable and set to the correct values. On LARMOR, ``Monitor 3`` needs to have slot 0 and channel 2, and ``Monitor 4`` should have slot 0 and channel 4. The instrument scientists on ZOOM said that the synoptic is out of date, as five monitors are currently used on the beamline (whereas the synoptic display only has one). They think that ``Monitor`` in the synoptic perspective should have slot 4 channel 22, but they're not sure. They also said that they would update the synoptic perspective to display all monitors.
 
 ## All instruments
 
@@ -135,6 +134,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2583](https://github.com/ISISComputingGroup/IBEX/issues/2583) | Patch | Disallowed opening OPIs from synoptic preview. |
 | [#2008](https://github.com/ISISComputingGroup/IBEX/issues/2008) | Patch | Changed motor OPI to new style. |
 | [#3294](https://github.com/ISISComputingGroup/IBEX/issues/3294) | Patch | Disabled SPMG buttons on motor OPI and restricted motor details to manager. |
+| [#3268](https://github.com/ISISComputingGroup/IBEX/issues/3268) | Minor | Made the CAEN HV channel and slot configurable for all monitors. |
 
 ### Interfaces
 
