@@ -7,6 +7,8 @@
 
 - Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
 
+- Ticket 3268: The synoptics of ZOOM and LARMOR need to be updated so that the channels and slots are configurable and set to the correct values. On LARMOR, ``Monitor 3`` needs to have slot 0 and channel 2, and ``Monitor 4`` should have slot 0 and channel 4. The instrument scientists on ZOOM said that the synoptic is out of date, as five monitors are currently used on the beamline (whereas the synoptic display only has one). They think that ``Monitor`` in the synoptic perspective should have slot 4 channel 22, but they're not sure. They also said that they would update the synoptic perspective to display all monitors.
+
 ### All instruments
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
