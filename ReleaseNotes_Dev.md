@@ -28,7 +28,6 @@
 | [#3286](https://github.com/ISISComputingGroup/IBEX/issues/3286) | Patch | E4: keyboard shortcuts to interrupt scripts and change perspectives. |
 | [#3333](https://github.com/ISISComputingGroup/IBEX/issues/3333) | Patch | E4 - Fixed the HV CAEN OPI. |
 | [#3058](https://github.com/ISISComputingGroup/IBEX/issues/3058) | Major | Matplotlib windows are now served in the IBEX gui. Scripts that use standard matplotlib plotting commands will be unaffected, but scripts that depend on matplotlib implementation details may no longer work. Additionally, the syntax to add a spectrum to an existing spectrum plot has changed. |
-| [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176) | Minor | Add additional configuration options to the Keithley 2400 IOC. |
 
 Change Types: 
 
@@ -96,6 +95,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2279](https://github.com/ISISComputingGroup/IBEX/issues/2279) | Minor | Read in ISIS calibration files which can contain metadata including units. Allows us to run the eurotherm with sensor calibrated in degrees Celsius. |
 | [#3162](https://github.com/ISISComputingGroup/IBEX/issues/3162) | Patch | Made the Beckhoff simulator run on windows. | 
 | [#3258](https://github.com/ISISComputingGroup/IBEX/issues/3258) | Minor | Added support for the Keyence TM-3001P Optical Micrometer. | 
+| [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176) | Minor | Add additional configuration options to the Keithley 2400 IOC. |
 
 ### UI
 
