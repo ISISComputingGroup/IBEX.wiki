@@ -34,6 +34,7 @@
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
 | [#3350](https://github.com/ISISComputingGroup/IBEX/issues/3350) | Patch | Fix keyboard interrupt sometimes being ignored in genie_python |
+| [#3362](https://github.com/ISISComputingGroup/IBEX/issues/3362) | Patch | Add representative icons for Fermi Choppers |
 
 Change Types: 
 
