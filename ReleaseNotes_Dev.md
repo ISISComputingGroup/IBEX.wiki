@@ -32,6 +32,7 @@
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
+| [#2834](https://github.com/ISISComputingGroup/IBEX/issues/2834) | Minor | Highlight current line in script server view |
 
 Change Types: 
 
