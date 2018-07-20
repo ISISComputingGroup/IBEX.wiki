@@ -168,6 +168,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3232](https://github.com/ISISComputingGroup/IBEX/issues/3232) | Patch | Add switch TCB tables from python. | 
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
 | [#3033](https://github.com/ISISComputingGroup/IBEX/issues/3033) | Patch | genie_python: Check the current run state before sending run state commands to DAE (e.g. do not allow `g.pause()` if already paused). |
+| [#3350](https://github.com/ISISComputingGroup/IBEX/issues/3350) | Patch | Fix keyboard interrupt sometimes being ignored in genie_python |
 
 ### IBEX Server
 
