@@ -26,13 +26,11 @@
 | [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
 | [#3333](https://github.com/ISISComputingGroup/IBEX/issues/3333) | Patch | E4 - Fixed the HV CAEN OPI. |
 | [#3058](https://github.com/ISISComputingGroup/IBEX/issues/3058) | Major | Matplotlib windows are now served in the IBEX gui. Scripts that use standard matplotlib plotting commands will be unaffected, but scripts that depend on matplotlib implementation details may no longer work. Additionally, the syntax to add a spectrum to an existing spectrum plot has changed. |
-| [#3136](https://github.com/ISISComputingGroup/IBEX/issues/3136) | Patch | E4: Made the plots in the Instron Stress Rig more user friendly. |
 | [#3344](https://github.com/ISISComputingGroup/IBEX/issues/3344) | Patch | The motor details OPI has been changed to the new OPI style. |
 | [#3300](https://github.com/ISISComputingGroup/IBEX/issues/3300) | Patch | The SPMG motion control is now controlled via a set of radio buttons in the motor details OPI. |
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
-| [#3363](https://github.com/ISISComputingGroup/IBEX/issues/3363) | Minor | Added new argument to IOCTestFramework test runner to call specific tests. |
 
 Change Types: 
 
@@ -150,6 +148,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3362](https://github.com/ISISComputingGroup/IBEX/issues/3362) | Patch | Added representative icons for Fermi Choppers |
 | [#3364](https://github.com/ISISComputingGroup/IBEX/issues/3364) | Patch | Improved appearance of "Instrument Updating" pop-up box |
 | [#2834](https://github.com/ISISComputingGroup/IBEX/issues/2834) | Minor | Highlight current line in script server view |
+| [#3136](https://github.com/ISISComputingGroup/IBEX/issues/3136) | Patch | E4: Made the plots in the Instron Stress Rig more user friendly. |
 
 ### Interfaces
 
@@ -190,6 +189,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2936](https://github.com/ISISComputingGroup/IBEX/issues/2936) | Patch | ZOOM: Employ the collision detection system to the baffle and detector trolley axes. |
 | [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Analogue fermi chopper working on MAPS. |
 | [#3195](https://github.com/ISISComputingGroup/IBEX/issues/3195) | Patch | Make IOC test framework stop IOCs better and not print CA exceptions.  |
+| [#3363](https://github.com/ISISComputingGroup/IBEX/issues/3363) | Minor | Added new argument to IOCTestFramework test runner to call specific tests. |
 
 ### Other
 
