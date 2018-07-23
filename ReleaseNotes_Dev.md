@@ -76,7 +76,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 ## Changes to make on specific instruments when releasing
 
-- Ticket 3268: The synoptics of ZOOM and LARMOR need to be updated so that the channels and slots are configurable and set to the correct values. On LARMOR, ``Monitor 3`` needs to have slot 0 and channel 2, and ``Monitor 4`` should have slot 0 and channel 4. The instrument scientists on ZOOM said that the synoptic is out of date, as five monitors are currently used on the beamline (whereas the synoptic display only has one). They think that ``Monitor`` in the synoptic perspective should have slot 4 channel 22, but they're not sure. They also said that they would update the synoptic perspective to display all monitors.
+- Ticket 3268: The synoptics of ZOOM and LARMOR need to be updated so that the channels and slots are configurable and set to the correct values. On LARMOR, ``Monitor 3`` needs to have slot 0 and channel 2, and ``Monitor 4`` should have slot 0 and channel 3. The instrument scientists on ZOOM said that the synoptic is out of date, as five monitors are currently used on the beamline (whereas the synoptic display only has one). They think that ``Monitor`` in the synoptic perspective should have slot 4 channel 22, but they're not sure. They also said that they would update the synoptic perspective to display all monitors.
 
 ## All instruments
 
