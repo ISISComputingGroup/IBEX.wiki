@@ -32,7 +32,6 @@
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
-| [#2834](https://github.com/ISISComputingGroup/IBEX/issues/2834) | Minor | Highlight current line in script server view |
 | [#3363](https://github.com/ISISComputingGroup/IBEX/issues/3363) | Minor | Added new argument to IOCTestFramework test runner to call specific tests. |
 
 Change Types: 
@@ -150,6 +149,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#2544](https://github.com/ISISComputingGroup/IBEX/issues/2544) | Minor | Allow control of NICOS queue. |
 | [#3362](https://github.com/ISISComputingGroup/IBEX/issues/3362) | Patch | Added representative icons for Fermi Choppers |
 | [#3364](https://github.com/ISISComputingGroup/IBEX/issues/3364) | Patch | Improved appearance of "Instrument Updating" pop-up box |
+| [#2834](https://github.com/ISISComputingGroup/IBEX/issues/2834) | Minor | Highlight current line in script server view |
 
 ### Interfaces
 
