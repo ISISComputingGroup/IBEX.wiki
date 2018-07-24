@@ -30,7 +30,6 @@
 | [#3300](https://github.com/ISISComputingGroup/IBEX/issues/3300) | Patch | The SPMG motion control is now controlled via a set of radio buttons in the motor details OPI. |
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
-| [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
 
 Change Types: 
 
@@ -149,6 +148,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3364](https://github.com/ISISComputingGroup/IBEX/issues/3364) | Patch | Improved appearance of "Instrument Updating" pop-up box |
 | [#2834](https://github.com/ISISComputingGroup/IBEX/issues/2834) | Minor | Highlight current line in script server view |
 | [#3136](https://github.com/ISISComputingGroup/IBEX/issues/3136) | Patch | E4: Made the plots in the Instron Stress Rig more user friendly. |
+| [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
 
 ### Interfaces
 
