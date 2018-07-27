@@ -29,6 +29,7 @@
 | [#3300](https://github.com/ISISComputingGroup/IBEX/issues/3300) | Patch | The SPMG motion control is now controlled via a set of radio buttons in the motor details OPI. |
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
+| [#3338](https://github.com/ISISComputingGroup/IBEX/issues/3338) | Patch | Perspectives can be hidden using Eclipse preferences store. |
 
 Change Types: 
 
