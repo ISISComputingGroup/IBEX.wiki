@@ -99,7 +99,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3258](https://github.com/ISISComputingGroup/IBEX/issues/3258) | Minor | Added support for the Keyence TM-3001P Optical Micrometer. | 
 | [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176) | Minor | Add additional configuration options to the Keithley 2400 IOC. |
 | [#3343](https://github.com/ISISComputingGroup/IBEX/issues/3343) | Patch | Beckhoff uses motor record as opposed to axis record. |
-
+| [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
 
 ### UI
 
