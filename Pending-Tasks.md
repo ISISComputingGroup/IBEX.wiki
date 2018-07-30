@@ -2,7 +2,6 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-Shutdown | Riken and MAPS | Move mysql data to var |  [#3279](https://github.com/ISISComputingGroup/IBEX/issues/3279) | John Holt
 Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
 Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
 Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2880)| Freddie? | 
