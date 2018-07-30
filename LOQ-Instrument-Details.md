@@ -2,7 +2,7 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 LOQ is a time-of-flight SANS instrument instrument at ISIS, on TS1. The [LOQ](https://www.isis.stfc.ac.uk/Pages/LOQ.aspx) web page describes the background to the instrument.
 
-It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector). _There are no jaw sets on LOQ_.
+It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector). _There are no jaw sets on LOQ. Nor are there any moving detectors_.
 
 ## Control System ##
 LOQ will migrate from the SECI control system to the IBEX control system in December 2018.
