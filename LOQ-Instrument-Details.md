@@ -135,14 +135,16 @@ Support for McLennan devices is well established (see [#1099](https://github.com
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
 2. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
+3. _I believe this device was a one-off use by a former member of the instrument team. SMK._
 
 ## LOQ Notes ##
 LOQ has the following specialist panels:
 1. <None>
 
 LOQ has the following devices under motion control:
-1. sample changer (2-axis)
-1. transmission monitor
+1. Aperture (A2)
+2. Sample Changer (translation & vertical)
+3. Transmission Monitor (M3)
 
 ## LOQ SECI Configs ##
 Document information about LOQ SECI configs here.
