@@ -2,8 +2,10 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 LOQ is a time-of-flight SANS instrument instrument at ISIS, on TS1. The [LOQ](https://www.isis.stfc.ac.uk/Pages/LOQ.aspx) web page describes the background to the instrument.
 
+It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector).
+
 ## Control System ##
-LOQ will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+LOQ will migrate from the SECI control system to the IBEX control system in December 2018.
 
 ## LOQ Equipment ##
 The equipment listed below is used on LOQ. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
@@ -11,52 +13,65 @@ The equipment listed below is used on LOQ. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | n/a | LiveView | | [see Live View note](#noteLiveView)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS]
-Huber| SMC 9000 | Motion Controller | Ethernet |  |  | [see Huber note](#noteHuber)
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#noteGalil)
+ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
+Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-ISIS |  | Julabo Valve |  | | [see Water Bath note](#noteWaterBath)
+ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#noteJulaboValve)
+ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer note](#noteSampleChanger)
+
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik) 
+
+
+ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
+
+ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
+
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
-Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
-ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
-ORDELA |  | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
-ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer note](#noteSampleChanger)
-ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
+Huber| SMC 9000 | Motion Controller | Ethernet |  | [see Huber note](#noteHuber)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+
 
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
+<a name="noteLiveView"></a>
+##### Note: Live View #####
+1. LOQ has a SECI VI for visualising the data being acquired on the ORDELA detector in real-time. This is essential to efficient instrument operations and will need implementing in Ibex.
+2. If it were possible to extend the functionality to include the high-angle detector that would be very welcome.
+
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
 LOQ has an ISIS Mk3 chopper.<br>
 
-<a name="noteJaws"></a>
-##### Note: Jaws #####
-Provide information about LOQ jaws.
+<a name="noteGalil"></a>
+##### Note: Galil #####
+LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertical_ stage, A2, and M3.<br>
 
-<a name="noteHuber"></a>
-##### Note: Huber #####
-1. [Huber](http://www.xhuber.de/en/home/).
-1. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
-   * However, in terms of LOQ, Huber seems to refer to a sample stack.  Need to get to the bottom of this confusion.  I guess it is a Huber sample stack (how many axes?) controlled by a SMC 9000 controller.
+<a name="noteOrdelaDetector"></a>
+##### Note: Ordela Detector #####
+1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory. Detector installed is a Model 2661N He-3 MWPC.
+2. This detector is currently controlled (HV on/off, setting discriminator levels) by proprietary W95-era software running on a dedicated PC. The same PC also features a NI DAQ card which can be used to record data independently of the LOQ DAE. This facility is only ever used for detector diagnostics.
+3. **LOQ's reliance on an ageing PC/software combination to turn the detector on/off and set the discriminator levels is a significant single-point-of-failure which has been flagged for many years but only recently received any resource (ask DPK). As part of the Ibex migration this issue should be addressed.**
 
-<a name="noteMcLennan"></a>
-##### Note: McLennan #####
-Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
+<a name="noteOmega"></a>
+##### Note: Omega #####
+[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet. It is attached to the rear of the ORDELA detector.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+1. There are 2 vacuum gauges on LOQ, one atop the Galil at the sample position, and a TPG300 integrated into the detector tank pumping system.
+2. Only the TPG300 is read back in SECI. There are two sensors, one at the pump, and one on the tank.
+3. TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
@@ -64,9 +79,19 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
-LOQ uses Julabo water baths
-1. Julabo (which model(s)?)
-1. Does the Julabo valve need controlling (if so, how is this done?)
+LOQ routinely uses 2 Julabo Water Baths
+(which model(s)?)
+
+<a name="noteJulaboValve"></a>
+##### Note: Julabo Valve #####
+There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostatting the Sample Changer. This is implemented in SECI and will need replicating in Ibex.
+
+<a name="noteSampleChanger"></a>
+##### Note: Sample Changer #####
+1. The LOQ Sample Changer is driven by a Galil. It sits on a Height Stage which is also driven by a Galil. This combination accounts for >90% of sample environment usage on LOQ.
+2. In SECI the Sample Changer can be driven 'manually' from a VI, or 'autonomously' from GCL scripts.
+3. **Sample Changer scripts are created by a VB application called LOQscript developed by MJC. An Ibex-compatible equivalent of LOQscript will need to be provided.**
+4. A VI called LOQ Sample Changer Scan allows the sample positions on the Sample Changer to be 'scanned in' using the LOQ alignment laser and the output recorded on a photocell.
 
 <a name="noteDanfysik"></a>
 ##### Note: Danfysik #####
@@ -85,29 +110,30 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
 1. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
 
-<a name="noteOmega"></a>
-##### Note: Omega #####
-[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
-
 <a name="noteCouetteCell"></a>
 ##### Note: Couette Cell #####
 1.  The Couette Cell is driven by a [McLennan PM1000](#noteMcLennan) (compatible with a PM600).
 1. See also [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105)
 
-<a name="noteOrdelaDetector"></a>
-##### Note: Ordela Detector #####
-1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
-1. Data is acquired from the Ordela Detector by an [NI FieldPoint](http://sine.ni.com/nips/cds/view/p/lang/en/nid/1206) device.
-
-<a name="noteSampleChanger"></a>
-##### Note: Sample Changer #####
-1. The LOQ Sample Changer is driven by a Galil(?).
-1. What is the LOQ Sample Changer Scan (a special VI?)
-
 <a name="noteTJumpCell"></a>
 ##### Note: T-Jump Cell #####
 1. The T-Jump Cell is driven by a Keithley 2400.
 1. See also [#3175](https://github.com/ISISComputingGroup/IBEX/issues/3175)
+
+<a name="noteJaws"></a>
+##### Note: Jaws #####
+Provide information about LOQ jaws.
+
+<a name="noteHuber"></a>
+##### Note: Huber #####
+1. [Huber](http://www.xhuber.de/en/home/).
+1. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
+   * However, in terms of LOQ, Huber seems to refer to a sample stack.  Need to get to the bottom of this confusion.  I guess it is a Huber sample stack (how many axes?) controlled by a SMC 9000 controller.
+
+<a name="noteMcLennan"></a>
+##### Note: McLennan #####
+Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
+
 
 ## LOQ Notes ##
 LOQ has the following specialist panels:
