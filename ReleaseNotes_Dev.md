@@ -30,6 +30,7 @@
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3338](https://github.com/ISISComputingGroup/IBEX/issues/3338) | Patch | Perspectives can be hidden using Eclipse preferences store. |
+| [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 
 Change Types: 
 
