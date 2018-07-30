@@ -2,18 +2,20 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 LOQ is a time-of-flight SANS instrument instrument at ISIS, on TS1. The [LOQ](https://www.isis.stfc.ac.uk/Pages/LOQ.aspx) web page describes the background to the instrument.
 
-It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector).
+It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector). _There are no jaw sets on LOQ_.
 
 ## Control System ##
 LOQ will migrate from the SECI control system to the IBEX control system in December 2018.
 
 ## LOQ Equipment ##
-The equipment listed below is used on LOQ. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
+The equipment listed below is used on LOQ. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. as necessary).
+
+For a _minimally functional instrument_:
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | n/a | LiveView | | [see Live View note](#noteLiveView)
+ISIS | n/a | LiveView | | | [see Live View note](#noteLiveView)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#noteGalil)
 ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
@@ -24,25 +26,28 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#noteJulaboValve)
-ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer note](#noteSampleChanger)
+ISIS | LOQ | Sample Changer |  | | [see Sample Changer note](#noteSampleChanger)
+ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer Scan note](#noteSampleChangerScan)
 
+There is then a wide range of alternative sample environment used on a much less frequent basis, listed below in (approximate) decreasing order of importance: 
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik) 
-
-
+ISIS | RAL | V/Nb Furnace | | |
+ISIS | RAL | Muon Optical Furnace | | |
+ISIS | | CCR | | |
+ISIS | | Orange Cryostat | | |
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
-
-ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
-
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
-Huber| SMC 9000 | Motion Controller | Ethernet |  | [see Huber note](#noteHuber)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-
-
+ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
+Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
+Huber| SMC 9000 | Motion Controller | Ethernet |  | [see Huber note](#noteHuber)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-See multi-detector and single-detector below.
+Also see Ordela Detector note below.
 
 <a name="noteLiveView"></a>
 ##### Note: Live View #####
@@ -91,49 +96,45 @@ There is an electrically-operated solenoid valve to allow scripted control of wh
 1. The LOQ Sample Changer is driven by a Galil. It sits on a Height Stage which is also driven by a Galil. This combination accounts for >90% of sample environment usage on LOQ.
 2. In SECI the Sample Changer can be driven 'manually' from a VI, or 'autonomously' from GCL scripts.
 3. **Sample Changer scripts are created by a VB application called LOQscript developed by MJC. An Ibex-compatible equivalent of LOQscript will need to be provided.**
-4. A VI called LOQ Sample Changer Scan allows the sample positions on the Sample Changer to be 'scanned in' using the LOQ alignment laser and the output recorded on a photocell.
+
+<a name="noteSampleChangerScan"></a>
+##### Note: Sample Changer Scan #####
+4. A VI called LOQ Sample Changer Scan allows the sample positions on the Sample Changer to be 'scanned in' using the LOQ alignment laser and the output recorded on a photocell. It was written by GDH.
 
 <a name="noteDanfysik"></a>
 ##### Note: Danfysik #####
-1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500.
-1. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
-1. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
-
-<a name="noteThurlby"></a>
-##### Note: Thurlby #####
-Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
-
-[Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
-
-<a name="noteKeithley"></a>
-##### Note: Keithley #####
-1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
-1. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
+1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500. The current (GEC) power supply is due to be replaced in the near future.
+2. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+3. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
 
 <a name="noteCouetteCell"></a>
 ##### Note: Couette Cell #####
-1.  The Couette Cell is driven by a [McLennan PM1000](#noteMcLennan) (compatible with a PM600).
-1. See also [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105)
-
-<a name="noteTJumpCell"></a>
-##### Note: T-Jump Cell #####
-1. The T-Jump Cell is driven by a Keithley 2400.
-1. See also [#3175](https://github.com/ISISComputingGroup/IBEX/issues/3175)
-
-<a name="noteJaws"></a>
-##### Note: Jaws #####
-Provide information about LOQ jaws.
-
-<a name="noteHuber"></a>
-##### Note: Huber #####
-1. [Huber](http://www.xhuber.de/en/home/).
-1. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
-   * However, in terms of LOQ, Huber seems to refer to a sample stack.  Need to get to the bottom of this confusion.  I guess it is a Huber sample stack (how many axes?) controlled by a SMC 9000 controller.
+1. The Couette Cell is driven by a [McLennan PM1000](#noteMcLennan) (compatible with a PM600).
+2. See also [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105)
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
+<a name="noteTJumpCell"></a>
+##### Note: T-Jump Cell #####
+1. The T-Jump Cell is driven by a Keithley 2400.
+2. See also [#3175](https://github.com/ISISComputingGroup/IBEX/issues/3175)
+
+<a name="noteKeithley"></a>
+##### Note: Keithley #####
+1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
+2. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
+
+<a name="noteThurlby"></a>
+##### Note: Thurlby #####
+1. Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+2. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
+
+<a name="noteHuber"></a>
+##### Note: Huber #####
+1. [Huber](http://www.xhuber.de/en/home/).
+2. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
 
 ## LOQ Notes ##
 LOQ has the following specialist panels:
