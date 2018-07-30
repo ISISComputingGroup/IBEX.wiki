@@ -2,7 +2,7 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 LOQ is a time-of-flight SANS instrument instrument at ISIS, on TS1. The [LOQ](https://www.isis.stfc.ac.uk/Pages/LOQ.aspx) web page describes the background to the instrument.
 
-It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector). _There are no jaw sets on LOQ. Nor are there any moving detectors_.
+It has 3 collimation apertures (only A2 is computer-controlled), 4 monitors (insertion/removal of M3 is computer-controlled), and 2 detectors (an ORDELA He-3 MWPC 'main' detector and a annular 4-module 'high-angle' scintillator detector, _neither of which move!_). _There are no jaw sets on LOQ._
 
 ## Control System ##
 LOQ will migrate from the SECI control system to the IBEX control system in December 2018.
@@ -23,8 +23,7 @@ Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+Julabo | FP-51 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#noteJulaboValve)
 ISIS | LOQ | Sample Changer |  | | [see Sample Changer note](#noteSampleChanger)
 ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer Scan note](#noteSampleChangerScan)
@@ -33,11 +32,13 @@ There is then a wide range of alternative sample environment used on a much less
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+CNR-ISIS | n/a | DLS | RS232 & Ethernet | | [see DLS note](#noteDLS) - commissioning soon
+Thar | ISIS | Pressure Cell | | | [see Pressure Cell note](#notePressureCell)
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik) 
-ISIS | RAL | V/Nb Furnace | | |
-ISIS | RAL | Muon Optical Furnace | | |
-ISIS | | CCR | | |
-ISIS | | Orange Cryostat | | |
+ISIS | RAL | V/Nb Furnace | | | [see Furnace note](#noteFurnace)
+ISIS | RAL | Muon Optical Furnace | | | [see Furnace note](#noteFurnace)
+ISIS | | CCR | | | [see Cryo note](#noteCryo)
+ISIS | | Orange Cryostat | | | [see Cryo note](#noteCryo)
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
@@ -74,22 +75,22 @@ LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertica
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-1. There are 2 vacuum gauges on LOQ, one atop the Galil at the sample position, and a TPG300 integrated into the detector tank pumping system.
-2. Only the TPG300 is read back in SECI. There are two sensors, one at the pump, and one on the tank.
-3. TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+1. There are 2 vacuum gauges on LOQ. Both are TPG300's. One is atop the Galil at the sample position monitoring the collimation, and the other is integrated into the detector tank pumping system.
+2. Only the detector tank TPG300 is currently read back in SECI. There are two sensors, one at the pump, and one on the tank.
+3. **It is highly desirable to have the collimation TPG300 integrated into Ibex too.**
+4. TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/LOQ/LOQ_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/LOQ/LOQ_Eurotherms.jpg) are used to control the temperature of Orange Cryostats, CCRs and Furnace devices. And also to measure voltages from other sensors.
 
 <a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
-LOQ routinely uses 2 Julabo Water Baths
-(which model(s)?)
+LOQ routinely uses 2 Julabo Water Baths. Both are Model FP-51's. In an emergency (ie, a bath failure) we would use Julabos from the ISIS inventory which include Model FP-50's and Model FP-52's.
 
 <a name="noteJulaboValve"></a>
 ##### Note: Julabo Valve #####
-There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostatting the Sample Changer. This is implemented in SECI and will need replicating in Ibex.
+**There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostatting the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
@@ -99,13 +100,35 @@ There is an electrically-operated solenoid valve to allow scripted control of wh
 
 <a name="noteSampleChangerScan"></a>
 ##### Note: Sample Changer Scan #####
-4. A VI called LOQ Sample Changer Scan allows the sample positions on the Sample Changer to be 'scanned in' using the LOQ alignment laser and the output recorded on a photocell. It was written by GDH.
+1. A VI called LOQ SC Scan allows the sample positions on the Sample Changer to be 'scanned in' using the LOQ alignment laser and the output recorded on a photocell. It was written by GDH.
+2. The photocell is connected to a [Thor Labs Model PM100A power meter](https://www.thorlabs.com/thorproduct.cfm?partnumber=PM100A).
+
+<a name="noteDLS"></a>
+##### Note: Dynamic Light Scattering #####
+1. **This apparatus should be ready to commence commissioning in Autumn 2018.** Commissioning will take place on LOQ but the apparatus is intended to be available on LOQ, SANS2D, LARMOR and ZOOM.
+2. The apparatus contains a 100 mW Coherent OBIS visible laser with the facility for remote control.
+3. The scattered laser light will be processed by an LS Instruments multi-channel, multi-tau, correlator.
+4. For further information see ticket [#3361](https://github.com/ISISComputingGroup/IBEX/issues/3361).
+
+<a name="notePressureCell"></a>
+##### Note: Pressure Cell #####
+The Thar Pressure Cell normally just integrates with the Eurotherm controller.
 
 <a name="noteDanfysik"></a>
 ##### Note: Danfysik #####
-1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500. The current (GEC) power supply is due to be replaced in the near future.
-2. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
-3. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
+1. : Currently a Danfysik Model 8000 controller is integrated into an ageing GEC power supply, but the GEC unit is due to be replaced in the near future as part of ISIS-wide obsolescence. It will most likely be replaced by a Danfysik power supply. Richard Hale may be able to advise what model.
+2. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/)
+3. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+4. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
+
+<a name="noteFurnace"></a>
+##### Note: Furnaces #####
+Furnaces normally just integrate with the Eurotherm controller.
+
+<a name="noteCryo"></a>
+##### Note: CCRs and Cryostats #####
+1. CCR's and Cryostats normally just integrate with the Eurotherm controller.
+2. _LOQ does not use Cryomagnets. Ever!_
 
 <a name="noteCouetteCell"></a>
 ##### Note: Couette Cell #####
