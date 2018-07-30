@@ -34,15 +34,18 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 CNR-ISIS | n/a | DLS | RS232 & Ethernet | | [see DLS note](#noteDLS) - commissioning soon
 Thar | ISIS | Pressure Cell | | | [see Pressure Cell note](#notePressureCell)
-Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik) 
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
+Physica| MCR-501 | Rheometer | | | [see Rheometer note](#noteRheometer)
 ISIS | RAL | V/Nb Furnace | | | [see Furnace note](#noteFurnace)
 ISIS | RAL | Muon Optical Furnace | | | [see Furnace note](#noteFurnace)
 ISIS | | CCR | | | [see Cryo note](#noteCryo)
 ISIS | | Orange Cryostat | | | [see Cryo note](#noteCryo)
-ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
+ISIS | LOQ | Couette Cell | | | [see Couette Cell note](#noteCouetteCell)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
+Unilever| | Extensional-Flow Cell | | |
+ISIS | LOQ | T-Jump Cell | | | [see T-Jump Cell note](#noteTJumpCell)
 Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
+Biologic| ??? | Stop-Flow Cell | | |
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Huber| SMC 9000 | Motion Controller | Ethernet |  | [see Huber note](#noteHuber)
 
@@ -121,6 +124,11 @@ The Thar Pressure Cell normally just integrates with the Eurotherm controller.
 3. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
 4. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
 
+<a name="noteRheometer"></a>
+##### Note: Rheometer #####
+1. This device is controlled by proprietary software.
+2. We have in the past used a Eurotherm controller to send a trigger pulse to initiate actions by the proprietary software.
+
 <a name="noteFurnace"></a>
 ##### Note: Furnaces #####
 Furnaces normally just integrate with the Eurotherm controller.
@@ -174,8 +182,33 @@ Document information about LOQ SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-LOQ_place_holder1.conf                 | -                                                  | dd/mm/yyyy    | -        |
-LOQ_place_holder2.conf                 | -                                                  | dd/mm/yyyy    | -        |
+LOQ_NORMAL_25Hz_Cryostat.conf | -                                                      | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_DurhamRack | -                                                         | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_Flowcell.conf | -                                                      | dd/mm/yyyy    | see note 1 |
+LOQ_NORMAL_25Hz_Furnace.conf | -                                                       | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_Huber_stages.conf | -                                                  | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_Magnet.conf | -                                                        | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_PressuceCell.conf | -                                                  | dd/mm/yyyy    | N          |
+LOQ_NORMAL_25Hz_PressureCell.conf | -                                                  | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_Rheometer.conf | -                                                     | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_SampleChanger.conf | -                                                 | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_SampleChanger_eurotherm_controller.conf | -                            | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_SampleChanger_eurotherm_controller_2.conf | -                          | dd/mm/yyyy    | ?          |
+LOQ_NORMAL_25Hz_SampleChanger_NOLIVEVIEW.conf | -                                      | dd/mm/yyyy    | see note 2 |
+LOQ_NORMAL_25Hz_Shear.conf | -                                                         | dd/mm/yyyy    | see note 1 |
+LOQ_NORMAL_25Hz_StopFlow.conf | -                                                      | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_TJump.conf | -                                                         | dd/mm/yyyy    | Y          |
+LOQ_NORMAL_25Hz_UnileverCell.conf | -                                                  | dd/mm/yyyy    | Y |
+LOQ_QUIET.conf | -                                                                     | dd/mm/yyyy    | see note 3 |
+
+##### Note: 1 #####
+Need to establish what devices these relate to!
+
+##### Note: 2 #####
+This is LOQ_NORMAL_25Hz_SampleChanger.conf without the second time regime. Occasionally used with non-standard detector mapping.
+
+##### Note: 3 #####
+Configures LOQ for running on internal clock.
 
 ## LOQ Genie Scripts ##
 Similarly, Document information about LOQ SECI Genie scripts here.
