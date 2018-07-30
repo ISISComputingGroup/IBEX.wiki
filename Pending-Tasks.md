@@ -4,6 +4,6 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | ZOOM | Encoder check | [#3254](https://github.com/ISISComputingGroup/IBEX/issues/3254) | John Holt |
 Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
-Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2880)| Freddie? | 
+Shutdown | EMMA-A | Test new galil driver | [#2880](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Freddie? | 
 04/08/2018 | VESUVIO | Add offset to motor home position |[#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | John Holt
 23/07/2018 | IMAT | Test new Beckhoff code |[#3247](https://github.com/ISISComputingGroup/IBEX/issues/3247) | Freddie / Rory
