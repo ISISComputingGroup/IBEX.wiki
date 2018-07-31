@@ -30,7 +30,8 @@
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
-| [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minior| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
+| [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
+| [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 
 Change Types: 
 
