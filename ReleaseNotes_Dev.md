@@ -31,6 +31,7 @@
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 | [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perspective name to Script server, and gave it a new icon. |
+| [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minior| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 
 Change Types: 
 
