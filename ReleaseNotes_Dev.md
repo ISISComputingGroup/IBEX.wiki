@@ -30,7 +30,6 @@
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
-| [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perspective name to Script server, and gave it a new icon. |
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minior| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 
 Change Types: 
@@ -154,6 +153,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3333](https://github.com/ISISComputingGroup/IBEX/issues/3333) | Patch | E4 - Fixed the HV CAEN OPI. |
 | [#3339](https://github.com/ISISComputingGroup/IBEX/issues/3333) | Minor | Use E4 as the main branch of the user interface. Listed as "minor" becuase there aren't any backwards-incompatible changes. For detailed discussion about what this means, see https://github.com/ISISComputingGroup/ibex_user_manual/wiki/eclipse_4_changes.ppt |
 | [#3338](https://github.com/ISISComputingGroup/IBEX/issues/3338) | Patch | Perspectives can be hidden using Eclipse preferences store. |
+| [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perspective name to Script server, and gave it a new icon. |
 
 ### Interfaces
 
