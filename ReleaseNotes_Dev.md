@@ -31,7 +31,7 @@
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3338](https://github.com/ISISComputingGroup/IBEX/issues/3338) | Patch | Perspectives can be hidden using Eclipse preferences store. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
-| [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perpective name to Script server, and gave it a new icon. |
+| [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perspective name to Script server, and gave it a new icon. |
 
 Change Types: 
 
