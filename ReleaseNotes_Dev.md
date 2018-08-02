@@ -32,6 +32,7 @@
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
+| [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Polished the edit block panel in config editing dialog. |
 
 Change Types: 
 
