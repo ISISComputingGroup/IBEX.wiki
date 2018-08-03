@@ -6,7 +6,7 @@ Migration of instruments will, in general, take place during shutdown periods (u
 
 ### Migration Schedule
 
-**Please note:** dates after 31-December-2018 are approximate (the accelerator schedule has not yet been published beyond this date).  
+**Please note:** dates after 31-December-2018 are not yet confirmed (the accelerator schedule has not yet been published beyond this date).  
 Duration of shutdown periods is in days.
 
 Cycle    | Start | Finish | Duration | Instruments to be migrated
