@@ -1,6 +1,6 @@
 ## Instrument Migration Plan
 
-This page shows the current plan for migrating instruments from SECI to IBEX.  Please note that the information on this page is subject to change.  
+This page shows the current proposals for migrating instruments from SECI to IBEX.  Please note that the information on this page is subject to change.  Migration of individual instruments is by agreement and in consultation with the relevant instrument scientists.
 
 ### Migration Schedule
 
