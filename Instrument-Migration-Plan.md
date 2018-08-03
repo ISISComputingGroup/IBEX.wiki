@@ -2,6 +2,8 @@
 
 This page shows the current proposals for migrating instruments from SECI to IBEX.  Please note that the information on this page is subject to change.  Migration of individual instruments is by agreement and in consultation with the relevant instrument scientists.
 
+Migration of instruments will, in general, take place during shutdown periods (unless there is an opportunity to do so during cycle).  Preparation for migration will take place in the cycle preceding the indicated shutdown in the table below.
+
 ### Migration Schedule
 
 **Please note:** dates after 31-December-2018 are approximate (the accelerator schedule has not yet been published beyond this date).  
