@@ -19,16 +19,17 @@ handovers usually take place in the morning).
 
 ## Drop-in Session Principles ##
 This host should book the room and e-mail Instrument Scientists and Support Technicians a few days ahead time.
+The dates below are suggested dates - they can be adjusted to suit cycles and other events.
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-dd/mm/yyyy | HH:MM PM | R3 | Tom Willemsen |
-dd/mm/yyyy | HH:MM PM | R80 | Tom Willemsen |
-dd/mm/yyyy | HH:MM PM | R3 | Dom Oram |
-dd/mm/yyyy | HH:MM PM | R80 | Kathryn Baker |
-dd/mm/yyyy | HH:MM PM | R3 | John Holt |
-dd/mm/yyyy | HH:MM PM | R80 | David Keymer |
-dd/mm/yyyy | HH:MM PM | R3 | Alistair McGann |
-dd/mm/yyyy | HH:MM PM | R80 | Rory Potter |
-dd/mm/yyyy | HH:MM PM | R3 | Gareth Howells |
-dd/mm/yyyy | HH:MM PM | R80 | Chris Moreton-Smith |
+29/08/2018 | HH:MM PM | R3 | Tom Willemsen |
+05/09/2018 | HH:MM PM | R80 | Tom Willemsen |
+19/09/2018 | HH:MM PM | R3 | Dom Oram |
+03/10/2018 | HH:MM PM | R80 | Kathryn Baker |
+17/10/2018 | HH:MM PM | R3 | John Holt |
+14/11/2018 | HH:MM PM | R80 | David Keymer |
+12/12/2018 | HH:MM PM | R3 | Alistair McGann |
+09/01/2019 | HH:MM PM | R80 | Rory Potter |
+13/02/2019 | HH:MM PM | R3 | Gareth Howells |
+13/03/2019 | HH:MM PM | R80 | Chris Moreton-Smith |
