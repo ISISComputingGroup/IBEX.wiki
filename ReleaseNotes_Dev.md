@@ -24,10 +24,6 @@
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
-| [#3344](https://github.com/ISISComputingGroup/IBEX/issues/3344) | Patch | The motor details OPI has been changed to the new OPI style. |
-| [#3300](https://github.com/ISISComputingGroup/IBEX/issues/3300) | Patch | The SPMG motion control is now controlled via a set of radio buttons in the motor details OPI. |
-| [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
-| [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
@@ -160,6 +156,10 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3338](https://github.com/ISISComputingGroup/IBEX/issues/3338) | Patch | Perspectives can be hidden using Eclipse preferences store. |
 | [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perspective name to Script server, and gave it a new icon. |
 | [#3058](https://github.com/ISISComputingGroup/IBEX/issues/3058) | Major | Matplotlib windows are now served in the IBEX gui. Scripts that use standard matplotlib plotting commands will be unaffected, but scripts that depend on matplotlib implementation details may no longer work. Additionally, the syntax to add a spectrum to an existing spectrum plot has changed. |
+| [#3344](https://github.com/ISISComputingGroup/IBEX/issues/3344) | Patch | The motor details OPI has been changed to the new OPI style. |
+| [#3300](https://github.com/ISISComputingGroup/IBEX/issues/3300) | Patch | The SPMG motion control is now controlled via a set of radio buttons in the motor details OPI. |
+| [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
+| [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 
 ### Interfaces
 
