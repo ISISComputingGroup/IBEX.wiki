@@ -64,7 +64,7 @@ LOQ has an ISIS Mk3 chopper.<br>
 
 <a name="noteGalil"></a>
 ##### Note: Galil #####
-LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertical_ stage, A2, and M3.<br>
+LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertical_ stage, A2, and M3.
 
 <a name="noteOrdelaDetector"></a>
 ##### Note: Ordela Detector #####
@@ -93,7 +93,8 @@ LOQ routinely uses 2 Julabo Water Baths. Both are Model FP-51's. In an emergency
 
 <a name="noteJulaboValve"></a>
 ##### Note: Julabo Valve #####
-**There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostatting the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**
+**There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostatting the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**<br>
+A similar device could also be used on SANS2D, so a driver for the Julabo Valve will be valuable elsewhere.
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
@@ -126,7 +127,7 @@ The Thar Pressure Cell normally just integrates with the Eurotherm controller.
 
 <a name="noteRheometer"></a>
 ##### Note: Rheometer #####
-1. This device is controlled by proprietary software.
+1. This device is controlled by proprietary software (on a dedicated PC).  Manufacturer is reluctant to allow it to be integrated with ISIS software (i.e. SECI or IBEX).
 2. We have in the past used a Eurotherm controller to send a trigger pulse to initiate actions by the proprietary software.
 
 <a name="noteFurnace"></a>
@@ -166,7 +167,9 @@ Support for McLennan devices is well established (see [#1099](https://github.com
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
 2. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
-3. _I believe this device was a one-off use by a former member of the instrument team. SMK._
+3. The Huber device has not been used on LOQ for some time: <br>
+_I believe this device was a one-off use by a former member of the instrument team. SMK._<br>
+It should not be considered a priority for support on LOQ.
 
 ## LOQ Notes ##
 LOQ has the following specialist panels:
@@ -174,8 +177,11 @@ LOQ has the following specialist panels:
 
 LOQ has the following devices under motion control:
 1. Aperture (A2)
+   * The aperture device is a plate with 3 different sized aperture holes.  The Galil drives the plate to one of 3 predefined positions (each corresponding to one of the aperture holes).  It would be useful to create a 4th position, corresponding to a solid portion of the aperture plate (so that it can be used to block the beam).
 2. Sample Changer (translation & vertical)
+   * The sample changer moves in a grid fashion - left/right translation across the beam and up/down vertical translation.  Sample changer positions can be set directly in mm, or  via preset positions (defined in a file, which is edited regularly).  The preset positions use several naming conventions, according to the type of sample rack in use.
 3. Transmission Monitor (M3)
+   * moves in/out of the beam.
 
 ## LOQ SECI Configs ##
 Document information about LOQ SECI configs here.
