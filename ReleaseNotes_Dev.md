@@ -30,7 +30,6 @@
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
 | [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Polished the edit block panel in config editing dialog. |
 | [#3397](https://github.com/ISISComputingGroup/IBEX/issues/3397) | Patch | Fixed a case where some items in the configuration menu could be greyed out erroneously. |
-| [#3421](https://github.com/ISISComputingGroup/IBEX/issues/3421) | Patch | Added keyboard shortcut to "Reset Layout" button. |
 
 Change Types: 
 
@@ -160,6 +159,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3300](https://github.com/ISISComputingGroup/IBEX/issues/3300) | Patch | The SPMG motion control is now controlled via a set of radio buttons in the motor details OPI. |
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
+| [#3421](https://github.com/ISISComputingGroup/IBEX/issues/3421) | Patch | Added keyboard shortcut to "Reset Layout" button. |
 
 ### Interfaces
 
