@@ -2,6 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
+10/12/2018 | LOQ | Connect front-end TPG to MOXA |[#3433](https://github.com/ISISComputingGroup/IBEX/issues/3433) | David
 Shutdown | LARMOR | Moving set point | [#2898](https://github.com/ISISComputingGroup/IBEX/issues/2898)| Freddie / Motion control | 
 Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
 15/08/2018 | VESUVIO | Add offset to motor home position |[#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | John Holt
