@@ -30,6 +30,7 @@
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
 | [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Polished the edit block panel in config editing dialog. |
 | [#3397](https://github.com/ISISComputingGroup/IBEX/issues/3397) | Patch | Fixed a case where some items in the configuration menu could be greyed out erroneously. |
+| [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
 
 Change Types: 
 
