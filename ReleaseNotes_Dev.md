@@ -29,7 +29,6 @@
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
 | [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Polished the edit block panel in config editing dialog. |
-| [#3397](https://github.com/ISISComputingGroup/IBEX/issues/3397) | Patch | Fixed a case where some items in the configuration menu could be greyed out erroneously. |
 | [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
 
 Change Types: 
@@ -162,6 +161,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3421](https://github.com/ISISComputingGroup/IBEX/issues/3421) | Patch | Added keyboard shortcut to "Reset Layout" button. |
 | [#3401](https://github.com/ISISComputingGroup/IBEX/issues/3401) | Patch | Log plotter no longer asks if you want to save the plot. |
+| [#3397](https://github.com/ISISComputingGroup/IBEX/issues/3397) | Patch | Fixed a case where some items in the configuration menu could be greyed out erroneously. |
 
 ### Interfaces
 
