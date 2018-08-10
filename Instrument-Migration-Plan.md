@@ -24,6 +24,6 @@ Shutdown | 20-Jul-19 | 09-Sep-19 | 51 | OFFSPEC, POLREF, WISH, SXD |
 2019/02 | 10-Sep-19 | 25-Oct-19 |    | | 
 Shutdown | 26-Oct-19 | 11-Nov-19 | 16 | ARGUS, CHRONUS |
 2019/03 | 12-Nov-19 | 20-Dec-19 |    | |
-Shutdown | 12-Dec-19 | 10-Feb-20 | 60 | ChipIR, EMU, MuSR |
+Shutdown | 21-Dec-19 | 10-Feb-20 | 51 | ChipIR, EMU, MuSR |
 2019/04 | 11-Feb-20 | 27-Mar-20 |    | |
 
