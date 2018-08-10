@@ -161,6 +161,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3295](https://github.com/ISISComputingGroup/IBEX/issues/3295) | Patch | There is a STOP button allowing to stop the motor in the motor details OPI. |
 | [#1890](https://github.com/ISISComputingGroup/IBEX/issues/1890) | Patch | The units in the motor details OPI are now easily readable and correct. |
 | [#3421](https://github.com/ISISComputingGroup/IBEX/issues/3421) | Patch | Added keyboard shortcut to "Reset Layout" button. |
+| [#3401](https://github.com/ISISComputingGroup/IBEX/issues/3401) | Patch | Log plotter no longer asks if you want to save the plot. |
 
 ### Interfaces
 
