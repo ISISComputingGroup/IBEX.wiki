@@ -76,6 +76,8 @@ LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertica
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet. It is attached to the rear of the ORDELA detector.
 
+It is proposed that this device be replaced by a Eurotherm nanoDAC device.  A nanoDAC device is also used on ZOOM (see [#1843](https://github.com/ISISComputingGroup/IBEX/issues/1843)).
+
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 1. There are 2 vacuum gauges on LOQ. Both are TPG300's. One is atop the Galil at the sample position monitoring the collimation, and the other is integrated into the detector tank pumping system.
