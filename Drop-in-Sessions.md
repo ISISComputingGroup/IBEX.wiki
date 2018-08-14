@@ -23,13 +23,16 @@ The dates below are suggested dates - they can be adjusted to suit cycles and ot
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-29/08/2018 | HH:MM PM | R3 | Tom Willemsen |
-05/09/2018 | HH:MM PM | R80 | Tom Willemsen |
-19/09/2018 | HH:MM PM | R3 | Dom Oram |
-03/10/2018 | HH:MM PM | R80 | Kathryn Baker |
-17/10/2018 | HH:MM PM | R3 | John Holt |
-14/11/2018 | HH:MM PM | R80 | David Keymer |
-12/12/2018 | HH:MM PM | R3 | Alistair McGann |
-09/01/2019 | HH:MM PM | R80 | Rory Potter |
-13/02/2019 | HH:MM PM | R3 | Gareth Howells |
-13/03/2019 | HH:MM PM | R80 | Chris Moreton-Smith |
+15/08/2018 | 11:30 | R3, CR11 | Tom, Patrik |
+23/08/2018 | 15:30 | R3, CR11 | Tom, Dom |
+04/09/2018 | 15:00 | R3, CR11 | Tom, Rory |
+07/09/2018 | 14:00 | R3, CR11 | Tom, Freddie |
+18/09/2018 | 11:00 | R3, CR11 | Tom, Kathryn |
+03/10/2018 | HH:MM PM | R80 | John |
+17/10/2018 | HH:MM PM | R3 | David |
+14/11/2018 | HH:MM PM | R80 | Thomas |
+12/12/2018 | HH:MM PM | R3 | Alistair |
+09/01/2019 | HH:MM PM | R80 | Kathryn |
+13/02/2019 | HH:MM PM | R3 | Gareth |
+13/03/2019 | HH:MM PM | R80 | Chris |
+
