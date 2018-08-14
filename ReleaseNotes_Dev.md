@@ -28,7 +28,6 @@
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
-| [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
 | [#3420](https://github.com/ISISComputingGroup/IBEX/issues/3420) | Patch | Users are now informed when they are disconnected from the server.|
 
 Change Types: 
@@ -197,6 +196,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3137](https://github.com/ISISComputingGroup/IBEX/issues/3137) | Minor | ArchiveEngine now uses archive rate rather than normal monitor rate. |
 | [#1315](https://github.com/ISISComputingGroup/IBEX/issues/1315) | Minor | IBEX server will now restart if the computer reboots. |
 | [#3272](https://github.com/ISISComputingGroup/IBEX/issues/3272) | Patch | Blockserver rechecks if settings branch is allowed each time  |
+| [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
 
 ### Development process
 
