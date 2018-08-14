@@ -30,6 +30,7 @@
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
 | [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
 | [#3391](https://github.com/ISISComputingGroup/IBEX/issues/3391) | Patch | Added ability to save and load scripts from the GUI|
+| [#3420](https://github.com/ISISComputingGroup/IBEX/issues/3420) | Patch | Users are now informed when they are disconnected from the server. |
 Change Types: 
 
 * Major - Backward compatible breaking change
