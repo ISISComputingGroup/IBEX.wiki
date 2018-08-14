@@ -164,6 +164,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3401](https://github.com/ISISComputingGroup/IBEX/issues/3401) | Patch | Log plotter no longer asks if you want to save the plot. |
 | [#3397](https://github.com/ISISComputingGroup/IBEX/issues/3397) | Patch | Fixed a case where some items in the configuration menu could be greyed out erroneously. |
 | [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Underline available keyboard shortcuts in configuration -> blocks |
+| [#3438](https://github.com/ISISComputingGroup/IBEX/issues/3438) | Patch | No error thrown when duplicating a duplicated block after the original was deleted.|
 
 ### Interfaces
 
