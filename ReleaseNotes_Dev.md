@@ -29,7 +29,6 @@
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
 | [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
-| [#3391](https://github.com/ISISComputingGroup/IBEX/issues/3391) | Patch | Added ability to save and load scripts from the GUI|
 | [#3420](https://github.com/ISISComputingGroup/IBEX/issues/3420) | Patch | Users are now informed when they are disconnected from the server.|
 
 Change Types: 
@@ -165,6 +164,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3397](https://github.com/ISISComputingGroup/IBEX/issues/3397) | Patch | Fixed a case where some items in the configuration menu could be greyed out erroneously. |
 | [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Underline available keyboard shortcuts in configuration -> blocks |
 | [#3438](https://github.com/ISISComputingGroup/IBEX/issues/3438) | Patch | No error thrown when duplicating a duplicated block after the original was deleted.|
+| [#3391](https://github.com/ISISComputingGroup/IBEX/issues/3391) | Patch | Added ability to save and load scripts from the GUI|
 
 ### Interfaces
 
