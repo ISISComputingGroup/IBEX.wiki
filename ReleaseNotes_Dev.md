@@ -92,11 +92,12 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176) | Minor | Add additional configuration options to the Keithley 2400 IOC. |
 | [#3343](https://github.com/ISISComputingGroup/IBEX/issues/3343) | Patch | Beckhoff uses motor record as opposed to axis record. |
 | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
-| [#3353](https://github.com/ISISComputingGroup/IBEX/issues/3353) | Patch | GEM sample changer will no longer raise then lower arm when told to move to the position it is currently in. |
+| [#3353](https://github.com/ISISComputingGroup/IBEX/issues/3353) | Patch | GEM sample changer will no longer raise then lower the arm when told to move to the position it is currently in. |
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
+| [#3315](https://github.com/ISISComputingGroup/IBEX/issues/3315) | Patch| Merge the RIKEN FE PLC code into a single IOC |
 
-### IBEX Client
+###  IBEX Client
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
