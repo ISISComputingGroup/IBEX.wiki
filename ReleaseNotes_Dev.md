@@ -162,6 +162,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3391](https://github.com/ISISComputingGroup/IBEX/issues/3391) | Patch | Added ability to save and load scripts from the GUI|
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 | [#3399](https://github.com/ISISComputingGroup/IBEX/issues/3399) | Patch | Stop all button is permanently enabled when it is writable. |
+| [#3326](https://github.com/ISISComputingGroup/IBEX/issues/3326) | Patch | Fixed issue with setting run control limits and tidied up code. |
 
 ### Interfaces
 
