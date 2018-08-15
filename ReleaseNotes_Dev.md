@@ -161,6 +161,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3438](https://github.com/ISISComputingGroup/IBEX/issues/3438) | Patch | No error thrown when duplicating a duplicated block after the original was deleted.|
 | [#3391](https://github.com/ISISComputingGroup/IBEX/issues/3391) | Patch | Added ability to save and load scripts from the GUI|
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
+| [#3399](https://github.com/ISISComputingGroup/IBEX/issues/3399) | Patch | Stop all button is permanently enabled when it is writable. |
 
 ### Interfaces
 
