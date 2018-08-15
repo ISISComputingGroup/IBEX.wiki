@@ -18,12 +18,7 @@
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
-| [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
-| [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
-| [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
-| [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
-| [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
 | [#3420](https://github.com/ISISComputingGroup/IBEX/issues/3420) | Patch | Users are now informed when they are disconnected from the server.|
@@ -99,6 +94,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
 | [#3353](https://github.com/ISISComputingGroup/IBEX/issues/3353) | Patch | GEM sample changer will no longer raise then lower arm when told to move to the position it is currently in. |
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
+| [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 
 ### IBEX Client
 
@@ -163,6 +159,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3418](https://github.com/ISISComputingGroup/IBEX/issues/3418) | Patch | Underline available keyboard shortcuts in configuration -> blocks |
 | [#3438](https://github.com/ISISComputingGroup/IBEX/issues/3438) | Patch | No error thrown when duplicating a duplicated block after the original was deleted.|
 | [#3391](https://github.com/ISISComputingGroup/IBEX/issues/3391) | Patch | Added ability to save and load scripts from the GUI|
+| [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed the checkbox next to the synoptics writable PV components in the GUI. |
 
 ### Interfaces
 
@@ -186,6 +183,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3098](https://github.com/ISISComputingGroup/IBEX/issues/3098) | Patch | Pass through original exceptions from scripts. |
 | [#3033](https://github.com/ISISComputingGroup/IBEX/issues/3033) | Patch | genie_python: Check the current run state before sending run state commands to DAE (e.g. do not allow `g.pause()` if already paused). |
 | [#3350](https://github.com/ISISComputingGroup/IBEX/issues/3350) | Patch | Fix keyboard interrupt sometimes being ignored in genie_python |
+| [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
 
 ### IBEX Server
 
@@ -198,6 +196,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3263](https://github.com/ISISComputingGroup/IBEX/issues/3263) | Patch | Eurotherm OPI now displays ramp rate units.|
 | [#3194](https://github.com/ISISComputingGroup/IBEX/issues/3194) | Patch | Added machine resources checks to installs and upgrades of IBEX. |
 
+
 ### Development process
 
 | Ticket | Type  | Change |
@@ -206,11 +205,14 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Analogue fermi chopper working on MAPS. |
 | [#3195](https://github.com/ISISComputingGroup/IBEX/issues/3195) | Patch | Make IOC test framework stop IOCs better and not print CA exceptions.  |
 | [#3363](https://github.com/ISISComputingGroup/IBEX/issues/3363) | Minor | Added new argument to IOCTestFramework test runner to call specific tests. |
+| [#3321](https://github.com/ISISComputingGroup/IBEX/issues/3321) | Patch | Added LICENCE file to IOC-generator. |
+
 
 ### Other
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3253](https://github.com/ISISComputingGroup/IBEX/issues/3253) | Patch | Log key PV values before and after deployment. |
 
 Change Types: 
 
