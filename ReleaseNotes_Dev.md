@@ -20,7 +20,6 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
-| [#3420](https://github.com/ISISComputingGroup/IBEX/issues/3420) | Patch | Users are now informed when they are disconnected from the server.|
 
 Change Types: 
 
@@ -163,6 +162,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3399](https://github.com/ISISComputingGroup/IBEX/issues/3399) | Patch | Stop all button is permanently enabled when it is writable. |
 | [#3326](https://github.com/ISISComputingGroup/IBEX/issues/3326) | Patch | Fixed issue with setting run control limits and tidied up code. |
 | [#3319](https://github.com/ISISComputingGroup/IBEX/issues/3319) | Patch | E4: Tell user when layout has changed |
+| [#3420](https://github.com/ISISComputingGroup/IBEX/issues/3420) | Patch | Users are now informed when they are disconnected from the server.|
 
 ### Interfaces
 
