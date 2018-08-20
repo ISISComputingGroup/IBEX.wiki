@@ -1,5 +1,6 @@
-## Mclennan motors
-This page is intended to contain any useful notes specific to McLennan motors. For more general notes about motors, look at the [motion control](motion-control) pages.
+> [Wiki](Home) > [The Backend System](The-Backend-System) > [IOCs](IOCs) > [Motor IOCs](Motor-IOCs) > [McLennan](McLennan-motors)
+
+The McLennan motor is a controller that support multiple independent motors.
 
 ### Velocity
 The McLennan motor velocity is set with the *VELO***n** IOC macros. The value set is in `mm/second`. The motor resolution is set with the *MRES***n** IOC macros and as in units of `mm/step`. The velocity value set on the device will be the velocity divided by the motor resolution, and will be in units of `step/second`.
@@ -41,3 +42,19 @@ You can see the environment variables being used at the start of the line. The a
 Note that the equivalent `IFNOT...` environment variables also exist but are typically of less use.
 
 Also note that the two environment variables combine as an `and` operation when used in this form. That is, the line will only execute if both conditions are met. There is currently no way to combine the environment variable with an `or` operator.
+
+## Reset on move
+
+The IBEX McLennan driver is set to send a reset command on any request to move. This is intended to clear errors (e.g. tracking abort) and avoid the need for power cycling that would clear the position.
+
+## Reset on stop
+
+The IBEX McLennan driver sends the following sequence of commands when a stop is requested:
+
+```
+STOP
+RESET
+STOP
+```
+
+The first stop will stop the motor as part of the normal operation and the 2nd and 3rd command will have no effect. If the motor enters an error state during a move, the first stop will have no effect and the 2nd and 3rd command will stop it. The first command is necessary since the 2nd and 3rd commands will not cause it to stop under normal operation. 
