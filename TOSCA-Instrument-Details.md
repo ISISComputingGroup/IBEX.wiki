@@ -55,7 +55,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 <a name="noteHeliumGauge"></a>
 ##### Note: Helium Gauge #####
-1. ISIS Helium Gauge for TOSCA - check existing VI.  May have been superseded by Helium level meters (see [#2530](https://github.com/ISISComputingGroup/IBEX/issues/2530)).  Check first.
+1. The Helium Gauge is no longer used on TOSCA.
 
 ## TOSCA Notes ##
 TOSCA has the following specialist panels/systems:
@@ -64,7 +64,6 @@ TOSCA has the following specialist panels/systems:
    * See [Helium Gauge](#noteHeliumGauge) note
 1. TOSCA New Sample Changer (PM600)
 1. Rotating Centre Stick (PM600)
-
 
 TOSCA has the following devices under motion control:
 1. XYZ stage
