@@ -3,7 +3,7 @@ This page collects information that will be useful for the implementation of the
 INES is a powder diffractometer instrument at ISIS, on TS1. The [INES](https://www.isis.stfc.ac.uk/Pages/ines.aspx) web page describes the background to the instrument.
 
 ## Control System ##
-INES will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+INES will migrate from the SECI control system to the IBEX control system in late October 2018 (prior to Cycle 2018/03).
 
 ## INES Equipment ##
 The equipment listed below is used on INES. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
