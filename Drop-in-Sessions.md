@@ -28,7 +28,7 @@ Date | Time | Location | Host |
 04/09/2018 | 15:00 | R3, CR11 | Tom, Rory |
 07/09/2018 | 14:00 | R3, CR11 | Tom, Freddie |
 18/09/2018 | 11:00 | R3, CR11 | Tom, Kathryn |
-03/10/2018 | HH:MM PM | R80 | John |
+03/10/2018 | 16:00 | R80, CR16 | John |
 17/10/2018 | HH:MM PM | R3 | David |
 14/11/2018 | HH:MM PM | R80 | Thomas |
 12/12/2018 | HH:MM PM | R3 | Alistair |
