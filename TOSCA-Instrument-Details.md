@@ -25,6 +25,10 @@ ISIS | TOSCA | Helium Gauge |  |  |[see Helium Gauge note](#noteHeliumGauge)
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
+<a name="noteMk3Chopper"></a>
+##### Note: ISIS Mk3 Choppers #####
+TOSCA has an ISIS Mk3 double-disk chopper.
+
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
