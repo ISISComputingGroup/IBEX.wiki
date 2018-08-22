@@ -20,6 +20,7 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
+| [#3443](https://github.com/ISISComputingGroup/IBEX/issues/3443) | Patch| Fixed genie_python `CTRL-C` interrupt when using scipy. |
 
 Change Types: 
 
