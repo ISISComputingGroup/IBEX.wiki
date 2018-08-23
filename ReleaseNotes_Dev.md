@@ -21,6 +21,7 @@
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
 | [#3443](https://github.com/ISISComputingGroup/IBEX/issues/3443) | Patch| Fixed genie_python `CTRL-C` interrupt when using scipy. |
+| [#3048](https://github.com/ISISComputingGroup/IBEX/issues/3048) | Patch| DataWeb: Accessing the SECI webpage can now redirect to an IBEX webpage if it is more relevant. |
 
 Change Types: 
 
