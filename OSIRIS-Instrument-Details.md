@@ -58,7 +58,7 @@ Three controllers in total, each with 8 active channels.  Two monitor the temper
 <a name="noteCryovalve"></a>
 ##### Note: CryoValve Controller #####
 1. Due to be superseded by the Exchange Gas Controller.
-1. Implemented on IRS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405)
+1. Implemented on IRIS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405)
 
 
 ## OSIRIS Notes ##
