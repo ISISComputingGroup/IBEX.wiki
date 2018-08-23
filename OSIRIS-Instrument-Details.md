@@ -28,6 +28,7 @@ Main Detector banks + 2-3 monitors.
 
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
+Two controllers each with four active channels.
 1. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
 1. TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
