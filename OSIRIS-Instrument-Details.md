@@ -66,8 +66,9 @@ OSIRIS has the following specialist panels/systems:
 
 OSIRIS has the following devices under motion control:
 1. Jaws
+   * 2-axis, North and South blades only.  I.e. only vertical gap and centre can be controlled.
 1. Beryllium Filter
-
+   * single axis, "IN/OUT" device moving between two setpoints.
 
 ## OSIRIS SECI Configs ##
 Over the years, OSIRIS has built up a significant collection of SECI configs. Not all of them are current (some may no longer be used, or used only infrequently). We will need to investigate how to convert them to IBEX configs.  The config files are located in the folder `SECI\Configurations\` on the control server and have the extension `.conf`.  Sub-configuration files have the extension `.comp` (component).  The files with numbers as extensions (`.1`,`.2`,`.3`,etc.) are backups of the configuration and sub-configuration files.  The current list of OSIRIS configs is listed on [trac](https://trac.isis.rl.ac.uk/ICP/wiki/OSIRIS).
