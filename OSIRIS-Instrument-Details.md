@@ -41,7 +41,7 @@ Main Detector banks + 2-3 monitors.
 
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * See [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
-1. 7.5T Cryomagnet [magnet](https://www.isis.stfc.ac.uk/Pages/75T-Magnet.aspx)
+1. 7.5T [Cryomagnet](https://www.isis.stfc.ac.uk/Pages/75T-Magnet.aspx)
    * See [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
 
 <a name="noteLakeshore"></a>
