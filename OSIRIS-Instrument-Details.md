@@ -45,7 +45,7 @@ Two controllers each with four active channels.
    * See [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. 7.5T [Cryomagnet](https://www.isis.stfc.ac.uk/Pages/75T-Magnet.aspx) (aka the Teslatron)
    * See [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
-1. [Variox Cryostat](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx)
+1. [Variox Cryostat](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) (OXF-08)
    * See [#1389](https://github.com/ISISComputingGroup/IBEX/issues/1389), [#1390](https://github.com/ISISComputingGroup/IBEX/issues/1390), [#1391](https://github.com/ISISComputingGroup/IBEX/issues/1391)
 
 <a name="noteLakeshore"></a>
