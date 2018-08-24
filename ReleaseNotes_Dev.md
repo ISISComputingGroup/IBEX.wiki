@@ -20,7 +20,6 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3323](https://github.com/ISISComputingGroup/IBEX/issues/3323) | Patch| Made it more obvious when changes in the DAE have not been applied. |
-| [#3443](https://github.com/ISISComputingGroup/IBEX/issues/3443) | Patch| Fixed genie_python `CTRL-C` interrupt when using scipy. |
 | [#3048](https://github.com/ISISComputingGroup/IBEX/issues/3048) | Patch| DataWeb: Accessing the SECI webpage can now redirect to an IBEX webpage if it is more relevant. |
 
 Change Types: 
@@ -190,6 +189,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#3033](https://github.com/ISISComputingGroup/IBEX/issues/3033) | Patch | genie_python: Check the current run state before sending run state commands to DAE (e.g. do not allow `g.pause()` if already paused). |
 | [#3350](https://github.com/ISISComputingGroup/IBEX/issues/3350) | Patch | Fix keyboard interrupt sometimes being ignored in genie_python |
 | [#3217](https://github.com/ISISComputingGroup/IBEX/issues/3217) | Patch | Fixed importing between instrument scripts. |
+| [#3443](https://github.com/ISISComputingGroup/IBEX/issues/3443) | Patch| Fixed genie_python `CTRL-C` interrupt when using scipy. |
 
 ### IBEX Server
 
