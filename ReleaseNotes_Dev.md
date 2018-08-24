@@ -19,7 +19,6 @@
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
-| [#3048](https://github.com/ISISComputingGroup/IBEX/issues/3048) | Patch| DataWeb: Accessing the SECI webpage can now redirect to an IBEX webpage if it is more relevant. |
 
 Change Types: 
 
@@ -170,8 +169,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-
-
+| [#3048](https://github.com/ISISComputingGroup/IBEX/issues/3048) | Patch| DataWeb: Accessing the SECI webpage can now redirect to an IBEX webpage if it is more relevant. |
 
 ### Performance
 
