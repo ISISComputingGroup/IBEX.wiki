@@ -18,6 +18,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 [Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
 Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | 7.5T Magnet | Superconducting Magnet | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Variox | (Blue) Cryostat | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 [LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
 ISIS | CryoValve Controller | All models at ISIS | RS-232 | | [see CryoValve Controller note](#noteCryovalve)
