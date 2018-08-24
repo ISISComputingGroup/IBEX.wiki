@@ -50,7 +50,7 @@ Two controllers each with four active channels.
 
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
-Three controllers in total, each with 8 active channels.  Two monitor the temperature of the Analyser and one the beryllium filter.
+Three model 218 temperature controllers in total, each with 8 active channels.  Two monitor the temperature of the Analyser and one the beryllium filter.
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx)
 
 <a name="noteNeocera"></a>
