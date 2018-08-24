@@ -96,6 +96,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 | [#3315](https://github.com/ISISComputingGroup/IBEX/issues/3315) | Patch| Merge the RIKEN FE PLC code into a single IOC |
+| [#2578](https://github.com/ISISComputingGroup/IBEX/issues/2578) | Patch | Make TPG300 alarms configurable. |
 
 ###  IBEX Client
 
