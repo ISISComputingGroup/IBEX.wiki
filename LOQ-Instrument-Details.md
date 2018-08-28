@@ -19,6 +19,7 @@ ISIS | n/a | LiveView | | | [see Live View note](#noteLiveView)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#noteGalil)
 ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
+NI | ??? | Fieldpoint | Ethernet | | [see Ordela Detector note](#noteOrdelaDetector)
 Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
@@ -71,6 +72,7 @@ LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertica
 1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory. Detector installed is a Model 2661N He-3 MWPC.
 2. This detector is currently controlled (HV on/off, setting discriminator levels) by proprietary W95-era software running on a dedicated PC. The same PC also features a NI DAQ card which can be used to record data independently of the LOQ DAE. This facility is only ever used for detector diagnostics.
 3. **LOQ's reliance on an ageing PC/software combination to turn the detector on/off and set the discriminator levels is a significant single-point-of-failure which has been flagged for many years but only recently received any resource (ask DPK). As part of the Ibex migration this issue should be addressed.**
+4. The NI Fieldpoint device measures the detector voltage, the discriminator voltage and the detector temperature on three separate channels on separate modules (see VI).  The plan is to replace this obsolete device with an NI cDAQ (model 9185?) with the appropriate modules as this is currently supported in IBEX.
 
 <a name="noteOmega"></a>
 ##### Note: Omega #####
