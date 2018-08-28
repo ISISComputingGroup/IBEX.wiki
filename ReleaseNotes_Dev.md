@@ -21,7 +21,6 @@
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3341](https://github.com/ISISComputingGroup/IBEX/issues/3341) | Patch | Log plots are now closed when switching to a different instrument. |
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor| Added IOC to display Status of the Kicker PSU |
-| [#3381](https://github.com/ISISComputingGroup/IBEX/issues/3381) | Minor | Changes in ISISDAE to support live view. |
 
 
 Change Types: 
@@ -76,6 +75,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#2069](https://github.com/ISISComputingGroup/IBEX/issues/2069) | Patch | Format values the same way on the web dashboard as the GUI. |
+| [#3381](https://github.com/ISISComputingGroup/IBEX/issues/3381) | Minor | Changes in ISISDAE to support live view. |
 
 ### Devices
 
