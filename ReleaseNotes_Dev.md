@@ -20,6 +20,7 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3143](https://github.com/ISISComputingGroup/IBEX/issues/3143) | Patch | Added option to load one of the last three loaded configurations. |
 | [#3341](https://github.com/ISISComputingGroup/IBEX/issues/3341) | Patch | Log plots are now closed when switching to a different instrument. |
+| [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor| Added IOC to display Status of the Kicker PSU |
 
 
 Change Types: 
