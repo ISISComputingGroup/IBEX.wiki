@@ -61,7 +61,63 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 # Changes merged into master
 
--
+### Features
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+
+### Devices
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+
+###  IBEX Client
+
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+
+
+### Interfaces
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+
+### Performance
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+### genie_python
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+### IBEX Server
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+
+### Development process
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+
+### Other
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+
+
+Change Types: 
+
+* Major - Backward compatible breaking change
+* Minor - Change in API/functionality
+* Patch - Bug fix no change in functionality
 
 # Dependencies
 
