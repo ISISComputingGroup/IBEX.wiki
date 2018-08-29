@@ -79,8 +79,9 @@ Over the years, VESUVIO is likely to have accumulated a significant collection o
 The config files are located in the folder `SECI\Configurations\` on the VESUVIO control server and have the extension `.conf`.  Sub-configuration files have the extension `.comp` (component).  The files with numbers as extensions (`.1`, `.2`, `.3`,etc.) are backups of the configuration and sub-configuration files.
 
 
+
 | Configuration Name | Sub-Configurations | Last Accessed | Required |
------------- | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+------------ | ------------- | ------------- | ------------- |
 VESUVIO_withTLCCR__31mar2015 | Sub_EVS_Base, Sub_EVS_Eurotherm_CCR | 16/09/2016 | - |
 highTfurnace__oct2015 | - | 12/10/2015 | - |
 EVS_Huber | eurotherm | 09/09/2015 | - |
