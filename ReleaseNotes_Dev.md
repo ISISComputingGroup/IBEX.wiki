@@ -18,7 +18,6 @@
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
-| [#3341](https://github.com/ISISComputingGroup/IBEX/issues/3341) | Patch | Log plots are now closed when switching to a different instrument. |
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor| Added IOC to display Status of the Kicker PSU |
 
 
@@ -77,6 +76,7 @@ dbLoadRecords("${TOP}/db/zoom-vacuum.db","P=$(MYPVPREFIX),Q=VACUUM:,RECSIM=$(REC
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#3341](https://github.com/ISISComputingGroup/IBEX/issues/3341) | Patch | Log plots are now closed when switching to a different instrument. |
 
 
 ### Interfaces
