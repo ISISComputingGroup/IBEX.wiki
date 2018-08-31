@@ -39,6 +39,7 @@ Change Types:
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3468](https://github.com/ISISComputingGroup/IBEX/issues/3468) | Patch | Fix mclennan slow communications |
 
 
 ###  IBEX Client
