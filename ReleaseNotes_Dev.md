@@ -47,6 +47,7 @@ Change Types:
 | [#3341](https://github.com/ISISComputingGroup/IBEX/issues/3341) | Patch | Log plots are now closed when switching to a different instrument. |
 | [#3207](https://github.com/ISISComputingGroup/IBEX/issues/3207) | Patch | DAE synoptic icon no longer points to DAE perspective, live view synoptic icon now works |
 | [#3480](https://github.com/ISISComputingGroup/IBEX/issues/3480) | Patch | Allowed access to the motor details via the galil engineering screen, regardless of manager mode |
+| [#3488](https://github.com/ISISComputingGroup/IBEX/issues/3488) | Patch | Fixed bug where synoptics could not be deleted |
 
 ### Interfaces
 
