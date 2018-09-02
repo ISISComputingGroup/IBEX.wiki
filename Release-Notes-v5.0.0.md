@@ -29,7 +29,7 @@
 | [#3162](https://github.com/ISISComputingGroup/IBEX/issues/3162) | Patch | Made the Beckhoff simulator run on windows. | 
 | [#3258](https://github.com/ISISComputingGroup/IBEX/issues/3258) | Minor | Added support for the Keyence TM-3001P Optical Micrometer. | 
 | [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176) | Minor | Add additional configuration options to the Keithley 2400 IOC. |
-| [#3343](https://github.com/ISISComputingGroup/IBEX/issues/3343) | Patch | Beckhoff uses motor record as opposed to axis record. |
+| [#3343](https://github.com/ISISComputingGroup/IBEX/issues/3343) | Patch | Beckhoff now uses motor record with special resolution, this fixes issues in [#3246] and [#3248] regarding limits and small moves
 | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
 | [#3353](https://github.com/ISISComputingGroup/IBEX/issues/3353) | Patch | GEM sample changer will no longer raise then lower the arm when told to move to the position it is currently in. |
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
@@ -50,7 +50,7 @@
 | [#3227](https://github.com/ISISComputingGroup/IBEX/issues/3227) | Patch | Make web links perspective use web browser (fixes crash on disconnected network). |
 | [#2873](https://github.com/ISISComputingGroup/IBEX/issues/2873) | Minor | E4 - show current config |
 | [#3205](https://github.com/ISISComputingGroup/IBEX/issues/3205) | Patch | Removed tick button on synoptic PVs. |
-| [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new components to the DAE run information tab. |
+| [#3131](https://github.com/ISISComputingGroup/IBEX/issues/3131) | Patch | Added new event mode display items to the DAE run information tab. |
 | [#3280](https://github.com/ISISComputingGroup/IBEX/issues/3280) | Patch | Removed a bunch of eclipse warnings from gui code. |
 | [#3213](https://github.com/ISISComputingGroup/IBEX/issues/3213) | Patch | Added half second wait for manager mode PV. |
 | [#3204](https://github.com/ISISComputingGroup/IBEX/issues/3204) | Patch | Added a column to the start/stop Control IOCs panel's table to check if an IOC is in the current configuration. |
