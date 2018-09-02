@@ -36,6 +36,12 @@
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
 | [#3315](https://github.com/ISISComputingGroup/IBEX/issues/3315) | Patch| Merge the RIKEN FE PLC code into a single IOC |
 | [#2578](https://github.com/ISISComputingGroup/IBEX/issues/2578) | Patch | Make TPG300 alarms configurable. |
+| [#3289](https://github.com/ISISComputingGroup/IBEX/issues/3289) | Minor| Expose DAE veto counters as PVs. |
+| [#3373](https://github.com/ISISComputingGroup/IBEX/issues/3373) | Minor| Add LUA as IOC scripting language. |
+| [#3248](https://github.com/ISISComputingGroup/IBEX/issues/3248) | Patch| Fix SECI2IBEX memory leak. |
+| [#3327](https://github.com/ISISComputingGroup/IBEX/issues/3327) | Minor| HRPD intermediate shutter support. |
+| [#2947](https://github.com/ISISComputingGroup/IBEX/issues/2947) | Minor| Sync galil motor and encoder values. |
+| [#2970](https://github.com/ISISComputingGroup/IBEX/issues/2970) | Minor| Support polling in NetSHrVar. |
 
 ###  IBEX Client
 
