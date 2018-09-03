@@ -19,6 +19,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | 7.5T Magnet | Superconducting Magnet | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Variox | (Blue) Cryostat | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 [LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
 ISIS | CryoValve Controller | All models at ISIS | RS-232 | | [see CryoValve Controller note](#noteCryovalve)
@@ -48,10 +49,15 @@ Two controllers each with four active channels.
 1. [Variox Cryostat](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) (OXF-08)
    * See [#1389](https://github.com/ISISComputingGroup/IBEX/issues/1389), [#1390](https://github.com/ISISComputingGroup/IBEX/issues/1390), [#1391](https://github.com/ISISComputingGroup/IBEX/issues/1391)
 
+<a name="noteEurotherm"></a>
+##### Note: Eurotherm #####
+Used to control temperature of top-loading CCRs, Furnace, Orange Cryostat devices.
+OSIRIS has 3 Eurotherm devices, arranged in a single crate, as illustrated in the photograph of the [Eurotherm Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_3x_Eurotherm.jpg).
+
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 Three model 218 temperature controllers in total, each with 8 active channels.  Two monitor the temperature of the Analyser and one the beryllium filter.
-1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx)
+1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx).  The [3 LakeShore devices](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_3x_LakeShore_218.jpg), are mounted in the OSIRIS rack.
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
@@ -60,8 +66,7 @@ Three model 218 temperature controllers in total, each with 8 active channels.  
 
 <a name="noteCryovalve"></a>
 ##### Note: CryoValve Controller #####
-1. Implemented on IRIS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405)
-
+1. Implemented on IRIS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405).  The [CryoValve Controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_CryoValve.jpg) sits on the OSIRIS rack.
 
 ## OSIRIS Notes ##
 OSIRIS has the following specialist panels/systems:
