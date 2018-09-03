@@ -5,7 +5,7 @@ The idea behind a drop-in session is very simple:
 * At regular intervals (say, once every two or four weeks), one member of the Computing Controls Group will be available, in a meeting room, for 1 hour
    * Members of the Experiment Computing Controls team take it turn to be the host of the “drop-in” session
 * During that 1 hour, any scientist (or a support technician) can drop-in to seek advice or ask questions about IBEX.
-* If scientists of technicians turn up to ask questions, that's fine - we try to answer the questions.  If no-one turns up, that's also fine.
+* If scientists or technicians turn up to ask questions, that's fine - we try to answer the questions.  If no-one turns up, that's also fine.
    * The Computing Controls person should take a laptop, so that they can:
       1. Demonstrate problems/solutions to scientists
       1. Do some work if nobody turns up
