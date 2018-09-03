@@ -2,6 +2,4 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-10/12/2018 | LOQ | Connect front-end TPG to MOXA |[#3433](https://github.com/ISISComputingGroup/IBEX/issues/3433) | David
 Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
-23/07/2018 | IMAT | Test new Beckhoff code |[#3247](https://github.com/ISISComputingGroup/IBEX/issues/3247) | Freddie / Rory
