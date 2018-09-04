@@ -1,6 +1,6 @@
 Machine | MySql Version
 ------- | -------------
-ALF     | 5.7.17
+ALF     | 5.7.22
 HRPD    | 5.7.17
 IMAT	| 5.7.17
 IRIS	| 5.7.17
