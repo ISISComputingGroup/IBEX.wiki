@@ -111,5 +111,4 @@ what | version | where | last updated/checked
 `target platform` | various | GUI | not updated because getting E4 out
 `genie_python` packages | various | genie_python\package_builder\build_python.bat | 9/2017
 `genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
-
-
+`seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
