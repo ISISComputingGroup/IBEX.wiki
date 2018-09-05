@@ -45,7 +45,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | revert inst __init__ change |
 A | [EMMA](EMMA-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [4.4.0](Release-Notes-v4.4.0)|  |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1)|  |
 A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) also hotfixed with https://github.com/ISISComputingGroup/EPICS-isisdae/pull/37 for intermediate shutter |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | |
