@@ -58,7 +58,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
 A | SELAB | [4.4.1](Release-Notes-v4.4.1) |  [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
-A | [SANDALS](SANDALS-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | |
+A | [SANDALS](SANDALS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
 A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
  **Test**                 |||
