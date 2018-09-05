@@ -52,7 +52,7 @@ A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0
 A | [IRIS](IRIS-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) <br/> [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) <br/> [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.5.1](Release-Notes-v5.5.1) |  |
-A | [VESUVIO](VESUVIO-Instrument-Details)           | [4.4.0](Release-Notes-v4.4.0)  |  |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0)  |  |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
