@@ -1,8 +1,19 @@
 # Merged changes
 
-## Changes to make on specific instruments when releasing
+## Instrument Specific Changes
+| Instrument| Ticket | Type  | Change |
+| --------- | ------ | ------| ------------- |
+| GEM | [#3353](https://github.com/ISISComputingGroup/IBEX/issues/3353) | Patch | GEM sample changer will no longer raise then lower the arm when told to move to the position it is currently in. |
+| GEM | [#3017](https://github.com/ISISComputingGroup/IBEX/issues/3017) | Patch | GEM Jaws can be controlled individually with opi. |
+| GEM | [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
+| HRPD | [#3327](https://github.com/ISISComputingGroup/IBEX/issues/3327) | Minor| HRPD intermediate shutter support. |
+| MAPS | [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Analogue fermi chopper working on MAPS. |
+| MERLIN | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper controller |
+| MERLIN | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
+| RIKEN-FE | [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKEN FE digital I/O device. |
+| RIKEN-FE | [#3315](https://github.com/ISISComputingGroup/IBEX/issues/3315) | Patch| Merge the RIKEN FE PLC code into a single IOC |
+| ZOOM | [#2936](https://github.com/ISISComputingGroup/IBEX/issues/2936) | Patch | ZOOM: Employ the collision detection system to the baffle and detector trolley axes. |
 
-- Ticket 3268: The synoptics of ZOOM and LARMOR need to be updated so that the channels and slots are configurable and set to the correct values. On LARMOR, ``Monitor 3`` needs to have slot 0 and channel 2, and ``Monitor 4`` should have slot 0 and channel 3. The instrument scientists on ZOOM said that the synoptic is out of date, as five monitors are currently used on the beamline (whereas the synoptic display only has one). They think that ``Monitor`` in the synoptic perspective should have slot 4 channel 22, but they're not sure. They also said that they would update the synoptic perspective to display all monitors.
 
 ## All instruments
 
@@ -21,10 +32,10 @@
 | ------ | ------| ------------- |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
-| [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper driver |
+| [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper controller |
 | [#3275](https://github.com/ISISComputingGroup/IBEX/issues/3275) | Minor | Added support for SP2XX syringe pump |
 | [#3135](https://github.com/ISISComputingGroup/IBEX/issues/3135) | Patch | Remove confusing options from oscillating collimator (merlin) |
-| [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKON FE digital I/O device. |
+| [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKEN FE digital I/O device. |
 | [#2279](https://github.com/ISISComputingGroup/IBEX/issues/2279) | Minor | Read in ISIS calibration files which can contain metadata including units. Allows us to run the eurotherm with sensor calibrated in degrees Celsius. |
 | [#3162](https://github.com/ISISComputingGroup/IBEX/issues/3162) | Patch | Made the Beckhoff simulator run on windows. | 
 | [#3258](https://github.com/ISISComputingGroup/IBEX/issues/3258) | Minor | Added support for the Keyence TM-3001P Optical Micrometer. | 
