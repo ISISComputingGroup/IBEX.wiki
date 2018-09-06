@@ -57,7 +57,7 @@ A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0
 A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
+A | [MERLIN](MERLIN-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
 A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
