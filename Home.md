@@ -47,7 +47,7 @@ A | [ALF](ALF-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0
 A | [EMMA](EMMA-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1)|  |
 A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.0) | [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) also hotfixed with https://github.com/ISISComputingGroup/EPICS-isisdae/pull/37 for intermediate shutter |
+A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.0) |  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) | [Rewrite motion set-points as before](https://github.com/ISISComputingGroup/IBEX/issues/3225) <br/> [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) <br/> [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
@@ -56,7 +56,7 @@ A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0)  |  |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
-A | SELAB | [4.4.1](Release-Notes-v4.4.1) |  [Lakeshore connection](https://github.com/ISISComputingGroup/IBEX/issues/3229) |
+A | SELAB | [5.0.1](Release-Notes-v5.0.0) |  |
 A | [MERLIN](MERLIN-Instrument-Details)             | [4.4.0](Release-Notes-v4.4.0) |  |
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
 A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
