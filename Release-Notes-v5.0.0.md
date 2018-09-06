@@ -9,6 +9,7 @@
 | HRPD | [#3327](https://github.com/ISISComputingGroup/IBEX/issues/3327) | Minor| HRPD intermediate shutter support. |
 | MAPS | [#3212](https://github.com/ISISComputingGroup/IBEX/issues/3212) | Patch | Analogue fermi chopper working on MAPS. |
 | MERLIN | [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper controller |
+| MERLIN | [#3135](https://github.com/ISISComputingGroup/IBEX/issues/3135) | Patch | Remove confusing options from oscillating collimator |
 | MERLIN | [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
 | RIKEN-FE | [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKEN FE digital I/O device. |
 | RIKEN-FE | [#3315](https://github.com/ISISComputingGroup/IBEX/issues/3315) | Patch| Merge the RIKEN FE PLC code into a single IOC |
@@ -32,20 +33,14 @@
 | ------ | ------| ------------- |
 | [#3214](https://github.com/ISISComputingGroup/IBEX/issues/3214) | Patch | Add emulator to TGP300. |
 | [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223) | Patch | Add emulator to Lakeshore 218. | 
-| [#2988](https://github.com/ISISComputingGroup/IBEX/issues/2988) | Patch | Changes to protect against 600Hz issue in MERLIN chopper controller |
 | [#3275](https://github.com/ISISComputingGroup/IBEX/issues/3275) | Minor | Added support for SP2XX syringe pump |
-| [#3135](https://github.com/ISISComputingGroup/IBEX/issues/3135) | Patch | Remove confusing options from oscillating collimator (merlin) |
-| [#3304](https://github.com/ISISComputingGroup/IBEX/issues/3304) | Minor | Added support for RIKEN FE digital I/O device. |
 | [#2279](https://github.com/ISISComputingGroup/IBEX/issues/2279) | Minor | Read in ISIS calibration files which can contain metadata including units. Allows us to run the eurotherm with sensor calibrated in degrees Celsius. |
 | [#3162](https://github.com/ISISComputingGroup/IBEX/issues/3162) | Patch | Made the Beckhoff simulator run on windows. | 
 | [#3258](https://github.com/ISISComputingGroup/IBEX/issues/3258) | Minor | Added support for the Keyence TM-3001P Optical Micrometer. | 
 | [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176) | Minor | Add additional configuration options to the Keithley 2400 IOC. |
 | [#3343](https://github.com/ISISComputingGroup/IBEX/issues/3343) | Patch | Beckhoff now uses motor record with special resolution, this fixes issues in [#3246] and [#3248] regarding limits and small moves
-| [#3264](https://github.com/ISISComputingGroup/IBEX/issues/3264) | Minor | Synchronize setpoint and frequency for MERLIN Fermi chopper. |
-| [#3353](https://github.com/ISISComputingGroup/IBEX/issues/3353) | Patch | GEM sample changer will no longer raise then lower the arm when told to move to the position it is currently in. |
 | [#1922](https://github.com/ISISComputingGroup/IBEX/issues/1922) | Minor| Created an IOC for NGPS power supply unit including IOC, OPI, tests and an emulator. |
 | [#3328](https://github.com/ISISComputingGroup/IBEX/issues/3328) | Patch | Fixed some potential issues with calibration. |
-| [#3315](https://github.com/ISISComputingGroup/IBEX/issues/3315) | Patch| Merge the RIKEN FE PLC code into a single IOC |
 | [#2578](https://github.com/ISISComputingGroup/IBEX/issues/2578) | Patch | Make TPG300 alarms configurable. |
 | [#3289](https://github.com/ISISComputingGroup/IBEX/issues/3289) | Minor| Expose DAE veto counters as PVs. |
 | [#3373](https://github.com/ISISComputingGroup/IBEX/issues/3373) | Minor| Add LUA as IOC scripting language. |
@@ -83,7 +78,6 @@
 | [#3292](https://github.com/ISISComputingGroup/IBEX/issues/3292) | Minor | Added LED display to signal problem in interlock water flow for Danfysik 8800 OPI. |
 | [#3153](https://github.com/ISISComputingGroup/IBEX/issues/3153) | Minor | E4: Alerts added to perspective switcher. |
 | [#3305](https://github.com/ISISComputingGroup/IBEX/issues/3305) | Minor | Trimmed any leading or following white space from the user name and institute name in the experiment team table.|
-| [#3018](https://github.com/ISISComputingGroup/IBEX/issues/3018) | Minor | Added button to GEM Jaws OPI to copy beam dimensions to beamscraper jaws. |
 | [#3303](https://github.com/ISISComputingGroup/IBEX/issues/3303) | Patch| Fixed configuration saving issues. |
 | [#3311](https://github.com/ISISComputingGroup/IBEX/issues/3311) | Patch | E4: put PV configuration inside GUI. |
 | [#2620](https://github.com/ISISComputingGroup/IBEX/issues/2620) | Minor | Added a warning when creating a block pointing at a setpoint.  |
