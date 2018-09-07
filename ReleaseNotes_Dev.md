@@ -1,16 +1,6 @@
 
 # Changes in software but still on a branch
 
-## Changes to make on specific instruments when releasing
-
-- Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
-
-- Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
-
-### All instruments
-
-- Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
-
 ## Summary of all changes
 
 | Ticket | Type  | Change |
@@ -26,7 +16,25 @@ Change Types:
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
 
+## Changes to make on specific instruments when releasing
+
+- Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
+
+- Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
+
+### All instruments
+
+- Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
+
+
+
 # Changes merged into master
+
+### Instrument Specific Changes
+Changes made for a particular instrument
+
+| Instrument| Ticket | Type  | Change |
+| --------- | ------ | ------| ------------- |
 
 ### Features
 
