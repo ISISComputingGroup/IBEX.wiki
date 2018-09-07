@@ -5,7 +5,8 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#3500](https://github.com/ISISComputingGroup/IBEX/issues/3500) | Minor | deployment script divides by zero |
+| [#3504](https://github.com/ISISComputingGroup/IBEX/issues/3504) | Patch |Total uAh is incorrect on run information panel |
+| [#3500](https://github.com/ISISComputingGroup/IBEX/issues/3500) | Patch | deployment script divides by zero |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
