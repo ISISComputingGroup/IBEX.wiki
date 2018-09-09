@@ -4,3 +4,4 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
 Shutdown | LARMOR | Update synoptic | [#3509](https://github.com/ISISComputingGroup/IBEX/issues/3509)| Rory | 
+Start of cycle | IMAT | See if MOT_ENC_SYNC_TOL_SP fixes power cycle on Galil 5 | [#2947](https://github.com/ISISComputingGroup/IBEX/issues/2947)| John | 
