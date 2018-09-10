@@ -17,6 +17,13 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
 1. The following comments apply to Muon instruments:
    1. The vast majority of muon experiments involve looping over temperature and/or magnetic field.
    1. The Muon group are aware that MkScript (the old Script Generator) allows you to create nested loops, but they tend not to use this capability.
+   1. Muon group tends to create scripts at the instrument control PC (i.e. they don't work offline)
+   1. Muon group often works in the following mode:
+      1. start a new run (i.e. BEGIN)
+      1. run a script
+      1. run another script 
+      1. ...
+      1. stop the run (i.e. END)
    1. The ability to run custom commands is handy.  In fact, the following (logical) construction would be useful, if it could be supported:
 
         my_custom_scan_setup_command() <br>
@@ -32,7 +39,6 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
    1. linear and log/exponential step sizes in scans would be useful.  For example:
       * linear: 5, 10, 15, 20, ...
       * log/exponential: 1000, 100, 10, 1, ...  or  2, 4, 8, 16, ...
-   1. Muon group tends to create scripts at the instrument control PC (i.e. they don't work offline)
    1. The MACS system allows users to change comments
    1. The MACS system allows users to change "metadata"
    1. The MACS system allows users to select variables from a list of block names (or, at least, their MACS equivalent).
