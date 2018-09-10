@@ -70,8 +70,12 @@ Similarly, Document information about INES SECI Genie scripts here.
 ## INES Notes ##
 INES has the following specialist panels:
 1. INES IV
-1. GEM Jaws (**Note:** GEM has been upgraded and now has new jaws.  "GEM Jaws" may refer to the old GEM jaws.)
-1. Walter SE `Rotacq2` (**Note:** What is this?)
+   1. This is a SECI VI, customised for INES.  We should check what information it displays that is not already included in the standard IBEX dashboard.  A new OPI may be required.
+1. GEM Jaws
+   1. **Note:** GEM has been upgraded and now has new jaws.  "GEM Jaws" may refer to the old GEM jaws VI.
+   1. Check if the behaviour of the standard jaws OPI meets the needs of INES.
+1. Walter SE `Rotacq2` 
+   1. This refers to an old rotation stage, which is no longer used.
 
 INES has the following devices under motion control:
 1. Goniometer
@@ -82,6 +86,9 @@ INES has the following devices under motion control:
 1. Sample Changer
    1. INES has a 4 position sample changer, controlled by a Galil controller.
 1. Transmission Monitor
+   1. Standard IN/OUT transmission monitor
+1. Alignment Camera
+   1. Camera can be moved IN/OUT of the beam.  Will need an OPI capable of showing camera output.
 1. XY Table
    1. INES XY table is used to move the sample parallel (y-axis) and perpendicular (x-axis) to the beam.  Controlled by a Galil controller.
-   1. The XY table will be upgraded (probably sometime before April 2019) with a rotational stage.  The rotation axis will be the vertical axis (z-axis).
+   1. The XY table will be upgraded (probably sometime before April 2019) with a rotational stage.  The rotation axis will be the vertical axis (z-axis) and will also be controlled by a Galil.
