@@ -10,9 +10,10 @@ The equipment listed below is used on INES. Please add new information (e.g. new
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | N/A | Shutter | | | [see Shutter note](#noteShutter)
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
 ISIS | N/A | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
@@ -23,10 +24,18 @@ Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 ##### Note: DAE #####
 INES uses DAE-2.
 
+<a name="noteShutter"></a>
+##### Note: Shutter #####
+INES shares a shutter with TOSCA.  INES needs to know the shutter status.
+
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
 INES has a Mk3 chopper, which is shared with TOSCA.  The chopper is usually set up to suit both instruments.<br>
 TOSCA is first in the beamline, but INES needs to know the chopper settings.  User should not be able to change the chopper settings (i.e. protect these with Manager Mode).
+
+<a name="noteGalil"></a>
+##### Note: Galil #####
+INES has two Galil controllers.  Used to control jaws, XY table, goniometers, transmission monitors.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
