@@ -13,7 +13,7 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
 1. The Script Generator should allow the user to save a script to file.
 1. The Script Generator should allow the user to load a previously saved script.
 1. The Script Generator should allow the user to set a run title
-1. The Script Generator should allow the user to switch between detector & monitor type measurements (is this the same as switching between transmission & reflection measurements?).
+1. The Script Generator should allow the user to switch between detector & monitor type measurements (is this the same as switching between transmission & reflection measurements?).  Maybe this is a requirement for LSS instruments only?
 1. The Script Generator should be able to estimate how long it will take to execute a script (maybe this is functionality that really ought to belong to the ScriptServer?).
 1. The following comments apply to Muon instruments:
    1. The vast majority of muon experiments involve looping over temperature and/or magnetic field.
