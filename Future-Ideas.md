@@ -23,6 +23,7 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [Configs trump Globals.txt](#tocGlobalsTrump)
 1. [IBEX status board](#tocIBEXStatus) 
 1. [Location of SE Equipment](#toSELoc)
+1. [[Script Generator|Script-Generator]]
 
 
 <a name="tocEPICSreadonly"></a>
