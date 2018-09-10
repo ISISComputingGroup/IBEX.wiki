@@ -20,17 +20,21 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
    1. The ability to run custom commands is handy.  In fact, the following (logical) construction would be useful, if it could be supported:
 
         my_custom_scan_setup_command() <br>
-        for (min < scan_variable < max) <br>
+        for (min < scan_variable < max) { <br>
            set (scan_variable) <br>
            make_measurement() <br>
-           scan_variable++ <br>
+           next (scan_variable) <br>
+           }
         my_custom_scan_close_command() <br>
 
+   1. It would be nice if the scan loop (above) could be condensed to a single line (i.e. wrapped up in a general scan command).
+      1. it could be difficult to unroll the loop inside such a command.  Maybe this is acceptable because it could make things easier for end-users (who may lack programming skills).
    1. linear and log/exponential step sizes in scans would be useful.  For example:
       * linear: 5, 10, 15, 20, ...
       * log/exponential: 1000, 100, 10, 1, ...  or  2, 4, 8, 16, ...
    1. Muon group tends to create scripts at the instrument control PC (i.e. they don't work offline)
    1. The MACS system allows users to change comments
    1. The MACS system allows users to change "metadata"
-   1. The MACS system allows users to select variables from a list of block names   
+   1. The MACS system allows users to select variables from a list of block names (or, at least, their MACS equivalent).
+   1. It would be nice if the Script Generator knew a little about device capabilities (e.g. 100K is a ridiculous temperature for a dilution fridge).
 
