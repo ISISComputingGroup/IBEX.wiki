@@ -43,8 +43,8 @@ INES has a 4-blade jaws.  The jaws were manufactured in Italy, but are driven by
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-INES would like to be able to monitor the vacuum pressure in IBEX.
-TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
+INES would like to be able to monitor the vacuum pressure in IBEX.<br>
+The vacuum is monitored using a TPG300 pressure gauge.  TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
