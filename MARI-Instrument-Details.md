@@ -23,6 +23,7 @@ Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see O
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 ISIS| | Transmission Monitor | via McLennan | | [see Transmission Monitor note](#noteTransmissionMonitor)
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#noteNeocera)
+ISIS | One-Off | Cryogenic Sample Changer | ENET & RS232 | | [see Sample Changer note](#noteSampleChanger)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -72,6 +73,9 @@ A transmission monitor is mounted on a single axis motion stage and is controlle
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
 Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+
+<a name="noteSampleChanger"></a>
+##### Note: Sample Changer #####
 
 ## MARI SECI Configs ##
 MARI has a number of SECI configurations, which need to be migrated.
