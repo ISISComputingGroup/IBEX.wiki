@@ -76,6 +76,9 @@ Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learninga
 
 <a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
+This is a single-axis cryogenic sample changer with up to 4 positions (sample cans).  At the time of writing, this is in a very early design stage with the hope of delivering the device for the February 2019 cycle.  The motion control part will most likely be a Beckhoff if funds allow, and a Mclennan otherwise.  The temperature control will be handled by a Eurotherm.
+[Link to project details](http://www.facilities.rl.ac.uk/isis/projects/_layouts/listform.aspx?PageType=4&ListId={EB0AB6DD-0B50-4DBD-8C95-E45C95069C26}&ID=541&ContentTypeID=0x01000DF6FB717D3FBD47809FF94DE29BBBC4)
+[Link to project plan](https://tasks.office.com/stfc365.onmicrosoft.com/en-US/Home/PlanViews/8bdu_4UTBUeZwF_PB8SLIpYAESGr)
 
 ## MARI SECI Configs ##
 MARI has a number of SECI configurations, which need to be migrated.
