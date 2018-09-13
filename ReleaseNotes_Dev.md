@@ -5,7 +5,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#3500](https://github.com/ISISComputingGroup/IBEX/issues/3500) | Patch | Fix deployment script dividing by zero when motor resolution is not set |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
@@ -85,10 +84,11 @@ Changes made for a particular instrument
 | [#3422](https://github.com/ISISComputingGroup/IBEX/issues/3422) | Minor | looking for IOCs not only in master |
 
 
-### Development process
+### Development & Deployment process
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3500](https://github.com/ISISComputingGroup/IBEX/issues/3500) | Patch | Fix deployment script dividing by zero when motor resolution is not set |
 
 
 
