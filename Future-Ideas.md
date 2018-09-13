@@ -116,6 +116,14 @@ Suitable project for graduate/apprentice placements.
 
 <br>[Return to Contents](#tocContents)
 
+<a name="tocIBEXOverview"></a>
+## Interactive walkthrough of IBEX system
+We currently have [this document](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/High-Level-Architectural-Design) to describe the high level design of the IBEX system. It would be useful (e.g. for the induction of new starters) to turn this into an interactive application, where you can iteratively add system components starting with the core client/server/CA architecture, and see descriptions of what they are / how they interact with the rest of the system (simulating _Dom's Famous Introduction to IBEX Lecture_ ™).
+
+Suitable project for work experience student or apprentice placements.
+
+<br>[Return to Contents](#tocContents)
+
 <a name="toSELoc"></a>
 ## Provide some method of knowing where SE kit is running
 This is very much concept, and much refinement would be needed
