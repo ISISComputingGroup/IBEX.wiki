@@ -5,7 +5,6 @@
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#3504](https://github.com/ISISComputingGroup/IBEX/issues/3504) | Patch |Total uAh is incorrect on run information panel |
 | [#3500](https://github.com/ISISComputingGroup/IBEX/issues/3500) | Patch | deployment script divides by zero |
 | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Fix potential issues possibly leading to an accidental ramp. |
@@ -60,6 +59,7 @@ Changes made for a particular instrument
 | [#3207](https://github.com/ISISComputingGroup/IBEX/issues/3207) | Patch | DAE synoptic icon no longer points to DAE perspective, live view synoptic icon now works |
 | [#3480](https://github.com/ISISComputingGroup/IBEX/issues/3480) | Patch | Allowed access to the motor details via the galil engineering screen, regardless of manager mode |
 | [#3488](https://github.com/ISISComputingGroup/IBEX/issues/3488) | Patch | Fixed bug where synoptics could not be deleted |
+| [#3504](https://github.com/ISISComputingGroup/IBEX/issues/3504) | Patch |Total uAh is incorrect on run information panel |
 
 ### Interfaces
 
