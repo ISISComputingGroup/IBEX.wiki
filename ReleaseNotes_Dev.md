@@ -10,6 +10,7 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor | Added IOC to display Status of the Kicker PSU |
 | [#3463](https://github.com/ISISComputingGroup/IBEX/issues/3463) | Minor | Added vertical-only jaws OPI |
+| [#3515](https://github.com/ISISComputingGroup/IBEX/issues/3515) | Patch | Added OPI duplicate key test and removed exisiting duplicates |
 
 Change Types: 
 
