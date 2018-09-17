@@ -12,6 +12,7 @@
 | [#3463](https://github.com/ISISComputingGroup/IBEX/issues/3463) | Minor | Added vertical-only jaws OPI |
 | [#3515](https://github.com/ISISComputingGroup/IBEX/issues/3515) | Patch | Added OPI duplicate key test and removed exisiting duplicates |
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometery server to IBEX |
+| [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
 
 Change Types: 
 
