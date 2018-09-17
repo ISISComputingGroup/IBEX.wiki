@@ -14,6 +14,8 @@
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometery server to IBEX |
 | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
+| [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC for GEM/POLARIS|
+
 
 Change Types: 
 
@@ -95,11 +97,11 @@ Changes made for a particular instrument
 | [#3500](https://github.com/ISISComputingGroup/IBEX/issues/3500) | Patch | Fix deployment script dividing by zero when motor resolution is not set |
 
 
-
 ### Other
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+
 
 
 Change Types: 
