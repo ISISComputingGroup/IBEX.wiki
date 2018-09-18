@@ -61,8 +61,17 @@ Document information about INES SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-INES_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
-INES_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
+5_Axis                                 | -                                                  | 14/02/2011    | -        |
+AncientCharm                           | -                                                  | 14/02/2011    | -        |
+Blank                                  | -                                                  | 18/02/2011    | -        |
+Eurotherms & Keithley                  | Keithley                                           | 06/06/2014    | Yes      |
+Eurotherms                             | -                                                  | 19/05/2014    | Yes      |
+Goniometer                             | -                                                  | 01/07/2011    | Yes      |
+INES Base                              | -                                                  | 28/04/2014    | Yes      |
+practice                               | -                                                  | 14/02/2011    | -        |
+Sample_Changer                         | -                                                  | 01/07/2011    | Yes      |
+TEST                                   | -                                                  | 19/08/2010    | -        |
+Tomography                             | -                                                  | 24/05/2011    | -        |
 
 ## INES Genie Scripts ##
 Similarly, Document information about INES SECI Genie scripts here.
