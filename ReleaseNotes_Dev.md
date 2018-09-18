@@ -14,7 +14,7 @@
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometery server to IBEX |
 | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
-| [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC for GEM/POLARIS|
+
 
 
 Change Types: 
@@ -54,6 +54,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#3468](https://github.com/ISISComputingGroup/IBEX/issues/3468) | Patch | Fix mclennan slow communications |
+| [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC for GEM/POLARIS|
 
 
 ###  IBEX Client
