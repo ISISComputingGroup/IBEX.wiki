@@ -96,8 +96,8 @@ INES has the following devices under motion control:
    1. INES has a 4 position sample changer, controlled by a Galil controller.
 1. Transmission Monitor
    1. Standard IN/OUT transmission monitor, controlled by a Galil controller.
-1. Alignment Camera
-   1. Camera can be moved IN/OUT of the beam.  Will need an OPI capable of showing camera output.
+1. Web-Cam
+   1. Web-cam is used to view items on the XY table (some samples are fragile and need careful handling).  Will need an OPI capable of showing camera output.
 1. XY Table
    1. INES XY table is used to move the sample parallel (y-axis) and perpendicular (x-axis) to the beam.  Controlled by a Galil controller.
-   1. The XY table will be upgraded (probably sometime before April 2019) with a rotational stage.  The rotation axis will be the vertical axis (z-axis) and will also be controlled by a Galil.
+   1. The XY table will be upgraded (probably sometime before April 2019) with the addition of a rotational stage.  The rotation axis will be the vertical axis (z-axis) and will also be controlled by a Galil.
