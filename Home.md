@@ -50,11 +50,11 @@ A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0
 A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | |
-A | [LARMOR](LARMOR-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
+A | [LARMOR](LARMOR-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | hotfix [3570] |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0)  | Various hotfixes relating to RKNPS ioc. |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  hotfix [3570] |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) |  |
