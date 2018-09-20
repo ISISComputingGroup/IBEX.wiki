@@ -38,10 +38,10 @@ The [[Instrument Network Summary|Instrument-Network Summary]] page summarises in
 [Return to Contents](#tocContents)
 
 <a name="tocInstrumentInfo"></a>
-## Instrument Information ##
+## Instrument Information / Hotfixes##
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
-[Release Group](Release-Group) | Instrument Details | Currently Running  | Notes
+[Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | revert inst __init__ change |
 A | [EMMA](EMMA-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
