@@ -5,4 +5,5 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
 Shutdown | ZOOM | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
 12/09/2018 AM | Inst of ticket that say tomorrow | Update journla parser | [#3528](https://github.com/ISISComputingGroup/IBEX/issues/3528) | John
-When asked | ZOOM | Apply liveview period fix | [#3570] | (https://github.com/ISISComputingGroup/IBEX/issues/3570) |
+When asked | ZOOM | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
+When asked | LARMOR | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
