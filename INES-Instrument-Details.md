@@ -26,7 +26,8 @@ INES uses DAE-2.
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
-INES shares a shutter with TOSCA.  INES needs to know the shutter status.
+INES shares a shutter with TOSCA.  INES needs to know the status of the TOSCA shutter.<br>
+INES also has a secondary shutter.  The status of the secondary cannot currently (September 2018) be read (it requires additional electronics to provide a signal).  At the present time, INES has no need to monitor the secondary shutter via IBEX.
 
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
@@ -43,12 +44,13 @@ INES has a 4-blade jaws.  The jaws were manufactured in Italy, but are driven by
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
+INES occasionally uses a vacuum tank, which is mounted on the sample table (the XY table gets removed first!).
 INES would like to be able to monitor the vacuum pressure in IBEX.<br>
 The vacuum is monitored using a TPG300 pressure gauge.  TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
-[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/INES/INES_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/INES/INES_Eurotherms.jpg) are used to control temperature in the vacuum tank.
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
@@ -93,11 +95,11 @@ INES has the following devices under motion control:
 1. Jaws
    1. The jaws are controlled by Galil controllers.
 1. Sample Changer
-   1. INES has a 4 position sample changer, controlled by a Galil controller.
+   1. INES has a 4 position sample changer, controlled by a McLennan controller.
 1. Transmission Monitor
-   1. Standard IN/OUT transmission monitor, controlled by a Galil controller.
-1. Web-Cam
-   1. Web-cam is used to view items on the XY table (some samples are fragile and need careful handling).  Will need an OPI capable of showing camera output.
+   1. Transmission monitors on INES are fixed.
+1. Neutron Camera
+   1. Used to take images of the samples.  Camera is mounted on a single vertical axis.  Users should have the ability to move the camera in and out of the beam only.  The instrument scientist would like the ability to control precise position of the camera (using manager mode).
 1. XY Table
    1. INES XY table is used to move the sample parallel (y-axis) and perpendicular (x-axis) to the beam.  Controlled by a Galil controller.
    1. The XY table will be upgraded (probably sometime before April 2019) with the addition of a rotational stage.  The rotation axis will be the vertical axis (z-axis) and will also be controlled by a Galil.
