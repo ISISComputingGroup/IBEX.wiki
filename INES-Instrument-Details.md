@@ -22,12 +22,12 @@ Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
-INES uses DAE-2.
+INES uses DAE-2.  INES has 2 fixed monitors.
 
 <a name="noteShutter"></a>
 ##### Note: Shutter #####
 INES shares a shutter with TOSCA.  INES needs to know the status of the TOSCA shutter.<br>
-INES also has a secondary shutter.  The status of the secondary cannot currently (September 2018) be read (it requires additional electronics to provide a signal).  At the present time, INES has no need to monitor the secondary shutter via IBEX.
+INES also has a secondary shutter.  The status of the secondary shutter cannot currently (September 2018) be read (it requires the installation of an appropriate electronic device to provide a signal).  At the present time, INES has no need to monitor the secondary shutter via IBEX (for the same reasons, the secondary shutter cannot be monitored with SECI).
 
 <a name="noteChopper"></a>
 ##### Note: Choppers #####
