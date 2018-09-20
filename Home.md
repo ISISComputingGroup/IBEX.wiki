@@ -54,7 +54,7 @@ A | [LARMOR](LARMOR-Instrument-Details)             | [5.0.1](Release-Notes-v5.0
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  |  |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0)  | Various hotfixes relating to RKNPS ioc. |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [4.4.1](Release-Notes-v4.4.1) | [Julabo control mode](https://github.com/ISISComputingGroup/EPICS-ioc/pull/292) |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) |  |
