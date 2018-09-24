@@ -69,6 +69,7 @@ Changes made for a particular instrument
 | [#3488](https://github.com/ISISComputingGroup/IBEX/issues/3488) | Patch | Fixed bug where synoptics could not be deleted |
 | [#3504](https://github.com/ISISComputingGroup/IBEX/issues/3504) | Patch |Total uAh is incorrect on run information panel |
 | [#3460](https://github.com/ISISComputingGroup/IBEX/issues/3460) | Minor | Added support for the OSIRIS beryllium filter |
+| [#3554](https://github.com/ISISComputingGroup/IBEX/issues/3554) | Patch | Fixed bug where block window would judder if at the wrong size |
 
 ### Interfaces
 
