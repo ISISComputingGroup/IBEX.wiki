@@ -45,6 +45,7 @@ Changes made for a particular instrument
 | --------- | ------ | ------| ------------- |
 | Tosca | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
 | Gem / Polaris | [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC |
+| Osiris | [#3460](https://github.com/ISISComputingGroup/IBEX/issues/3460) | Minor | Added support for the OSIRIS beryllium filter |
 
 ### Features
 
@@ -68,7 +69,6 @@ Changes made for a particular instrument
 | [#3480](https://github.com/ISISComputingGroup/IBEX/issues/3480) | Patch | Allowed access to the motor details via the galil engineering screen, regardless of manager mode |
 | [#3488](https://github.com/ISISComputingGroup/IBEX/issues/3488) | Patch | Fixed bug where synoptics could not be deleted |
 | [#3504](https://github.com/ISISComputingGroup/IBEX/issues/3504) | Patch |Total uAh is incorrect on run information panel |
-| [#3460](https://github.com/ISISComputingGroup/IBEX/issues/3460) | Minor | Added support for the OSIRIS beryllium filter |
 | [#3554](https://github.com/ISISComputingGroup/IBEX/issues/3554) | Patch | Fixed bug where block window would judder if at the wrong size |
 
 ### Interfaces
