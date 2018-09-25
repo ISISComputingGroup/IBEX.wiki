@@ -13,7 +13,6 @@
 | [#3463](https://github.com/ISISComputingGroup/IBEX/issues/3463) | Minor | Added vertical-only jaws OPI |
 | [#3515](https://github.com/ISISComputingGroup/IBEX/issues/3515) | Patch | Added OPI duplicate key test and removed exisiting duplicates |
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometery server to IBEX |
-| [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3419](https://github.com/ISISComputingGroup/IBEX/issues/3419) | Patch | Fixed address list to allow clients to connect through a VPN |
@@ -44,6 +43,8 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
+| Tosca | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
+| Gem / Polaris | [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC |
 
 ### Features
 
@@ -56,7 +57,6 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#3468](https://github.com/ISISComputingGroup/IBEX/issues/3468) | Patch | Fix mclennan slow communications |
-| [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC for GEM/POLARIS|
 
 
 ###  IBEX Client
