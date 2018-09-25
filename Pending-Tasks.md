@@ -11,3 +11,4 @@ Beamoff day (26/9) | All | Apply client address list fix | [#3592](https://githu
 | Beam off day | IRIS Setup | Get setup machine installed and working |  | 
 Beam off day | VESUVIO | Move Galil over to serial | [#3598](https://github.com/ISISComputingGroup/IBEX/issues/3598) | Dom
 | Beam off day | HRPD | Update the temperature sensor calibrations - from master | [3601](https://github.com/ISISComputingGroup/IBEX/issues/3601) | 
+| Beam off day | VESUVIO| Reboot to fix inst archive and web dashboard |  | 
