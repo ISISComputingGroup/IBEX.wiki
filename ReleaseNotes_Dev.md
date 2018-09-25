@@ -43,7 +43,7 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-| Tosca | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add TOSCA sample positioner OPI |
+| Tosca | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add support for Tosca sample positioner |
 | Gem / Polaris | [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) | Minor | Added Induction furnace IOC |
 | Osiris | [#3460](https://github.com/ISISComputingGroup/IBEX/issues/3460) | Minor | Added support for the OSIRIS beryllium filter |
 
