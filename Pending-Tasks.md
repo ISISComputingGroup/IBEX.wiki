@@ -4,11 +4,8 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
 Shutdown | ZOOM | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
-12/09/2018 AM | Inst of ticket that say tomorrow | Update journla parser | [#3528](https://github.com/ISISComputingGroup/IBEX/issues/3528) | John
 When asked | ZOOM | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
 When asked | LARMOR | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
-Beamoff day (26/9) | All | Apply client address list fix | [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592) |
+Beamoff day (26/9) | Just IMAT | Apply client address list fix | [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592) |
 | Beam off day | IRIS Setup | Get setup machine installed and working |  | 
 Beam off day | VESUVIO | Move Galil over to serial | [#3598](https://github.com/ISISComputingGroup/IBEX/issues/3598) | Dom
-| Beam off day | HRPD | Update the temperature sensor calibrations - from master | [3601](https://github.com/ISISComputingGroup/IBEX/issues/3601) | 
-| Beam off day | VESUVIO| Reboot to fix inst archive and web dashboard |  | Dom
