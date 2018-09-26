@@ -43,7 +43,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | revert inst __init__ change |
+A | [ALF](ALF-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [EMMA](EMMA-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1)|  |
 A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) |  |
