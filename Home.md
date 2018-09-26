@@ -44,22 +44,22 @@ IBEX is all about controlling instruments.  In this section we document informat
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
-A | [EMMA](EMMA-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1)|  |
-A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  |
+A | [EMMA](EMMA-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1)| [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | |
-A | [IRIS](IRIS-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | |
-A | [LARMOR](LARMOR-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | hotfix [3570] |
-A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  |  |
+A | [IRIS](IRIS-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | [LARMOR](LARMOR-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | hotfix [3570]<br/>GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0)  | Various hotfixes relating to RKNPS ioc. |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  hotfix [3570] |
-A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) |  |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) |  hotfix [3570]<br\> GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)|
+A | [POLARIS](POLARIS-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) |  |
-A | [MERLIN](MERLIN-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) |  |
+A | [MERLIN](MERLIN-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)   |
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
-A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | |
+A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
  **Test**                 |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
