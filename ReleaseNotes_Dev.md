@@ -16,6 +16,8 @@
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3419](https://github.com/ISISComputingGroup/IBEX/issues/3419) | Patch | Fixed address list to allow clients to connect through a VPN |
+| [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
+| [#2448](https://github.com/ISISComputingGroup/IBEX/issues/2448) | Patch| Dataweb: Move run control PVs to block archiver |
 
 
 Change Types: 
