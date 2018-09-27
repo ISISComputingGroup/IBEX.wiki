@@ -65,7 +65,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 ## TOSCA Notes ##
 TOSCA has the following specialist panels/systems:
 1. MAPS CCR (PM600)
-1. TOSCA Helium Level Gauge
+1. ~TOSCA Helium Level Gauge~
    * See [Helium Gauge](#noteHeliumGauge) note
 1. TOSCA New Sample Changer (PM600)
 1. Rotating Centre Stick (PM600)
