@@ -6,4 +6,5 @@ Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISCompu
 Shutdown | ZOOM | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
 When asked | ZOOM | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
 When asked | LARMOR | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
-| Beam off day | IRIS Setup | Get setup machine installed and working |  | 
+Beam off day | IRIS Setup | Get setup machine installed and working |  | 
+Shutdown | RIKENFE | Change messages in banner | [#3615](https://github.com/ISISComputingGroup/IBEX/issues/3615) | 
