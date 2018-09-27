@@ -2,9 +2,10 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
-Shutdown | ZOOM | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
-When asked | ZOOM | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
-When asked | LARMOR | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
-Beam off day | IRIS Setup | Get setup machine installed and working |  | 
-Shutdown | RIKENFE | Change messages in banner | [#3615](https://github.com/ISISComputingGroup/IBEX/issues/3615) | 
+Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| Dom | 
+Shutdown | Zoom | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
+When asked | Zoom | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
+When asked | Larmor | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
+Beam off day | Iris Setup | Get setup machine installed and working |  | 
+Shutdown / beam off day | Riken FE| Change messages in banner | [#3615](https://github.com/ISISComputingGroup/IBEX/issues/3615) | Tom |
+28/09/2018 10am | Polaris | Set up thermoelectric cell |  | Tom |
