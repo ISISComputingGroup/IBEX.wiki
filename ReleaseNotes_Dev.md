@@ -14,7 +14,7 @@
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
-| [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all ibex gui icons and icon licencing information |
+| [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licencing information |
 
 Change Types: 
 
