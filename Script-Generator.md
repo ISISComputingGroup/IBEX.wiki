@@ -45,3 +45,16 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
    1. The MACS system allows users to select variables from a list of block names (or, at least, their MACS equivalent).
    1. It would be nice if the Script Generator knew a little about device capabilities (e.g. 100K is a ridiculous temperature for a dilution fridge).
 
+## Muon group's view on Script Generator Requirements ##
+The following are some comments made by the Muon group, regarding their views on desirable attributes of a Script Generator.
+1. Replicating something similar to or more capable than the existing editors we use is vital to operations.
+1. Dynamic scripting along the lines of MACS is an important feature for us. The Japanese muon instruments that have now entered the scope of the IBEX project because of the RIKEN handover (and technical changes since the original URD) have had this feature for ~20 years and should not fall back in capability.
+1. We don’t routinely generate scripts away from the instruments but it seems like a nice-to-have feature.
+1. Script queuing is important to us – this seems to be in hand already. Saving and loading scripts also.
+1. Making sure that the output of the script editor is straightforwardly human editable is important. The editor is unlikely to deal with every edge use case so this is a good way to deal with that. Our original editor up to mkscript3 has this feature, but MuonGUI is much worse for this.
+1. If the script editor is on an instrument control machine it should be aware of the range of control parameters currently available and highlight if the script asks for the impossible. I think MuonGUI is able to do this.
+1. The script duration should be estimated given reasonable assumptions that may be adjusted by the user. Counting time estimation is a good baseline requirement that is already fulfilled on our existing editors, some other control parameters that are predictable could be desirable to include.
+1. Progress indication is also useful and could go hand-in-hand with dynamic execution.
+1. The script editor should be able to define comments to be put in the data files. (Muon datasets have a consistent basic metadata format including comments. I’m not sure how standard this is in the NeXus definitions around ISIS.)
+1. There should be a way of including arbitrary `cset` comments so you can type in non-standard things as needed.
+
