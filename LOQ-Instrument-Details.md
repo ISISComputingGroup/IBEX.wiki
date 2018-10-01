@@ -176,7 +176,7 @@ Support for McLennan devices is well established (see [#1099](https://github.com
 2. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
 3. The Huber device has not been used on LOQ for some time: <br>
 _I believe this device was a one-off use by a former member of the instrument team. SMK._<br>
-It should not be considered a priority for support on LOQ.
+It should not be considered a priority for support on LOQ.  See also [#3502](https://github.com/ISISComputingGroup/IBEX/issues/3502)
 
 ## LOQ Notes ##
 LOQ has the following specialist panels:
