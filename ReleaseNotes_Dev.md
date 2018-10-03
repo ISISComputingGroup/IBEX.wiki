@@ -17,7 +17,6 @@
 | [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licencing information |
 | [#3545](https://github.com/ISISComputingGroup/IBEX/issues/3545) | Minor | Add TOF v Pixel liveview |
 | [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
-| [#3627](https://github.com/ISISComputingGroup/IBEX/issues/3627) | Minor | Set STATETRANS (busy) variable during wiring table changes |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 
 Change Types: 
@@ -97,6 +96,7 @@ Changes made for a particular instrument
 | [#3342](https://github.com/ISISComputingGroup/IBEX/issues/3342) | Patch | Fix inconsistent behaviour when using PV values |
 | [#3422](https://github.com/ISISComputingGroup/IBEX/issues/3422) | Minor | looking for IOCs not only in master |
 | [#3419](https://github.com/ISISComputingGroup/IBEX/issues/3419) | Patch | Fixed address list to allow clients to connect through a VPN |
+| [#3627](https://github.com/ISISComputingGroup/IBEX/issues/3627) | Minor | Set STATETRANS (busy) variable during wiring table changes |
 
 
 ### Development & Deployment process
