@@ -8,5 +8,4 @@ When asked | Zoom | Apply liveview period fix | [#3570](https://github.com/ISISC
 When asked | Larmor | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
 Beam off day | Iris Setup | Get setup machine installed and working |  | 
 Shutdown / beam off day | Riken FE| Change messages in banner | [#3615](https://github.com/ISISComputingGroup/IBEX/issues/3615) | Tom |
-28/09/2018 10am | Polaris | Set up thermoelectric cell | [#3625](https://github.com/ISISComputingGroup/IBEX/issues/3625) | Tom |
 Shutdown / beam off day | ZOOM | Add startdate to exp_data.experiment_teams table | [#1765](https://github.com/ISISComputingGroup/IBEX/issues/1765) | |
