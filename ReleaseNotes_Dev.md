@@ -18,6 +18,7 @@
 | [#3545](https://github.com/ISISComputingGroup/IBEX/issues/3545) | Minor | Add TOF v Pixel liveview |
 | [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
+| [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Minor | Correct Group/Block ordering on Instrument Status web frontend |
 
 Change Types: 
 
