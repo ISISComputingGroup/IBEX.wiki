@@ -56,6 +56,8 @@ NIMROD uses two types of water bath, both Julabo models: FP-50 and [FP-52](http:
 See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
 NIMROD uses the FP-52 model of Julabo most frequently (used in conjunction with the [Sample Changer](#noteSampleChanger)).  Sometimes NIMROD uses water as the coolant/heating medium; sometimes it uses oil or glycol as the coolant/heating medium (Julabo/Presto A40 device).
 
+According to the [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) page, NIMROD uses WB21 (which is a Julabo FB52-SL).  This contradicts the above information.  The contradiction needs to be resolved.   The [Julabo Commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet indicates that WB21 is configured to use the "small" Julabo command set.
+
 <a name="noteOerlikon"></a>
 ##### Note: Oerlikon  #####
 Oerlikon Centre-One pressure gauges appear to obsolete. A manual may be available.
