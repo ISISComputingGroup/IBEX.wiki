@@ -19,7 +19,7 @@
 | [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Minor | Correct Group/Block ordering on Instrument Status web frontend |
-| [#2658](https://github.com/ISISComputingGroup/IBEX/issues/2658) | Minor | Warn user that the DAE is in simulation mode  |
+| [#2658](https://github.com/ISISComputingGroup/IBEX/issues/2658) | Minor | Warnings messages created to notify that DAE is in simulation mode  |
 
 Change Types: 
 
