@@ -9,4 +9,4 @@ When asked | Larmor | Apply liveview period fix | [#3570](https://github.com/ISI
 Beam off day | Iris Setup | Get setup machine installed and working |  | 
 Shutdown | Riken FE| Change messages in banner | [#3615](https://github.com/ISISComputingGroup/IBEX/issues/3615) | Tom |
 Shutdown | ZOOM | Add startdate to exp_data.experiment_teams table | [#1765](https://github.com/ISISComputingGroup/IBEX/issues/1765) | |
-(https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
+Shutdown | ALL | Check IBEX boot script shortcut present in Start Menu | [#3661](https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
