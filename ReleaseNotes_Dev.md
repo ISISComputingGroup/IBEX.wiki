@@ -19,6 +19,9 @@
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Minor | Correct Group/Block ordering on Instrument Status web frontend |
 | [#2658](https://github.com/ISISComputingGroup/IBEX/issues/2658) | Minor | Warnings messages created to notify that DAE is in simulation mode  |
+| [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
+| [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
+| [#3524](https://github.com/ISISComputingGroup/IBEX/issues/3524) | Minor | Can set instrument prefix to non-local instrument on MK3 Chopper OPI |
 
 Change Types: 
 
