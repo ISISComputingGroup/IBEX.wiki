@@ -11,7 +11,6 @@
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor | Added IOC to display Status of the Kicker PSU |
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometery server to IBEX |
-| [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
 | [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licencing information |
@@ -74,6 +73,7 @@ Changes made for a particular instrument
 | [#3504](https://github.com/ISISComputingGroup/IBEX/issues/3504) | Patch |Total uAh is incorrect on run information panel |
 | [#3554](https://github.com/ISISComputingGroup/IBEX/issues/3554) | Patch | Fixed bug where block window would judder if at the wrong size |
 | [#3515](https://github.com/ISISComputingGroup/IBEX/issues/3515) | Patch | Added OPI duplicate key test and removed exisiting duplicates |
+| [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 
 ### Interfaces
 
