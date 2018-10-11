@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the IBEX control system on NIMROD.
 ## Background & Timeline ##
-NIMROD is a diffractometer instrument at ISIS, on TS1. The [NIMROD](https://www.isis.stfc.ac.uk/Pages/NIMROD.aspx) web page describes the background to the instrument.
+NIMROD is a diffractometer instrument at ISIS, on TS2. The [NIMROD](https://www.isis.stfc.ac.uk/Pages/NIMROD.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 NIMROD will migrate from the SECI control system to the IBEX control system in MMMMMM YYYY.
@@ -34,11 +34,11 @@ NIMROD has no choppers.
 
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
-NIMROD has a single set of jaws controlled by Galils?
+NIMROD has a 6 sets of 4-blade jaws controlled by Galils
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-The vacuum pressure on NIMROD is the pressure in the NIMROD tank/chamber itself.  NIMROD only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.
+The vacuum pressure on NIMROD is the pressure in the NIMROD tank/chamber itself.  NIMROD only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  Scientists also monitor the pressure of the guide, also using a TPG300.
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 <a name="noteVacuumPump"></a>
@@ -54,9 +54,11 @@ The [NIMROD sample changer] is a two-axis sample changer controlled by a Galil.
 ##### Note: Water Bath #####
 NIMROD uses two types of water bath, both Julabo models: FP-50 and [FP-52](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/NIMROD/NIMROD_Julabo_FP52.jpg).  
 See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
-NIMROD uses the FP-52 model of Julabo most frequently (used in conjunction with the [Sample Changer](#noteSampleChanger)).  Sometimes NIMROD uses water as the coolant/heating medium; sometimes it uses oil or glycol as the coolant/heating medium (Julabo/Presto A40 device).
+NIMROD uses the FP-52 model of Julabo most frequently (+90%), used in conjunction with the [Sample Changer](#noteSampleChanger).  Sometimes NIMROD uses water as the coolant/heating medium; sometimes it uses oil or glycol as the coolant/heating medium (Julabo/Presto A40 device).
 
 According to the [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) page, NIMROD uses WB21 (which is a Julabo FB52-SL).  This contradicts the above information.  The contradiction needs to be resolved.   The [Julabo Commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet indicates that WB21 is configured to use the "small" Julabo command set.
+
+NIMROD also uses oil bath OB-1 (Presto A40 oil bath) from time to time.
 
 <a name="noteOerlikon"></a>
 ##### Note: Oerlikon  #####
