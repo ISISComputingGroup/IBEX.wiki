@@ -21,6 +21,7 @@
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 | [#3524](https://github.com/ISISComputingGroup/IBEX/issues/3524) | Minor | Can set instrument prefix to non-local instrument on MK3 Chopper OPI |
 | [#3369](https://github.com/ISISComputingGroup/IBEX/issues/3369) | Minor | NICOS now displays the name of the script that is currently running. |
+| [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 
 Change Types: 
 
