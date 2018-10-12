@@ -19,7 +19,6 @@
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 | [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
-| [#3524](https://github.com/ISISComputingGroup/IBEX/issues/3524) | Minor | Can set instrument prefix to non-local instrument on MK3 Chopper OPI |
 | [#3369](https://github.com/ISISComputingGroup/IBEX/issues/3369) | Minor | NICOS now displays the name of the script that is currently running. |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#3656](https://github.com/ISISComputingGroup/IBEX/issues/3656) | Minor | Jaws motion is now more clearly highlighed on the Jaws/Jaws Manager views. |
@@ -64,6 +63,7 @@ Changes made for a particular instrument
 | ------ | ------| ------------- |
 | [#3468](https://github.com/ISISComputingGroup/IBEX/issues/3468) | Patch | Fix mclennan slow communications |
 | [#3463](https://github.com/ISISComputingGroup/IBEX/issues/3463) | Minor | Added vertical-only jaws OPI |
+| [#3524](https://github.com/ISISComputingGroup/IBEX/issues/3524) | Minor | Can set instrument prefix to non-local instrument on MK3 Chopper OPI |
 
 
 ###  IBEX Client
