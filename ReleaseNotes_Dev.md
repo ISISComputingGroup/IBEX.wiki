@@ -17,7 +17,6 @@
 | [#3545](https://github.com/ISISComputingGroup/IBEX/issues/3545) | Minor | Add TOF v Pixel liveview |
 | [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
-| [#2658](https://github.com/ISISComputingGroup/IBEX/issues/2658) | Minor | Warnings messages created to notify that DAE is in simulation mode  |
 | [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 | [#3524](https://github.com/ISISComputingGroup/IBEX/issues/3524) | Minor | Can set instrument prefix to non-local instrument on MK3 Chopper OPI |
@@ -94,6 +93,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#2658](https://github.com/ISISComputingGroup/IBEX/issues/2658) | Minor | Warning message on `g.begin()` if DAE is in simulation mode  |
 
 ### IBEX Server
 
