@@ -99,6 +99,8 @@ Medium resolution CCD Imaging Camera.  The camera is being manufactured by UC(Be
 High resolution CCD Imaging Camera.  The camera is being manufactured by CNR (University of Messina). Camera is being manufactured by CNR. Control of Andor i334T is via USB 2.0 connector. Camera will have its own control PC. See [IMAT Camera Autofocussing System​](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/RevSciInstrum_84_093701_IMAT%20Camera.pdf) for more details.<br>
 Focussing of camera is performed using a 1 x linear motor, controlled by Newport. See [IMAT Camera Autofocussing System​](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/RevSciInstrum_84_093701_IMAT%20Camera.pdf)​ for more details.  2 x motors to control mirror tilt.  Further details in the ​[camera handbook](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_CCD_camera_handbook.pdf) and [​camera electronics](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/IMAT/IMAT_CCD_camera_electronics_handbook.pdf) handbook.
 
+This camera has its own control PC that runs the IOCs. The hostname can be found in the `globals.txt`.
+
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 12+ racks for 20K detector elements.
