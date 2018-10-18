@@ -80,7 +80,7 @@ OSIRIS has the following devices under motion control:
 1. Beryllium Filter
    * single axis, "IN/OUT" device moving between two setpoints.
 1. Sample Changer
-   * **N.B.**  For the avoidance of doubt: OSIRIS does not currently (September 2018) have a sample changer.  There have been discussions about building one but, for the forseeable future, there is no sample changer.
+   * **N.B.**  For the avoidance of doubt: OSIRIS does not currently (September 2018) have a sample changer.  There have been discussions about building one but, for the foreseeable future, there is no sample changer.
 
 
 ## OSIRIS SECI Configs ##
