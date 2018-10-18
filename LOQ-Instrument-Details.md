@@ -99,7 +99,7 @@ LOQ routinely uses 2 Julabo Water Baths. Both are Model FP-51's. In an emergency
 
 <a name="noteJulaboValve"></a>
 ##### Note: Julabo Valve #####
-**There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostatting the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**<br>
+**There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostating the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**<br>
 A similar device could also be used on SANS2D, so a driver for the Julabo Valve will be valuable elsewhere.
 
 <a name="noteSampleChanger"></a>
