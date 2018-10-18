@@ -120,7 +120,7 @@ Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same i
 ##### Note: Oxford Instruments #####
 
 1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
-1. Support for Mercury Temeperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
+1. Support for Mercury Temperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
 
 <a name="noteLinkam"></a>
 ##### Note: Linkam #####
