@@ -70,7 +70,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
-OFFSPEC uses Julabo water baths & re-circualting coolers
+OFFSPEC uses Julabo water baths & re-circulating coolers
 1. [Julabo FL1703](https://www.julabo.com/en/products/recirculating-coolers/fl1703-recirculating-cooler)
 1. [Julabo FL300](https://www.julabo.com/en/products/recirculating-coolers/fl300-recirculating-cooler)
 1. Julabo Water Bath (which models?)
