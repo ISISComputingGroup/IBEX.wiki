@@ -97,7 +97,7 @@
 | [#3136](https://github.com/ISISComputingGroup/IBEX/issues/3136) | Patch | E4: Made the plots in the Instron Stress Rig more user friendly. |
 | [#2230](https://github.com/ISISComputingGroup/IBEX/issues/2230) | Minor | Added detector live view to the GUI. |
 | [#3333](https://github.com/ISISComputingGroup/IBEX/issues/3333) | Patch | E4 - Fixed the HV CAEN OPI. |
-| [#3339](https://github.com/ISISComputingGroup/IBEX/issues/3339) | Minor | Use E4 as the main branch of the user interface. Listed as "minor" becuase there aren't any backwards-incompatible changes. For detailed discussion about what this means, see https://github.com/ISISComputingGroup/ibex_user_manual/wiki/eclipse_4_changes.ppt |
+| [#3339](https://github.com/ISISComputingGroup/IBEX/issues/3339) | Minor | Use E4 as the main branch of the user interface. Listed as "minor" because there aren't any backwards-incompatible changes. For detailed discussion about what this means, see https://github.com/ISISComputingGroup/ibex_user_manual/wiki/eclipse_4_changes.ppt |
 | [#3338](https://github.com/ISISComputingGroup/IBEX/issues/3338) | Patch | Perspectives can be hidden using Eclipse preferences store. |
 | [#3395](https://github.com/ISISComputingGroup/IBEX/issues/3395) | Patch | Changed NICOS Scripting perspective name to Script server, and gave it a new icon. |
 | [#3058](https://github.com/ISISComputingGroup/IBEX/issues/3058) | Major | Matplotlib windows are now served in the IBEX gui. Scripts that use standard matplotlib plotting commands will be unaffected, but scripts that depend on matplotlib implementation details may no longer work. Additionally, the syntax to add a spectrum to an existing spectrum plot has changed. |
