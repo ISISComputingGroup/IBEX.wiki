@@ -110,12 +110,12 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 WISH has the following specialist panels/systems:
 1. Rotating CCR (PM600)
 1. GEM Beamline Jaws (PM341)
-   * check existing VI on WISH (GEM has been upgraded since orginal system was written)
+   * check existing VI on WISH (GEM has been upgraded since original system was written)
    * PM341 is a McLennan model
 1. GEM Jaws (Linmot)
-   * check existing VI on WISH (GEM has been upgraded since orginal system was written)
+   * check existing VI on WISH (GEM has been upgraded since original system was written)
 1. GEM ORC
-   * check existing VI on WISH (GEM has been upgraded since orginal system was written)
+   * check existing VI on WISH (GEM has been upgraded since original system was written)
    * See also [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) and [#2808](https://github.com/ISISComputingGroup/IBEX/issues/2808)
 1. MAPS CCR (PM600)
 1. PEARL Pressure Transducer
