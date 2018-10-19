@@ -11,5 +11,5 @@ Shutdown | Riken FE| Change messages in banner | [#3615](https://github.com/ISIS
 Shutdown | ZOOM | Add startdate to exp_data.experiment_teams table | [#1765](https://github.com/ISISComputingGroup/IBEX/issues/1765) | |
 Shutdown | ALL | Check IBEX boot script shortcut present in Start Menu | [#3661](https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
 Shutdown | ALL | Update JSON_Bourne on web server | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Thomas |
-Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | |
+Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
 15/10/2018 | HRPD | Setup McLenan rotation stage |  [#3664](https://github.com/ISISComputingGroup/IBEX/issues/3664) | John |
