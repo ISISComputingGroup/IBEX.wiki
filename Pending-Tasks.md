@@ -12,5 +12,5 @@ Shutdown | ZOOM | Add startdate to exp_data.experiment_teams table | [#1765](htt
 Shutdown | ALL | Check IBEX boot script shortcut present in Start Menu | [#3661](https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
 Shutdown | ALL | Update JSON_Bourne on web server | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Thomas |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
-15/10/2018 | HRPD | Setup McLenan rotation stage |  [#3664](https://github.com/ISISComputingGroup/IBEX/issues/3664) | John |
 Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISComputingGroup/IBEX/issues/3552) |  |
+Shutdown | MERLIN | Trim MySQL database |  [Follow instructions here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Database-Troubleshooting#reducing-database-disc-space) |  |
