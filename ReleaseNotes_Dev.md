@@ -23,6 +23,7 @@
 | [#3656](https://github.com/ISISComputingGroup/IBEX/issues/3656) | Minor | Jaws motion is now more clearly highlighted on the Jaws/Jaws Manager views. |
 | [#3550](https://github.com/ISISComputingGroup/IBEX/issues/3550) | Minor | MK3 Chopper OPI now provides clearer indication of local/remote modes |
 | [#3641](https://github.com/ISISComputingGroup/IBEX/issues/3641) | Minor | Danfysik new Choice Button power toggle |
+| [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 
 Change Types: 
 
