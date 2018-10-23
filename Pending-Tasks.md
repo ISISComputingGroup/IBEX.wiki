@@ -14,3 +14,4 @@ Shutdown | ALL | Update JSON_Bourne on web server | [#2777](https://github.com/I
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
 Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISComputingGroup/IBEX/issues/3552) |  |
 Shutdown | MERLIN | Trim MySQL database |  [Follow instructions here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Database-Troubleshooting#reducing-database-disc-space) |  |
+Shutdown | MUSR | Update AnywhereUSB firmware & driver |  [#540](https://github.com/ISISComputingGroup/ControlsWork/issues/540) |  |
