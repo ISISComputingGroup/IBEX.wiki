@@ -55,6 +55,7 @@ Changes made for a particular instrument
 | Osiris | [#3460](https://github.com/ISISComputingGroup/IBEX/issues/3460) | Minor | Added support for the OSIRIS beryllium filter |
 | RIKENFE | [#3314](https://github.com/ISISComputingGroup/IBEX/issues/3314) | Minor | Update RIKENFE Power supplies to be the same as are working on the instrument |
 | Osiris | [#3629](https://github.com/ISISComputingGroup/IBEX/issues/3629) | Minor | OSIRIS: Be filter motor set points and Lakeshore IOC |
+| Gem / Polaris | [#3681](https://github.com/ISISComputingGroup/IBEX/issues/3681) | Minor | Update Induction furnace IOC to match hardware |
 
 ### Features
 
