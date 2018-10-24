@@ -55,7 +55,8 @@ Changes made for a particular instrument
 | RIKENFE | [#3314](https://github.com/ISISComputingGroup/IBEX/issues/3314) | Minor | Update RIKENFE Power supplies to be the same as are working on the instrument |
 | Osiris | [#3629](https://github.com/ISISComputingGroup/IBEX/issues/3629) | Minor | OSIRIS: Be filter motor set points and Lakeshore IOC |
 | Gem / Polaris | [#3681](https://github.com/ISISComputingGroup/IBEX/issues/3681) | Minor | Update Induction furnace IOC to match hardware |
-| [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU for MuonFE |
+|MuonFE | [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
+|INES| [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577)  | Minor | INES: Neutron Camera Positioner |
 
 ### Features
 
