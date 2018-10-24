@@ -24,6 +24,7 @@
 | [#3641](https://github.com/ISISComputingGroup/IBEX/issues/3641) | Minor | Danfysik new Choice Button power toggle |
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
+|[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
 
 Change Types: 
 
