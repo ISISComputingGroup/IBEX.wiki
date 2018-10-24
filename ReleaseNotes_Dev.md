@@ -25,6 +25,7 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
+|[#3628](https://github.com/ISISComputingGroup/IBEX/issues/3628) | Minor | Add Instrument updating dialogue box when DAE busy |
 
 Change Types: 
 
