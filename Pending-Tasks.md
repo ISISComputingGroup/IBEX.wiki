@@ -15,4 +15,4 @@ Shutdown | ALL (Including SECI) | Update the experiment details database | [#266
 Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISComputingGroup/IBEX/issues/3552) |  |
 Shutdown | MERLIN | Trim MySQL database |  [Follow instructions here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Database-Troubleshooting#reducing-database-disc-space) |  |
 Shutdown | MUSR | Update AnywhereUSB firmware & driver |  [#540](https://github.com/ISISComputingGroup/ControlsWork/issues/540) | Chris |
-Shutdown | ALL | MS Patch to fix process hang (those systems not yet done) |  [#546](https://github.com/ISISComputingGroup/ControlsWork/issues/546) | Chris/Team |
+Shutdown | ALL | MS Patch to fix process hang (those systems not yet done) |  [#3654](https://github.com/ISISComputingGroup/IBEX/issues/3654) [#546](https://github.com/ISISComputingGroup/ControlsWork/issues/546) | Chris/Team |
