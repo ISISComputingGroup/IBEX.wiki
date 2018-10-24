@@ -25,7 +25,7 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
-|[#3628](https://github.com/ISISComputingGroup/IBEX/issues/3628) | Minor | Add Instrument updating dialogue box when DAE busy |
+
 
 Change Types: 
 
@@ -89,6 +89,7 @@ Changes made for a particular instrument
 | [#3515](https://github.com/ISISComputingGroup/IBEX/issues/3515) | Patch | Added OPI duplicate key test and removed existing duplicates |
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 | [#3369](https://github.com/ISISComputingGroup/IBEX/issues/3369) | Minor | NICOS now displays the name of the script that is currently running. |
+|[#3628](https://github.com/ISISComputingGroup/IBEX/issues/3628) | Minor | Add Instrument updating dialogue box when DAE busy |
 
 ### Interfaces
 
