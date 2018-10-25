@@ -27,7 +27,7 @@
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
 |[#3631](https://github.com/ISISComputingGroup/IBEX/issues/3631) | Minor | Add ROI and configuration/settings to liveview |
 |[#3479](https://github.com/ISISComputingGroup/IBEX/issues/3479) | Minor | Add support for LOQ integrating detector card to liveview |
-
+|[#3696](https://github.com/ISISComputingGroup/IBEX/issues/3696) | Minor | TOSCA: Add support fourth Lakeshore 218 IOC |
 
 Change Types: 
 
