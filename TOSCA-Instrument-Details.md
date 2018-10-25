@@ -78,8 +78,7 @@ Document information about TOSCA SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-TOSCA_place_holder1.conf               | -                                                  | dd/mm/yyyy    | -        |
-TOSCA_place_holder2.conf               | -                                                  | dd/mm/yyyy    | -        |
+Standard + Rotation Stageonf               | -                                                  | 25/10/2018    | -        |
 
 ## TOSCA Genie Scripts ##
 Similarly, Document information about TOSCA SECI Genie scripts here.
