@@ -13,8 +13,6 @@
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometry server to IBEX |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licensing information |
-| [#3545](https://github.com/ISISComputingGroup/IBEX/issues/3545) | Minor | Add TOF v Pixel liveview |
-| [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 | [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
@@ -25,9 +23,6 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
-|[#3631](https://github.com/ISISComputingGroup/IBEX/issues/3631) | Minor | Add ROI and configuration/settings to liveview |
-|[#3479](https://github.com/ISISComputingGroup/IBEX/issues/3479) | Minor | Add support for LOQ integrating detector card to liveview |
-|[#3696](https://github.com/ISISComputingGroup/IBEX/issues/3696) | Minor | TOSCA: Add support fourth Lakeshore 218 IOC |
 
 Change Types: 
 
@@ -61,6 +56,8 @@ Changes made for a particular instrument
 | Gem / Polaris | [#3681](https://github.com/ISISComputingGroup/IBEX/issues/3681) | Minor | Update Induction furnace IOC to match hardware |
 |MuonFE | [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
 |INES| [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577)  | Minor | INES: Neutron Camera Positioner |
+|TOSCA |[#3696](https://github.com/ISISComputingGroup/IBEX/issues/3696) | Minor | TOSCA: Add support fourth Lakeshore 218 IOC |
+|LOQ |[#3479](https://github.com/ISISComputingGroup/IBEX/issues/3479) | Minor | Add support for LOQ integrating detector card to liveview |
 
 ### Features
 
@@ -92,6 +89,9 @@ Changes made for a particular instrument
 | [#3427](https://github.com/ISISComputingGroup/IBEX/issues/3427) | Minor | Add XY Profile option for Detector Live View |
 | [#3369](https://github.com/ISISComputingGroup/IBEX/issues/3369) | Minor | NICOS now displays the name of the script that is currently running. |
 |[#3628](https://github.com/ISISComputingGroup/IBEX/issues/3628) | Minor | Add Instrument updating dialogue box when DAE busy |
+|[#3631](https://github.com/ISISComputingGroup/IBEX/issues/3631) | Minor | Add ROI and configuration/settings to liveview |
+| [#3545](https://github.com/ISISComputingGroup/IBEX/issues/3545) | Minor | Add TOF v Pixel liveview |
+| [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
 
 ### Interfaces
 
