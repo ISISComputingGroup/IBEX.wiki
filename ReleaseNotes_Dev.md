@@ -37,6 +37,27 @@ Change Types:
 
 - Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
 
+Liveview has been substantially enhanced, but now some settings are in different places and it will need to be reconfigured. It is currently only used on ZOOM and LARMOR and the following settings need applying:  
+```
+LARMOR
+
+x pixels:   512
+y pixels:     80
+starting spectrum:   11
+spec mode : event
+data mode: tofsummed
+rotation:     Rot270Mirror
+
+ZOOM
+
+x pixels:   512
+y pixels:     192
+starting spectrum:   9 
+spec mode: event
+data mode: tofsummed
+rotation:     Rot180
+```
+
 ### All instruments
 
 - Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
