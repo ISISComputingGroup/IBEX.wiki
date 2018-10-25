@@ -23,6 +23,7 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
+|[#3697](https://github.com/ISISComputingGroup/IBEX/issues/3697) | Patch | Fix a bug causing macros to be set incorrectly when copying synoptic components |
 
 Change Types: 
 
