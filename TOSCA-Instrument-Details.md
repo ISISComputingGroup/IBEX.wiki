@@ -78,7 +78,7 @@ Document information about TOSCA SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-Standard + Rotation Stageonf               | -                                                  | 25/10/2018    | -        |
+Standard + Rotation Stage.conf               | -                                                  | 25/10/2018    | -        |
 
 ## TOSCA Genie Scripts ##
 Similarly, Document information about TOSCA SECI Genie scripts here.
