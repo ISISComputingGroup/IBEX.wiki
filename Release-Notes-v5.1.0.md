@@ -12,12 +12,12 @@ Changes made for a particular instrument
 | Tosca | [#3455](https://github.com/ISISComputingGroup/IBEX/issues/3455) | Minor | Add support for Tosca sample positioner |
 | Gem / Polaris | [#3296](https://github.com/ISISComputingGroup/IBEX/issues/3296) + [#3681](https://github.com/ISISComputingGroup/IBEX/issues/3681) | Minor | Added Induction furnace IOC |
 | Osiris | [#3460](https://github.com/ISISComputingGroup/IBEX/issues/3460) | Minor | Added support for the OSIRIS beryllium filter |
-| RIKENFE | [#3314](https://github.com/ISISComputingGroup/IBEX/issues/3314) | Minor | Update RIKENFE Power supplies to be the same as are working on the instrument |
+| Rikenfe | [#3314](https://github.com/ISISComputingGroup/IBEX/issues/3314) | Minor | Update RIKENFE Power supplies to be the same as are working on the instrument |
 | Osiris | [#3629](https://github.com/ISISComputingGroup/IBEX/issues/3629) | Minor | OSIRIS: Be filter motor set points and Lakeshore IOC |
-|MuonFE | [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
-|INES| [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577)  | Minor | INES: Neutron Camera Positioner |
-|TOSCA |[#3696](https://github.com/ISISComputingGroup/IBEX/issues/3696) | Minor | TOSCA: Add support fourth Lakeshore 218 IOC |
-|LOQ |[#3479](https://github.com/ISISComputingGroup/IBEX/issues/3479) | Minor | Add support for LOQ integrating detector card to liveview |
+| Muonfe | [#3408](https://github.com/ISISComputingGroup/IBEX/issues/3408) | Minor | Added IOC to display Status of the Separator PSU |
+| Ines | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577)  | Minor | INES: Neutron Camera Positioner |
+| Tosca |[#3696](https://github.com/ISISComputingGroup/IBEX/issues/3696) | Minor | TOSCA: Add support fourth Lakeshore 218 IOC |
+| Loq |[#3479](https://github.com/ISISComputingGroup/IBEX/issues/3479) | Minor | Add support for LOQ integrating detector card to liveview |
 
 ### Features
 
