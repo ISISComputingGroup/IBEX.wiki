@@ -17,3 +17,4 @@ Shutdown | MERLIN | Trim MySQL database |  [Follow instructions here](https://gi
 Shutdown | MUSR | Update AnywhereUSB firmware & driver |  [#540](https://github.com/ISISComputingGroup/ControlsWork/issues/540) | Chris |
 Shutdown | ALL | MS Patch to fix process hang (those systems not yet done) | [#3654](https://github.com/ISISComputingGroup/IBEX/issues/3654) [#546](https://github.com/ISISComputingGroup/ControlsWork/issues/546) | Chris/Team |
 Shutdown | Archive | Fix network adaptor on R80 instrument Hyper-V replica server | [#545](https://github.com/ISISComputingGroup/ControlsWork/issues/546) | Chris |
+Shutdown | ARGUS | Move ARGUS control machine from 4-8GB (when patching) somehow missed earlier| [#310](https://github.com/ISISComputingGroup/ControlsWork/issues/310) | Chris |
