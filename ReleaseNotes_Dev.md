@@ -23,7 +23,6 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
-|[#3697](https://github.com/ISISComputingGroup/IBEX/issues/3697) | Patch | Fix a bug causing macros to be set incorrectly when copying synoptic components |
 |[#3677](https://github.com/ISISComputingGroup/IBEX/issues/3677) | Minor | Allow scrolling of macros and PVs within IOC view for IOCs in a component when remote |
 
 Change Types: 
@@ -114,6 +113,7 @@ Changes made for a particular instrument
 |[#3631](https://github.com/ISISComputingGroup/IBEX/issues/3631) | Minor | Add ROI and configuration/settings to liveview |
 | [#3545](https://github.com/ISISComputingGroup/IBEX/issues/3545) | Minor | Add TOF v Pixel liveview |
 | [#3630](https://github.com/ISISComputingGroup/IBEX/issues/3630) | Minor | Add area detector stats plugin for liveview |
+|[#3697](https://github.com/ISISComputingGroup/IBEX/issues/3697) | Patch | Fix a bug causing macros to be set incorrectly when copying synoptic components |
 
 ### Interfaces
 
