@@ -1,6 +1,6 @@
 # Release notes v5.1.0
 
-This is a minor release and will only have been deployed to certain instruments.
+This is a minor release and will only be deployed to certain instruments.
 
 Please see [release notes for version 5.0.0](https://github.com/ISISComputingGroup/IBEX/wiki/Release-Notes-v5.0.0) for the latest major changes.
 
