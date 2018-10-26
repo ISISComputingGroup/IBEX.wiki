@@ -44,7 +44,7 @@ There are no jaws on TOSCA.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
-TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063). The vacuum system is currently control separately to the control system.
+TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063). The vacuum system is currently operated separately.
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
