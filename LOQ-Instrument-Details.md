@@ -78,7 +78,7 @@ LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertica
 (VI references : 1. C:\LabVIEW Modules\DAE\DAE Detector Check.vi 2. C:\LabVIEW Modules\Instruments\LOQ\LOQ Detector Protect\LOQ Detector Protect.llb\LOQ - Detector Protect - Front Panel.vi)
 
 <a name="noteOmega"></a>
-~##### Note: Omega #####~
+##### ~Note: Omega~ #####
 ~[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet. It is attached to the rear of the ORDELA detector.~
 
 <a name="noteOmegaPAC"></a>
