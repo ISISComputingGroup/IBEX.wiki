@@ -20,7 +20,8 @@ ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#noteGalil)
 ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
 NI | ??? | Fieldpoint | Ethernet | | [see Ordela Detector note](#noteOrdelaDetector)
-Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
+~Omega~ | ~iBTHX~ | ~Transmitter~ | ~Ethernet~ | | ~[see Omega note](#noteOmega)~
+Omega | PAC | Intelligent Controller | ModBus | | [see Omega PAC note](#noteOmegaPAC)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
@@ -77,10 +78,12 @@ LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertica
 (VI references : 1. C:\LabVIEW Modules\DAE\DAE Detector Check.vi 2. C:\LabVIEW Modules\Instruments\LOQ\LOQ Detector Protect\LOQ Detector Protect.llb\LOQ - Detector Protect - Front Panel.vi)
 
 <a name="noteOmega"></a>
-##### Note: Omega #####
-[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet. It is attached to the rear of the ORDELA detector.
+~##### Note: Omega #####~
+~[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet. It is attached to the rear of the ORDELA detector.~
 
-It is proposed that this device be replaced by a Eurotherm nanoDAC device.  A nanoDAC device is also used on ZOOM (see [#1843](https://github.com/ISISComputingGroup/IBEX/issues/1843)).
+<a name="noteOmegaPAC"></a>
+##### Note: Omega PAC #####
+The OMEGA™ iBTHX (see above) is not reliable.  It has been decided to replace it with a [OMEGA™ PAC Controller](https://www.omega.co.uk/pptst/OME-WISE-7000_SERIES.html) device to monitor and record temperature.
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
