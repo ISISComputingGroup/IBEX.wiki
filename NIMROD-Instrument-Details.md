@@ -70,6 +70,8 @@ The [MKS PDR2000A](http://www.mksinst.com/product/Product.aspx?ProductID=175) pr
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS%20Instruments) for a variety of MKS devices (although there is a driver for a PDR4000 pressure transducer, there does not appear to be one for a PDR2000).
 
+**Note:** Please refer to ticket [#3962](https://github.com/ISISComputingGroup/IBEX/issues/3692) when implementing support for the PDR2000 on NIMROD.
+
 ## NIMROD SECI Configs ##
 Document information about NIMROD SECI configs here.
 
