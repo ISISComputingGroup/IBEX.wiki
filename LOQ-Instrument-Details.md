@@ -14,42 +14,42 @@ For a _minimally functional instrument_:
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | n/a | LiveView | | | [see Live View note](#noteLiveView)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#noteGalil)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | n/a | LiveView | | | [see Live View note](#note-live-view)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-choppers)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS] | [see Galil note](#note-galil)
 ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
-NI | ??? | Fieldpoint | Ethernet | | [see Ordela Detector note](#noteOrdelaDetector)
+NI | ??? | Fieldpoint | Ethernet | | [see Ordela Detector note](#note-ordela-detector)
 ~Omega~ | ~iBTHX~ | ~Transmitter~ | ~Ethernet~ | | ~[see Omega note](#noteOmega)~
-Omega | PAC | Intelligent Controller | ModBus | | [see Omega PAC note](#noteOmegaPAC)
+Omega | PAC | Intelligent Controller | ModBus | | [see Omega PAC note](#note-omega-pac)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Julabo | FP-51 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#noteJulaboValve)
-ISIS | LOQ | Sample Changer |  | | [see Sample Changer note](#noteSampleChanger)
-ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer Scan note](#noteSampleChangerScan)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm note](#note-eurotherm)
+Julabo | FP-51 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
+ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#note-julabo-vValve)
+ISIS | LOQ | Sample Changer |  | | [see Sample Changer note](#note-sample-changer)
+ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer Scan note](#note-sample-changer-scan)
 
 There is then a wide range of alternative sample environment used on a much less frequent basis, listed below in (approximate) decreasing order of importance: 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-CNR-ISIS | n/a | DLS | RS232 & Ethernet | | [see DLS note](#noteDLS) - commissioning soon
-Thar | ISIS | Pressure Cell | | | [see Pressure Cell note](#notePressureCell)
-Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
-Physica| MCR-501 | Rheometer | | | [see Rheometer note](#noteRheometer)
-ISIS | RAL | V/Nb Furnace | | | [see Furnace note](#noteFurnace)
-ISIS | RAL | Muon Optical Furnace | | | [see Furnace note](#noteFurnace)
-ISIS | | CCR | | | [see Cryo note](#noteCryo)
-ISIS | | Orange Cryostat | | | [see Cryo note](#noteCryo)
-ISIS | LOQ | Couette Cell | | | [see Couette Cell note](#noteCouetteCell)
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
+CNR-ISIS | n/a | DLS | RS232 & Ethernet | | [see DLS note](#note-dls) - commissioning soon
+Thar | ISIS | Pressure Cell | | | [see Pressure Cell note](#note-pressure-cell)
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#note-danfysik)
+Physica| MCR-501 | Rheometer | | | [see Rheometer note](#note-rheometer)
+ISIS | RAL | V/Nb Furnace | | | [see Furnace note](#note-furnace)
+ISIS | RAL | Muon Optical Furnace | | | [see Furnace note](#note-furnace)
+ISIS | | CCR | | | [see Cryo note](#note-cryo)
+ISIS | | Orange Cryostat | | | [see Cryo note](#note-cryo)
+ISIS | LOQ | Couette Cell | | | [see Couette Cell note](#note-couette-cell)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
 Unilever| | Extensional-Flow Cell | | |
-ISIS | LOQ | T-Jump Cell | | | [see T-Jump Cell note](#noteTJumpCell)
-Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
+ISIS | LOQ | T-Jump Cell | | | [see T-Jump Cell note](#note-t-jump-cell)
+Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-keithley)
 Biologic| ??? | Stop-Flow Cell | | |
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Huber| SMC 9000 | Motion Controller | Ethernet |  | [see Huber note](#noteHuber)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
+Huber| SMC 9000 | Motion Controller | Ethernet |  | [see Huber note](#note-huber)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
