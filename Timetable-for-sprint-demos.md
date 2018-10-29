@@ -51,16 +51,16 @@ Items to discuss at a sprint review meeting
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
-ENGIN-X/IMAT/HRPD          | John, Rory, Gareth    | 28 June 2018 11:00
-GEM/POLARIS/SANDALS        | Dom, Tom              | 6 July 2018 14:00
+ENGIN-X/IMAT/HRPD          |                       | 
+GEM/POLARIS/SANDALS        |                       | 
 **Excitations**            |                       |
-MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
+MAPS/MERLIN/ALF            |                       | 
 **Large Scale Structures** |                       |
-LARMOR/ZOOM                | Freddie, Rory         | 9 July 2018 11:30
+LARMOR/ZOOM                |                       | 
 **Molecular Spectroscopy** |                       |
-IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
+IRIS/VESUVIO               |                       | 
 **Other**                  |                       |
-EMMA/MUONFE/RIKENFE        | John, Kathryn         | 18 July 2018 @ 15:00
+EMMA/MUONFE/RIKENFE        |                       | 
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
@@ -74,6 +74,22 @@ Sprint demos will:
 There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
 ## Previous sprints/releases
+
+### June/July 2018
+
+Instrument Scientists Team | IBEX Demo Team        | Date/Time
+-------------------------- | --------------------- | ---------------
+**Crystallography**        |                       |                
+ENGIN-X/IMAT/HRPD          | John, Rory, Gareth    | 28 June 2018 11:00
+GEM/POLARIS/SANDALS        | Dom, Tom              | 6 July 2018 14:00
+**Excitations**            |                       |
+MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
+**Large Scale Structures** |                       |
+LARMOR/ZOOM                | Freddie, Rory         | 9 July 2018 11:30
+**Molecular Spectroscopy** |                       |
+IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
+**Other**                  |                       |
+EMMA/MUONFE/RIKENFE        | John, Kathryn         | 18 July 2018 @ 15:00
 
 ### February 2018
 
