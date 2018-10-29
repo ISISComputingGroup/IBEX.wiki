@@ -2,8 +2,7 @@
 
 ## Enhancements since the last release
 
-None all in [release v5.1.0](https://github.com/ISISComputingGroup/IBEX/wiki/Release-Notes-v5.1
-.0)
+None all in [release v5.1.0](Release-Notes-v5.1.0)
 
 ## Timetable
 
