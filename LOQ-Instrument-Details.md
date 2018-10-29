@@ -22,8 +22,8 @@ ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDe
 NI | ??? | Fieldpoint | Ethernet | | [see Ordela Detector note](#noteOrdelaDetector)
 ~Omega~ | ~iBTHX~ | ~Transmitter~ | ~Ethernet~ | | ~[see Omega note](#noteOmega)~
 Omega | PAC | Intelligent Controller | ModBus | | [see Omega PAC note](#noteOmegaPAC)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
 Julabo | FP-51 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#noteJulaboValve)
