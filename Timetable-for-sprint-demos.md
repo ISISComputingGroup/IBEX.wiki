@@ -1,50 +1,9 @@
 # Demos for current sprint (ending February 2018)
 
-## Enhancements since last release
+## Enhancements since the last release
 
-Items to discuss at a sprint review meeting
-
-### Features
-
-- Tasks needed for shared python areas.
-
-### Devices
-
-- Oxford instruments 7.5T Magnet [ZOOM]
-- Gamry [IMAT]
-- Keithley 2700 [HIFI]
-- Couette cell [LARMOR]
-- Julabo improvements, setting sensor control on setpoint (external/internal)
-- Improve Motion Set Points (raise error on invalid setpoints, in position only when within tolerance of set point)
-- Ability to stop Beckhoff motor, parameters archived and autosaved, non-integer steps allowed [IMAT]
-- New homing modes for the McLennan, constant velocity move and zero
-- Add PID table to triton
-- Galil homing routines now use the same acceleration as normal moves
-- MK3Chopper communication reconnect (without memory leak)
-
-### UI
-
-- PyDev Console keeps history across sessions
-- Allow option to either add to existing plot or create a new plot when right clicking a block
-- E4 updates
-- Fix synoptic greyed out on startup bug
-- NICOS improvements, output in UI, start/stop/resume script, view queue
-- Added column sorting on most tables in the GUI.
-- TPG300 and JulaboFP50 OPI graphs update on heartbeat, updated TPG300 layout
-- Eurotherm OPI: Prevent autofocus on toggle ramp button
-- Display units in log plotter perspective.
-- Fix disconnected monitor blocks
-
-### Server
-
-- Improve spectra freeze, fixed the underlying ioc but still needs fixing in the GUI
-- Reduced logging for repeated messages on stream devices
-- Jaws reflect setting low level motor values in higher level
-
-### Genie Python 
-
-- Inform the user that load() may not be the function they were expecting
-
+None all in [release v5.1.0](https://github.com/ISISComputingGroup/IBEX/wiki/Release-Notes-v5.1
+.0)
 
 ## Timetable
 
