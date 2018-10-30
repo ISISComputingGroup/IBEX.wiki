@@ -16,7 +16,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 Huber|  | Sample Stack | Ethernet |  |  | [see Huber note](#note-huber)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum system)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
