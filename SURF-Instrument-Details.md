@@ -56,6 +56,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 ##### Note: Water Baths #####
 1. Julabo Water Bath (apparently the following Julabos: WB7, WB30 )
+   * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands is used by these water baths.
 1. [Grant Water Bath](http://www2.grantinstruments.com/) (apparently the following Grant water bath: WB27)
 1. Haake Water Bath (apparently the following Haake water bath: WB9)
    1. Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.
