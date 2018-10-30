@@ -79,6 +79,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 <a name="noteJulabo"></a>
 ##### Note: Julabo #####
 POLREF uses Julabo water baths
+1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 1. Julabo Water Bath (which models?)
 
 <a name="noteHaake"></a>
