@@ -54,10 +54,16 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SURF/SURF_Eurotherms.jpg) are used to control temperature.
 
 ##### Note: Julabo #####
-1. Julabo Water Bath (which models?)
+1. Julabo Water Bath (apparently the following Julabos: WB7, WB30 )
+1. See also (Water Baths list)[https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx)
 
 ##### Note: Grant Water Bath #####
-1. [Grant Water Bath](http://www2.grantinstruments.com/) (which model(s)?)
+1. [Grant Water Bath](http://www2.grantinstruments.com/) (apparently the following Grant water bath: WB27)
+1. See also (Water Baths list)[https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx)
+
+##### Note: Haake Water Bath #####
+1. [Haake Water Bath](http://www2.grantinstruments.com/) (apparently the following Haake water bath: WB9)
+1. See also (Water Baths list)[https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx)
 
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
