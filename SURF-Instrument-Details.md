@@ -10,98 +10,82 @@ The equipment listed below is used on SURF. Please add new information (e.g. new
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-choppers)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-Huber|  | Sample Stack | Ethernet |  |  | [see Huber note](#noteHuber)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
+Huber|  | Sample Stack | Ethernet |  |  | [see Huber note](#note-huber)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#noteJulabo)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#noteJulabo)
-Grant Instruments | ??? | Water Bath | RS-232 | | [see Grant Water Bath note](#noteGrantWaterBath)
-[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#noteKnauer)
-[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#noteKnauerHPLC)
-Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#noteHitachi)
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Keithley | 2410 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
-Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#noteKeyence)
-Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#noteNimaTrough)
-Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
-WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
-WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
+Grant Instruments | ??? | Water Bath | RS-232 | | [see Grant Water Bath note](#note-grant-water-bath)
+[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
+[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
+Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
+Keithley | 2410 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-keithley)
+Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#note-keyence)
+Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#note-nima-trough)
+Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
+WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
+WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 
-
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteChopper"></a>
 ##### Note: Choppers #####
 SURF has a Mk3 chopper.<br>
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about SURF jaws.
 
-<a name="noteHuber"></a>
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
 1. According to Huber's web-site, a Huber SMC9000 is a motion controller.  See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf)
    * However, in terms of SURF, Huber seems to refer to a sample stack.  Need to get to the bottom of this confusion.  I guess it is a Huber sample stack (how many axes?) controlled by a SMC 9000 controller.
+   * See also [#3502](https://github.com/ISISComputingGroup/IBEX/issues/3502)
 
-<a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SURF/SURF_Eurotherms.jpg) are used to control temperature.
 
-<a name="noteJulabo"></a>
 ##### Note: Julabo #####
 1. Julabo Water Bath (which models?)
 
-<a name="noteGrantWaterBath"></a>
 ##### Note: Grant Water Bath #####
 1. [Grant Water Bath](http://www2.grantinstruments.com/) (which model(s)?)
 
-<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
 1. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
    * see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
 
-<a name="noteHitachi"></a>
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
 
-<a name="noteKnauer"></a>
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
 
-<a name="noteKnauerHPLC"></a>
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
 
-<a name="noteKeithley"></a>
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
 1. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
 
-<a name="noteKeyence"></a>
 ##### Note: Keyence #####
 1. [Keyence Web-site](https://www.keyence.co.uk/index.jsp)
 1. The Keyence LK-G appears to be a laser positioning sensor (possibly superseded by a newer model).  Check the existing VI.
 
-<a name="noteNimaTrough"></a>
 ##### Note: Nima Trough #####
 Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
 **Note:** NIMA Technologies Ltd no longer seem to be in business (their domain name is up for sale).
 
-<a name="noteSyringePumps"></a>
 ##### Note: Syringe Pumps #####
 1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
