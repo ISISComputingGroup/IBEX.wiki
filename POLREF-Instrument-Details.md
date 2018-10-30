@@ -36,7 +36,7 @@ Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
-Scientific Magnetics | 17T Cryomag | Super conducting magnet | RS-232 | 3 Axis Super conducting magnet & VTI | see Scientific Magnetics note](#note-scientific-magnetics)
+Scientific Magnetics | 17T Cryomag | Super conducting magnet | RS-232 | 3 Axis Super conducting magnet & VTI | see [Scientific Magnetics note](#note-scientific-magnetics)
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 
 ##### Note: DAE #####
