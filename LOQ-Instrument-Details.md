@@ -26,7 +26,7 @@ ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-sys
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm note](#note-eurotherm)
 Julabo | FP-51 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
-ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#note-julabo-vValve)
+ISIS | n/a | Julabo Valve |  | | [see Water Bath note](#note-julabo-valve)
 ISIS | LOQ | Sample Changer |  | | [see Sample Changer note](#note-sample-changer)
 ISIS | LOQ | Sample Changer Scan |  | | [see Sample Changer Scan note](#note-sample-changer-scan)
 
