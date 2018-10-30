@@ -73,6 +73,7 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
+   * See also [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262)
 
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
