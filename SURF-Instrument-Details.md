@@ -18,9 +18,10 @@ Huber|  | Sample Stack | Ethernet |  |  | [see Huber note](#note-huber)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
-Grant Instruments | ??? | Water Bath | RS-232 | | [see Grant Water Bath note](#note-grant-water-bath)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#note-water-baths)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-water-baths)
+Grant Instruments | ??? | Water Bath | RS-232 | | [see Grant Water Bath note](#note-water-baths)
+Haake | N6 | Water Bath | RS-232 | | [see Haake note](#note-water-baths)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
 Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
@@ -58,7 +59,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 1. [Grant Water Bath](http://www2.grantinstruments.com/) (apparently the following Grant water bath: WB27)
 1. Haake Water Bath (apparently the following Haake water bath: WB9)
    1. Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.
-1. See also (Water Baths list)[https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx)
+1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
