@@ -11,37 +11,32 @@ The equipment listed below is used on OSIRIS. Please add new information (e.g. n
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | 
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Motion note](#noteMotion) | 
-[McLennan](http://www.mclennan.co.uk/) | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#notePfeiffer)
-Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | 7.5T Magnet | Superconducting Magnet | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Variox | (Blue) Cryostat | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-[LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
-Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-ISIS | CryoValve Controller | All models at ISIS | RS-232 | | [see CryoValve Controller note](#noteCryovalve)
+[McLennan](http://www.mclennan.co.uk/) | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
+[Pfeiffer](https://www.pfeiffer-vacuum.com/en/products/) | TPG 300 | ISIS Vacuum System | RS232 | #216 | [see Pfeiffer note](#note-pfeiffer)
+Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | 7.5T Magnet | Superconducting Magnet | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Variox | (Blue) Cryostat | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+[LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore)
+Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
+ISIS | CryoValve Controller | All models at ISIS | RS-232 | | [see CryoValve Controller note](#note-cryovalve-controller)
 
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
 
-<a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 Two controllers each with four active channels.
 1. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407)
 1. TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 1. Controls Rotating centre-stick, McLennan-Newport Rotation Stage
 1. Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
-<a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Dilution fridge: Triton.
    * See [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. 7.5T [Cryomagnet](https://www.isis.stfc.ac.uk/Pages/75T-Magnet.aspx) (aka the Teslatron)
@@ -49,22 +44,18 @@ Two controllers each with four active channels.
 1. [Variox Cryostat](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) (OXF-08)
    * See [#1389](https://github.com/ISISComputingGroup/IBEX/issues/1389), [#1390](https://github.com/ISISComputingGroup/IBEX/issues/1390), [#1391](https://github.com/ISISComputingGroup/IBEX/issues/1391)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 Used to control temperature of top-loading CCRs, Furnace, Orange Cryostat devices.
 OSIRIS has 3 Eurotherm devices, arranged in a single crate, as illustrated in the photograph of the [Eurotherm Crate](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_3x_Eurotherm.jpg).
 
-<a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 Three model 218 temperature controllers in total, each with 8 active channels.  Two monitor the temperature of the Analyser and one the beryllium filter.
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx).  The [3 LakeShore devices](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_3x_LakeShore_218.jpg), are mounted in the OSIRIS rack.
 
-<a name="noteNeocera"></a>
 ##### Note: Neocera #####
 1. [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 1. See also [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828)
 
-<a name="noteCryovalve"></a>
 ##### Note: CryoValve Controller #####
 1. Implemented on IRIS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405).  The [CryoValve Controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_CryoValve.jpg) sits on the OSIRIS rack.
 
