@@ -22,7 +22,7 @@ Oxford Instruments | Variox | (Blue) Cryostat | RS-232 | | [see Oxford Instrumen
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 [LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 218 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore)
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
-ISIS | CryoValve Controller | All models at ISIS | RS-232 | | [see CryoValve Controller note](#cryovalve-controller)
+ISIS | CryoValve Controller | All models at ISIS | RS-232 | | [see CryoValve Controller note](#note-cryovalve-controller)
 
 ##### Note: DAE #####
 Main Detector banks + 2-3 monitors.
@@ -60,10 +60,10 @@ Three model 218 temperature controllers in total, each with 8 active channels.  
 1. Implemented on IRIS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405).  The [CryoValve Controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_CryoValve.jpg) sits on the OSIRIS rack.
 
 ## OSIRIS Notes ##
+#### Specialist Panels/Systems ####
 OSIRIS has the following specialist panels/systems:
-#### CryoValve Controller ####
 1. IRIS CryoValve
-   * see [CryoValve Controller note](#noteCryovalve)
+   * see [CryoValve Controller note](#note-cryovalve-controller)
 
 #### Motion Control ####
 OSIRIS has the following devices under motion control:
