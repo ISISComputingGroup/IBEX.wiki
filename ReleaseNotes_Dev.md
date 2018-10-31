@@ -127,6 +127,7 @@ Change Types:
 
 what | version | where | last updated/checked
 ---- | ------- | ----- | --------------------
+`git` | 2.19.1-64 | system | -
 `MySQL` | 5.7.22 | system | 2018-06-01
 `MySQL connector/j` | 5.1.46 | gui databases plugin and EPICS\ISIS\IocLogServer | 2018-06-01
 `Java JRE` | 1.8.0 update 171 | system | 	2018-06-01
