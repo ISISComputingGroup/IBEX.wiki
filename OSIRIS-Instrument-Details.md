@@ -60,11 +60,12 @@ Three model 218 temperature controllers in total, each with 8 active channels.  
 1. Implemented on IRIS - see [#1405](https://github.com/ISISComputingGroup/IBEX/issues/1405).  The [CryoValve Controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_CryoValve.jpg) sits on the OSIRIS rack.
 
 ## OSIRIS Notes ##
+#### Specialist Panels ####
 OSIRIS has the following specialist panels/systems:
 1. IRIS CryoValve
    * see [CryoValve Controller note](#noteCryovalve)
 
-<a name="noteMotion"></a>
+#### Motion Control ####
 OSIRIS has the following devices under motion control:
 1. Jaws
    * 2-axis, North and South blades only.  I.e. only vertical gap and centre can be controlled.
