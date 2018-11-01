@@ -33,30 +33,10 @@ Change Types:
 
 ## Changes to make on specific instruments when releasing
 
-- Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
+### Do not add extra items to this list! Any new instructions must be part of the upgrade script (if they cannot be scripted, add a prompt into the upgrade script containing the instructions that someone needs to manually perform).
 
-- Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
-
-Liveview has been substantially enhanced, but now some settings are in different places and it will need to be reconfigured. It is currently only used on ZOOM and LARMOR and the following settings need applying:  
-```
-LARMOR
-
-x pixels:   512
-y pixels:     80
-starting spectrum:   11
-spec mode : event
-data mode: tofsummed
-rotation:     Rot270Mirror
-
-ZOOM
-
-x pixels:   512
-y pixels:     192
-starting spectrum:   9 
-spec mode: event
-data mode: tofsummed
-rotation:     Rot180
-```
+> - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
+> - Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
 
 ### All instruments
 
