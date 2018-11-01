@@ -4,7 +4,7 @@ This page collects information that will be useful for the implementation of the
 LET is a cold neutron multi-chopper spectrometer on TS2 at ISIS. The [LET](http://www.isis.stfc.ac.uk/instruments/let/let6414.html) web page describes the background to the instrument.
 
 ## Control System ##
-LET will migrate from the SECI control system to the IBEX control system - date TBD.
+It is proposed to migrate from the SECI control system to the IBEX control system in time for Cycle 2018/04.
 LET does currently use IBEX to control its SKF choppers (but that's all).
 
 ## LET Equipment ##
@@ -39,7 +39,9 @@ LET currently has 2 high-speed SKF choppers (same as IMAT).  These are currently
    * [MBScope](http://www.skf.com/uk/products/magnetic-systems/software-downloads/MBScope-Beamline-software.html) software for SKF magnetic bearing choppers.
 
 ##### Note: High-Speed Astrium Disk Chopper #####
-LET currently has 2 high-speed Astrium choppers.  These are due to be replaced by 2 new SKF choppers with 9-12 months (from September 2017).
+LET currently has 2 high-speed Astrium choppers.  ~These are due to be replaced by 2 new SKF choppers with 9-12 months (from September 2017).~  Latest news: The Astrium choppers will be replaced by SKG G5 choppers in early 2020.
+
+The Astrium choppers are currently controlled by 2 VMs running on NDHLET (one VM per chopper).  The VMs communicate with the choppers, via a MOXA, using a .NET connection.
 
 ##### Note: ISIS Disk Chopper #####
 LET currently has 1 Mk3 ISIS chopper.
@@ -48,7 +50,7 @@ LET currently has 1 Mk3 ISIS chopper.
 Apparently, LET has no jaws.
 
 ##### Note: Pfeiffer #####
-[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC (same PLC that controls the Fermi Chopper Lift).
+[Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.
 
 ##### Note: Oxford Instruments #####
 
