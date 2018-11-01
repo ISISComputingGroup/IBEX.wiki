@@ -52,25 +52,27 @@ Apparently, LET has no jaws.
 ##### Note: Pfeiffer #####
 [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.
 
-##### Note: Oxford Instruments #####
+##### Note: Eurotherm #####
+Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
+##### Note: Orange Cryostat #####
+Controlled via Eurotherm.
+
+##### Note: Oxford Instruments #####
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
-##### Note: Eurotherm #####
-Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
+##### Note: ISIS 9T Chopper Magnet #####
+[ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
 
 ##### Note: He3 Flipper #####
 1. In development.  Check with scientists & cryogenics team.
 
 ##### Note: ISIS High temperature furnace #####
 Controlled via Eurotherm.
-
-##### Note: ISIS 9T Chopper Magnet #####
-[ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
 
 ## LET Notes ##
 LET has the following specialist systems:
