@@ -6,7 +6,7 @@ These pages are used to document information about the IBEX project (formerly kn
 ## Contents ##
 1. [Project Vision](#tocVision)
 1. [Future Ideas](#tocFutureIdeas)
-1. [Instrument Migration Plan](#tocMigrationPlan)
+1. [Instrument Migration Plan](#instrument-migration-plan)
 1. [Instrument Network Summary](#tocNetworkSummary)
 1. [Instrument Information](#tocInstrumentInfo)
 1. [Releases](#tocReleases)
