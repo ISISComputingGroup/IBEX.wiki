@@ -14,7 +14,7 @@ GEM/POLARIS/SANDALS        |                       |
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            |                       | 
 **Large Scale Structures** |                       |
-LARMOR/ZOOM                |                       | 
+LARMOR/ZOOM                | Freddie               | 
 **Molecular Spectroscopy** |                       |
 IRIS/VESUVIO               |                       | 
 **Other**                  |                       |
