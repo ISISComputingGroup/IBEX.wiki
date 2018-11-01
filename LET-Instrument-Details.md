@@ -67,6 +67,7 @@ Controlled via Eurotherm.
 
 ##### Note: ISIS 9T Chopper Magnet #####
 [ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
+See also:[IBEX Support for 9T chopper magnet](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Cryogenics#9t-chopper-magnet).
 
 ##### Note: He3 Flipper #####
 1. In development.  Check with scientists & cryogenics team.
