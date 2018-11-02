@@ -20,7 +20,7 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
-|[#3677](https://github.com/ISISComputingGroup/IBEX/issues/3677) | Minor | Allow scrolling of macros and PVs within IOC view for IOCs in a component when remote |
+
 
 Change Types: 
 
@@ -65,6 +65,7 @@ Changes made for a particular instrument
 | [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licensing information |
 | [#3641](https://github.com/ISISComputingGroup/IBEX/issues/3641) | Minor | Danfysik has a new Choice Button power and polarity toggle |
 | [#3550](https://github.com/ISISComputingGroup/IBEX/issues/3550) | Minor | MK3 Chopper OPI now provides clearer indication of local/remote modes |
+|[#3677](https://github.com/ISISComputingGroup/IBEX/issues/3677) | Minor | Allow scrolling of macros and PVs within IOC view for IOCs in a component when remote |
 
 ### Interfaces
 
