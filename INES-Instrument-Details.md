@@ -95,7 +95,7 @@ INES has the following devices under motion control:
 1. Jaws
    1. The jaws are controlled by Galil controllers.
 1. Sample Changer
-   1. INES has a 4 position sample changer, controlled by a McLennan controller.
+   1. INES has a 4 position sample changer, controlled by a Galil controller.
 1. Transmission Monitor
    1. Transmission monitors on INES are fixed.
 1. Neutron Camera
