@@ -12,14 +12,12 @@
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor | Added IOC to display Status of the Kicker PSU |
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometry server to IBEX |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
-| [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licensing information |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 | [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#3656](https://github.com/ISISComputingGroup/IBEX/issues/3656) | Minor | Jaws motion is now more clearly highlighted on the Jaws/Jaws Manager views. |
 | [#3550](https://github.com/ISISComputingGroup/IBEX/issues/3550) | Minor | MK3 Chopper OPI now provides clearer indication of local/remote modes |
-| [#3641](https://github.com/ISISComputingGroup/IBEX/issues/3641) | Minor | Danfysik has a new Choice Button power and polarity toggle |
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
@@ -65,6 +63,8 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licensing information |
+| [#3641](https://github.com/ISISComputingGroup/IBEX/issues/3641) | Minor | Danfysik has a new Choice Button power and polarity toggle |
 
 ### Interfaces
 
