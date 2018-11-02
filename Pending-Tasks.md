@@ -13,5 +13,4 @@ Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISCo
 Shutdown | MUSR | Update AnywhereUSB firmware & driver |  [#540](https://github.com/ISISComputingGroup/ControlsWork/issues/540) | Chris |
 Shutdown | ALL | MS Patch to fix process hang (those systems not yet done) | [#3654](https://github.com/ISISComputingGroup/IBEX/issues/3654) [#546](https://github.com/ISISComputingGroup/ControlsWork/issues/546) | Chris/Team |
 Shutdown | ARGUS | Move ARGUS control machine from 4-8GB (when patching) somehow missed earlier| [#310](https://github.com/ISISComputingGroup/ControlsWork/issues/310) | Chris |
-Shutdown | LARMOR | Update archive array table | [#3701](https://github.com/ISISComputingGroup/IBEX/issues/3701)| | 
 Shutdown | Larmor | Reconfigure live view | [#3716](https://github.com/ISISComputingGroup/IBEX/issues/3716) | |
