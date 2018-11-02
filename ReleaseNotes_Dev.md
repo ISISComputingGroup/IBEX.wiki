@@ -17,7 +17,6 @@
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#3656](https://github.com/ISISComputingGroup/IBEX/issues/3656) | Minor | Jaws motion is now more clearly highlighted on the Jaws/Jaws Manager views. |
-| [#3550](https://github.com/ISISComputingGroup/IBEX/issues/3550) | Minor | MK3 Chopper OPI now provides clearer indication of local/remote modes |
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
@@ -65,6 +64,7 @@ Changes made for a particular instrument
 | ------ | ----  | ------------- |
 | [#3439](https://github.com/ISISComputingGroup/IBEX/issues/3439) | Minor | Replaced all IBEX GUI icons and icon licensing information |
 | [#3641](https://github.com/ISISComputingGroup/IBEX/issues/3641) | Minor | Danfysik has a new Choice Button power and polarity toggle |
+| [#3550](https://github.com/ISISComputingGroup/IBEX/issues/3550) | Minor | MK3 Chopper OPI now provides clearer indication of local/remote modes |
 
 ### Interfaces
 
