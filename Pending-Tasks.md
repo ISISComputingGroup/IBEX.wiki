@@ -4,7 +4,6 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Shutdown | Zoom | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
-When asked | Zoom | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
 When asked | Larmor | Apply liveview period fix | [#3570](https://github.com/ISISComputingGroup/IBEX/issues/3570) |
 When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) |
 Shutdown | ALL | Check IBEX boot script shortcut present in Start Menu | [#3661](https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
