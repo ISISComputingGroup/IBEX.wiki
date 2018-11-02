@@ -40,6 +40,8 @@ SANDALS has no choppers.<br>
 A T0 chopper _might_ be installed on SANDALS at some point in the distant future (but there are no definite plans, so for all practical purposes there are no choppers on SANDALS).<br>
 _**Note:**_ NIMROD does not have choppers either.
 
+**Note:** There is a proposal to fit a chopper to SANDALS in February 2020.  The chopper would be a SKF G5 chopper (as used on IMAT and LET - see also [#1907](https://github.com/ISISComputingGroup/IBEX/issues/1907).
+
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 SANDALS has a single set of jaws controlled by a [Parker controller](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANDALS/SANDALS_Parker_Controller.jpg), which is not currently controlled by SECI.  There is no requirement to support the Parker system in IBEX, although it would be very convenient if such a thing were possible.
