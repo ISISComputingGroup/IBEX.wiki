@@ -24,6 +24,7 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [IBEX status board](#tocIBEXStatus) 
 1. [Location of SE Equipment](#toSELoc)
 1. [[Script Generator|Script-Generator]]
+1. [Build Synoptics from modules](#tocSynoptics)
 
 
 <a name="tocEPICSreadonly"></a>
@@ -130,5 +131,11 @@ This is very much concept, and much refinement would be needed
 The idea would be to add some form of registration code to the st.cmd for each IOC that would verify which device was on the other end if at all possible (e.g. via serial numbers or IDs).
 There would then be a PV in an SE:IDN namespace which would mimic appropriate IN:NAME PVs - potentially where applicable (which is incredibly rare!) allowing write access to certain SE computers.
 This could also check for the connected device when starting the IOC, and inform SE/Computing that an instrument has tried starting an IOC for that piece of equipment, but it was missing, which would allow for requests to restart the IOC to be generated if the monitoring is vital (e.g. Helium Levels) - where and how this message would be sent is to be confirmed.
+
+<br>[Return to Contents](#tocContents)
+
+<a name="tocSynoptics"></a>
+## Provide ability to build synoptics from modules or components
+In essence, make the management of synoptics more like that of the configurations.  One advantage would be the ability to have a common "base" synoptic containing permanent beamline equipment, which could then be included in the synoptics specific to other configurations.  This would make editing and updating much simpler should anything change in the base synoptic.
 
 <br>[Return to Contents](#tocContents)
