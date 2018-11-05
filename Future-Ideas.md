@@ -136,6 +136,7 @@ This could also check for the connected device when starting the IOC, and inform
 
 <a name="tocSynoptics"></a>
 ## Provide ability to build synoptics from modules or components
-In essence, make the management of synoptics more like that of the configurations.  One advantage would be the ability to have a common "base" synoptic containing permanent beamline equipment, which could then be included in the synoptics specific to other configurations.  This would make editing and updating much simpler should anything change in the base synoptic.
+In essence, make the management of synoptics more like that of the configurations.  One advantage would be the ability to have a common "base" synoptic containing permanent beamline equipment, which could then be included in the synoptics specific to other configurations.  This would make editing and updating much simpler should anything change in the base synoptic.<br>
+One possibility might be to associate a _synoptic_ component with a _configuration_ component, so that when the overall configuration containing said component is loaded, the sub-section of the synoptic is automatically added to the overall synoptic.  e.g. when a Eurotherm component is loaded, the Eurotherm icon is added to the synoptic (but its position can still be altered to suit the instrument's layout).
 
 <br>[Return to Contents](#tocContents)
