@@ -23,7 +23,7 @@ Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-water-baths)
 Grant Instruments | ??? | Water Bath | RS-232 | | [see Grant Water Bath note](#note-water-baths)
 Haake | N6 | Water Bath | RS-232 | | [see Haake note](#note-water-baths)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
-[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
+[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc-pump)
 Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 Keithley | 2410 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-keithley)
@@ -74,8 +74,8 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
 
-##### Note: Knauer HPLC #####
-Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
+##### Note: Knauer HPLC Pump #####
+Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
    * See also [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262)
 
 ##### Note: Keithley #####
