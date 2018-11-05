@@ -73,9 +73,11 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
+   * See `C:\LabVIEW Modules\Drivers\Knauer Electric Valve Drive K-6\Documentation` for existing VI.
 
 ##### Note: Knauer HPLC Pump #####
 Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
+   * See `C:\LabVIEW Modules\Drivers\Knauer HPLC 1050\Documentation` for existing VI.
    * See also [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262)
 
 ##### Note: Keithley #####
@@ -84,7 +86,8 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
 
 ##### Note: Keyence #####
 1. [Keyence Web-site](https://www.keyence.co.uk/index.jsp)
-1. The Keyence LK-G appears to be a laser positioning sensor (possibly superseded by a newer model).  Check the existing VI.  
+1. The Keyence LK-G appears to be a laser positioning sensor (possibly superseded by a newer model).  Check the existing VI.
+   1. See `C:\LabVIEW Modules\Instruments\INTER\Keyence LK-G` for existing VI.
    1. Current models of [Keyence LK-G laser sensors](https://www.keyence.co.uk/products/measure/laser-1d/index.jsp)
 
 ##### Note: Nima Trough #####
@@ -121,8 +124,8 @@ Document information about SURF SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-SURF_place_holder1.conf              | -                                                  | dd/mm/yyyy    | -        |
-SURF_place_holder2.conf              | -                                                  | dd/mm/yyyy    | -        |
+SURF_place_holder1.conf                | -                                                  | dd/mm/yyyy    | -        |
+SURF_place_holder2.conf                | -                                                  | dd/mm/yyyy    | -        |
 
 ## SURF Genie Scripts ##
 Similarly, Document information about SURF SECI Genie scripts here.
