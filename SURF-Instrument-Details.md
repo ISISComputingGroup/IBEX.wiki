@@ -89,7 +89,7 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
 
 ##### Note: Nima Trough #####
 Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
-**Note:** NIMA Technologies Ltd no longer seem to be in business (their domain name is up for sale).
+**Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).
 
 ##### Note: Syringe Pumps #####
 1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
