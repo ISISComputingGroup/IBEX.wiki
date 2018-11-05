@@ -87,7 +87,7 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
 ##### Note: Keyence #####
 1. [Keyence Web-site](https://www.keyence.co.uk/index.jsp)
 1. The Keyence LK-G appears to be a laser positioning sensor (possibly superseded by a newer model).  Check the existing VI.
-   1. See `C:\LabVIEW Modules\Instruments\INTER\Keyence LK-G` for existing VI.
+   1. See `C:\LabVIEW Modules\Instruments\INTER\Keyence LK-G` for existing VI (yes, the same device is used on INTER).
    1. Current models of [Keyence LK-G laser sensors](https://www.keyence.co.uk/products/measure/laser-1d/index.jsp)
 
 ##### Note: Nima Trough #####
