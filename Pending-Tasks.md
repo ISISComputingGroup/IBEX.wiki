@@ -4,7 +4,7 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Shutdown | Zoom | Add the program back to the PGC galil so that it can be restarted | [#3522](https://github.com/ISISComputingGroup/IBEX/issues/3522) | Kathryn |
-When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) |
+When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Rory |
 Shutdown | ALL | Check IBEX boot script shortcut present in Start Menu | [#3661](https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
 Shutdown | ALL | Update JSON_Bourne on web server | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Thomas |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
