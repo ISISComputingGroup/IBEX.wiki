@@ -16,9 +16,9 @@ MAPS/MERLIN/ALF            |                       |
 **Large Scale Structures** |                       |
 LARMOR/ZOOM                | Freddie               | 
 **Molecular Spectroscopy** |                       |
-IRIS/VESUVIO               |                       | 
+IRIS/VESUVIO               | Rory                  | 
 **Other**                  |                       |
-EMMA/MUONFE/RIKENFE        |                       | 
+EMMA/MUONFE/RIKENFE        | Rory                      | 
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
