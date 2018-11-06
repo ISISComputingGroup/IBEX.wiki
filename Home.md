@@ -3,14 +3,14 @@ Welcome to the IBEX wiki!
 These pages are used to document information about the IBEX project (formerly known as the Instrument Control Project) at ISIS.  If you are looking for information about developing for or with IBEX, please consult the [IBEX Developer's Manual](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki).  If you are looking for the IBEX user manual or related end-user documentation, please consult the [IBEX User Manual](https://github.com/ISISComputingGroup/ibex_user_manual/wiki).
 
 <a name="tocContents"></a>
-## Contents ##
+## Contents and Links##
 1. [Project Vision](#tocVision)
 1. [Future Ideas](#tocFutureIdeas)
 1. [Instrument Migration Plan](#instrument-migration-plan)
 1. [Instrument Network Summary](#instrument-network-summary)
 1. [Instrument Information](#tocInstrumentInfo)
 1. [Releases](#tocReleases)
-1. [Sprint Demos](#tocSprintDemos)
+1. [Sprint Demos](Timetable-for-sprint-demos)
 1. [Drop-in-Sessions](Drop-in-Sessions)
 1. [Information about Specific Instrument Devices](#tocSpecificDevices)
 1. [Short Description of IBEX (for inclusion in papers)](Short-Description-of-IBEX-(for-inclusion-in-papers))
@@ -125,11 +125,6 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0
 ## Installed Software
 
 [currently IBEX specific installed software](installed-software)
-
-## Sprint Demos ##
-
-[Timetable for sprint demos](Timetable-for-sprint-demos)<br>
-[Return to Contents](#tocContents)
 
 <a name="tocSpecificDevices"></a>
 ## Information about Specific Instrument Devices ##
