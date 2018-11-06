@@ -7,4 +7,4 @@ Shutdown | Zoom | Add the program back to the PGC galil so that it can be restar
 When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Rory |
 Shutdown | ALL | Update JSON_Bourne on web server | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Thomas |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
-Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISComputingGroup/IBEX/issues/3552) | John |
+
