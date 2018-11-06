@@ -8,5 +8,5 @@ When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/IS
 Shutdown | ALL | Check IBEX boot script shortcut present in Start Menu | [#3661](https://github.com/ISISComputingGroup/IBEX/issues/3661) | |
 Shutdown | ALL | Update JSON_Bourne on web server | [#2777](https://github.com/ISISComputingGroup/IBEX/issues/2777) | Thomas |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
-Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISComputingGroup/IBEX/issues/3552) |  |
+Shutdown | IMAT | Check repeated homing fix |  [#3552](https://github.com/ISISComputingGroup/IBEX/issues/3552) | John |
 Shutdown | ALL | MS Patch to fix process hang (those systems not yet done) | [#3654](https://github.com/ISISComputingGroup/IBEX/issues/3654) [#546](https://github.com/ISISComputingGroup/ControlsWork/issues/546) | Chris/Team |
