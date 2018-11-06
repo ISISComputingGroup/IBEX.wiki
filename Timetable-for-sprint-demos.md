@@ -16,7 +16,7 @@ MAPS/MERLIN/ALF            |                       |
 **Large Scale Structures** |                       |
 LARMOR/ZOOM                | Freddie               | 
 **Molecular Spectroscopy** |                       |
-IRIS/VESUVIO               | Rory                  | 
+IRIS/VESUVIO               | Rory, Chris           | 
 **Other**                  |                       |
 EMMA/MUONFE/RIKENFE        | Rory                      | 
 
