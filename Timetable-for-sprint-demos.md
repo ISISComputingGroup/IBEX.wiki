@@ -10,7 +10,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
 ENGIN-X/IMAT/HRPD          |                       | 
-GEM/POLARIS/SANDALS        |                       | 
+GEM/POLARIS/SANDALS        | John                  | 
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            |                       | 
 **Large Scale Structures** |                       |
