@@ -188,6 +188,7 @@ SANS2D has the following devices under motion control:
 1. sample changer
 1. stirring stages
 1. XYZ stage
+1. SANS2D has a "Baldor drive".  Find out what this is.  Does it need to be controlled?
 
 
 ## SANS2D SECI Configs ##
