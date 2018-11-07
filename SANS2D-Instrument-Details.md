@@ -204,3 +204,11 @@ SANS2D_place_holder2.conf              | -                                      
 ## SANS2D Genie Scripts ##
 Similarly, Document information about SANS2D SECI Genie scripts here.
 
+## SANS2D Baldor Drives ##
+SANS2D has 5 guides on the front end. Each of these has a significant weight - ~3 tonnes. The motors used to lift the guides are servo motors.  Galil controllers cannot provide sufficient power to motors capable of lifting such weights.  As a result, some Baldor drives were introduced to provide the power required to lift these guides. They are digital motion controllers that can communicate with a control system and have settings in each controller to drive the motor.
+
+However, ISIS uses them as pseudo dumb power amplifiers only. A Galil drives the axes like a servo - it provides an analogue signal to the Baldor to ask it to drive, but no core power. The Baldor drives the axes.  Therefore, from the point of view of SECI or IBEX, the Baldor drives appear as Galil axes. 
+
+The Baldor drives do need to be set up – but this is done independently. Historically, this entire arrangement caused a lot of problems during commissioning.  There is a bespoke homing routine in use with this setup (the need for such a thing has been questioned but, for now, a bespoke homing routine continues in use).
+
+**Important Note:** These are the only Baldor axes at ISIS.  There is limited support (apparently Baldor has been bought out since SANS2D was commissioned). For SANS2D to operate, the axes must be operational.  The motion control group are considering whether to convert these axes to a Beckoff system that is supportable.  At the present time (November 2018) no decision has been taken to replace the Baldor drives.  However, people are aware that support for these is limited.
