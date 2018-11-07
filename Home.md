@@ -55,7 +55,7 @@ A | [LARMOR](LARMOR-Instrument-Details)             | [5.1.0](Release-Notes-v5.1
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.0.1](Release-Notes-v5.0.1) <br/> GUI [5.1.0](Release-Notes-v5.1.0) | IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) <br/> Separator install [#3724](https://github.com/ISISComputingGroup/IBEX/issues/3724)  |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.0.0](Release-Notes-v5.0.0)  | Various hotfixes relating to RKNPS ioc. Also has changes detailed in https://github.com/ISISComputingGroup/IBEX/issues/3615 |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [5.1.0](Release-Notes-v5.1.0) |  |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [5.1.0](Release-Notes-v5.1.0) | Moxa e1210 hotfixes [#2934](https://github.com/ISISComputingGroup/IBEX/issues/2934#issuecomment-436658116) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.1.0](Release-Notes-v5.1.0) |  |
