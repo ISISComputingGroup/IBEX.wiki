@@ -189,8 +189,7 @@ SANS2D has the following devices under motion control:
 1. stirring stages
    * See also [ControlsWork #553](https://github.com/ISISComputingGroup/ControlsWork/issues/553)
 1. XYZ stage
-1. SANS2D has a "Baldor drive".  Find out what this is.  Does it need to be controlled? <br>
-   * See also [ControlsWork #62](https://github.com/ISISComputingGroup/ControlsWork/issues/62) and [ControlsWork #554](https://github.com/ISISComputingGroup/ControlsWork/issues/554)
+1. 5 guide stages - driven by [Baldor drives](#sans2d-baldor-drives).
 
 
 ## SANS2D SECI Configs ##
