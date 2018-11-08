@@ -84,7 +84,7 @@ There is a VI to control the PSU, located here: `C:\LabVIEW Modules\Instruments\
 ** N.B.:** LET plans to use this device in Cycle 2018/04.
 
 ##### Note: ISIS High temperature furnace #####
-Controlled via Eurotherm.
+Controlled via Eurotherm.  Furnaces are used only very rarely on LET.
 
 ## LET Notes ##
 LET has the following specialist systems:
