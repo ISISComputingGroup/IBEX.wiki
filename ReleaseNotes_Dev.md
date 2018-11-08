@@ -19,7 +19,6 @@
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 | [#3699](https://github.com/ISISComputingGroup/IBEX/issues/3699) | Minor | Convert Lakeshore 218 to new opi style.|
-| [#3667](https://github.com/ISISComputingGroup/IBEX/issues/3667) | Minor | GENESYS address changed from float to integer.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 
 Change Types: 
@@ -58,6 +57,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3667](https://github.com/ISISComputingGroup/IBEX/issues/3667) | Minor | GENESYS address changed from float to integer.|
 
 ###  IBEX Client
 
