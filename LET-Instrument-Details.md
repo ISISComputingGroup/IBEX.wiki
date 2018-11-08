@@ -116,5 +116,5 @@ Script| Purpose | Notes |
 `set_ei5` | Sets chopper speed/phase | This is LET's own version of `set_ei`.  It is **not** the same as `set_ei` used on other excitations instruments.  It would be helpful if `set_ei5` could be extended to better support vetoes and wiring tables.  Ignore the older versions `set_ei1` - `set_ei4`.
 `mono` | | 
 
-
+On LET user scripts are usually created by modifying an old user script.  Create a template genie_python script (based on an old user script) which can be used in future.
 
