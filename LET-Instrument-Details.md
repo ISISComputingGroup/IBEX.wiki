@@ -20,14 +20,16 @@ N/A | N/A | Jaws |  |  | [see Jaws note](#note-jaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#note-pfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 ISIS | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#note-orange-cryostat)
-Oxford Instruments | Blue Cryostat| Cryogenic System | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
-??? | ??? | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Heliox | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 ISIS | ??? | He3 Flipper |  | | [see He3 Flipper Notes](#note-he3-flipper)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#note-isis-high-temperature-furnace)
-ISIS | 9T | Magnet | ??? | | [see 9T Magnet note](#note-isis-9t-chopper-magnet)
+Oxford Instruments | 9T | Magnet | ??? | | [see 9T Magnet note](#note-isis-9t-chopper-magnet)
+Oxford Instruments | 14T | Magnet | ??? | | [see 14T Magnet note](#note-isis-14t-magnet)
 ISIS | ORC | Collimator | via Galil | | [see LET Notes](#let-notes)
-ISIS | ??? | Sample Changer | via Galil | | [see LET Notes](#let-notes)
-ISIS | ??? | Rotation Stage | via McLennan | | [see LET Notes](#let-notes)
+ISIS | McLennan | Sample Changer | via Galil | | [see LET Notes](#let-notes)
+ISIS | McLennan | Rotation Stage | via McLennan | | [see LET Notes](#let-notes)
+ISIS | McLennan-Newport | Rotation Stage | via McLennan | | [see LET Notes](#let-notes)
 
 ##### Note: DAE #####
 Main Detector banks + several fixed monitors.
@@ -39,7 +41,7 @@ LET currently has 2 high-speed SKF choppers (same as IMAT).  These are currently
    * [MBScope](http://www.skf.com/uk/products/magnetic-systems/software-downloads/MBScope-Beamline-software.html) software for SKF magnetic bearing choppers.
 
 ##### Note: High-Speed Astrium Disk Chopper #####
-LET currently has 2 high-speed Astrium choppers.  ~These are due to be replaced by 2 new SKF choppers with 9-12 months (from September 2017).~  Latest news: The Astrium choppers will be replaced by SKG G5 choppers in early 2020.
+LET currently has 2 high-speed Astrium choppers.  ~These are due to be replaced by 2 new SKF choppers with 9-12 months (from September 2017).~  Latest news: The Astrium choppers will be replaced by SKG G5 choppers in early 2020 (one might even be replaced as early as August 2019).
 
 The Astrium choppers are currently controlled by 2 VMs running on NDHLET (one VM per chopper).  The VMs communicate with the choppers, via a MOXA, using a .NET connection.
 
@@ -47,7 +49,7 @@ The Astrium choppers are currently controlled by 2 VMs running on NDHLET (one VM
 LET currently has 1 Mk3 ISIS chopper.
 
 ##### Note: Jaws #####
-Apparently, LET has no jaws.
+LET has no jaws.
 
 ##### Note: Pfeiffer #####
 [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.
@@ -59,18 +61,24 @@ Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, 
 Controlled via Eurotherm.
 
 ##### Note: Oxford Instruments #####
-1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
-   * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
-   * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
-   * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
-1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
+1. Dilution fridges: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx).  LET uses both Triton and Heliox dilution fridges
+   * Triton
+      * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
+      * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
+      * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
+   * Heliox
+      * LET's Heliox dilution fridge is currently (November 2018) broken and is being repaired at Oxford Instruments.  There is no ETA on when it will be fixed.  There are no experiments scheduled to use the Heliox dilution fridge.  Obviously, that will change when the Heliox is repaired.
 
 ##### Note: ISIS 9T Chopper Magnet #####
 [ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
 See also:[IBEX Support for 9T chopper magnet](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Cryogenics#9t-chopper-magnet).
 
+##### Note: ISIS 14T Magnet #####
+LET has, in the past, used the [ISIS 14T Magnet](https://www.isis.stfc.ac.uk/Pages/14T-Diffraction-Magnet.aspx).  This magnet is currently being repaired and there is no ETA on when it might return to service.
+
 ##### Note: He3 Flipper #####
 1. In development.  Check with scientists & cryogenics team.
+See `C:\LabVIEW Modules\Instruments\LET\He3 - Flipper Timing`
 
 ##### Note: ISIS High temperature furnace #####
 Controlled via Eurotherm.
@@ -80,7 +88,11 @@ LET has the following specialist systems:
 1. LET specific oscillating radial collimator.  Controlled by special program downloaded into Galil.
    1. See [2535](https://github.com/ISISComputingGroup/IBEX/issues/2535)
 1. LET sample changer
+   * A sample changer has not often been used on LET.  From Cycle 2018/04 LET will be using a sample changer of the same design as the MERLIN sample changer (the two devices should be interchangeable).
 1. LET rotation stage
+   * LET has two rotation stages;
+   1. A McLennan rotation stage (same as MERLIN, used with CCRs & Orange Cryostats))
+   1. A McLennan-Newport rotation stage (used with the 9T Magnet)
 
 ## LET SECI Configs ##
 LET has a number of SECI configurations, which need to be migrated.
