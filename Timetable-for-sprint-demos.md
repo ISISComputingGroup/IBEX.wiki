@@ -9,7 +9,7 @@ None all in [release v5.1.0](Release-Notes-v5.1.0)
 Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
-ENGIN-X/IMAT/HRPD          | Aaron/Dom             | 
+ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 
 GEM/POLARIS/SANDALS        | John                  | 
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            | Thomas                | 
