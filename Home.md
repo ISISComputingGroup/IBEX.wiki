@@ -63,6 +63,7 @@ A | [SANDALS](SANDALS-Instrument-Details)             | [5.0.1](Release-Notes-v5
 A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)|
+A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 **TEST** |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
