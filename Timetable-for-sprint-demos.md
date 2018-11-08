@@ -14,7 +14,7 @@ GEM/POLARIS/SANDALS        | John                  |
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            |                       | 
 **Large Scale Structures** |                       |
-LARMOR/ZOOM                | Freddie               | 
+LARMOR/ZOOM                | Freddie, Tom          | 
 **Molecular Spectroscopy** |                       |
 IRIS/VESUVIO               | Rory, Chris           | 
 **Other**                  |                       |
