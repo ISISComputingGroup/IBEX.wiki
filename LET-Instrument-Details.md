@@ -77,8 +77,11 @@ See also:[IBEX Support for 9T chopper magnet](https://github.com/ISISComputingGr
 LET has, in the past, used the [ISIS 14T Magnet](https://www.isis.stfc.ac.uk/Pages/14T-Diffraction-Magnet.aspx).  This magnet is currently being repaired and there is no ETA on when it might return to service.
 
 ##### Note: He3 Flipper #####
-1. In development.  Check with scientists & cryogenics team.
-See `C:\LabVIEW Modules\Instruments\LET\He3 - Flipper Timing`
+The part of the He3 Flipper device that needs to be controlled is a power supply unit.  Specifically, a waveform needs to be sent to the PSU to control the orientation of the He3 atoms.  The waveform needs to be synchronized with the ISIS accelerator (if the signal is not synchronised, the experiment is invalidated).  Synchronizing the device with the accelerator has proved difficult in the past.
+
+There is a VI to control the PSU, located here: `C:\LabVIEW Modules\Instruments\LET\He3 - Flipper Timing`.  It was originally developed by Gareth, but has subsequently been modified by students.  Consult with Gareth and also with Ross Stewart & Goran Nilsson for more details.
+
+** N.B.:** LET plans to use this device in Cycle 2018/04.
 
 ##### Note: ISIS High temperature furnace #####
 Controlled via Eurotherm.
@@ -98,5 +101,12 @@ LET has the following specialist systems:
 LET has a number of SECI configurations, which need to be migrated.
 
 ## LET Genie Scripts ##
-LET has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
+LET has a number of instrument specific Genie scripts. These need to be migrated to genie_python.  The key scripts are:
+Script| Purpose | Notes | 
+------------ | ------------- | -------------------------------------------
+`park_choppers`| It parks the choppers, of course | Needed because LET has 4 choppers
+`set_ei5` | Sets chopper speed/phase | This is LET's own version of `set_ei`.  It is **not** the same as `set_ei` used on other excitations instruments.  Ignore the older versions `set_ei1` - `set_ei4`.
+`mono` | | 
+
+
 
