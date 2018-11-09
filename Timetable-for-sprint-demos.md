@@ -10,15 +10,15 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
 ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 
-GEM/POLARIS/SANDALS/INES   | John, Kathryn         | 23/11/2018 14:00
+GEM/POLARIS/SANDALS/INES        | John                  | 
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            | Thomas, Alistair      | 
 **Large Scale Structures** |                       |
 LARMOR/ZOOM                | Freddie, Tom          | 
 **Molecular Spectroscopy** |                       |
-IRIS/VESUVIO/TOSCA/OSIRIS               | Rory, Chris           | 
+IRIS/VESUVIO/TOSCA/OSIRIS               | Rory, Chris           | 2018-11-22 14:00
 **Other**                  |                       |
-EMMA/MUONFE/RIKENFE        | Rory, David           | 
+EMMA/MUONFE/RIKENFE        | Rory, David           | 2018-12-04 15:00 
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
