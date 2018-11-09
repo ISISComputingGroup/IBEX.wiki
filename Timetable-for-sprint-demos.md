@@ -10,13 +10,13 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
 ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 
-GEM/POLARIS/SANDALS        | John                  | 
+GEM/POLARIS/SANDALS/INES        | John                  | 
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            | Thomas, Alistair      | 
 **Large Scale Structures** |                       |
 LARMOR/ZOOM                | Freddie, Tom          | 
 **Molecular Spectroscopy** |                       |
-IRIS/VESUVIO               | Rory, Chris           | 
+IRIS/VESUVIO/TOSCA/OSIRIS               | Rory, Chris           | 
 **Other**                  |                       |
 EMMA/MUONFE/RIKENFE        | Rory, David           | 
 
