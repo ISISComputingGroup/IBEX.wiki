@@ -67,7 +67,7 @@ Controlled via Eurotherm.
       * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
       * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
    * Heliox
-      * LET's Heliox dilution fridge is currently (November 2018) broken and is being repaired at Oxford Instruments.  There is no ETA on when it will be fixed.  There are no experiments scheduled to use the Heliox dilution fridge.  Obviously, that will change when the Heliox is repaired.
+      * The Heliox dilution fridge is currently (November 2018) broken and is being repaired at Oxford Instruments.  There is no ETA on when it will be fixed.  There are no experiments scheduled to use the Heliox dilution fridge.  Obviously, that will change when the Heliox is repaired.
 
 ##### Note: ISIS 9T Chopper Magnet #####
 [ISIS 9T Chopper Magnet](https://www.isis.stfc.ac.uk/Pages/9T-chopper-magnet.aspx) 
@@ -113,7 +113,7 @@ LET has a number of instrument specific Genie scripts. The key scripts to be mig
 Script| Purpose | Notes | 
 ------------ | ------------- | -------------------------------------------
 `park_choppers`| It parks the choppers, of course | Needed because LET has 4 choppers
-`set_ei5` | Sets chopper speed/phase | This is LET's own version of `set_ei`.  It is **not** the same as `set_ei` used on other excitations instruments.  It would be helpful if `set_ei5` could be extended to better support vetoes and wiring tables.  Ignore the older versions `set_ei1` - `set_ei4`.
+`set_ei5` | Sets chopper speed/phase | This is the LET version of `set_ei`.  It is **not** the same as `set_ei` used on other excitations instruments.  It would be helpful if `set_ei5` could be extended to better support vetoes and wiring tables.  Ignore the older versions `set_ei1` - `set_ei4`.
 `mono` | | 
 
 On LET user scripts are usually created by modifying an old user script.  Create a template genie_python script (based on an old user script) which can be used in future.
