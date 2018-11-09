@@ -81,7 +81,7 @@ The part of the He3 Flipper device that needs to be controlled is a power supply
 
 There is a VI to control the PSU, located here: `C:\LabVIEW Modules\Instruments\LET\He3 - Flipper Timing`.  It was originally developed by Gareth, but has subsequently been modified by students.  Consult with Gareth and also with Ross Stewart & Goran Nilsson for more details.
 
-** N.B.:** LET plans to use this device in Cycle 2018/04.
+**N.B.:** LET plans to use this device in Cycle 2018/04.
 
 ##### Note: ISIS High temperature furnace #####
 Controlled via Eurotherm.  Furnaces are used only very rarely on LET.
