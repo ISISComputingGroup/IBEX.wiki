@@ -22,7 +22,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 ISIS | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#note-orange-cryostat)
 Oxford Instruments | Heliox | Dilution Fridge | RS-232 | [#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739) | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | [#2744](https://github.com/ISISComputingGroup/IBEX/issues/2744) | [see Oxford Instruments note](#note-oxford-instruments)
-ISIS | ??? | He3 Flipper |  | | [see He3 Flipper Notes](#note-he3-flipper)
+ISIS | ??? | He3 Flipper | | [#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738) | [see He3 Flipper Notes](#note-he3-flipper)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#note-isis-high-temperature-furnace)
 Oxford Instruments | 9T | Magnet | ??? | [#2765](https://github.com/ISISComputingGroup/IBEX/issues/2765) | [see 9T Magnet note](#note-isis-9t-chopper-magnet)
 Oxford Instruments | 14T | Magnet | ??? | | [see 14T Magnet note](#note-isis-14t-magnet)
