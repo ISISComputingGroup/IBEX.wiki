@@ -81,5 +81,7 @@ Critical OpenGenie scripts for initialisation and focussing.
 
 MARI has a number of instrument specific Genie scripts. These need to be migrated to genie_python.
 
+It would be useful to have a script to put the instrument into "white beam" mode (i.e. allow a broad range of neutron wavelengths).  Discuss this with the instrument scientists.
+
 ## MARI Notes ##
-1. MARI has a custom script generator.
+1. MARI does not currently use a script generator, but their is interest in having one in the future.
