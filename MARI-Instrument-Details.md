@@ -15,12 +15,12 @@ ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 ISIS | MK3| T0 Chopper | N/C |  | [see T0 Chopper note](#note-mari-t0-chopper) |
 ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#note-mari-disk-chopper) |
 FZJ | Analogue Drive | Fermi Chopper | RS232 | EPICS | [see Fermi Chopper note](#note-mari-fermi-chopper) |
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#note-galil) | 
+??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) |[see Pfeiffer note](#note-pfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Oxford Instruments | Dilution Fridge | Cryogenic System | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
-Oxford Instruments | Blue Cryostat | Cryogenic System | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Oxford%20Instruments) | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Triton | Cryogen-Free Dilution Fridge | Ethernet | | [see Oxford Instruments note](#note-oxford-instruments)
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
 ISIS| | Transmission Monitor | via McLennan | | [see Transmission Monitor note](#note-transmission-monitor)
 Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828) | [see Neocera note](#note-neocera)
 ISIS | One-Off | Cryogenic Sample Changer | ENET & RS232 | | [see Sample Changer note](#note-sample-changer)
@@ -33,8 +33,8 @@ T0 chopper is generally operated in read-only mode (i.e. visiting scientists sho
 T0 is an ISIS MK3 chopper.
 
 ##### Note: MARI Disk Chopper #####
-This will be a double-disc chopper, so two channels.  User needs the ability to change speed & phase settings.<br>
-Disk Chopper is an ISIS MK3 chopper.
+MARI has two ISIS MK3 disk choppers.  User needs the ability to change speed & phase settings.<br>
+Ideally, the two choppers should seen as a single pair by visiting scientists; instrument scientists need the ability to control the two choppers independently (e.g. for diagnostic purposes).
 
 ##### Note: MARI Fermi Chopper #####
 The fermi chopper is a Jülich model (FZJ - Forschungszentrum Jülich) - custom built for ISIS (therefore unique, although very similar to models installed on MAPS and MERLIN).  A copy of the communications manual (PDF) is [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Communications%20Protocol.pdf) and the operating manual [here](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MERLIN/Fermi%20Chopper%20Operating%20Manual.pdf).<br>
@@ -43,6 +43,14 @@ David Keymer wrote the original VIs, which are a useful reference.<br>
 The Fermi chopper on MARI is primarily controlled via scripts.  Scripts are used to calculate the frequency & phase, based on the energy (longer-term this calculation could be folded into IOC).  The OPI should merely display the frequency & phase, not allow the user to change them. <br>
 Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI (user) & Complex UI (manager).  The current VI has too many details on it - instrument scientists would like to hide these.  Talk with the instrument scientist about what is important when we design the IOC & OPI(s). <br>
 
+<a name="note-galil"></a>
+##### Note: Galil #####
+A Galil is used to drive the jaws.
+
+<a name="note-jaws"></a>
+##### Note: Jaws #####
+Single 4-blade jaw-set.  Jaws are driven by a Galil.
+
 ##### Note: Pfeiffer #####
 [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used for vacuum system read-back.  May actually be read back via PLC.
 
@@ -50,16 +58,11 @@ Ideally, the Fermi Chopper should have a hierarchy of OPIs - at least, Simple UI
 Eurotherms are in use on MARI.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
 ##### Note: Oxford Instruments #####
-
-1. Dilution fridge: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/dilution-refrigerators/dilution-refrigerators8825.html) to be determined.
-2. Blue Cryostat: [models](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/cryostats/cryostats8445.html) to be determined.
-3. Triton: Cryogen-Free Dilution Fridge
-
-##### Note: McLennan #####
-Controls the transmission monitor, rotation stage and CCR.
+1. Dilution fridge: Triton: Cryogen-Free Dilution Fridge
+1. Historically, MARI uses dilution fridges and Blue cryostats only very rarely.  Most low temperature experiments use CCRs and Orange cryostats.
 
 ##### Note: Transmission Monitor #####
-A transmission monitor is mounted on a single axis motion stage and is controlled by a Mclennan PM600.
+MARI has a single, fixed transmission monitor.
 
 ##### Note: Neocera #####
 Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
