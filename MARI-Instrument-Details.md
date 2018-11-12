@@ -84,4 +84,4 @@ MARI has a number of instrument specific Genie scripts. These need to be migrate
 It would be useful to have a script to put the instrument into "white beam" mode (i.e. allow a broad range of neutron wavelengths).  Discuss this with the instrument scientists.
 
 ## MARI Notes ##
-1. MARI does not currently use a script generator, but their is interest in having one in the future.
+1. MARI does not currently use a script generator, but there is interest in having one in the future.
