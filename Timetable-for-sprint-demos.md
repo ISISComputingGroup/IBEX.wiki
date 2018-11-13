@@ -12,7 +12,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 
 GEM/POLARIS/SANDALS/INES        | John                  | 
 **Excitations**            |                       |
-MAPS/MERLIN/ALF            | Thomas, Alistair      | 
+MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-11-28 10:30
 **Large Scale Structures** |                       |
 LARMOR/ZOOM                | Freddie, Tom          | 
 **Molecular Spectroscopy** |                       |
