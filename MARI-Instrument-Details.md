@@ -11,7 +11,7 @@ The equipment listed below is used on MARI. Please add new information (e.g. new
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | DAE 3 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 ISIS | MK3| T0 Chopper | N/C |  | [see T0 Chopper note](#note-mari-t0-chopper) |
 ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#note-mari-disk-chopper) |
 FZJ | Analogue Drive | Fermi Chopper | RS232 | EPICS | [see Fermi Chopper note](#note-mari-fermi-chopper) |
@@ -26,7 +26,7 @@ Neocera | LTC-21 | Temperature Controller | RS-232 | [#1828](https://github.com/
 ISIS | One-Off | Cryogenic Sample Changer | ENET & RS232 | | [see Sample Changer note](#note-sample-changer)
 
 ##### Note: DAE #####
-Main Detector banks + several fixed monitors.
+Main Detector banks + several fixed monitors.  MARI uses DAE-3.
 
 ##### Note: MARI T0 Chopper #####
 T0 chopper is generally operated in read-only mode (i.e. visiting scientists should **_never_** change its settings).<br>
