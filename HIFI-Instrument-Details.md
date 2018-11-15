@@ -28,6 +28,7 @@ ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-oxford-ice-c
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Metrolab | PT2025 | Teslameter |  | | [see Metrolab note](#note-metrolab)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
@@ -77,8 +78,13 @@ See also `C:\LabVIEW Modules\Drivers\Caen`.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
-
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
+
+##### Note: Metrolab #####
+1. [PT2025 NMR Precision Teslameter](https://www.metrolab.com/products/pt2025/)
+   * The PT2025 is now obsolete. Replaced by model PT2026.
+   * See `C:\LabVIEW Modules\Instruments\HIFI\Metrolab PT2025 NMR` for SECI VI
+   * See `\\isis\shares\ISIS_Experimental_Controls\Metrolab PT2025 Teslameter` for the technical manual.
 
 
 ## HIFI SECI Configs ##
