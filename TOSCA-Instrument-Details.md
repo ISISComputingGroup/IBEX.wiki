@@ -55,6 +55,8 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
 
+TOSCA uses four Lakeshore 218s - not all of the channels are enabled on each of these.
+
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx)
    * See also [#1097](https://github.com/ISISComputingGroup/IBEX/issues/1097), [#1098](https://github.com/ISISComputingGroup/IBEX/issues/1098) & [#3223](https://github.com/ISISComputingGroup/IBEX/issues/3223).
 
