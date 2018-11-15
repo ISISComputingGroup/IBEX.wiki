@@ -75,7 +75,7 @@ TOSCA has the following specialist panels/systems:
     * See [McLennan note](#noteMcLennan).
 
 TOSCA has the following devices under motion control:
-1. XYZ stage
+1. XY beam scanner (2 axis GALIL motor - this GALIL moves about and is not permanently on TOSCA).
 
 ## TOSCA SECI Configs ##
 Document information about TOSCA SECI configs here.
