@@ -71,7 +71,7 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/d
 
 <a name="note-oxford-ice-cube"></a>
 ##### Note: Oxford ICE Cube #####
-What is the Oxford ICE Cube ?
+What is the Oxford ICE Cube?  LabVIEW drivers are located here: `C:\LabVIEW Modules\Drivers\ICEOxford`
 
 <a name="note-caen"></a>
 ##### Note: CAEN #####
