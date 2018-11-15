@@ -70,6 +70,7 @@ What is the Oxford ICE Cube?  LabVIEW drivers are located here: `C:\LabVIEW Modu
 
 ##### Note: CAEN #####
 The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
+See also `C:\LabVIEW Modules\Drivers\Caen`.
 
 ##### Note: Oxford Instruments #####
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
