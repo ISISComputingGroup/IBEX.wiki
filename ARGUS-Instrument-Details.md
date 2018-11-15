@@ -24,7 +24,7 @@ Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths
 Kepco | BIT 4886 | I/F card | GPIB, RS-232 | | [see Kepco note](#note-kepco)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#note-danfysik)
-TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#noteGenesys) |
+TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#note-genesys) |
 LakeShore | 332 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
 LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
@@ -58,7 +58,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
    * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands are used individual water baths.
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
-##### Note: Kepco System #####
+##### Note: Kepco #####
 1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.
 1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
 
