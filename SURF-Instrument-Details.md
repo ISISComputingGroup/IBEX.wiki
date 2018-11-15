@@ -25,7 +25,7 @@ Haake | N6 | Water Bath | RS-232 | | [see Haake note](#note-water-baths)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc-pump)
 Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
-JASCO | ??? | HPLC pump| ??? | | [see JASCO HPLC note](#note-jasco-hplc-pump)
+JASCO | PU-4180 | HPLC pump| ??? | | [see JASCO HPLC note](#note-jasco-hplc-pump)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 Keithley | 2410 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-keithley)
 Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#note-keyence)
@@ -86,7 +86,7 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
    * Knauer HPLC pumps are often used in pairs - so two IOCs will be needed.
 
 ##### Note: JASCO HPLC Pump #####
-[JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/) is a new (for ISIS) model of HPLC pump.  At present (November 2018) there is no driver for a JASCO device in either IBEX or SECI.
+[JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/modules/hplc-pumps/) is a new (for ISIS) model of HPLC pump.  At present (November 2018) there is no driver for a JASCO device in either IBEX or SECI.
    * See `C:\LabVIEW Modules\Drivers\Jasco PU-4180 HPLC Pump\Documentation` for documentation.
    * See also [#3743](https://github.com/ISISComputingGroup/IBEX/issues/3743)
 
