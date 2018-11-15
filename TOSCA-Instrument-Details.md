@@ -34,7 +34,7 @@ TOSCA has an ISIS Mk3 double-disk chopper.
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets. 
 
-**Note**: As of 2018-11-15 TOSCA only uses one McLennan motor, which is used for the sample changer. The other motors were used for a rotating centre stick and for a rotating stage - both of these were used once a long time ago. The McLennan which drove the rotating centre stick was configured during the migration and then removed after migrating as the scientists do not use it. If it is needed in the future, look at the standard configuration before 2018-11-14 to see details of the rotating centre stick configuration.
+**Note**: As of 2018-11-15 TOSCA only uses one McLennan motor, which is used for the sample changer. The other motors were used for a rotating centre stick and for a rotating stage - both of these were used once a long time ago. The McLennan which drove the rotating centre stick was configured during the migration and then removed after migrating as the scientists do not use it. If it is needed in the future, look at the standard configuration before 2018-11-14 to see details of the motor configuration for the rotating centre stick.
 
 <a name="noteSamplePositioner"></a>
 ##### Note: Sample Positioner #####
