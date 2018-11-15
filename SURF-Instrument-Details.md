@@ -60,12 +60,14 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 1. [Grant Water Bath](http://www2.grantinstruments.com/) (apparently the following Grant water bath: WB27)
 1. Haake Water Bath (apparently the following Haake water bath: WB9)
    1. Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.
+1. The Haake & Grant water baths have not been used much recently.
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
 1. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
    * see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+   * Often used with the `Analog_Digital_IO` script.
 
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs) (may be obsolete).  Check existing SECI VI for logic and manual.
@@ -74,11 +76,18 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
    * See `C:\LabVIEW Modules\Drivers\Knauer Electric Valve Drive K-6\Documentation` for existing VI.
+   * The Knauer K-6 Electric Valve Drive is (nearly) always used with the [Knauer HPLC pump](#note-knauer-hplc-pump).
 
 ##### Note: Knauer HPLC Pump #####
 Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
    * See `C:\LabVIEW Modules\Drivers\Knauer HPLC 1050\Documentation` for existing VI.
    * See also [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262)
+   * Knauer HPLC pumps are often used in pairs - so two IOCs will be needed.
+
+##### Note: JASCO HPLC Pump #####
+JASCO HPLC 1050 pump (https://jascoinc.com/products/chromatography/hplc/) is a new (for ISIS) model of HPLC pump.  At present (November 2018) there is no driver for a JASCO device in either IBEX or SECI.
+   * See `C:\LabVIEW Modules\Drivers\Jasco PU-4180 HPLC Pump\Documentation` for documentation.
+   * See also [#3743](https://github.com/ISISComputingGroup/IBEX/issues/3743)
 
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
@@ -86,18 +95,21 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
 
 ##### Note: Keyence #####
 1. [Keyence Web-site](https://www.keyence.co.uk/index.jsp)
-1. The Keyence LK-G appears to be a laser positioning sensor (possibly superseded by a newer model).  Check the existing VI.
+1. The Keyence LK-G is a laser positioning sensor (possibly superseded by a newer model).  It is used when adjusting the height of the sample stage.  Check the existing VI.
    1. See `C:\LabVIEW Modules\Instruments\INTER\Keyence LK-G` for existing VI (yes, the same device is used on INTER).
    1. Current models of [Keyence LK-G laser sensors](https://www.keyence.co.uk/products/measure/laser-1d/index.jsp)
+   1. The Keyence LK-G is always in position on the instrument, although not always used.
 
 ##### Note: Nima Trough #####
 Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
-**Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).
+**Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
+The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used to view graphs showing information about thin films.
 
 ##### Note: Syringe Pumps #####
 1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
 1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.
+1. The Watson Marlow and WPI Aladdin-1000 syringe pumps are the ones used most frequently on SURF (usually depending on which one is available).
 
 ## SURF Notes ##
 SURF has the following specialist panels/systems:
