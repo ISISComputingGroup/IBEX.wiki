@@ -10,52 +10,53 @@ The equipment listed below is used on HIFI. Please add new information (e.g. new
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-Aeroflex)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
-LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
-Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-Oxford-ICE-Cube)
-[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#noteCAEN)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-aeroflex)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
+Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
+LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#note-lakeshore )
+LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
+Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
+ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-oxford-ice-cube)
+[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#note-caen)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 
-<a name="noteDAE"></a>
+<a name="note-dae"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteJaws"></a>
+<a name="note-jaws"></a>
 ##### Note: Jaws #####
 Provide information about HIFI jaws.
 
-<a name="noteVacuum"></a>
+<a name="note-vacuum-system"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
+<a name="note-eurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/HIFI/HIFI_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="note-Aeroflex"></a>
+<a name="note-aeroflex"></a>
 ##### Note: Aeroflex/IFR #####
-Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a)
+Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
 
+There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`. However, there is a driver for an Aeroflex 2030 in `C:\LabVIEW Modules\Drivers\Aeroflex 2030`.
 
-<a name="noteWaterBath"></a>
+<a name="note-water-baths"></a>
 ##### Note: Water Baths #####
 HIFI uses Julabo water baths
 1. Julabo (which model(s)?)
 
-<a name="noteLakeshore"></a>
+<a name="note-lakeshore"></a>
 ##### Note: LakeShore #####
 
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx):
@@ -64,19 +65,19 @@ HIFI uses Julabo water baths
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
-<a name="noteNeocera"></a>
+<a name="note-neocera"></a>
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
-<a name="note-Oxford-ICE-Cube"></a>
+<a name="note-oxford-ice-cube"></a>
 ##### Note: Oxford ICE Cube #####
 What is the Oxford ICE Cube ?
 
-<a name="noteCAEN"></a>
+<a name="note-caen"></a>
 ##### Note: CAEN #####
 The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
 
-<a name="noteOxfordInstruments"></a>
+<a name="note-oxford-instruments"></a>
 ##### Note: Oxford Instruments #####
 
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
