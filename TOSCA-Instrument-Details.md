@@ -34,7 +34,7 @@ TOSCA has an ISIS Mk3 double-disk chopper.
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets. 
 
-**Note**: As of 2018-11-15 TOSCA only uses one McLennan motor, which is used for the sample changer. The other motors were used for a rotating centre stick and for a rotating stage - both of these were used once a long time ago. The McLennan which drove the rotating centre stick was configured during the migration and then removed after migrating as the scientists do not use it. If it is needed in the future, look at the standard configuration before 2018-11-14 to see details of the motor configuration for the rotating centre stick.
+As of 2018-11-15, TOSCA uses only one McLennan motor, which is for the sample changer. The other motors were used for a rotating centre stick and for a rotating stage - both of these were used once a long time ago. The McLennan which drove the rotating centre stick was configured during the migration and then removed after migrating as the scientists do not use it. If it is needed in the future, look at the standard configuration before 2018-11-14 to see details of the motor configuration for the rotating centre stick.
 
 <a name="noteSamplePositioner"></a>
 ##### Note: Sample Positioner #####
@@ -66,11 +66,13 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 ## TOSCA Notes ##
 TOSCA has the following specialist panels/systems:
-1. MAPS CCR (PM600)
+1. ~MAPS CCR (PM600)~
+    * See [McLennan note](#noteMcLennan).
 1. ~TOSCA Helium Level Gauge~
    * See [Helium Gauge](#noteHeliumGauge) note
 1. TOSCA New Sample Changer (PM600)
-1. Rotating Centre Stick (PM600)
+1. ~Rotating Centre Stick (PM600)~
+    * See [McLennan note](#noteMcLennan).
 
 TOSCA has the following devices under motion control:
 1. XYZ stage
