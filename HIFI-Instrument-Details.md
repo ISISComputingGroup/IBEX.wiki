@@ -29,57 +29,49 @@ Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instrumen
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 
-<a name="note-dae"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="note-jaws"></a>
 ##### Note: Jaws #####
 Provide information about HIFI jaws.
 
-<a name="note-vacuum-system"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="note-eurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/HIFI/HIFI_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="note-aeroflex"></a>
 ##### Note: Aeroflex/IFR #####
 Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
 
 There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`. However, there is a driver for an Aeroflex 2030 in `C:\LabVIEW Modules\Drivers\Aeroflex 2030`.
 
-<a name="note-water-baths"></a>
 ##### Note: Water Baths #####
-HIFI uses Julabo water baths
-1. Julabo (which model(s)?)
+1. Julabo Water Bath
+   * no information on specific Julabo Water Baths - maybe HIFI uses water baths from the pool?
+   * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands are used individual water baths.
+1. Haake Water Bath (apparently the following Haake water bath: WB9)
+   * no information on specific Haake Water Baths - maybe HIFI uses a Haaks water bath from the pool?
+   * Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual (see `C:\LabVIEW Modules\Drivers\Haake N6`).
+1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
-<a name="note-lakeshore"></a>
 ##### Note: LakeShore #####
-
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx):
 2. [Model 336](http://www.lakeshore.com/products/cryogenic-temperature-controllers/model-336/Pages/Overview.aspx):
 3. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
-<a name="note-neocera"></a>
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
-<a name="note-oxford-ice-cube"></a>
 ##### Note: Oxford ICE Cube #####
 What is the Oxford ICE Cube?  LabVIEW drivers are located here: `C:\LabVIEW Modules\Drivers\ICEOxford`
 
-<a name="note-caen"></a>
 ##### Note: CAEN #####
 The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
 
-<a name="note-oxford-instruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
