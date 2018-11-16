@@ -10,7 +10,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time
 -------------------------- | --------------------- | ---------------
 **Crystallography**        |                       |                
 ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 
-GEM/POLARIS/SANDALS/INES        | John                  | 
+GEM/POLARIS/SANDALS/INES        | John, Gareth                  | 
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-11-28 10:30
 **Large Scale Structures** |                       |
