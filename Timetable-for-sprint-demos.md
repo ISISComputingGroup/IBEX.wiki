@@ -14,7 +14,7 @@ GEM/POLARIS/SANDALS/INES        | John                  |
 **Excitations**            |                       |
 MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-11-28 10:30
 **Large Scale Structures** |                       |
-LARMOR/ZOOM                | Freddie, Tom          | 
+LARMOR/ZOOM                | Freddie, Tom          |  2018-11-28 15:30
 **Molecular Spectroscopy** |                       |
 IRIS/VESUVIO/TOSCA/OSIRIS               | Rory, Chris           | 2018-11-22 14:00
 **Other**                  |                       |
