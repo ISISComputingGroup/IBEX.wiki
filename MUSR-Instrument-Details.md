@@ -41,7 +41,9 @@ Provide information about MUSR jaws.
 
 <a name="note-Oxford-ICE-Cube"></a>
 ##### Note: Oxford ICE Cube #####
-What is the Oxford ICE Cube ?
+ICE is a dilution fridge used by MUONS actively being used by MUSR. The control system is a PC - but XP so it can not go on our network. Talked to via serial at ISIS into our instrument MOXA. 
+Client vi is at C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\ICECube - Client.llb\ICECube - Client.vi. 
+Documentation is at C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\Documentation
 
 <a name="noteCAEN"></a>
 ##### Note: CAEN #####
