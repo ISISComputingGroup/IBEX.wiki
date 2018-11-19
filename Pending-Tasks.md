@@ -6,4 +6,5 @@ Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputi
 When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Rory |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
 Possibly 20/11/2018 - Check with SANDALS scientists | Sandals | Revert julabo protocol file change | [#3789](https://github.com/ISISComputingGroup/IBEX/issues/3789)| | 
+23/11/2018 | Polaris | Re-enable IP-address access security on polaris_cabin moxa. It has been disabled while Tom tests the induction furnace remotely. | | Tom | 
 
