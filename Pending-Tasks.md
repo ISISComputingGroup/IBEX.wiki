@@ -5,4 +5,5 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Rory |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
+Check with SANDALS scientists | Sandals | Revert julabo protocol file change | [#3789](https://github.com/ISISComputingGroup/IBEX/issues/3789)| | 
 
