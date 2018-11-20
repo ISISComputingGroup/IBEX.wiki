@@ -59,6 +59,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#3667](https://github.com/ISISComputingGroup/IBEX/issues/3667) | Minor | GENESYS address changed from float to integer.|
+| [#3679](https://github.com/ISISComputingGroup/IBEX/issues/3679) | Minor | Better logging of transient errors for the Fermi Choppers|
 
 ###  IBEX Client
 
