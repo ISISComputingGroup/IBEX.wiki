@@ -13,8 +13,6 @@
 | [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometry server to IBEX |
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
-| [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
-| [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home|
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
@@ -62,6 +60,7 @@ Changes made for a particular instrument
 | [#3667](https://github.com/ISISComputingGroup/IBEX/issues/3667) | Minor | GENESYS address changed from float to integer.|
 | [#3679](https://github.com/ISISComputingGroup/IBEX/issues/3679) | Minor | Better logging of transient errors for the Fermi Choppers|
 
+
 ###  IBEX Client
 
 | Ticket | Type  | Change |
@@ -71,6 +70,7 @@ Changes made for a particular instrument
 | [#3550](https://github.com/ISISComputingGroup/IBEX/issues/3550) | Minor | MK3 Chopper OPI now provides clearer indication of local/remote modes |
 |[#3677](https://github.com/ISISComputingGroup/IBEX/issues/3677) | Minor | Allow scrolling of macros and PVs within IOC view for IOCs in a component when remote |
 | [#3656](https://github.com/ISISComputingGroup/IBEX/issues/3656) | Minor | Jaws motion is now more clearly highlighted on the Jaws/Jaws Manager views. |
+| [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 
 ### Interfaces
 
@@ -91,6 +91,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
 
 ### Development & Deployment process
 
