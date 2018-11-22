@@ -14,19 +14,19 @@ None all in [release v5.1.0](Release-Notes-v5.1.0)
 
 ## Timetable
 
-Instrument Scientists Team | IBEX Demo Team        | Date/Time
--------------------------- | --------------------- | ---------------
-**Crystallography**        |                       |                
-ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 2018-12-03 11:00
-GEM/POLARIS/SANDALS/INES        | John, Gareth                  | 2018-11-23 14:00
-**Excitations**            |                       |
-MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-12-04 11:00
-**Large Scale Structures** |                       |
-LARMOR/ZOOM                | Freddie, Tom          |  2018-11-28 15:30
-**Molecular Spectroscopy** |                       |
-IRIS/VESUVIO/TOSCA/OSIRIS               | Rory, Chris           | 2018-11-22 14:00
-**Other**                  |                       |
-EMMA/MUONFE/RIKENFE        | Rory, David           | 2018-12-04 15:00 
+Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
+-------------------------- | --------------------- | ---------------------|--------------
+**Crystallography**        |                       |                      |
+ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 2018-12-03 11:00     |
+GEM/POLARIS/SANDALS/INES        | John, Gareth     | 2018-11-23 14:00     |
+**Excitations**            |                       |                      |
+MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-12-04 11:00     |
+**Large Scale Structures** |                       |     |
+LARMOR/ZOOM                | Freddie, Tom          |  2018-11-28 15:30     |
+**Molecular Spectroscopy** |                       |     |
+IRIS/VESUVIO/TOSCA/OSIRIS  | Rory, Chris           | 2018-11-22 14:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-11-22:-IRIS-VESUVIO-demo)
+**Other**                  |                       |     |
+EMMA/MUONFE/RIKENFE        | Rory, David           | 2018-12-04 15:00      |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
