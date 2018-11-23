@@ -22,7 +22,7 @@ GEM/POLARIS/SANDALS/INES        | John, Gareth     | 2018-11-23 14:00     |
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-12-04 11:00     |
 **Large Scale Structures** |                       |     |
-LARMOR/ZOOM                | Freddie, Tom          |  2018-11-28 15:30     |
+LARMOR/ZOOM                | Freddie, Tom          |  2018-12-04 14:00     |
 **Molecular Spectroscopy** |                       |     |
 IRIS/VESUVIO/TOSCA/OSIRIS  | Rory, Chris           | 2018-11-22 14:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-11-22:-IRIS-VESUVIO-demo)
 **Other**                  |                       |     |
