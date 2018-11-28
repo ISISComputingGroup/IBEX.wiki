@@ -21,6 +21,7 @@
 | [#3623](https://github.com/ISISComputingGroup/IBEX/issues/3623) | Minor | Added motorExtension for the LOQ Aperture|
 | [#3621](https://github.com/ISISComputingGroup/IBEX/issues/3621) | Minor | Make Julabo communications more configurable to cope with different models. |
 | [#2133](https://github.com/ISISComputingGroup/IBEX/issues/2133) | Minor | Eurotherm and Danfysik IOCs allow setting local calibration directory via macro |
+| [#3776](https://github.com/ISISComputingGroup/IBEX/issues/3776) | Minor | Modifications to Mercury OPI |
 
 Change Types: 
 
