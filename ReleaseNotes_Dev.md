@@ -21,7 +21,6 @@
 | [#3623](https://github.com/ISISComputingGroup/IBEX/issues/3623) | Minor | Added motorExtension for the LOQ Aperture|
 | [#3621](https://github.com/ISISComputingGroup/IBEX/issues/3621) | Minor | Make Julabo communications more configurable to cope with different models. |
 | [#2133](https://github.com/ISISComputingGroup/IBEX/issues/2133) | Minor | Eurotherm and Danfysik IOCs allow setting local calibration directory via macro |
-| [#3776](https://github.com/ISISComputingGroup/IBEX/issues/3776) | Minor | Modifications to Mercury OPI |
 
 Change Types: 
 
@@ -50,6 +49,7 @@ Changes made for a particular instrument
 | --------- | ------ | ------| ------------- |
 | Muon FE |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
 
+
 ### Features
 
 | Ticket | Type  | Change |
@@ -61,6 +61,7 @@ Changes made for a particular instrument
 | ------ | ------| ------------- |
 | [#3667](https://github.com/ISISComputingGroup/IBEX/issues/3667) | Minor | GENESYS address changed from float to integer.|
 | [#3679](https://github.com/ISISComputingGroup/IBEX/issues/3679) | Minor | Better logging of transient errors for the Fermi Choppers|
+| [#3776](https://github.com/ISISComputingGroup/IBEX/issues/3776) | Minor | Modifications to Mercury OPI |
 
 
 ###  IBEX Client
