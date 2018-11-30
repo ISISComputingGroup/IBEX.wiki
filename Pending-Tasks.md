@@ -6,6 +6,5 @@ Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputi
 When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Rory |
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
 Beamoff day | All | Update calibration files | Will be sent files by Jamie Nutter | | 
-30/11/2018 | Polaris | Set up McLennan rotation stage | [#3820](https://github.com/ISISComputingGroup/IBEX/issues/3820) | | 
 13/12/2018 | OSIRIS | Install and test Mercury OPI | [#3827](https://github.com/ISISComputingGroup/IBEX/issues/3827) | |
 
