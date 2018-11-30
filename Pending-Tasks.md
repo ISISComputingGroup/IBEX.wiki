@@ -7,4 +7,5 @@ When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/IS
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
 Beamoff day | All | Update calibration files | Will be sent files by Jamie Nutter | | 
 13/12/2018 | OSIRIS | Install and test Mercury OPI | [#3827](https://github.com/ISISComputingGroup/IBEX/issues/3827) | |
+Beamoff day | LOQ | configure high angle bank live view | Freddie | | 
 
