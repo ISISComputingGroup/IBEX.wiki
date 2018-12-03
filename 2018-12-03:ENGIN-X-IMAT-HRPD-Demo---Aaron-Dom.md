@@ -12,7 +12,7 @@ ENGINE-X:
 GENERAL:
 * The layout of views change be changed to fit the sub views that exist within them, however, they are not saved when moving between perspectives. Currently don't use these as it's tedious to re-configure each time. Making specific arrangements for multiple configurations is unfeasible.
 
-* Journal viewer - Multiple tabs are annoying. Can we have a scrollbar or infinite list? Too many checkboxes.
+* Journal viewer - Multiple pagination are annoying. Can we have a scrollbar or infinite list? Too many checkboxes.
 
 * Blocks - Can we customize the blocks with colours or bold fonts. Can the blocks auto-resize and compress into single columns to save whitespace and improve readability?
 
