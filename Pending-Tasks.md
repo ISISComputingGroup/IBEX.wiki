@@ -9,3 +9,4 @@ Beamoff day | All | Update calibration files | Will be sent files by Jamie Nutte
 13/12/2018 | OSIRIS | Install and test Mercury OPI | [#3827](https://github.com/ISISComputingGroup/IBEX/issues/3827) | |
 Beamoff day | LOQ | configure high angle bank live view | Freddie | | 
 Beamoff day | MUSR | **(1)** Re-connect AWUSB -check memory **(2)** Stop/Start SECI/LabVIEW -check memory |[#428](https://github.com/ISISComputingGroup/ControlsWork/issues/428)| Chris 
+Beamoff day | IMAT | Trim MySQL database | [instructions](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Database-Troubleshooting#reducing-database-disc-space) | Tom
