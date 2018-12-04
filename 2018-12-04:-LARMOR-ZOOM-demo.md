@@ -1,3 +1,5 @@
+LARMOR and ZOOM seem generally very happy with IBEX's performance. Below is the feedback from the sprint demo meeting with them, loosely categorised:
+
 # Reflectometry
 
 - Rob would like an update on progress!
