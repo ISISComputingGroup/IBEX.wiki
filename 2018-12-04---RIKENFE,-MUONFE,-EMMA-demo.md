@@ -9,7 +9,7 @@ More specific feedback, vaguely categorized:
 - They also asked for an OPI backed by a script - i.e. you enter parameters, hit send, which then populates a script underneath. Like a halfway script generator. This may require further clarification.
 - Would like a non-linear Synoptic diagram to reflect the Muon beamlines.
 - Would like to replace the Motor perspective with a Magnet perspective for their instruments.
-- Some other requests, see (Tickets TODO)
+- Some other requests, see [1195](https://github.com/ISISComputingGroup/IBEX/issues/1195), [3274](https://github.com/ISISComputingGroup/IBEX/issues/3274), [3489](https://github.com/ISISComputingGroup/IBEX/issues/3489), [3848](https://github.com/ISISComputingGroup/IBEX/issues/3848)
 
 ### Usability
 - They presented us with the following use case: Confronted with the GUI on RIKENFE, an inexperienced user ("I have 30 seconds to explain the UI to them") is tasked with turning power supply RB-4 off. Where would he look? It is pretty overwhelming - we need to think about how to guide users better. Maybe it is worth thinking about the language we use and makes it more high level / descriptive, e.g. IOC -> Device Drivers?.
