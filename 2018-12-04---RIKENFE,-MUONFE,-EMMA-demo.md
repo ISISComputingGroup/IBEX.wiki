@@ -6,9 +6,9 @@ More specific feedback, vaguely categorized:
 
 ### Functionality
 - A script generator is far more important than a script server. You should be able to feed scripts from the former directly into the latter.
-- They also asked for an OPI backed by a script - i.e. you enter parameters, hit send, which then populates a script underneath. Like a halfway script generator. This may require further clarification
-- Really want to have non-linear custom Synoptics to reflect the Muon beamlines.
-- Would like to replace the Motor perspective with a Magnet perspective.
+- They also asked for an OPI backed by a script - i.e. you enter parameters, hit send, which then populates a script underneath. Like a halfway script generator. This may require further clarification.
+- Would like a non-linear Synoptic diagram to reflect the Muon beamlines.
+- Would like to replace the Motor perspective with a Magnet perspective for their instruments.
 - Some other requests, see (Tickets TODO)
 
 ### Usability
@@ -22,8 +22,6 @@ More specific feedback, vaguely categorized:
 - Asking for a view of both log plotter and scripting console next to each other. This should be covered once we have custom save-able E4 layouts.
 - Asking for the ability to save settings for a log plot to a configuration.
 - Asked for the y-axes on a log plot of more than 1 block to be merged.
-- 
-
 
 ### Access Control
 - They need a core of fixed "safe" configs that users cannot meddle with. This is of vital importance.
