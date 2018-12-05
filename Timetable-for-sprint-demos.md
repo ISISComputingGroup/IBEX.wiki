@@ -1,4 +1,4 @@
-# Demos for current sprint (ending February 2018)
+# Instrument Demos
 
 ## Enhancements since the last release
 
