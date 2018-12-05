@@ -1,5 +1,3 @@
-# Instrument Demos
-
 ## Enhancements since the last release
 
 None all in [release v5.1.0](Release-Notes-v5.1.0)
