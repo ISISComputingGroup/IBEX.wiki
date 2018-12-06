@@ -31,5 +31,5 @@ More specific feedback, vaguely categorized:
 - Alarm view seems to not be working on RIKENFE.
 - They generally think the Alarm view is useful but would like a clearer presentation of current alarms, with less drilling down.
 - They would like to see alarms on components in the synoptic view.
-- They would like to improve the propagation of alarm states in their IOCs. As an example, they referred to their XFD1 power supply. The device was disconnected at the time, but the blocks just showed nonsensical values with the only indication that something is wrong being an INVALID alarm on the power status block. They would like it to be clearer when a device is disconnected while the IOC is running, and the values to show NaN.
+- They would like to improve the propagation of alarm states in their IOCs. As an example, they referred to their XFD1 power supply. The device was disconnected at the time, but the blocks just showed nonsensical values with the only indication that something is wrong being an INVALID alarm on the power status block. They would like it to be clearer when a device is disconnected while the IOC is running, and the values to show `NaN`.
 - They were asking if it would be possible to show alarms from their PLCs in IBEX. Apparently, there is a web interface for these alarms, we don't know how easy/hard it is to access this interface.
