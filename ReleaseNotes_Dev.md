@@ -18,7 +18,7 @@
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 | [#3699](https://github.com/ISISComputingGroup/IBEX/issues/3699) | Minor | Convert Lakeshore 218 to new opi style.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
-| [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3662) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
+| [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
 
 
 Change Types: 
