@@ -19,6 +19,7 @@
 | [#3699](https://github.com/ISISComputingGroup/IBEX/issues/3699) | Minor | Convert Lakeshore 218 to new opi style.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 | [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
+| [#3386](https://github.com/ISISComputingGroup/IBEX/issues/3386) | Minor | Added IOC and OPI for Ocean Optics DH2000 shutter|
 
 
 Change Types: 
