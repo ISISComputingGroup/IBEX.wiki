@@ -90,6 +90,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3335](https://github.com/ISISComputingGroup/IBEX/issues/3335) | Minor | Make cache thread safe (should mean alarm server restarts more consistently but it is hard to prove this) |
 
 ### IBEX Server
 
