@@ -10,3 +10,4 @@ Beamoff day | All | Update calibration files | Will be sent files by Jamie Nutte
 Beamoff day | LOQ | configure high angle bank live view | Freddie | | 
 Beamoff day | IMAT | Trim MySQL database | [#3861](https://github.com/ISISComputingGroup/IBEX/issues/3831) | Tom
 Shutdown | IMAT | Create aliases for MTR08 axes | [#3828](https://github.com/ISISComputingGroup/IBEX/issues/3828) | 
+Shutdown (or any longish unscheduled beam off if sooner) | RIKENFE |Install VNC for RIKENFE|[#567](https://github.com/ISISComputingGroup/ControlsWork/issues/567) | Chris
