@@ -8,6 +8,5 @@ Shutdown | ALL (Including SECI) | Update the experiment details database | [#266
 Beamoff day | All | Update calibration files | Will be sent files by Jamie Nutter | | 
 13/12/2018 | OSIRIS | Install and test Mercury OPI | [#3827](https://github.com/ISISComputingGroup/IBEX/issues/3827) | |
 Beamoff day | LOQ | configure high angle bank live view | Freddie | | 
-Beamoff day | IMAT | Trim MySQL database | [#3861](https://github.com/ISISComputingGroup/IBEX/issues/3831) | Tom
 Shutdown | IMAT | Create aliases for MTR08 axes | [#3828](https://github.com/ISISComputingGroup/IBEX/issues/3828) | 
 Shutdown (or any longish unscheduled beam off if sooner) | RIKENFE |Install VNC for RIKENFE|[#567](https://github.com/ISISComputingGroup/ControlsWork/issues/567) | Chris
