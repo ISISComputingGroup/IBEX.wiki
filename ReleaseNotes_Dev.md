@@ -102,6 +102,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#3836](https://github.com/ISISComputingGroup/IBEX/issues/3836) | Minor | IOC system tests can use the latest clean build |
 
 ### Other
 
