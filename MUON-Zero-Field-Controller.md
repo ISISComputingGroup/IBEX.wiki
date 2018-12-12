@@ -47,12 +47,12 @@ The following quantities are:
    1. ARGUS appears to use different magnetic field components, labelled LR, UD and FB.  How do these differ from L, T and V?
    1. The offset value, O, appears to be a constant.  Why is this?
    1. Are there limits on the input & output values?  If so, what are they?  If these limits are breached, what should happen?
-   1. Is the above expression guaranteed to converge?  What if it doesn't?
+   1. Is the above expression guaranteed to converge?  What if it doesn't?  How does the current zero-field controller guard against non-convergence?
 
 ## In Operation ##
-   * There is a requirement that "Zero field system control needs to be continuous, in the mathematical function sense of not having steps in, when configurations change or control is interrupted.".  How is the requirement currently achieved?
+   * There is a requirement that "Zero field system control needs to be continuous, in the mathematical function sense of not having steps in, when configurations change or control is interrupted.".  How is this requirement currently achieved?
       * it may better to run the zero-field controller on a separate device (e.g. a Raspberry Pi).  This approach would eliminate the risk of interruption should IBEX be halted or the control PC re-booted.
-   * How fast/slow should the magnetic fields change?  Is there a maximum field change size?  How frequently should fields be updated?
+   * Presumably, magnetic fields should not change too rapidly.  Which implies that the currents should not change too rapidly.  Is there maximum (or even minimum) permissible rate of change for the currents?  Is there a maximum permissible change (i.e. step size), positive or negative, in the value of the current?  How frequently should currents be updated?  
 
 ## Calibration ##
 Need more information on how calibration is performed.  How are the values of the calibration matrix determined?
