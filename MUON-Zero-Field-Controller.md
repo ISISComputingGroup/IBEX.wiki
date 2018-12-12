@@ -19,8 +19,8 @@ In Auto-Feedback mode, the user specifies the desired field (in mG) and a feedba
 All five muon instruments: ARGUS, CHRONUS, EMU, HIFI and MuSR use a zero-field controller, implemented as a collection of LabVIEW VIs.
 
 There appear to be 3 variants of the MUON zero-field controller:
-   1. EMU and MuSR share one MUON zero-field controller variant.  This variant can be found in the folder `C:\LabVIEW Modules\Instruments\Muon Magnets`.
-   1. ARGUS and CHRONUS share a second MUON zero-field controller variant.  This variant can be found in the folder `C:\LabVIEW Modules\Instruments\ARGUS\Zero Field Controller`.  This variant is similar to the one used by EMU and MuSR.
+   1. EMU and MuSR both use one variant of the MUON zero-field controller.  This variant can be found in the folder `C:\LabVIEW Modules\Instruments\Muon Magnets`.
+   1. ARGUS and CHRONUS both use a second variant of the MUON zero-field controller.  This variant can be found in the folder `C:\LabVIEW Modules\Instruments\ARGUS\Zero Field Controller`.  This variant is similar to the one used by EMU and MuSR.
    1. HIFI has its own unique MUON zero-field controller.  It is not clear where this variant is located.
 
 ## Zero-Field Controller Feedback Loop ##
