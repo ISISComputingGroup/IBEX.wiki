@@ -19,12 +19,20 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
    1. The vast majority of muon experiments involve looping over temperature and/or magnetic field.
    1. The Muon group are aware that MkScript (the old Script Generator) allows you to create nested loops, but they tend not to use this capability.
    1. Muon group tends to create scripts at the instrument control PC (i.e. they don't work offline)
-   1. Muon group often works in the following mode:
-      1. start a new run (i.e. BEGIN)
-      1. run a script
-      1. run another script 
+   1. Muon group often runs a sequence of scripts, one after another:
+      1. start a new run (i.e. BEGIN)  `/* this step is optional (see below) */`
+      1. run the first script
+      1. run the second script
       1. ...
-      1. stop the run (i.e. END)
+      1. run the final script
+      1. stop the final run (i.e. END)  `/* this step is also optional (see below) */`
+
+
+      * Each script in the sequence may start and stop one or more runs.  
+      * Each script in the sequence may be terminated prior to completion(i.e. with `Ctrl+C`).
+      * A run may be started prior to running the first script.  For example: a run is started manually to check the data are of the expected form and estimating the collection time needed for the runs in the script, finalising the details of the script on that basis, and then executing the script with the first line being to collect a bit more data in the present experimental condition before changing the experimental conditions.
+      * it may be convenient to end the run manually (e.g. if the final script were terminated prior to completion)
+
    1. The ability to run custom commands is handy.  In fact, the following (logical) construction would be useful, if it could be supported:
 
 `   my_custom_scan_setup_command()`<br>
