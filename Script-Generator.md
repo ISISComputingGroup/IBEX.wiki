@@ -27,13 +27,13 @@ The purpose of this page is to collect requirements, ideas, suggestions, etc. fo
       1. stop the run (i.e. END)
    1. The ability to run custom commands is handy.  In fact, the following (logical) construction would be useful, if it could be supported:
 
-        my_custom_scan_setup_command() <br>
-        for (min < scan_variable < max) { <br>
-           set (scan_variable) <br>
-           make_measurement() <br>
-           next (scan_variable) <br>
-           }
-        my_custom_scan_close_command() <br>
+`   my_custom_scan_setup_command()`<br>
+        `for (min < scan_variable < max) {`<br>
+           `   set (scan_variable)`<br>
+           `   make_measurement()`<br>
+           `   next (scan_variable)`<br>
+           `   }`<br>
+        `my_custom_scan_close_command()`<br>
 
    1. It would be nice if the scan loop (above) could be condensed to a single line (i.e. wrapped up in a general scan command).
       1. it could be difficult to unroll the loop inside such a command.  Maybe this is acceptable because it could make things easier for end-users (who may lack programming skills).
