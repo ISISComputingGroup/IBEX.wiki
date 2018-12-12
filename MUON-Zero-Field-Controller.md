@@ -36,7 +36,7 @@ The zero-field controller feedback loop uses the following inputs:
 Quantities in bold are vector quantities.  Quantities in italic, bold are matrix quantities.
 
 The new current to send is calculated as: <br>
-**I'** = (**S** - (**M** - **O**) . C) . **P** * p + **I**
+**I'** = (**S** - (**M** - **O**) . _**C**_) . **P** * p + **I**
 
 The following quantities are:
    * **Mc** = (**M** - **O**) . _**C**_ is the corrected field - turns measured field in the basis of the magnetometer into fields produced by the magnet in the basis of the magnets.
