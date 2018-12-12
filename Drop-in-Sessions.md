@@ -31,7 +31,7 @@ Date | Time | Location | Host |
 03/10/2018 | 16:00 | R80, CR16 | John |
 17/10/2018 | HH:MM PM | R3 | David |
 14/11/2018 | 15:30 PM | R80, CR16 | Thomas |
-12/12/2018 | HH:MM PM | R3 | Alistair |
+12/12/2018 | 13:30 PM | R3 | Alistair |
 15/01/2019 | 14:00 | R80, CR17 | Kathryn |
 13/02/2019 | HH:MM PM | R3 | Gareth |
 13/03/2019 | HH:MM PM | R80 | Chris |
