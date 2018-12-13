@@ -112,12 +112,12 @@ Similarly, Document information about ARGUS SECI Genie scripts here.
 ## ARGUS Notes ##
 ARGUS has the following specialist panels:
 1. serial port commands - individual commands via serial port (cf. SDTEST)
-1. ARGUS zero field controller
+1. ARGUS [zero field controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. CHRONUS Danfysik
-1. MUON Zero field controller (magnetselected.vi)
+1. MUON [Zero field controller (magnetselected.vi)](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. ARGUS Leiden Dilution Fridge
 1. ARGUS Danfysik
-1. ARGUS Zero field controller
+1. ARGUS [Zero field controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. PEARL pressure transducer
 1. WISH Jaws
 1. WISH Oscillating Radial Collimator
