@@ -89,7 +89,7 @@ EMU has the following specialist panels:
 1. EMU Traverse field supply
 1. EMU Steering Magnet
 1. HIFI Metrolab PT2025 (NMR Readout)
-1. MUON Zero Field Controller
+1. [MUON Zero Field Controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. MUON Magnets Danfysik
 1. MUON FrontEnd Control
 1. MUON FrontEnd Magnet Monitoring
