@@ -103,7 +103,7 @@ MUSR has the following specialist panels:
 1. MUON Magnets - Danfysik
    * See [see Danfysik note](#noteDanfysik).  Check functionality against existing MUSR VI.
 1. MUON Magnets - MUON Rotation Control
-1. MUON Magnets - Zero Field Controller
+1. MUON Magnets - [Zero Field Controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. MUON TRMC2
 1. MUSR Steering
 
