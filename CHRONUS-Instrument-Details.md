@@ -81,6 +81,6 @@ Similarly, Document information about CHRONUS SECI Genie scripts here.
 
 ## CHRONUS Notes ##
 CHRONUS has the following specialist panels:
-1. ARGUS zero field controller
+1. ARGUS [zero field controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. CHRONUS Danfysik
-1. MUON Zero field controller (magnetselected.vi)
+1. MUON [Zero field controller (magnetselected.vi)](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
