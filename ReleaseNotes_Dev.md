@@ -19,7 +19,7 @@
 | [#3699](https://github.com/ISISComputingGroup/IBEX/issues/3699) | Minor | Convert Lakeshore 218 to new opi style.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 | [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
-| [#3386](https://github.com/ISISComputingGroup/IBEX/issues/3386) | Minor | Added IOC and OPI for Ocean Optics DH2000 shutter|
+
 
 
 Change Types: 
@@ -64,6 +64,7 @@ Changes made for a particular instrument
 | [#3776](https://github.com/ISISComputingGroup/IBEX/issues/3776) | Minor | Modifications to Mercury OPI |
 | [#3621](https://github.com/ISISComputingGroup/IBEX/issues/3621) | Minor | Make Julabo communications more configurable to cope with different models. |
 | [#2133](https://github.com/ISISComputingGroup/IBEX/issues/2133) | Minor | Eurotherm and Danfysik IOCs allow setting local calibration directory via macro |
+| [#3386](https://github.com/ISISComputingGroup/IBEX/issues/3386) | Minor | Added IOC and OPI for Ocean Optics DH2000 shutter|
 
 ###  IBEX Client
 
