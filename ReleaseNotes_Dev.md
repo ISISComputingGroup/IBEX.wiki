@@ -18,7 +18,8 @@
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 | [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
-|[#3824](https://github.com/ISISComputingGroup/genie_python/pull/148)|Minor| Genie python: Users can now return the pv name for a given block |
+|[#3824](https://github.com/ISISComputingGroup/genie_python/pull/148)| Minor | Genie python: Users can now return the pv name for a given block |
+|[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when adding to a configuration. |
 
 
 
