@@ -17,6 +17,7 @@
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 | [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
+|[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
 
 
 
