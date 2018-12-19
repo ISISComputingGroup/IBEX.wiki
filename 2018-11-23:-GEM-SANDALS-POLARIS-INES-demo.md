@@ -17,3 +17,5 @@
 - Can the title in the dash board wrap onto multiple lines if needed [ticket 3813](https://github.com/ISISComputingGroup/IBEX/issues/3813)
 
 - Talked about scripting technique, including a wait for time or block reaching a value; Said we could do this. Thinks we should create a wiki which has good examples of scripts in.
+
+- Indicate on the scripting view that the script server is running a script [ticket 3905]
