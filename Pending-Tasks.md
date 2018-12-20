@@ -7,6 +7,6 @@ When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/IS
 Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542)| |
 Beamoff day | LOQ | configure high angle bank live view | Freddie | | 
 Shutdown | IMAT | Create aliases for MTR08 axes | [#3828](https://github.com/ISISComputingGroup/IBEX/issues/3828) | 
-Shutdown (or any longish unscheduled beam off if sooner) | RIKENFE |Install VNC for RIKENFE|[#567](https://github.com/ISISComputingGroup/ControlsWork/issues/567) | Chris |
+Shutdown (or any longish unscheduled beam off if sooner) | RIKENFE |~~Install VNC for RIKENFE~~ what about MUONFE?|[#567](https://github.com/ISISComputingGroup/ControlsWork/issues/567) | Chris |
 Shutdown | EMU, HIFI |Update AWUSB drivers + Firmware|[#540](https://github.com/ISISComputingGroup/ControlsWork/issues/540) | Chris
 Release | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| | John
