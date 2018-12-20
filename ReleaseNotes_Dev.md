@@ -19,7 +19,6 @@
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
 |[#3824](https://github.com/ISISComputingGroup/genie_python/pull/148)| Minor | Genie python: Users can now return the pv name for a given block |
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when added to a configuration. |
-|[#3274](https://github.com/ISISComputingGroup/IBEX/issues/3274)| Minor | Edit scripts in script server queue |
 
 
 
@@ -81,6 +80,7 @@ Changes made for a particular instrument
 | [#3656](https://github.com/ISISComputingGroup/IBEX/issues/3656) | Minor | Jaws motion is now more clearly highlighted on the Jaws/Jaws Manager views. |
 | [#3577](https://github.com/ISISComputingGroup/IBEX/issues/3577) | Minor | Added "in position" LEDs for each individual position on the Motion Set Points (few) OPI |
 | [#3699](https://github.com/ISISComputingGroup/IBEX/issues/3699) | Minor | Convert Lakeshore 218 to new opi style.|
+|[#3274](https://github.com/ISISComputingGroup/IBEX/issues/3274)| Minor | Edit scripts in script server queue |
 
 ### Interfaces
 
