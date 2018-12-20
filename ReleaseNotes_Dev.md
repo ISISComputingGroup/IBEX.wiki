@@ -16,7 +16,6 @@
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
-| [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | SURF Added IOC and OPI for Knauer 1050 HPLC pump|
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
 |[#3824](https://github.com/ISISComputingGroup/genie_python/pull/148)| Minor | Genie python: Users can now return the pv name for a given block |
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when added to a configuration. |
@@ -51,6 +50,7 @@ Changes made for a particular instrument
 | --------- | ------ | ------| ------------- |
 | Muon FE |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
 | LOQ | [#3623](https://github.com/ISISComputingGroup/IBEX/issues/3623) | Minor | Added motorExtension for the LOQ Aperture|
+| LARMOR/SURF| [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | Added IOC and OPI for Knauer 1050 HPLC pump|
 
 ### Features
 
