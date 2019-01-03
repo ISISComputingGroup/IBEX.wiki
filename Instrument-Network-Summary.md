@@ -34,7 +34,7 @@ VESUVIO | Private | For details of private network [ControlsWork#276](https://gi
 **TS2**||
 CHIPIR | Not private | 
 IMAT | Private | 
-INTER | Not private | 
+INTER | Not private | Requested [ControlsWork#573](https://github.com/ISISComputingGroup/ControlsWork/issues/573)
 LARMOR | Private | 
 LET | Not private | 
 NIMROD | Not private | 
