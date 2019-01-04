@@ -17,7 +17,6 @@
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
-|[#3824](https://github.com/ISISComputingGroup/genie_python/pull/148)| Minor | Genie python: Users can now return the pv name for a given block |
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when added to a configuration. |
 |[#3770](https://github.com/ISISComputingGroup/IBEX/issues/3770)| Minor | Eurotherm: Display when a reading is out of range for the calibration file |
 |[#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172)| Minor | Add heartbeat to remaining XYGraphs  |
@@ -97,6 +96,8 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#3335](https://github.com/ISISComputingGroup/IBEX/issues/3335) | Minor | Make cache thread safe (should mean alarm server restarts more consistently but it is hard to prove this) |
+|[#3824](https://github.com/ISISComputingGroup/genie_python/pull/148)| Minor | Genie python: Users can now return the pv name for a given block |
+
 
 ### IBEX Server
 
