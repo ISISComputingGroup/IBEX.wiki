@@ -18,7 +18,6 @@
 | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when added to a configuration. |
-|[#3770](https://github.com/ISISComputingGroup/IBEX/issues/3770)| Minor | Eurotherm: Display when a reading is out of range for the calibration file |
 |[#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172)| Minor | Add heartbeat to remaining XYGraphs  |
 
 Change Types: 
@@ -67,6 +66,7 @@ Changes made for a particular instrument
 | [#3386](https://github.com/ISISComputingGroup/IBEX/issues/3386) | Minor | Added IOC and OPI for Ocean Optics DH2000 shutter|
 | [#3469](https://github.com/ISISComputingGroup/IBEX/issues/3469) | Minor | McLennan homing mode 3 changed, reapplies offset after home |
 | [#3578](https://github.com/ISISComputingGroup/IBEX/issues/3578) | Minor |Added Alarm PV to Reflectometry IOC |
+|[#3770](https://github.com/ISISComputingGroup/IBEX/issues/3770)| Minor | Eurotherm: Display when a reading is out of range for the calibration file |
 
 ###  IBEX Client
 
