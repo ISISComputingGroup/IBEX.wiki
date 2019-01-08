@@ -34,5 +34,5 @@ Date | Time | Location | Host |
 12/12/2018 | 13:30 PM | R3, CR11 | Alistair |
 15/01/2019 | 14:00 | R80, CR17 | Kathryn |
 13/02/2019 | HH:MM PM | R3 | Gareth |
-13/03/2019 | HH:MM PM | R80 | Chris |
+13/03/2019 | 11:00 AM | R80, CR17 | Chris |
 
