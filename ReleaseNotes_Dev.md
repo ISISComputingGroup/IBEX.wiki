@@ -106,6 +106,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#3580](https://github.com/ISISComputingGroup/IBEX/issues/3580) | Minor | Axis record preserves units from underlying motor record  |
+|[#3829](https://github.com/ISISComputingGroup/IBEX/issues/3829)| Minor | Failed communication with danfysiks now causes alarm |
 
 ### Development & Deployment process
 
