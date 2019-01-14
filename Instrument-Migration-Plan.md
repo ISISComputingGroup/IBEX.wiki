@@ -15,7 +15,7 @@ Cycle    | Start | Finish | Duration | Instruments to be migrated
 ~Shutdown~ | ~14-Jul-18~ | ~10-Sep-18~ | 58 | ~CRISP~ |
 ~2018/02~ | ~11-Sep-18~ | ~26-Oct-18~ |    | |
 ~Shutdown~ | ~27-Oct-18~ | ~12-Nov-18~ | 16 | ~INES~, ~TOSCA~, ~OSIRIS~ |
-​2018/03 | 13-Nov-18 | 18-Dec-18 |    | | 
+~​2018/03~ | ~13-Nov-18~ | ~18-Dec-18~ |    | | 
 Shutdown | 19-Dec-18 | 04-Feb-19 | 47 | LOQ, SURF, LET, MARI |
 2018/04 | 05-Feb-19 | 29-Mar-19 |    | | 
 Shutdown | 30-Mar-19 | 03-Jun-19 | 65 | INTER, SANS2D, NIMROD, EMU, PEARL |
