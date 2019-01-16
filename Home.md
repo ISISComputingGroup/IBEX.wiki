@@ -66,6 +66,7 @@ A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)|
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
+A | [MARI](MARI-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 **TEST** |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
