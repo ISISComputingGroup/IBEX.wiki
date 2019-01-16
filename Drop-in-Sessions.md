@@ -34,4 +34,13 @@ Date | Time | Location | Host |
 12/12/2018 | 13:30 PM | R3, CR11 | Alistair |
 15/01/2019 | 14:00 | R80, CR17 | Kathryn |
 13/02/2019 | HH:MM PM | R3 | Chris |
-13/03/2019 | HH:MM PM | R80, CR17 | ??? |
+13/03/2019 | HH:MM PM | R80, CRxx | Dom |
+17/04/2019 | HH:MM PM | R3, CRxx | Tom |
+15/05/2019 | HH:MM PM | R3, CRxx | Freddie |
+12/06/2019 | HH:MM PM | R80, CRxx | John |
+17/07/2019 | HH:MM PM | R3, CRxx | David |
+14/08/2019 | HH:MM PM | R80, CRxx | Thomas |
+18/09/2019 | HH:MM PM | R3, CRxx | Alistair |
+16/10/2019 | HH:MM PM | R80, CRxx | Kathryn |
+13/11/2019 | HH:MM PM | R3, CRxx | Chris |
+11/12/2019 | HH:MM PM | R80, CRxx | Dom |
