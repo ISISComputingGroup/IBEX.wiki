@@ -23,16 +23,6 @@ The dates below are suggested dates - they can be adjusted to suit cycles and ot
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-15/08/2018 | 11:30 | R3, CR11 | Tom, Patrik |
-23/08/2018 | 15:30 | R3, CR11 | Tom, Dom |
-04/09/2018 | 15:00 | R3, CR11 | Tom, Rory |
-07/09/2018 | 14:00 | R3, CR11 | Tom, Freddie |
-18/09/2018 | 11:00 | R3, CR11 | Tom, Kathryn |
-03/10/2018 | 16:00 | R80, CR16 | John |
-17/10/2018 | HH:MM PM | R3 | David |
-14/11/2018 | 15:30 PM | R80, CR16 | Thomas |
-12/12/2018 | 13:30 PM | R3, CR11 | Alistair |
-15/01/2019 | 14:00 | R80, CR17 | Kathryn |
 13/02/2019 | HH:MM PM | R3 | Chris |
 13/03/2019 | HH:MM PM | R80, CRxx | Dom |
 17/04/2019 | HH:MM PM | R3, CRxx | Tom |
