@@ -80,7 +80,6 @@ A | [MARI](MARI-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
 . | [POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
-. | [MARI](MARI-Instrument-Details)             | *not currently running IBEX* | None |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)             | *not currently running IBEX* | None |
 
 
