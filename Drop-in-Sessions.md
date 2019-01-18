@@ -23,7 +23,7 @@ The dates below are suggested dates - they can be adjusted to suit cycles and ot
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-13/02/2019 | HH:MM PM | R3, `CRxx` | Chris |
+13/02/2019 | 11:00 AM | R3, `R3 2.09` | Chris |
 13/03/2019 | HH:MM PM | R80, `CRxx` | Dom |
 17/04/2019 | HH:MM PM | R3, `CRxx` | Tom |
 15/05/2019 | HH:MM PM | R3, `CRxx` | Freddie |
