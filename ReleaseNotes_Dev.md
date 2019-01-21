@@ -16,7 +16,6 @@
 | [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | Reflectometry beamline now configures using a python script in root config directory |
 | [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | Reflectometry server appears to start and stop, with parameters that are interesting and archived |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
-| [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)|Minor| IOC: Changed auto-start/restart to default to true. |
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when added to a configuration. |
 |[#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172)| Minor | Add heartbeat to remaining XYGraphs  |
@@ -49,6 +48,7 @@ Changes made for a particular instrument
 | Muon FE |[#3409](https://github.com/ISISComputingGroup/IBEX/issues/3409) | Minor | Add Muon separator stability logic |
 | LOQ | [#3623](https://github.com/ISISComputingGroup/IBEX/issues/3623) | Minor | Added motorExtension for the LOQ Aperture|
 | LARMOR/SURF| [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | Added IOC and OPI for Knauer 1050 HPLC pump|
+| LOQ | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 
 ### Features
 
