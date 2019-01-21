@@ -12,11 +12,9 @@ Please add your contributions to the relevant sections below.  If you add a new 
 <a name="tocContents"></a>
 ## Contents ##
 1. [Make `instrument\apps\epics` read-only on deployment](#tocEPICSreadonly)
-1. [Moving to Eclipse v4](#tocEclipseV4)
 1. [Changing logging framework](#tocLoggingFramework)
 1. [Parallel building with `make`](#tocParallelBuild)
 1. [Deploying individual IOCs](#tocDeployIndividualIOCs)
-1. [EPICS 3.15](#tocEPICS315)
 1. [Visual Studio 2015/2017](#tocVS2015)
 1. [Blockserver Protocol](#tocBlockserverProtocol)
 1. [Mantid-IBEX Interactions](#tocMantidIBEX)
@@ -25,19 +23,12 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [Location of SE Equipment](#toSELoc)
 1. [[Script Generator|Script-Generator]]
 1. [Build Synoptics from modules](#tocSynoptics)
+1. [Web Dashboard improvements](#tocWebdashboard)
 
 
 <a name="tocEPICSreadonly"></a>
 ## Make `instrument\apps\epics` read-only on deployment ##
 Making `instrument\apps\epics` read-only on deployment
-
-<br>[Return to Contents](#tocContents)
-
-<a name="tocEclipseV4"></a>
-## Moving to Eclipse v4 ##
-_(In Progress)_
-
-We would like to take advantage of new features in CS-Studio 4.  However, CS-Studio 4 requires the use of Eclipse v4.  The current architecture of the IBEX client is not well-suited to make the process of migrating from Eclipse 3 to Eclipse 4 a straightforward process. We need to consider how best to achieve this migration.
 
 <br>[Return to Contents](#tocContents)
 
@@ -56,14 +47,6 @@ Updating dependencies to allowing parallel building with `make`.
 <a name="tocDeployIndividualIOCs"></a>
 ## Deploying and updating individual IOCs ##
 Deploying and updating individual IOCs (so static building of all of EPICS, copying support db files -> ioc)
-
-<br>[Return to Contents](#tocContents)
-
-<a name="tocEPICS315"></a>
-## Move to EPICS 3.15 ##
-Plan the migration from EPICS 3.14 -> EPICS 3.15.
-   * What is new in EPICS 3.15?
-   * Do we need to make any changes to our code to use EPICS 3.15?
 
 <br>[Return to Contents](#tocContents)
 
@@ -139,5 +122,17 @@ This could also check for the connected device when starting the IOC, and inform
 In essence, make the management of synoptics more like that of the configurations.  One advantage would be the ability to have a common "base" synoptic containing permanent beamline equipment, which could then be included in the synoptics specific to other configurations.  This would make editing and updating much simpler should anything change in the base synoptic.<br>
 One possibility might be to associate a _synoptic_ component with a _configuration_ component, so that when the overall configuration containing said component is loaded, the sub-section of the synoptic is automatically added to the overall synoptic.  e.g. when a Eurotherm component is loaded, the Eurotherm icon is added to the synoptic (but its position can still be altered to suit the instrument's layout).<br>
 A suggestion is to have beamline/base equipment on one tab in the synoptic perspective, and SE equipment specific to the loaded configuration on another.  Or both tabs or sections could be shown next to each other if space allows and is appropriate to the instrument layout.
+
+<br>[Return to Contents](#tocContents)
+
+<a name="tocWebdashboard"></a>
+## Improve web dashboard
+There is much scope for improvement in the web dashboard in terms of functionality and presentation. This work could include:<br>
+- Using bootstrap to make the dashboard prettier & responsive to different screen sizes with little effort
+- Using [WebEpics](https://github.com/AustralianSynchrotron/web-epics) to monitor PVs
+- Providing data visualisation (e.g. using [Grafana](https://grafana.com/)) 
+- There is a number of tickets related to the web dashboard in the backlog.
+
+Since performance is an essential requirement, it should be ensured that a low-bandwidth version of the web dashboard remains available.
 
 <br>[Return to Contents](#tocContents)
