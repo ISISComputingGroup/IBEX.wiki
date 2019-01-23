@@ -48,7 +48,15 @@ EMU uses Julabo water baths
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
 ##### Note: Oxford ICE Cube #####
-What is the Oxford ICE Cube ?
+1. The ICE Fridge is a dilution fridge.  
+   1. **N.B.** It is **not** an Oxford Instruments device.  It is from a different manufacturer.  
+   1. It cannot be compared to other models of dilution fridge.
+1. The ICE control PC is referred to as an ICECube.
+   1. This PC runs Windows XP.  It should not be connected to the ISIS network. 
+   1. Communication with the equipment is via serial and a MOXA unit.
+1. The dilution fridge temperature at low temperatures is controlled via a Lakeshore 370.
+1. There is only one ICE dilution fridge which is used on MUSR mainly. It is available for EMU.
+1. See ticket [#3876](https://github.com/ISISComputingGroup/IBEX/issues/3876)
 
 ##### Note: CAEN #####
 1. The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
