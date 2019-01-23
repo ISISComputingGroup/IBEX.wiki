@@ -62,7 +62,8 @@ What is the Oxford ICE Cube ?
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
 
 ##### Note: Chell #####
-Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+1. Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
+1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\CCD100)
 
 ##### Note: Stanford RS #####
 1. [Stanford DG645 Digital Delay Generator](http://www.thinksrs.com/products/dg645.html)
