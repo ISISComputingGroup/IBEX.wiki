@@ -58,6 +58,9 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/d
 1. There is only one ICE dilution fridge which is used on MUSR mainly. It is available for EMU.
 1. See ticket [#3876](https://github.com/ISISComputingGroup/IBEX/issues/3876)
 
+Documentation can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\Documentation`
+LabVIEW client can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\ICECube - Client.llb\ICECube - Client.vi`
+
 ##### Note: CAEN #####
 1. The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
 1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\CAEN\V895 16-Channel Discriminator
