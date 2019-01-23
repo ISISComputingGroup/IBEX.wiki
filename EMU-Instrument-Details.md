@@ -68,15 +68,15 @@ Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk
 1. See also `C:\LabVIEW Modules\Drivers\Stanford DG645`
 
 ##### Note: Aeroflex/IFR #####
-Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](\\\isis\shares\ISIS_Experimental_Controls\AeroflexIFR 2023A) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
+Aeroflex has been through a complicated series of sales in recent years.  The Aeroflex manuals (\\\isis\shares\ISIS_Experimental_Controls\AeroflexIFR 2023A) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
 
 There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`.  However, there is a driver for an Aeroflex 2030 in `C:\LabVIEW Modules\Drivers\Aeroflex 2030`.
 
 ## EMU SECI Configs ##
 Document information about EMU SECI configs here.
 
-Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
----------------------------------------|----------------------------------------------------|---------------|----------|
+Configuration Name                 | Sub-Configurations                                 | Last Accessed | Required |
+-----------------------------------|----------------------------------------------------|---------------|----------|
 EMU_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
 EMU_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
 
