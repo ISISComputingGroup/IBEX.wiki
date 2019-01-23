@@ -51,7 +51,8 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/d
 What is the Oxford ICE Cube ?
 
 ##### Note: CAEN #####
-The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
+1. The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
+1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\CAEN\V895 16-Channel Discriminator
 
 ##### Note: Oxford Instruments #####
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
