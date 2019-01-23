@@ -67,6 +67,7 @@ Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk
 ##### Note: Stanford RS #####
 1. [Stanford DG645 Digital Delay Generator](http://www.thinksrs.com/products/dg645.html)
 1. See also `C:\LabVIEW Modules\Drivers\Stanford DG645`
+1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\Stanford_DG645_Digital_Delay_Generator)
 
 ##### Note: Aeroflex/IFR #####
 Aeroflex has been through a complicated series of sales in recent years.  The Aeroflex manuals (\\\isis\shares\ISIS_Experimental_Controls\AeroflexIFR 2023A) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
