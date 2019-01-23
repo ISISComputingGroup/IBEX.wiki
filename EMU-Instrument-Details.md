@@ -68,7 +68,7 @@ Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk
 1. See also `C:\LabVIEW Modules\Drivers\Stanford DG645`
 
 ##### Note: Aeroflex/IFR #####
-Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
+Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](\\\isis\shares\ISIS_Experimental_Controls\AeroflexIFR 2023A) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
 
 There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`.  However, there is a driver for an Aeroflex 2030 in `C:\LabVIEW Modules\Drivers\Aeroflex 2030`.
 
