@@ -41,9 +41,19 @@ Provide information about MUSR jaws.
 
 <a name="note-Oxford-ICE-Cube"></a>
 ##### Note: Oxford ICE Cube #####
-ICE is a dilution fridge used by MUONS actively being used by MUSR. The control system is a PC - but XP so it can not go on our network. Talked to via serial at ISIS into our instrument MOXA. 
-Client vi is at C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\ICECube - Client.llb\ICECube - Client.vi. 
-Documentation is at C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\Documentation
+##### Note: Oxford ICE Cube #####
+1. The ICE Fridge is a dilution fridge.  
+   1. **N.B.** It is **not** an Oxford Instruments device.  It is from a different manufacturer.  
+   1. It cannot be compared to other models of dilution fridge.
+1. The ICE control PC is referred to as an ICECube.
+   1. This PC runs Windows XP.  It should not be connected to the ISIS network. 
+   1. Communication with the equipment is via serial and a MOXA unit.
+1. The dilution fridge temperature at low temperatures is controlled via a Lakeshore 370.
+1. There is only one ICE dilution fridge which is used on MUSR mainly. It is available for EMU.
+1. See ticket [#3876](https://github.com/ISISComputingGroup/IBEX/issues/3876)
+
+Documentation can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\Documentation`
+LabVIEW client can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\ICECube - Client.llb\ICECube - Client.vi`
 
 <a name="noteCAEN"></a>
 ##### Note: CAEN #####
