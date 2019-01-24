@@ -1,3 +1,5 @@
+See [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Script-generator) for a more technical perspective on the script generator.
+
 The purpose of this page is to collect requirements, ideas, suggestions, etc. for a Script Generator for IBEX.  The requirements are listed in no particular order.  Some of the requirements, ideas, suggestions may conflict with each other - that's fine, this is just a collection facility.  When the time comes to create the Script Generator, we will review these ideas, identify a selection of these ideas to implement and turn them into user stories for implementation.  If there are inconsistencies or conflicts, we'll resolve them when we make the selection (**Note:** resolution may mean reaching a compromise between two inconsistent requirements or dropping one in favour of another).
 
 ## Script Generator Requirements ##
