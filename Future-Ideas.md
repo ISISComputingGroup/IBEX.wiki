@@ -24,6 +24,7 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [[Script Generator|Script-Generator]]
 1. [Build Synoptics from modules](#tocSynoptics)
 1. [Web Dashboard improvements](#tocWebdashboard)
+1. [Better integration with scheduler](#tocScheduler)
 
 
 <a name="tocEPICSreadonly"></a>
@@ -134,5 +135,9 @@ There is much scope for improvement in the web dashboard in terms of functionali
 - There is a number of tickets related to the web dashboard in the backlog.
 
 Since performance is an essential requirement, it should be ensured that a low-bandwidth version of the web dashboard remains available.
+
+<a name="tocScheduler"></a>
+## Integrate with the scheduler
+We could get information about what devices are about to be placed on an instrument from the scheduler. This can be used to give a user some suggestions on which IOCs/configs they probably want to be running.
 
 <br>[Return to Contents](#tocContents)
