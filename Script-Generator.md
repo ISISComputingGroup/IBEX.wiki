@@ -68,3 +68,126 @@ The following are some comments made by the Muon group, regarding their views on
 1. The script editor should be able to define comments to be put in the data files. (Muon datasets have a consistent basic metadata format including comments. I’m not sure how standard this is in the NeXus definitions around ISIS.)
 1. There should be a way of including arbitrary `cset` comments so you can type in non-standard things as needed.
 
+## Script Generator Notes (SAG Meeting, 24-01-2019)
+
+#### MUONS SCRIPT GENERATORS
+   * old MkScript (circa 2000) - used by South Side muons & MARI
+   * new MuonScript (circa 2012) - used by South Side muons
+   * IMPORTANT: old MkScript generates OpenGenie files that are human-readable.  New Script Generator must generate human-readable Python
+   * MACS script generator - used by North Side muons (aka RIKEN)
+       - dynamic scripting
+       - "edit-on-the-fly"
+       - can select SECI blocks, add to script
+       - can unroll loops
+   * NOTE: MACS script commands are actually pre-defined OpenGenie procedures
+   * NOTE: New Script Generator needs to be able to distinguish between stepped and continuous ramps
+
+#### DISCUSSION:
+   * users/scientists want human-readable Python
+   * single loops are fine
+   * nested loops would be good, but some users will have problems with them
+      - like to be able to expand implied loops - e.g.  my_procedure( arg1, ...)   [+]
+   * All groups use linear scan progressions
+       - some groups, especially muons, use logarithmic scan progressions too
+   * ability to estimate time to execute script would be very handy
+   * What happens if you stop a script mid-way through?
+      - just stopping (and leaving the instrument "as is") is fine for most instruments
+      - just stopping is probably not OK for reflectometers
+          - if so, how should a reflectometer be "parked"?  how to define that?
+   * Need to sanity check scripts
+      - check syntax, etc.
+      - check parameters are in range (e.g. red box around invalid fields, warning dialog)
+        get paramters from config files or similar.
+   * Comments & annotation
+      - need ability to annotate the NeXuS file (i.e. provide text that gets inserted into NeXuS file)
+      - may also need ability to add comments to the scrips themselves (really needed, if script is transient).
+      - NOTE: Muons NeXuS file has extra fields not used by neutron instruments
+            BEGIN on a muon instrument, prompts users to enter extra information
+            How will this be handled in Script Generator?
+ 
+ #### MOLECULAR SPECTROSCOPY (Ian Silverwood)
+   * group is generally happy with scripting as it is
+   * a simple Script generator would meet their basic needs
+   * would like Script Generator to support "soft limits" (c.f. SECI).
+       - prevent setting of "crazy" values
+   * code snippet preview would be very useful
+       - show what is about to be inserted into the script
+       - the click "Confirm" (or "Add") to add it to the script
+   * need to ensure that appropriate annotation is included when scanning
+       - i.e. automatically generate the name of the run (based on suitable parameters)
+       - users often forget to do this
+   * nice to be able to hover over a PV and see a history to commands that changed it (may not be possible)
+   * Plot planned temperature (or other variable) ramps
+      - often easier to see errors by looking at ramps, rather than looking at code
+ 
+ENGINEERING & IMAGING (Genoveva Burca)
+   * important to preserve the ability to read motor positions from a file (already implemented for ENGIN-X).
+
+#### EXCITATIONS (Russell Ewings, standing in for Tatiana Guidi)
+   * tried Max Skoda's script generator
+   * like that it customisable for different instruments (within LSS group)
+   * highlight need to be able generate standardised experiment titles (for NeXuS file)
+   * save generated Python to file
+   * ability to copy/paste simialr blocks of code
+      - Ian: queried "when do you use cut/paste versus loops?"
+             this is just the point where users forget to change Run/Experiment titles
+   * need to execute special code on STOP?
+   * once code has been executed, display it as "greyed out"
+   * need to be able to save scripts, re-load scripts, play (execute) scripts
+   * KEEP IT SIMPLE!
+      - Script Generator is for novice & intermediate users
+      - power users should be expected to write their own scripts
+ 
+#### DISORDERED MATERIALS (Sabrina Gaertner)
+   * a script generator is a good idea, but do we really need it?
+      - most disordered materials experiments are very simple (loop over sample changer positions)
+      - it is not difficult to write scripts for simple experiments
+      - so what value is a Script Generator bringing?
+   * if disordered materials experiments involve other types of loop, they get very complicated very quickly
+      - not sure a Script Generator can help here.
+   * the complexity of the sample environment does not correlate with users!
+      - some inexperienced users try to have complex SE setups
+   * Ian: nested loops are too complex for some users - leads to mistakes
+          simulated runs would help a lot
+          would it be possible to load a pre-written block of code for execution in a loop?
+             - need to take care when executing arbitrary scripts!
+          flow should be Generate -> Check -> Run
+             - if there is an error, stop, edit the script, re-execute
+             - Peter: that's not how muons operate.
+   * Need to warn users if a generated script is saved, edited (externally) and re-loaded
+      - no guarantee that Script Generator can handle a modified script (it may no longer fit the template)
+ 
+#### CRYSTALLOGRAPHY (Ivan da Silva)
+   * group has simple scripting needs
+   * loops: sometimes with `if/else`, sometimes `while (){}`, or `do {} while()`
+   * often want to adjust step-size on-the-fly
+   * need to insert command to change titles (i.e. annotation)
+   * need to use instrument specific commands (e.g. change Energy)
+
+#### LSS – SANS (Diego Alba Venero)
+#### LSS – REFLECTOMETRY (Diego Alba Venero standing in for Andrew Caruana)
+List of requirements provided by Diego & Andrew:
+   * object structure allowing to define sample parameters and methods -> sample object (this can include some error and logic checking for instance)
+   * infrastructure to define instrument specific functions with multiple parameters, including the above sample object (there are both 'action' functions, like runScript or runTranmissions and also SE related functions, such as contrastChange, runNIMA, setEurotherm etc.)
+   * ability to call other functions or script snippets
+   * ability to edit by drag and drop, also during script execution
+   * ability to play, pause and resume the 'script'
+   * real time script output from GUI
+   * ability to save and load scripts (both as Python and GUI state)
+   * error and logic checking
+   * script simulator
+   * time estimation
+   * Adding instrument specific functions should be easy and ideally, not require a rebuild
+   
+#### MUONS
+   * see MUONS SCRIPT GENERATORS above
+
+#### CHIP IRRADIATION
+   * not represented at meeting
+
+#### TOM WILLEMSEN:
+   * Tom asked meeting if all were happy with the table/list view of existing script generators
+      - reply was a very strong "Yes"
+      - a Tree View might also be useful, but is not critical
+   * Russell: would importing a CSV file from Excel be useful?
+      - yes, could be very useful (Sabrina, Ian, Diego)
