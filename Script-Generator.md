@@ -120,7 +120,7 @@ The following are some comments made by the Muon group, regarding their views on
    * Plot planned temperature (or other variable) ramps
       - often easier to see errors by looking at ramps, rather than looking at code
  
-ENGINEERING & IMAGING (Genoveva Burca)
+#### ENGINEERING & IMAGING (Genoveva Burca)
    * important to preserve the ability to read motor positions from a file (already implemented for ENGIN-X).
 
 #### EXCITATIONS (Russell Ewings, standing in for Tatiana Guidi)
