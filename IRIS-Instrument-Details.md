@@ -65,11 +65,11 @@ The Sample Changer is driven by the McLennan motor (i.e. it raises/lowers sample
 
 <a name="noteLeybold"></a>
 ##### Note: Leybold #####
-[CCR-11](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled - controlled via Eurotherm.
+[CCR-11](https://www.isis.stfc.ac.uk/Pages/Top-Loading-CCRs.aspx). Not directly computer-controlled - controlled via Eurotherm.
 
 <a name="noteSumitomo"></a>
 ##### Note: Sumitomo #####
-[CCR-64](http://www.isis.stfc.ac.uk/sample-environment/low-temperature/ccrs/ccr-parameters---pdf9787.pdf). Not directly computer-controlled  - controlled via Eurotherm.
+[CCR-64](https://www.isis.stfc.ac.uk/Pages/Top-Loading-CCRs.aspx). Not directly computer-controlled  - controlled via Eurotherm.
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
