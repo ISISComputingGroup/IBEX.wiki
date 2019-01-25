@@ -70,7 +70,7 @@ The following are some comments made by the Muon group, regarding their views on
 
 ## Script Generator Notes (SAG Meeting, 24-01-2019)
 
-#### MUONS SCRIPT GENERATORS
+#### MUONS SCRIPT GENERATORS (Peter Baker)
    * old MkScript (circa 2000) - used by South Side muons & MARI
    * new MuonScript (circa 2012) - used by South Side muons
    * IMPORTANT: old MkScript generates OpenGenie files that are human-readable.  New Script Generator must generate human-readable Python
