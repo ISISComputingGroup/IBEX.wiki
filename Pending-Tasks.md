@@ -8,4 +8,4 @@ Shutdown | ALL (Including SECI) | Update the experiment details database | [#266
 Beamoff day | LOQ | configure high angle bank live view | [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542) | Freddie | 
 Release | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
 4th/5th March | POLARIS | Set up thermoelectric cell. | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Keithley-2420-(POLARIS-Thermoelectric-cell)) [#3637](https://github.com/ISISComputingGroup/IBEX/issues/3637) | Tom |
-Shutdown | POLARIS | Install second moxa | [#3961](https://github.com/ISISComputingGroup/IBEX/issues/3961) | Chris |
+Prior to cycle 18/4 if possible | POLARIS | Install second moxa | [#3961](https://github.com/ISISComputingGroup/IBEX/issues/3961) | Chris |
