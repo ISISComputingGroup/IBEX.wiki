@@ -97,10 +97,10 @@ The following are some comments made by the Muon group, regarding their views on
    * Need to sanity check scripts
       - check syntax, etc.
       - check parameters are in range (e.g. red box around invalid fields, warning dialog)
-        get paramters from config files or similar.
+        get parameters from config files or similar.
    * Comments & annotation
       - need ability to annotate the NeXuS file (i.e. provide text that gets inserted into NeXuS file)
-      - may also need ability to add comments to the scrips themselves (really needed, if script is transient).
+      - may also need ability to add comments to the scripts themselves (really needed, if script is transient).
       - NOTE: Muons NeXuS file has extra fields not used by neutron instruments
             BEGIN on a muon instrument, prompts users to enter extra information
             How will this be handled in Script Generator?
@@ -128,7 +128,7 @@ The following are some comments made by the Muon group, regarding their views on
    * like that it customisable for different instruments (within LSS group)
    * highlight need to be able generate standardised experiment titles (for NeXuS file)
    * save generated Python to file
-   * ability to copy/paste simialr blocks of code
+   * ability to copy/paste similar blocks of code
       - Ian: queried "when do you use cut/paste versus loops?"
              this is just the point where users forget to change Run/Experiment titles
    * need to execute special code on STOP?
@@ -168,7 +168,7 @@ The following are some comments made by the Muon group, regarding their views on
 #### LSS – REFLECTOMETRY (Diego Alba Venero standing in for Andrew Caruana)
 List of requirements provided by Diego & Andrew:
    * object structure allowing to define sample parameters and methods -> sample object (this can include some error and logic checking for instance)
-   * infrastructure to define instrument specific functions with multiple parameters, including the above sample object (there are both 'action' functions, like runScript or runTranmissions and also SE related functions, such as contrastChange, runNIMA, setEurotherm etc.)
+   * infrastructure to define instrument specific functions with multiple parameters, including the above sample object (there are both 'action' functions, like `runScript` or `runTransmissions` and also SE related functions, such as `contrastChange`, `runNIMA`, `setEurotherm` etc.)
    * ability to call other functions or script snippets
    * ability to edit by drag and drop, also during script execution
    * ability to play, pause and resume the 'script'
