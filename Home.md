@@ -90,6 +90,7 @@ A | [MARI](MARI-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V5.2.0  | 29-01-2019 | [`c1518a2322bf3d57359517e4a670cddd766ac46a`](https://github.com/ISISComputingGroup/EPICS/tree/v5.2.0) | [`8edfc6380600447cb07c980f193cc4221b7ce848`](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.2.0) | [`5de4d527c1d8280e42faca3334fc5f8ff642e4a1`](https://github.com/ISISComputingGroup/genie_python/tree/v5.2.0) | [Release Notes v5.2.0](Release-Notes-v5.2.0) | 
 | V5.1.0  | 28-08-2018 | [`9d5d2df`](https://github.com/ISISComputingGroup/EPICS/tree/v5.1.0) | [`836f10f`](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.1.0) | [`f77ee7c`](https://github.com/ISISComputingGroup/genie_python/tree/v5.1.0) | [Release Notes v5.1.0](Release-Notes-v5.1.0) | 
 | V5.0.1  | 28-08-2018 | [`610750`](https://github.com/ISISComputingGroup/EPICS/tree/v5.0.1) | [`eb658f1`](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.0.1) | [`b08f89f`](https://github.com/ISISComputingGroup/genie_python/tree/v5.0.1) | [Release Notes v5.0.1](Release-Notes-v5.0.1) | 
 | V5.0.0  | 28-08-2018 | [`094c313`](https://github.com/ISISComputingGroup/EPICS/tree/Release_5.0.0) | [`fe575fb`](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_5.0.0) | [`b53a70e`](https://github.com/ISISComputingGroup/genie_python/tree/Release_5.0.0) | [Release Notes v5.0.0](Release-Notes-v5.0.0) | 
