@@ -146,7 +146,7 @@ The following are some comments made by the Muon group, regarding their views on
    * if disordered materials experiments involve other types of loop, they get very complicated very quickly
       - not sure a Script Generator can help here.
    * the complexity of the sample environment does not correlate with users!
-      - some inexperienced users try to have complex SE setups
+      - some inexperienced users need to have complex SE setups
    * Ian: nested loops are too complex for some users - leads to mistakes
           simulated runs would help a lot
           would it be possible to load a pre-written block of code for execution in a loop?
