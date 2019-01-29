@@ -10,11 +10,6 @@ Changes made for a particular instrument
 | LARMOR/SURF| [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262) | Minor | Added IOC and OPI for Knauer 1050 HPLC pump|
 | LOQ | [#3622](https://github.com/ISISComputingGroup/IBEX/issues/3622) | Minor | LOQ Added IOC and OPI for Water Bath Valve|
 
-### Features
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-
 ### Devices
 
 | Ticket | Type  | Change |
@@ -43,16 +38,6 @@ Changes made for a particular instrument
 | [#3699](https://github.com/ISISComputingGroup/IBEX/issues/3699) | Minor | Convert Lakeshore 218 to new opi style.|
 |[#3274](https://github.com/ISISComputingGroup/IBEX/issues/3274)| Minor | Edit scripts in script server queue |
 
-### Interfaces
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-
-### Performance
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-
 ### genie_python
 
 | Ticket | Type  | Change |
@@ -77,42 +62,8 @@ Changes made for a particular instrument
 |[#3908](https://github.com/ISISComputingGroup/IBEX/issues/3908)| Minor | Inst Servers: Add test coverage |
 
 
-### Other
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-
-
 Change Types: 
 
 * Major - Backward compatible breaking change
 * Minor - Change in API/functionality
 * Patch - Bug fix no change in functionality
-
-# Dependencies
-
-what | version | where | last updated/checked
----- | ------- | ----- | --------------------
-`git` | 2.19.1-64 | system | -
-`MySQL` | 5.7.22 | system | 2018-06-01
-`MySQL connector/j` | 5.1.46 | gui databases plugin and EPICS\ISIS\IocLogServer | 2018-06-01
-`Java JRE` | 1.8.0 update 171 | system | 	2018-06-01
-`ActiveMQ` | 5.15.4 | GUI, server | 2018-06-01
-`EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
-`joda-time` | 2.10 | GUI, sever | 2018-06-01
-`commons-codec`  | 1.11  | GUI, sever | 2018-06-01
-`log4j` | 2.3 | GUI | 2018-06-01
-`jeromq` | 0.4.2 | GUI | 2018-06-01 0.4.3 is unreleased
-`opal` | 1.0.0 | GUI | see ticket  #3270
-`pydev` | ? (6.3.1 for E4) | GUI as target | out of date (7/3/2014 for e4)
-`pydev` in E4 | 6.3.1 | GUI as target | 7/3/2014
-`target platform` | various | GUI | not updated because getting E4 out
-`genie_python` packages | various | genie_python\package_builder\build_python.bat | 9/2017
-`genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
-`seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
-`csm` epics support module | 4-3 | EPICS | out of date there is at least 4-4 | - 
-
-# genie_python Dependencies
-what | version | last updated/checked
----- | ------- | --------------------
-`unittest-xml-reporting` | 2.2 | 2018-09-24
