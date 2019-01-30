@@ -24,7 +24,7 @@ Changes made for a particular instrument
 | [#3578](https://github.com/ISISComputingGroup/IBEX/issues/3578) | Minor |Added Alarm PV to Reflectometry IOC |
 |[#3770](https://github.com/ISISComputingGroup/IBEX/issues/3770)| Minor | Eurotherm: Display when a reading is out of range for the calibration file |
 | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | Minor | IRIS: Add support for the Keithley 2001 digital multimeter.|
-| [#3740](https://github.com/ISISComputingGroup/IBEX/issues/3740) | Minor | Add support for Astrium Choppers |
+| [#3740](https://github.com/ISISComputingGroup/IBEX/issues/3740) | Minor | LET: Add support for Astrium Choppers |
 
 ###  IBEX Client
 
