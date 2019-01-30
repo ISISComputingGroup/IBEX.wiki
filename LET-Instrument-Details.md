@@ -22,7 +22,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 ISIS | Orange Cryostat | Cryogenic System | RS-232 | | [see Orange Cryostat note](#note-orange-cryostat)
 Oxford Instruments | Heliox | Dilution Fridge | RS-232 | [#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739) | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | [#2744](https://github.com/ISISComputingGroup/IBEX/issues/2744) | [see Oxford Instruments note](#note-oxford-instruments)
-ISIS | ??? | He3 Flipper | | [#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738) | [see He3 Flipper Notes](#note-he3-flipper)
+ISIS | ??? | Mezei Flipper | | [#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738) | [see Mezei Flipper Notes](#note-mezei-neutron-spin-flipper)
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#note-isis-high-temperature-furnace)
 Oxford Instruments | 9T | Magnet | ??? | [#2765](https://github.com/ISISComputingGroup/IBEX/issues/2765) | [see 9T Magnet note](#note-isis-9t-chopper-magnet)
 Oxford Instruments | 14T | Magnet | ??? | | [see 14T Magnet note](#note-isis-14t-magnet)
@@ -76,10 +76,10 @@ See also:[IBEX Support for 9T chopper magnet](https://github.com/ISISComputingGr
 ##### Note: ISIS 14T Magnet #####
 LET has, in the past, used the [ISIS 14T Magnet](https://www.isis.stfc.ac.uk/Pages/14T-Diffraction-Magnet.aspx).  This magnet is currently being repaired and there is no ETA on when it might return to service.
 
-##### Note: He3 Flipper #####
-The part of the He3 Flipper device that needs to be controlled is a power supply unit.  Specifically, a waveform needs to be sent to the PSU to control the orientation of the He3 atoms.  The waveform needs to be synchronized with the ISIS accelerator (if the signal is not synchronised, the experiment is invalidated).  Synchronizing the device with the accelerator has proved difficult in the past.
+##### Note: Mezei Neutron Spin Flipper #####
+The Mezei Neutron Spin Flipper is a collection of devices (power supplies, signal generators & control PC) housed in a mobile rack. The control PC runs a Python script to control the power supplies & signal generators. The Python script accepts a set of simple commands.  The Mezei Neutron Spin Flipper is, at the time of writing, used on LET and POLREF.  In future, it may be used on other instruments too.
 
-There is a VI to control the PSU, located here: `C:\LabVIEW Modules\Instruments\LET\He3 - Flipper Timing`.  It was originally developed by Gareth, but has subsequently been modified by students.  Consult with Gareth and also with Ross Stewart & Goran Nilsson for more details.
+There is a VI to control the PSU, located here: `C:\LabVIEW Modules\Instruments\POLREF\POLREF Flipper`.  It was originally developed by Gareth Howells, but has subsequently been modified by students.  Consult with Goran Nilsson & Andrew Caruana for more details.
 
 **N.B.:** LET plans to use this device in Cycle 2018/04.
 
