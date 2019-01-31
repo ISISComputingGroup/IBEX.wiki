@@ -67,6 +67,8 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [MARI](MARI-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
+
+A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.1) |  |
 **TEST** |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
@@ -74,7 +76,6 @@ A | [MARI](MARI-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0
 **Part Running** |||
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
-1 |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.1) |  |
 1 |[MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-1680  | Using the BUILD to avoid the need to apply the hotfixes |
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
