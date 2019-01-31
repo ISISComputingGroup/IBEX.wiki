@@ -18,6 +18,7 @@ ICE | ICECube Dilution Fridge | Oxford ICE Cube | RS-232 | | [see Oxford ICE Cub
 LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Heliox | He3 Refrigerator |  | | [see Oxford Instruments note](#noteOxfordInstruments)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
 Gossen | 64D 42P | PSU | ??? | | [see Gossen note](#noteGossen)
@@ -67,6 +68,7 @@ The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 1
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Support for Mercury Temperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
+1. Heliox devices are [He3 Refrigerators](https://nanoscience.oxinst.com/products/helium3-refrigerators/)
 
 <a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
