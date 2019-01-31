@@ -1,5 +1,3 @@
-# Release notes v5.2.0
-
 ### Instrument Specific Changes
 Changes made for a particular instrument
 
