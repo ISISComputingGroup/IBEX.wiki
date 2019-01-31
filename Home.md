@@ -67,7 +67,6 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [MARI](MARI-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
-
 A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.1) |  |
 **TEST** |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
