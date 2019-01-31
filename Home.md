@@ -60,7 +60,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [5.1.0](Release-Notes-v5.1
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.1.0](Release-Notes-v5.1.0) |  |
-A | [SANDALS](SANDALS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | [SANDALS](SANDALS-Instrument-Details)             | [5.2.1](Release-Notes-v5.2.1) |  |
 A | [MAPS](MAPS-Instrument-Details)             | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)|
