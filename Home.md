@@ -56,7 +56,7 @@ A | [LOQ](LOQ-Instrument-Details)                   | [5.2.1](Release-Notes-v5.2
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.2.1](Release-Notes-v5.2.0) | [#3944 ](https://github.com/ISISComputingGroup/IBEX/issues/3944) |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.2.1](Release-Notes-v5.2.0)  |  |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [5.2.1](Release-Notes-v5.2.0) |  |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [5.2.1](Release-Notes-v5.2.0) | [3971](https://github.com/ISISComputingGroup/IBEX/issues/3971) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) |  |
