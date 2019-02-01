@@ -4,7 +4,6 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 When asked | IRIS Setup | Connect up Calorimeter | [#3476](https://github.com/ISISComputingGroup/IBEX/issues/3476) | |
-Shutdown | ALL (Including SECI) | Update the experiment details database | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | |
 Beamoff day | LOQ | configure high angle bank live view | [#542](https://github.com/ISISComputingGroup/ControlsWork/issues/542) | Freddie | 
 Release | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
 4th/5th March | POLARIS | Set up thermoelectric cell. | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Keithley-2420-(POLARIS-Thermoelectric-cell)) [#3637](https://github.com/ISISComputingGroup/IBEX/issues/3637) | Tom |
