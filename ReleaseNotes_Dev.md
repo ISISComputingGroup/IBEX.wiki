@@ -20,6 +20,7 @@
 |[#3605](https://github.com/ISISComputingGroup/ibex_gui/pull/839)| Minor | IOC's auto-start/restart when added to a configuration. |
 |[#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172)| Minor | Add heartbeat to remaining XYGraphs  |
 |[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
+|[#2788](https://github.com/ISISComputingGroup/IBEX/issues/2788)| Patch | Fixed logging IOC messages to have correct time |
 
 Change Types: 
 
