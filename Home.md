@@ -49,25 +49,25 @@ A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.0.1](Release-Notes-v5.0
 A | [GEM](GEM-Instrument-Details)                   | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
 A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
-A | [IRIS](IRIS-Instrument-Details)                 | [5.2.1](Release-Notes-v5.2.0) |  |
+A | [IRIS](IRIS-Instrument-Details)                 | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | IRIS SetUp                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
-A | [LARMOR](LARMOR-Instrument-Details)             | [5.2.1](Release-Notes-v5.2.0) |   |
-A | [LOQ](LOQ-Instrument-Details)                   | [5.2.1](Release-Notes-v5.2.0) | Hotfixed support\moxa12xx\db folder from [this commit](https://github.com/ISISComputingGroup/EPICS-MOXA-IOLOGIK-E12XX/tree/066dcd6a5f72c7f8ceeda4018b1354a8584ea0f3). Hotfixed water_bath_valve.opi and opi_info.xml from ibex gui master <\br> [#3970](https://github.com/ISISComputingGroup/IBEX/issues/3970)|
+A | [LARMOR](LARMOR-Instrument-Details)             | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A | [LOQ](LOQ-Instrument-Details)                   | [5.2.1](Release-Notes-v5.2.0) | Hotfixed support\moxa12xx\db folder from [this commit](https://github.com/ISISComputingGroup/EPICS-MOXA-IOLOGIK-E12XX/tree/066dcd6a5f72c7f8ceeda4018b1354a8584ea0f3). Hotfixed water_bath_valve.opi and opi_info.xml from ibex gui master <\br> [#3970](https://github.com/ISISComputingGroup/IBEX/issues/3970) Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.2.1](Release-Notes-v5.2.0) | [#3944 ](https://github.com/ISISComputingGroup/IBEX/issues/3944) |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.0.1](Release-Notes-v5.0.1)  | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
-A | [RIKENFE](RIKEN-Instrument-Details)           | [5.2.1](Release-Notes-v5.2.0)  |  |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [5.2.1](Release-Notes-v5.2.0) | [3971](https://github.com/ISISComputingGroup/IBEX/issues/3971) |
-A | [POLARIS](POLARIS-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | |
+A | [RIKENFE](RIKEN-Instrument-Details)           | [5.2.1](Release-Notes-v5.2.0)  | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [5.2.1](Release-Notes-v5.2.0) | [3971](https://github.com/ISISComputingGroup/IBEX/issues/3971) Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A | [POLARIS](POLARIS-Instrument-Details)           | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | SELAB | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
-A | [MERLIN](MERLIN-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) |  |
-A | [SANDALS](SANDALS-Instrument-Details)             | [5.2.1](Release-Notes-v5.2.0) |  |
-A | [MAPS](MAPS-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) |   |
+A | [MERLIN](MERLIN-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A | [SANDALS](SANDALS-Instrument-Details)             | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A | [MAPS](MAPS-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)|
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
-A | [MARI](MARI-Instrument-Details)               | [5.2.0](Release-Notes-v5.2.0) |   |
-A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) |  |
+A | [MARI](MARI-Instrument-Details)               | [5.2.0](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 **TEST** |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
