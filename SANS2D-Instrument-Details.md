@@ -20,121 +20,103 @@ The equipment listed below is used on SANS2D. Please add new information (e.g. n
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-choppers)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-Huber|  | Sample Stack | Ethernet |  | [see Huber note](#noteHuber)
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS] | [see McLennan note](#noteMcLennan)
-Newport | SMC100 | Motion Controller | RS-232 | [EPICS] | [see Newport note](#noteNewport)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#noteJulabo)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#noteJulabo)
-[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#noteKnauer)
-[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#noteKnauerHPLC)
-Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#noteHitachi)
-[KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#noteKepco)
-[KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#noteKepco)
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#noteKeithley)
-Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-[Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#noteLinkam)
-Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Birmingham | 17T Magnet | Super conducting magnet | RS-232 |  | see Birmingham Magnet note](#noteBirmMag)
-Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
-ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
-ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#noteCouetteCell)
-ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#noteTJumpCell)
-WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
+Huber|  | Sample Stack | Ethernet |  | [see Huber note](#note-huber)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS] | [see McLennan note](#note-mclennan)
+Newport | SMC100 | Motion Controller | RS-232 | [EPICS] | [see Newport note](#note-newport)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  | [see Vacuum System note](#note-vacuum-system)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Julabo | FPW55-SL | Water Bath | RS-232 | | [see Water Baths note](#note-water-baths)
+Anton Paar | Viscotherm VT2 | Water Bath | RS-232 | | [see Water Baths note](#note-water-baths)
+[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
+[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
+Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
+[KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
+[KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#note-kepco)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
+Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-kKeithley)
+Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
+[Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#note-linkam)
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Birmingham | 17T Magnet | Super conducting magnet | RS-232 |  | see Birmingham Magnet note](#note-birmingham-magnet)
+Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#note-omega)
+ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#note-ordela-detector)
+ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#note-couette-cell)
+ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#note-t-jump-cell)
+WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 
-
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteChopper"></a>
-##### Note: Choppers #####
+##### Note: Chopper #####
 SANS2D has a Mk3 chopper.<br>
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about SANS2D jaws.
 
-<a name="noteHuber"></a>
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
 1. According to Huber's web-site, a Huber SMC9000 is a motion controller. 
    * However, at ISIS, the Huber is controlled via a Galil.  See [#3502](https://github.com/ISISComputingGroup/IBEX/issues/3502), especially for the note about amplifier cards.
    * See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf).
 
-<a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
-<a name="noteNewport"></a>
 ##### Note: Newport #####
 1. [Newport SMC100](https://www.newport.com/f/smc100-single-axis-dc-or-stepper-motion-controller)
 1. EPICS drivers for [Newport devices](https://epics.anl.gov/modules/manufacturer.php#Newport)
 1. See also [#824](https://github.com/ISISComputingGroup/IBEX/issues/824)
 
-<a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/SANS2D_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="noteJulabo"></a>
-##### Note: Julabo #####
-SANS2D uses Julabo water baths
-1. Julabo Water Bath (which models?)
+##### Note: Water Baths #####
+1. Julabo Water Bath (apparently the following Julabos: WB15, WB16 )
+   * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands is used by these water baths.
+1. Anton Paar Viscotherm VT2 (apparently the following: WB28).  It appears the Viscotherm VT2 is no longer manufactured.
+1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
-<a name="noteKepco"></a>
 ##### Note: KEPCO #####
 1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
 1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.
 
-<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
 1. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
    * see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
 
-<a name="noteHitachi"></a>
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
 
-<a name="noteKnauer"></a>
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
 
-<a name="noteKnauerHPLC"></a>
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
 
-<a name="noteKeithley"></a>
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
 1. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
 
-<a name="noteNeocera"></a>
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
 
-<a name="noteLinkam"></a>
 ##### Note: Linkam #####
 There are VIs for this.<br>
 See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/) and tickets [#1106](https://github.com/ISISComputingGroup/IBEX/issues/1106), [#1496](https://github.com/ISISComputingGroup/IBEX/issues/1496), [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509).
 
-<a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
 1. Support for Mercury Temperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
@@ -142,7 +124,6 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 
-<a name="noteBirmMag"></a>
 ##### Note: Birmingham Magnet #####
 1. Is the Birmingham 17T Magnet the same as the [Scientific Magnetics](http://www.scientificmagnetics.co.uk/) 17T Magnet?
 
@@ -150,23 +131,19 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
 
-<a name="noteOrdelaDetector"></a>
 ##### Note: Ordela Detector #####
 1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
 1. Is this the same type of detector as LOQ?
    * On LOQ: data is acquired from the Ordela Detector by an [NI FieldPoint](http://sine.ni.com/nips/cds/view/p/lang/en/nid/1206) device.
 
-<a name="noteCouetteCell"></a>
 ##### Note: Couette Cell #####
 1.  The Couette Cell is driven by a [McLennan PM1000](#noteMcLennan) (compatible with a PM600).
 1. See also [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105)
 
-<a name="noteTJumpCell"></a>
 ##### Note: T-Jump Cell #####
 1. The T-Jump Cell is driven by a Keithley 2400.
 1. See also [#3175](https://github.com/ISISComputingGroup/IBEX/issues/3175)
 
-<a name="noteSyringePumps"></a>
 ##### Note: Syringe Pumps #####
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
 
