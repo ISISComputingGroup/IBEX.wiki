@@ -9,3 +9,4 @@ Release | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISISCom
 4th/5th March | POLARIS | Set up thermoelectric cell. | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Keithley-2420-(POLARIS-Thermoelectric-cell)) [#3637](https://github.com/ISISComputingGroup/IBEX/issues/3637) | Tom |
 Maintenance day (or earlier) | PEARL | Check faulty DIMM on server| [#584](https://github.com/ISISComputingGroup/ControlsWork/issues/584) | Chris |
 Maintenance day | Tosca | Trim database | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Database-Troubleshooting#reducing-database-disc-space) | Tom |
+12 March | Polaris | Set up induction furnace |  | Tom |
