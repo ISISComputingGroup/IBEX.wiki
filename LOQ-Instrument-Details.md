@@ -21,7 +21,8 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ORDELA | 2661N | Ordela Detector |  | | [see Ordela Detector note](#noteOrdelaDetector)
 NI | ??? | Fieldpoint | Ethernet | | [see Ordela Detector note](#note-ordela-detector)
 ~Omega~ | ~iBTHX~ | ~Transmitter~ | ~Ethernet~ | | ~[see Omega note](#noteOmega)~
-Omega | PAC | Intelligent Controller | ModBus | | [see Omega PAC note](#note-omega-pac)
+~Omega~ | ~PAC~ | ~Intelligent Controller~ | ~ModBus~ | | ~[see Omega PAC note](#note-omega-pac)~
+MOXA | ioLogik | Remote I/O Controller | Ethernet | | [see MOXA ioLogik note](#note-moxa-iologik)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm note](#note-eurotherm)
@@ -77,41 +78,36 @@ LOQ Galil drives 4 axes: Sample Changer _height _ stage, Sample Changer _vertica
 5. The ORDELA detector can be damaged as a result of the neutron count rate being too high. Software is required to detect this over count rate (via the ISISICP) and move an aperture into a position to block the beam (axis controlled by Galil motion controller). Settings should be available to enter the over count rate level and the duration of the over count rate before any action is deemed necessary. The aperture has three discrete positions for normal operation. To block the beam it needs to be moved to the closest mid point of these positions. A message needs to be reported to a contact list and a corresponding message displayed on the instrument screen to identify a problem has been detected. 
 (VI references : 1. C:\LabVIEW Modules\DAE\DAE Detector Check.vi 2. C:\LabVIEW Modules\Instruments\LOQ\LOQ Detector Protect\LOQ Detector Protect.llb\LOQ - Detector Protect - Front Panel.vi)
 
-<a name="noteOmega"></a>
 ##### ~Note: Omega~ #####
 ~[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet. It is attached to the rear of the ORDELA detector.~
 
-<a name="noteOmegaPAC"></a>
-##### Note: Omega PAC #####
-The OMEGA™ iBTHX (see above) is not reliable.  It has been decided to replace it with a [OMEGA™ PAC Controller](https://www.omega.co.uk/pptst/OME-WISE-7000_SERIES.html) device to monitor and record temperature.
+##### ~Note: Omega PAC~ #####
+~The OMEGA™ iBTHX (see above) is not reliable.  It has been decided to replace it with a [OMEGA™ PAC Controller](https://www.omega.co.uk/pptst/OME-WISE-7000_SERIES.html) device to monitor and record temperature.~
 
-<a name="noteVacuum"></a>
+##### Note: MOXA ioLogik #####
+Both the OMEGA™ iBTHX and OMEGA™ PAC devices (see above) have proved unreliable.  It has been decided to use [MOXA ioLogik 12XX](https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series) devices to monitor and record temperature & voltage on the ORDELA detector.
+
 ##### Note: Vacuum System #####
 1. There are 2 vacuum gauges on LOQ. Both are TPG300's. One is atop the Galil at the sample position monitoring the collimation, and the other is integrated into the detector tank pumping system.
 2. Only the detector tank TPG300 is currently read back in SECI. There are two sensors, one at the pump, and one on the tank.
 3. **It is highly desirable to have the collimation TPG300 integrated into Ibex too.**
 4. TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/LOQ/LOQ_Eurotherms.jpg) are used to control the temperature of Orange Cryostats, CCRs and Furnace devices. And also to measure voltages from other sensors.
 
-<a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
 LOQ routinely uses 2 Julabo Water Baths. Both are Model FP-51's. In an emergency (ie, a bath failure) we would use Julabos from the ISIS inventory which include Model FP-50's and Model FP-52's.
 
-<a name="noteJulaboValve"></a>
 ##### Note: Julabo Valve #####
 **There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostating the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**<br>
 A similar device could also be used on SANS2D, so a driver for the Julabo Valve will be valuable elsewhere.
 
-<a name="noteSampleChanger"></a>
 ##### Note: Sample Changer #####
 1. The LOQ Sample Changer is driven by a Galil. It sits on a Height Stage which is also driven by a Galil. This combination accounts for >90% of sample environment usage on LOQ.
 2. In SECI the Sample Changer can be driven 'manually' from a VI, or 'autonomously' from GCL scripts.
 3. **Sample Changer scripts are created by a VB application called LOQscript developed by MJC. An Ibex-compatible equivalent of LOQscript will need to be provided.**
 
-<a name="noteSampleChangerScan"></a>
 ##### Note: Sample Changer Scan #####
 1. A VI called LOQ SC Scan allows the sample positions on the Sample Changer to be 'scanned in' using the LOQ alignment laser and the output recorded on a photocell. It was written by GDH.
 2. The photocell is connected to a [Thor Labs Model PM100A power meter](https://www.thorlabs.com/thorproduct.cfm?partnumber=PM100A).
