@@ -130,7 +130,7 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
 
-NOTE: LOQ has switched from the OMEGA™ iBTHX (because it is unrelaiable) to MOXA ioLogik devices.  Should we do the same on SANS2D?
+**NOTE:** LOQ has switched from the OMEGA™ iBTHX (because it is unreliable) to MOXA ioLogik devices.  Should we do the same on SANS2D?
 
 ##### Note: Ordela Detector #####
 1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
@@ -138,7 +138,7 @@ NOTE: LOQ has switched from the OMEGA™ iBTHX (because it is unrelaiable) to MO
    * On LOQ: data is acquired from the Ordela Detector by an [NI FieldPoint](http://sine.ni.com/nips/cds/view/p/lang/en/nid/1206) device.
 
 ##### Note: Couette Cell #####
-1.  The Couette Cell is driven by a [McLennan PM1000](#noteMcLennan) (compatible with a PM600).
+1.  The Couette Cell is driven by a [McLennan PM1000](#note-mclennan) (compatible with a PM600).
 1. See also [#3105](https://github.com/ISISComputingGroup/IBEX/issues/3105)
 
 ##### Note: T-Jump Cell #####
