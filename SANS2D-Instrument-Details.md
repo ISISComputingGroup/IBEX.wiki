@@ -44,7 +44,7 @@ Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
-Birmingham | 17T Magnet | Super conducting magnet | RS-232 |  | see Birmingham Magnet note](#note-birmingham-magnet)
+Birmingham | 17T Magnet | Super conducting magnet | RS-232 |  | [see Birmingham Magnet note](#note-birmingham-magnet)
 Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#note-omega)
 ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#note-ordela-detector)
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#note-couette-cell)
