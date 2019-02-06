@@ -109,8 +109,12 @@ The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used
 ##### Note: Syringe Pumps #####
 1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
-1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.
+1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.  See also [#3261](https://github.com/ISISComputingGroup/IBEX/issues/3261)
 1. The Watson Marlow and WPI Aladdin-1000 syringe pumps are the ones used most frequently on SURF (usually depending on which one is available).
+1. Check existing SECI VIs for logic and manual: VIs and manuals are located here: 
+   * `C:\LabVIEW Modules\Drivers\Watson Marlow 323 Pump`
+   * `C:\LabVIEW Modules\Drivers\WPI Aladdin-1000 Syringe Pump`
+   * `C:\LabVIEW Modules\Drivers\WPI SP2XX Pumps`
 
 ## SURF Notes ##
 SURF has the following specialist panels/systems:
