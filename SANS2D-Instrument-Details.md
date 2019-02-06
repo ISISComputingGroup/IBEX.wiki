@@ -127,9 +127,10 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: Birmingham Magnet #####
 1. Is the Birmingham 17T Magnet the same as the [Scientific Magnetics](http://www.scientificmagnetics.co.uk/) 17T Magnet?
 
-<a name="noteOmega"></a>
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
+
+NOTE: LOQ has switched from the OMEGA™ iBTHX (because it is unrelaiable) to MOXA ioLogik devices.  Should we do the same on SANS2D?
 
 ##### Note: Ordela Detector #####
 1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
