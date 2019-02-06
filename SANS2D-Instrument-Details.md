@@ -21,7 +21,7 @@ The equipment listed below is used on SANS2D. Please add new information (e.g. n
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-choppers)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-chopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 Huber|  | Sample Stack | Ethernet |  | [see Huber note](#note-huber)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS] | [see McLennan note](#note-mclennan)
@@ -38,7 +38,7 @@ Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#note-kepco)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
-Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-kKeithley)
+Keithley | 2400 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-keithley)
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
 [Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#note-linkam)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
