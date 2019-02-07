@@ -59,7 +59,8 @@ LET has no jaws.
 Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
 ##### Note: Lakeshore #####
-<br> **NOTE:** this entry added 07-02-2019.
+
+**NOTE:** this entry added 07-02-2019.
 LET uses a Lakeshore Model 340 cryogenic temperature controller.
 1. [Model 340](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx).
    * According to the Lakeshore web-site, the Model 340 is now obsolete.  It has been replaced by the models 336 and 350.
