@@ -26,7 +26,7 @@ ISIS | ??? | Mezei Flipper | | [#3738](https://github.com/ISISComputingGroup/IBE
 ISIS | Furnace | High temperature furnace | RS-232 | | [see Furnace note](#note-isis-high-temperature-furnace)
 Oxford Instruments | 9T | Magnet | ??? | [#2765](https://github.com/ISISComputingGroup/IBEX/issues/2765) | [see 9T Magnet note](#note-isis-9t-chopper-magnet)
 Oxford Instruments | 14T | Magnet | ??? | | [see 14T Magnet note](#note-isis-14t-magnet)
-[LakeShore](http://www.lakeshore.com/Pages/Home.aspx) | 340 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore)
+[Lakeshore](http://www.lakeshore.com/Pages/Home.aspx) | 340 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see Lakeshore note](#note-lakeshore)
 ISIS | ORC | Collimator | via Galil | [#2535](https://github.com/ISISComputingGroup/IBEX/issues/2535) | [see LET Notes](#let-notes)
 ISIS | McLennan | Sample Changer | via Galil | | [see LET Notes](#let-notes)
 ISIS | McLennan | Rotation Stage | via McLennan | | [see LET Notes](#let-notes)
@@ -58,11 +58,11 @@ LET has no jaws.
 ##### Note: Eurotherm #####
 Eurotherms in use on LET.  Used to control temperature of all top-loading CCRs, Orange cryostats, heaters and furnaces.
 
-##### Note: LakeShore #####
+##### Note: Lakeshore #####
 <br> **NOTE:** this entry added 07-02-2019.
-LET uses a Model 340 cryogenic temperature controller.
+LET uses a Lakeshore Model 340 cryogenic temperature controller.
 1. [Model 340](https://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx).
-1. According the the Lakeshore web-site, the Model 340 is now obsolete.  It has been replaced by the models 336 and 350.
+   * According to the Lakeshore web-site, the Model 340 is now obsolete.  It has been replaced by the models 336 and 350.
 
 ##### Note: Orange Cryostat #####
 Controlled via Eurotherm.
