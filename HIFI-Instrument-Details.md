@@ -11,7 +11,7 @@ The equipment listed below is used on HIFI. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see motion note](#noteMotion)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
@@ -32,6 +32,10 @@ Metrolab | PT2025 | Teslameter |  | | [see Metrolab note](#note-metrolab)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
+
+<a name="noteMotion"></a>
+##### Note: Motion #####
+There is a project relating to the motion on the South Side Muons in progress, this information may be out of date
 
 ##### Note: Jaws #####
 Provide information about HIFI jaws.
