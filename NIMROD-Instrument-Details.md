@@ -31,7 +31,7 @@ Main Detector banks + fixed monitors.
 NIMROD has no choppers.
 
 ##### Note: Jaws #####
-NIMROD has a 6 sets of 4-blade jaws controlled by Galils
+NIMROD has 6 sets of 4-blade jaws controlled by Galils
 
 ##### Note: Vacuum System #####
 The vacuum pressure on NIMROD is the pressure in the NIMROD tank/chamber itself.  NIMROD only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  Scientists also monitor the pressure of the guide, also using a TPG300.
