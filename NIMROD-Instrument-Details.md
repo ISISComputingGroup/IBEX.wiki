@@ -31,7 +31,8 @@ Main Detector banks + fixed monitors.
 NIMROD has no choppers.
 
 ##### Note: Jaws #####
-NIMROD has 6 sets of 4-blade jaws controlled by Galils
+NIMROD has 6 sets of 4-blade jaws controlled by Galils.
+Are these jaws controlled independently, or is their motion coordinated? (c.f. POLARIS & GEM).
 
 ##### Note: Vacuum System #####
 The vacuum pressure on NIMROD is the pressure in the NIMROD tank/chamber itself.  NIMROD only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  Scientists also monitor the pressure of the guide, also using a TPG300.
@@ -49,7 +50,7 @@ NIMROD uses two types of water bath, both Julabo models: FP-50 and [FP-52](http:
 See [supported Julabo models](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Julabo) for more details.
 NIMROD uses the FP-52 model of Julabo most frequently (+90%), used in conjunction with the [Sample Changer](#noteSampleChanger).  Sometimes NIMROD uses water as the coolant/heating medium; sometimes it uses oil or glycol as the coolant/heating medium (Julabo/Presto A40 device).
 
-According to the [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) page, NIMROD uses WB21 (which is a Julabo FB52-SL).  This contradicts the above information.  The contradiction needs to be resolved.   The [Julabo Commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet indicates that WB21 is configured to use the "small" Julabo command set.
+According to the [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) page, NIMROD uses WB21 (which is a Julabo FB52-SL).  This contradicts the above information - need to check this.   The [Julabo Commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet indicates that WB21 is configured to use the "small" Julabo command set.
 
 NIMROD also uses oil bath OB-1 (Presto A40 oil bath) from time to time.
 
