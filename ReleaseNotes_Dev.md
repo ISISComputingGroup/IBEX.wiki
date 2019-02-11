@@ -22,6 +22,7 @@
 |[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
 |[#2788](https://github.com/ISISComputingGroup/IBEX/issues/2788)| Patch | Fixed logging IOC messages to have correct time |
 
+
 Change Types: 
 
 * Major - Backward compatible breaking change
@@ -80,7 +81,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974)| Patch | Fixed bug where scripts directory was not getting appended to load_script |
-
+|[#3998](https://github.com/ISISComputingGroup/IBEX/issues/3998)| Minor | Send TCPIP command added to genie python |
 
 ### IBEX Server
 
