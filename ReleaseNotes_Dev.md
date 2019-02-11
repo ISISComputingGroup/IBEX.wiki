@@ -21,7 +21,9 @@
 |[#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172)| Minor | Add heartbeat to remaining XYGraphs  |
 |[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
 |[#2788](https://github.com/ISISComputingGroup/IBEX/issues/2788)| Patch | Fixed logging IOC messages to have correct time |
-
+|[#3953](https://github.com/ISISComputingGroup/IBEX/issues/3953)|Minor| IBEX GUI: During Python console start-up the location of instrument scripts is displayed |
+|[#3960](https://github.com/ISISComputingGroup/IBEX/issues/3960)|Minor| Genie Python: CSET/CGET issue a warning if block is in alarm |
+|[#3964](https://github.com/ISISComputingGroup/IBEX/issues/3964)|Minor| Eurotherm: OPI redesign to clarify ramp & temperature set-points |
 
 Change Types: 
 
