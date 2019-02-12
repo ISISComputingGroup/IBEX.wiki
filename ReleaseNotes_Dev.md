@@ -60,7 +60,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-
+|[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX: Scaling factor for units is available |
 
 ###  IBEX Client
 
