@@ -84,6 +84,7 @@ Changes made for a particular instrument
 | ------ | ------| ------------- |
 |[#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974)| Patch | Fixed bug where scripts directory was not getting appended to load_script |
 |[#3998](https://github.com/ISISComputingGroup/IBEX/issues/3998)| Minor | Send TCPIP command added to genie python |
+|[#3953](https://github.com/ISISComputingGroup/IBEX/issues/3953)|Minor| IBEX GUI: During Python console start-up the location of instrument scripts is displayed |
 
 ### IBEX Server
 
