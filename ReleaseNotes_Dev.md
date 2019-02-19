@@ -27,6 +27,7 @@
 |[#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)| Minor | IOC: NIMA Trough device is now available |
 |[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881)| Minor | IOC: Knauer 1050 can now pump for a set time/volume or continuously |
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
+
 Change Types: 
 
 * Major - Backward compatible breaking change
