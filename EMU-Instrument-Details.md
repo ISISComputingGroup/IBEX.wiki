@@ -32,7 +32,7 @@ See multi-detector and single-detector below.
 There is a project relating to the motion on the South Side Muons in progress, this information may be out of date
 
 ##### Note: Choppers #####
-EMU has a Mk3 chopper.<br>
+Muon instruments do not have choppers.
 
 ##### Note: Jaws #####
 Provide information about EMU jaws.
