@@ -78,6 +78,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+|[#3859](https://github.com/ISISComputingGroup/IBEX/issues/3859)| Patch | Adds appropriate memory usage limits to Java processes |
 
 ### genie_python
 
