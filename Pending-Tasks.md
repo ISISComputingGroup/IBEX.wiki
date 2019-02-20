@@ -15,4 +15,3 @@ Maintenance day | Osiris | Trim database | [wiki page](https://github.com/ISISCo
 25 February | Osiris | Set up mclennan rotation stage | [#4013](https://github.com/ISISComputingGroup/IBEX/issues/4013) | - |
 Shutdown | LET| move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 21 Feb | IRIS | Configure Dilution Fridge & rotation stage for the first time | [#4016](https://github.com/ISISComputingGroup/IBEX/issues/4016)
-20 Feb | ZOOM | May need help with cryomagnet | [#4017](https://github.com/ISISComputingGroup/IBEX/issues/4017)
