@@ -38,7 +38,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 CNR-ISIS | n/a | DLS | RS232 & Ethernet | | [see DLS note](#note-dls) - commissioning soon
 Thar | ISIS | Pressure Cell | | | [see Pressure Cell note](#note-pressure-cell)
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#note-danfysik)
-Physica| MCR-501 | Rheometer | | | [see Rheometer note](#note-rheometer)
+Anton-Paar | Physica MCR-501 | Rheometer | | | [see Rheometer note](#note-rheometer)
 ISIS | RAL | V/Nb Furnace | | | [see Furnace note](#note-furnace)
 ISIS | RAL | Muon Optical Furnace | | | [see Furnace note](#note-furnace)
 ISIS | | CCR | | | [see Cryo note](#note-cryo)
@@ -135,6 +135,7 @@ The Thar Pressure Cell normally just integrates with the Eurotherm controller.
 ##### Note: Rheometer #####
 1. This device is controlled by proprietary software (on a dedicated PC).  Manufacturer is reluctant to allow it to be integrated with ISIS software (i.e. SECI or IBEX).
 2. We have in the past used a Eurotherm controller to send a trigger pulse to initiate actions by the proprietary software.
+3. Manuals describing the use of the Anton-Paar Physica MCR-501 Rheometer are located here: `\\isis\shares\ISIS_Experiemental_Controls\AntonPaar_Physica_MCR501`.
 
 <a name="noteFurnace"></a>
 ##### Note: Furnaces #####
