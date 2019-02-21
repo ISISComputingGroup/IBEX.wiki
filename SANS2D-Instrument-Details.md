@@ -35,6 +35,7 @@ Anton Paar | Viscotherm VT2 | Water Bath | RS-232 | | [see Water Baths note](#no
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
 Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
+[Jasco](https://jascoinc.com/products/chromatography/)| LC-4000 | HPLC pump| ??? | | [see Jasco note](#note-jasco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#note-kepco)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
@@ -45,6 +46,7 @@ Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instrumen
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Birmingham | 17T Magnet | Super conducting magnet | RS-232 |  | [see Birmingham Magnet note](#note-birmingham-magnet)
+Goudsmit | 2T Magnet | Electromagnet | RS-232 |  | [see Goudsmit Magnet note](#note-goudsmit-magnet)
 Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#note-omega)
 ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#note-ordela-detector)
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#note-couette-cell)
@@ -58,13 +60,16 @@ See multi-detector and single-detector below.
 SANS2D has a Mk3 chopper.<br>
 
 ##### Note: Jaws #####
-Provide information about SANS2D jaws.
+SANS2D has two sets of jaws:
+1. One set of "small" JJ-XRay jaws, controlled by Galil
+2. One set of "large" jaws, which are located in the tank.  Also controlled by Galil.
 
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
 1. According to Huber's web-site, a Huber SMC9000 is a motion controller. 
    * However, at ISIS, the Huber is controlled via a Galil.  See [#3502](https://github.com/ISISComputingGroup/IBEX/issues/3502), especially for the note about amplifier cards.
    * See [SMC 9300](http://www.xhuber.de/en/product-groups/3-control-systems/smc-9300/) which appears to be the latest of the 9000-series and [SMC 9000](http://www.xhuber.de/fileadmin/user_upload/downloads/usermanuals/9000_1103.pdf).
+1. SANS2D uses the Huber mini sample stack, which has its own controller (not Galil).
 
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
@@ -97,6 +102,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
+   * SANS2D don't intend to use this device in the near future.  They are more likely to use the [Knauer](#note-knauer-hplc) or Jasco HPLC pumps.
 
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
@@ -104,6 +110,9 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
+
+##### Note: Jasco #####
+Jasco LC-4000 HPLC pump.  See [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923).
 
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
@@ -126,6 +135,10 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 
 ##### Note: Birmingham Magnet #####
 1. Is the Birmingham 17T Magnet the same as the [Scientific Magnetics](http://www.scientificmagnetics.co.uk/) 17T Magnet?
+
+##### Note: Goudsmit Magnet #####
+1. [Goudsmit Magnet](https://www.isis.stfc.ac.uk/Pages/Goudsmit-Electromagnet.aspx).
+1. [Goudsmit Magnet User Manual](https://www.isis.stfc.ac.uk/Pages/goudsmit-electromagnet6531.pdf).
 
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
