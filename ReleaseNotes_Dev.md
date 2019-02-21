@@ -100,7 +100,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-
+|[#3862](https://github.com/ISISComputingGroup/IBEX/issues/3862)| Minor | System Tests: New tests to determine if memory limits reached for large configuration |
 
 
 ### Other
