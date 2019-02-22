@@ -70,8 +70,14 @@ Document information about NIMROD SECI configs here.
 
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-NIMROD_place_holder1.conf              | -                                                  | dd/mm/yyyy    | -        |
-NIMROD_place_holder2.conf              | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_temp.conf                       | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_SuperStick.conf                 | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_SC.conf                         | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_RB1410637.conf                  | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_RB1410416.conf                  | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_CCR.conf                        | -                                                  | dd/mm/yyyy    | -        |
+NIMROD_Basic.conf                      | -                                                  | dd/mm/yyyy    | -        |
+NiceIceSECI.conf                       | -                                                  | dd/mm/yyyy    | -        |
 
 ## NIMROD Genie Scripts ##
 Similarly, Document information about NIMROD SECI Genie scripts here.
