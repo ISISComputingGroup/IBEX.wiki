@@ -27,6 +27,8 @@
 |[#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)| Minor | IOC: NIMA Trough device is now available |
 |[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881)| Minor | IOC: Knauer 1050 can now pump for a set time/volume or continuously |
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
+|[#2281](https://github.com/ISISComputingGroup/IBEX/issues/2281)| Minor | Add ability to zoom and set custom scales on detector spectra plots |
+|[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
 
 Change Types: 
 
@@ -69,6 +71,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+|[#3986](https://github.com/ISISComputingGroup/IBEX/issues/3986)| Patch | Add beam energy, bunch length and extract delay parameters to beam status view. |
 
 
 ### Interfaces
