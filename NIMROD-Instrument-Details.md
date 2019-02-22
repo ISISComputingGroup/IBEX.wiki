@@ -18,6 +18,7 @@ ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-sys
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG26x | Vacuum Gauge | RS-232 | EPICS | [see Vacuum Pump note](#note-vacuum-pump)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+ISIS | Candlestick | N/A | N/A | N/A | [see Candlestick note](#note-candlestick)
 ISIS | NIMROD Sample Changer | Sample Changer | RS-232 | | [see NIMROD Sample Changer note](#note-sample-changer)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
@@ -32,7 +33,7 @@ NIMROD has no choppers.
 
 ##### Note: Jaws #####
 NIMROD has 6 sets of 4-blade jaws controlled by Galils.
-Are these jaws controlled independently, or is their motion coordinated? (c.f. POLARIS & GEM).
+Motion of jaws is coordinated? (see NIMROD Jaws VI).
 
 ##### Note: Vacuum System #####
 The vacuum pressure on NIMROD is the pressure in the NIMROD tank/chamber itself.  NIMROD only needs to monitor the vacuum pressure; scientists do not want to control the vacuum system from IBEX.  Scientists also monitor the pressure of the guide, also using a TPG300.
@@ -41,6 +42,12 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Vacuum Pump #####
 NIMROD uses a [vacuum pump](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/NIMROD/NIMROD_Turbo_Pump.jpg) (in conjunction with CCRs).  A TPG26x is used to measure the pressure.
 TPG26x support was originally implemented via [#1411](https://github.com/ISISComputingGroup/IBEX/issues/1411), [#2379](https://github.com/ISISComputingGroup/IBEX/issues/2379) and [#2578](https://github.com/ISISComputingGroup/IBEX/issues/2578)
+
+##### Note: Eurotherm #####
+[Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/SANS2D_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
+
+##### Note: Candlestick #####
+The candlestick is a simple device used to hold 3 temperature sensors (which are connected to Eurotherms).  The candlestick cannot be controlled.
 
 ##### Note: NIMROD Sample Changer #####
 The [NIMROD sample changer] is a two-axis sample changer controlled by a Galil.
@@ -65,6 +72,10 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 **Note:** Please refer to ticket [#3962](https://github.com/ISISComputingGroup/IBEX/issues/3692) when implementing support for the PDR2000 on NIMROD.
 
+## NIMROD Specialist UI Panels ##
+NIMROD has the following specialist panels/systems:
+1. NIMROD Jaws - calculates jaw settings based on moderator projection.
+
 ## NIMROD SECI Configs ##
 Document information about NIMROD SECI configs here.
 
@@ -80,7 +91,16 @@ NIMROD_Basic.conf                      | -                                      
 NiceIceSECI.conf                       | -                                                  | dd/mm/yyyy    | -        |
 
 ## NIMROD Genie Scripts ##
-Similarly, Document information about NIMROD SECI Genie scripts here.
+On NIMROD, normal practice is to adapt an earlier script.  There is no library of scripts.  Most scripts are similar to those used on SANDALS.  It might be useful to create some genie_python scripts to serve as examples.  One script that could be converted (to serve as an example) is `fraser10_depwarmup.gcl`.
+
+Script Name                    | Notes                                                   | Last Accessed | Required |
+---------------------- --------|---------------------------------------------------------|---------------|----------|
+fraser10_depwarmup.gcl         | Convert to use an a template/example for future scripts | dd/mm/yyyy    | -        |
 
 ## NIMROD Notes ##
-Add any notes about special items of equipment, setup or conditions on NIMROD that might impact the deployment and configuration of IBEX.
+#### Pumps ####
+NIMROD tends to use a lot of different pumps (e.g. Oerlikon, Edwards, Pfeiffer).  Worth having support for a variety of pumps to make switching between pumps easy.
+
+#### Neutron Camera ####
+There is a plan to install a neutron camera on NIMROD.  The camera would be a Neutron Optics device.  It will be mounted on a simple axis to move it in/out of the beam.
+
