@@ -68,7 +68,7 @@ There is a manual here: `C:\LabVIEW Modules\Drivers\Oerlikon Centre One`
 
 ##### Note: MKS #####
 The [MKS PDR2000A](http://www.mksinst.com/product/Product.aspx?ProductID=175) Pressure Transducer provides power and readout up to two (2) Baratron® pressure transducers.<br>
-The [MKS PD4000B](https://www.mksinst.com/product/Product.aspx?ProductID=831) Digital Power Supply and Display module, available with either one or two channels. It supports internal or external set points and master/slave control schemes. The single-channel version controls one pressure transducer or one mass flow controller.  The two-channel version supports up to two pressure transducers or two mass flow controllers, or one of each.
+The [MKS PD4000B](https://www.mksinst.com/product/Product.aspx?ProductID=831) Digital Power Supply and Display module is available with either one or two channels.  The single-channel version controls one pressure transducer or one mass flow controller.  The two-channel version supports up to two pressure transducers or two mass flow controllers, or one of each.
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS%20Instruments) for a variety of MKS devices (although there is a driver for a PD4000B pressure transducer, there does not appear to be one for a PDR2000).  The SECI VI for the MKS PDR2000 is here: `C:\LabVIEW Modules\Drivers\MKS PDR2000 Pressure Gauge`.
 
