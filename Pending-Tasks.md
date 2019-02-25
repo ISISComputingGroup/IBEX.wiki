@@ -11,4 +11,4 @@ Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISCom
 12 March | Polaris | Set up induction furnace | [#3990](https://github.com/ISISComputingGroup/IBEX/issues/3990) | Tom |
 26 February | Osiris | Set up mclennan rotation stage | [#4013](https://github.com/ISISComputingGroup/IBEX/issues/4013) | - |
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
-21 Feb | Iris | Configure Dilution Fridge & rotation stage for the first time | [#4016](https://github.com/ISISComputingGroup/IBEX/issues/4016)
+Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
