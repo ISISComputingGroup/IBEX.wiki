@@ -8,7 +8,7 @@ Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISCom
 4th/5th March | Polaris | Set up thermoelectric cell. | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Keithley-2420-(POLARIS-Thermoelectric-cell)) [#3637](https://github.com/ISISComputingGroup/IBEX/issues/3637) | Tom |
 11/2 | Loq | configure detector overcount alerts | [#4000](https://github.com/ISISComputingGroup/ControlsWork/issues/4000) | Freddie | 
 12/2 | Larmor | configure sdtest for mezei flipper | [#3999](https://github.com/ISISComputingGroup/ControlsWork/issues/3999) [#3998](https://github.com/ISISComputingGroup/ControlsWork/issues/3998) | Freddie | 
-12 March | Polaris | Set up induction furnace | [#3990](https://github.com/ISISComputingGroup/IBEX/issues/3990) | Tom |
+11/12 March | Polaris | Set up induction furnace | [#3990](https://github.com/ISISComputingGroup/IBEX/issues/3990) | Tom |
 26 February | Osiris | Set up mclennan rotation stage | [#4013](https://github.com/ISISComputingGroup/IBEX/issues/4013) | - |
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
