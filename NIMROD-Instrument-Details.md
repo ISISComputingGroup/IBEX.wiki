@@ -18,7 +18,7 @@ ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-sys
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG26x | Vacuum Gauge | RS-232 | EPICS | [see Vacuum Pump note](#note-vacuum-pump)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
-ISIS | Candlestick | N/A | N/A | N/A | [see Candlestick note](#note-candlestick)
+ISIS | Candlestick |   |   |   | [see Candlestick note](#note-candlestick)
 ISIS | NIMROD Sample Changer | Sample Changer | RS-232 | | [see NIMROD Sample Changer note](#note-sample-changer)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
@@ -48,7 +48,7 @@ TPG26x support was originally implemented via [#1411](https://github.com/ISISCom
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/SANS2D_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 ##### Note: Candlestick #####
-The candlestick is a simple device used to hold 3 temperature sensors (which are connected to Eurotherms).  The candlestick cannot be controlled.
+The candlestick is a simple device used to hold 3 temperature sensors (which are connected to Eurotherms).  The candlestick has a horizontal translation stage (Galil).
 
 ##### Note: NIMROD Sample Changer #####
 The NIMROD sample changer is a two-axis sample changer controlled by a Galil.
