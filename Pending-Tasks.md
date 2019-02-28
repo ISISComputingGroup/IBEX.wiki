@@ -7,5 +7,6 @@ When asked | Iris Setup | Connect up Calorimeter | [#3476](https://github.com/IS
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
 4th/5th March | Polaris | Set up thermoelectric cell. | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Keithley-2420-(POLARIS-Thermoelectric-cell)) [#3637](https://github.com/ISISComputingGroup/IBEX/issues/3637) | Tom |
 11/12 March | Polaris | Set up induction furnace | [#3990](https://github.com/ISISComputingGroup/IBEX/issues/3990) | Tom |
+13 March | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
