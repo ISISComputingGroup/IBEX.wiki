@@ -10,21 +10,26 @@ None all in [release v5.1.0](Release-Notes-v5.1.0)
    - If yes, ask for any feedback
 * Do you pay attention to the flashing alarms or log messages? How can we make these more useful? Are there specific alarms that are always on that we need to sort out?
 
+### Specific question(s) for Instruments
+
+#### IRIS
+* In relation to the TLCCR long tail and Vac bin (Small project number 747) - the small project mentions `in-situ calorimetric measurements in parallel to neutron spectroscopy`. Is there any extra data we need to be collecting? Is there any additional control/readback required within scripting/IBEX?
+
 ## Timetable
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 2018-12-03 11:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-03:ENGIN-X-IMAT-HRPD-Demo---Aaron-Dom)
-GEM/POLARIS/SANDALS/INES        | John, Gareth     | 2018-11-23 14:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-11-23:-GEM-SANDALS-POLARIS-INES-demo)
+ENGIN-X/IMAT/HRPD          |                       |                      | [Link]()
+GEM/POLARIS/SANDALS/INES   |                       |                      | [Link]()
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-12-04 11:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-04---ALF-MAPS-MERLIN-demo)
-**Large Scale Structures** |                       |     |
-LARMOR/ZOOM                | Freddie, Tom          |  2018-12-04 14:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-04:-LARMOR-ZOOM-demo)
-**Molecular Spectroscopy** |                       |     |
-IRIS/VESUVIO/TOSCA/OSIRIS  | Rory, Chris           | 2018-11-22 14:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-11-22:-IRIS-VESUVIO-demo)
-**Other**                  |                       |     |
-EMMA/MUONFE/RIKENFE        | Rory, Thomas | 2018-12-04 15:00      | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-04---RIKENFE,-MUONFE,-EMMA-demo)
+MAPS/MERLIN/ALF            |                       |                      | [Link]()
+**Large Scale Structures** |                       |                      |
+LARMOR/ZOOM                |                       |                      | [Link]()
+**Molecular Spectroscopy** |                       |                      |
+IRIS/VESUVIO/TOSCA/OSIRIS  |                       |                      | [Link]()
+**Other**                  |                       |                      |
+EMMA/MUONFE/RIKENFE        |                       |                      | [Link]()
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
@@ -38,69 +43,3 @@ Sprint demos will:
 There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
 ## [Previous sprints/releases](Previous-sprints-releases)
-
-### June/July 2018
-
-Instrument Scientists Team | IBEX Demo Team        | Date/Time
--------------------------- | --------------------- | ---------------
-**Crystallography**        |                       |                
-ENGIN-X/IMAT/HRPD          | John, Rory, Gareth    | 28 June 2018 11:00
-GEM/POLARIS/SANDALS        | Dom, Tom              | 6 July 2018 14:00
-**Excitations**            |                       |
-MAPS/MERLIN/ALF            | Tom, Alistair         | 2 July 2018 15:00
-**Large Scale Structures** |                       |
-LARMOR/ZOOM                | Freddie, Rory         | 9 July 2018 11:30
-**Molecular Spectroscopy** |                       |
-IRIS/VESUVIO               | David, Alistair       | 03 July 2018 @ 15:00
-**Other**                  |                       |
-EMMA/MUONFE/RIKENFE        | John, Kathryn         | 18 July 2018 @ 15:00
-
-### February 2018
-
-Instrument Scientists Team | IBEX Demo Team        | Date/Time
--------------------------- | --------------------- | ---------------
-ALF                        | John, Eilidh          | 10:30, 28/2/18
-EMMA                       | John, David           | 10:30, 22/3/18
-ENGINX                     | Adrian, Aidan         | 15:00, 28/2/18
-HRPD                       | Tom, Eilidh           | 10:30, 14/3/18
-IMAT                       | Freddie, Kathryn      | 13:30, 08/3/18
-IRIS                       | Tom, David            | 11:00, 29/03/18
-LARMOR                     | Dom, Kathryn          | 11:00, 14/3/18
-MERLIN                     | Thomas, Aidan         | 15:30, 05/3/18
-MUONFE                     | Freddie, Aidan        | 
-POLARIS                    | Adrian, Eilidh        | 14:00, 27/2/18
-RIKENFE                    | Not needed            | Not needed
-SANDALS                    | Dom, Gareth           | 15:00, 22/3/18
-VESUVIO                    | Thomas, Gareth        | Scientists not available
-ZOOM                       | John, Kathryn         | 14:00, 28/2/18
-
-### October 2017
-
-Instrument Scientists Team | IBEX Demo Team        | Date/Time
--------------------------- | --------------------- | ---------------
-ALF                        | John, Adrian          | 16:00, 08/11/17
-ENGINX                     | Dom, Matt, Sam        | 10:30, 08/11/17
-HRPD                       | Adrian, Thomas        | 09:00, 30/10/17
-IMAT                       | Matt, David, John     | 11:00, 07/11/17
-IRIS                       | Dom, Tom              |
-LARMOR                     | Adrian, Chris         | 
-MERLIN                     | Freddie, Tom          | 15:00, 31/10/17
-MUONFE                     | Adrian, Tom           | 14:00, 30/10/17
-POLARIS                    | Thomas, Freddie       | 14:00, 08/11/17
-RIKENFE                    | /                     | Not needed
-VESUVIO                    | Tom, Gareth           | 
-ZOOM                       | Kathryn               | Done
-
-### May 2017
-
-Instrument Scientists Team | IBEX Demo Team        | Date/Time
--------------------------- | --------------------- | ---------------
-ALF                        |                       |
-IMAT                       | Adrian, Freddie       | 15/6/17 15:00-15:30
-HRPD                       | Adrian, Matt          | 12/6/17 14:00-14:30
-IRIS                       | Chris, John           | 8/6/17 13:00-13:30 
-LARMOR                     | John, David           | 26/6/17 11:00-11:30 
-MUONFE                     | Kathryn, (Tom?)       | 19/6/17 15:00
-POLARIS                    | Tom, Matt             | 19/6/17 11:00-11:30
-VESUVIO                    | Tom, Matt             | 21/6/17 13:30-14:00
-ZOOM                       | Kathryn, Tom          | 9/6/17 14:00
