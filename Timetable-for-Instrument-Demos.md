@@ -37,7 +37,7 @@ Sprint demos will:
 
 There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
-## Previous sprints/releases
+## [Previous sprints/releases](Previous-sprints-releases)
 
 ### June/July 2018
 
