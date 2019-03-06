@@ -4,7 +4,6 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
-6th March | Polaris | Set up thermoelectric cell. | [wiki page](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Keithley-2420-(POLARIS-Thermoelectric-cell)) [#3637](https://github.com/ISISComputingGroup/IBEX/issues/3637) | Tom |
 11/12 March | Polaris | Set up induction furnace | [#3990](https://github.com/ISISComputingGroup/IBEX/issues/3990) | Tom |
 13 March | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
