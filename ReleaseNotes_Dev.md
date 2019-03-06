@@ -66,6 +66,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX: Scaling factor for units is available |
+|[#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)|Minor| Add sample holder maximum temperatures |
 
 ###  IBEX Client
 
