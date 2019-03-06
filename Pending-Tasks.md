@@ -9,3 +9,4 @@ Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISCom
 13 March | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
+6 to 8 March | ENGINX | Configure the Eulerian Cradle in IBEX | [#4074](https://github.com/ISISComputingGroup/ControlsWork/issues/4074) | 
