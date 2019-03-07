@@ -13,32 +13,34 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#noteKepco)
-Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
-[Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#noteLinkam)
-[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#noteKnauer)
-[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#noteKnauerHPLC)
+Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
+[Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#note-linkam)
+[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
+[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-HPLC)
 Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#noteHitachi)
-Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#noteNimaTrough)
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#noteOmega)
-Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
-WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
-WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#noteSyringePumps)
-Weeder | WTDAC-M | Analog Output Card | ??? | | [see Weeder note](#noteWeeder)
+[Jasco](https://jascoinc.com/products/chromatography/)| LC-4000 | HPLC pump| ??? | | [see Jasco note](#note-jasco)
+Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#note-keyence)
+Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#note-nima-trough)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
+Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#note-omega)
+Sensirion | SHT75 | Humidity Sensor| ??? | | [see Sensirion note](#note-sensirion)
+Watson Marlow | 323 | Peristaltic Pump | ??? | | [see Peristaltic Pumps note](#note-peristaltic-pumps)
+WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
+WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
+Biologic| SP200 | Potentiostat | ??? | | [see Biologic note](#note-biologic)
+Weeder | WTDAC-M | Analog Output Card | ??? | | [see Weeder note](#note-weeder)
 ISIS |  | Environment Monitor | ??? | | [see ISIS Environment Monitor note](#noteISISEnvironmentMonitor)
 
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteChopper"></a>
 ##### Note: Choppers #####
 INTER has a Mk3 chopper.<br>
 
@@ -50,29 +52,23 @@ Provide information about INTER jaws.
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/INTER/INTER_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="noteWaterBath"></a>
 ##### Note: Water Baths #####
 INTER uses Julabo water baths
 1. Julabo (which model(s)?)
 
-<a name="noteKEPCO"></a>
 ##### Note: KEPCO #####
 1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
 
-<a name="noteKeithley"></a>
 ##### Note: Keithley #####
 1. [Keithley 2400 Series Source Meter](https://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).<br>
 See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695), [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) and [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176).
 
-<a name="noteHitachi"></a>
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
 
-<a name="noteLinkam"></a>
 ##### Note: Linkam #####
 There are VIs for this.<br>
 See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/) and tickets [#1106](https://github.com/ISISComputingGroup/IBEX/issues/1106), [#1496](https://github.com/ISISComputingGroup/IBEX/issues/1496), [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509).
@@ -82,45 +78,61 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
 K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
 
-<a name="noteKnauerHPLC"></a>
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
 
-<a name="noteNimaTrough"></a>
+##### Note: Jasco #####
+Jasco LC-4000 HPLC pump.  See [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923).
+
+##### Note: Keyence #####
+1. [Keyence Web-site](https://www.keyence.co.uk/index.jsp)
+1. The Keyence LK-G is a laser positioning sensor (possibly superseded by a newer model).  It is used when adjusting the height of the sample stage.  Check the existing VI.
+   1. See `C:\LabVIEW Modules\Instruments\INTER\Keyence LK-G` for existing VI.
+   1. Current models of [Keyence LK-G laser sensors](https://www.keyence.co.uk/products/measure/laser-1d/index.jsp)
+   1. The Keyence LK-G is always in position on the instrument, although not always used.
+
 ##### Note: Nima Trough #####
 Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
 **Note:** NIMA Technologies Ltd no longer seem to be in business (their domain name is up for sale).
 
-<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+   * [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
 
-[Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
-
-<a name="noteOmega"></a>
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the Internet.
 
-<a name="noteSyringePumps"></a>
+##### Note: Sensirion #####
+[Sensirion SHT75](https://www.sensirion.com/en/environmental-sensors/humidity-sensors/pintype-digital-humidity-sensors/) is a device to monitor and record humidity, temperature,… etc.
+   * According to the manufacturer's web-site the SHT7x series of devices is "end-of-life" as of 31/12/2018.
+
+##### Note: Biologic #####
+[Biologic SP200](https://www.bio-logic.net/products/multichannel-conductivity/sp-200-potentiostat-galvanostat/) is a potentiostat. 
+
+##### Note: Peristaltic Pumps #####
+1. [Watson Marlow 323 Peristaltic Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
+
 ##### Note: Syringe Pumps #####
-1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
 1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.
 
-<a name="noteWeeder"></a>
 ##### Note: Weeder #####
 1. [Weeder WTDAC-M](https://weedtech.com/wtdac-m.html) analog output card.
 
-<a name="noteISISEnvironmentMonitor"></a>
 ##### Note: ISIS Environment Monitor #####
-1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.
+1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.  
+   * Supsect this is the Sensirion SHT75 device.
 
+##### Note: Vacuum Chamber #####
+1.  Vacuum chamber – specialist setup using HV and vacuum with some safety trips integrated (instrument scientists says this is be a high priority to enable in IBEX).  
+   * Check SECI VI.
+   * Is the vacuum chamber related to the INTER High Voltage VI (listed below)?
 
 ## INTER SECI Configs ##
 Document information about INTER SECI configs here.
 
-Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
----------------------------------------|----------------------------------------------------|---------------|----------|
+Configuration Name                   | Sub-Configurations                                 | Last Accessed | Required |
+-------------------------------------|----------------------------------------------------|---------------|----------|
 INTER_place_holder1.conf             | -                                                  | dd/mm/yyyy    | -        |
 INTER_place_holder2.conf             | -                                                  | dd/mm/yyyy    | -        |
 
