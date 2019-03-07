@@ -14,3 +14,4 @@ Beamoff day | MAPS, MERLIN, OFFSPEC, SURF | update ISISICP | [#4071](https://git
 Shutdown | EMMA | Power cycle to fix DRAC unless it recovers | [#593](https://github.com/ISISComputingGroup/ControlsWork/issues/593) | Chris
 Maintenance Day | MERLIN & LET | Install JMX remote monitoring | [#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606) with a few to fix [#4018](https://github.com/ISISComputingGroup/IBEX/issues/4018) | |
 Maintenance Day | MUSR | Update CAEN IOC and add nagios heartbeat logging |  | |
+Beamoff day | various | update ISISICP | [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087) | Freddie
