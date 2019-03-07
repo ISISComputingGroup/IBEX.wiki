@@ -12,3 +12,4 @@ Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 Beamoff day | MAPS and MERLIN | update ISISICP | [#4071](https://github.com/ISISComputingGroup/IBEX/issues/4071) | Freddie
 Shutdown | EMMA | Power cycle to fix DRAC unless it recovers | [#593](https://github.com/ISISComputingGroup/ControlsWork/issues/593) | Chris
+Maintenance Day | MERLIN & LET | Install JMX remote monitoring | [#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606) with a few to fix [#4018](https://github.com/ISISComputingGroup/IBEX/issues/4018) | |
