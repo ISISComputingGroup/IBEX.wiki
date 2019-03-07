@@ -23,8 +23,7 @@ rest of the Computing Controls Group
 handovers usually take place in the morning).
 
 ## Future Timetable ##
-This host should book the room and e-mail Instrument Scientists and Support Technicians a few days ahead time.
-The dates below are suggested dates - they can be adjusted to suit cycles and other events.
+This host should book the room and invite Instrument Scientists and Support Technicians (see [see Process for Host](#note-process-for-host)).  The dates below are suggested dates - they can be adjusted to suit cycles and other events.
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
@@ -43,6 +42,6 @@ Date | Time | Location | Host |
 
 1. *1 Month before* 
 - Create a room booking for the given time
-- Send a calandar invite to instrument scientists (see last invite + newly migrated instruments)
+- Send a calendar invitation to instrument scientists (see last invite + newly migrated instruments)
 1. *2 weeks before* Send a reminder email
 1. *On the day* Send a reminder email
