@@ -25,7 +25,7 @@ Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-HPLC)
 Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#noteHitachi)
-[Jasco](https://jascoinc.com/products/chromatography/)| LC-4000 | HPLC pump| ??? | | [see Jasco note](#note-jasco)
+[Jasco](https://jascoinc.com/products/chromatography/)| PU-4180 | HPLC pump| ??? | | [see JASCO HPLC note](#note-jasco-hplc-pump)
 Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#note-keyence)
 Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#note-nima-trough)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
@@ -81,8 +81,10 @@ K-6 model appears to have been superseded.  Check existing SECI VI for logic and
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
 
-##### Note: Jasco #####
-Jasco LC-4000 HPLC pump.  See [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923).
+##### Note: JASCO HPLC Pump #####
+[JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/modules/hplc-pumps/) is a new (for ISIS) model of HPLC pump.
+   * See `C:\LabVIEW Modules\Drivers\Jasco PU-4180 HPLC Pump\Documentation` for documentation.
+   * See also [#3743](https://github.com/ISISComputingGroup/IBEX/issues/3743) & [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)
 
 ##### Note: Keyence #####
 1. [Keyence Web-site](https://www.keyence.co.uk/index.jsp)
