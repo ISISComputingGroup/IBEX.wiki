@@ -1,8 +1,13 @@
-The purpose of this page is to document the schedule/rota for running "drop-in" sessions.
+## Next Session
 
-## Drop-in Session Principles ##
+- Date: 13/03/2019
+- Time: 11:00 AM
+- Place: R80, `CR17` 
+- Host: Dom
+
+## Principles ##
 The idea behind a drop-in session is very simple:
-* At regular intervals (say, once every two or four weeks), one member of the Computing Controls Group will be available, in a meeting room, for 1 hour
+* At regular intervals (once a month), one member of the Computing Controls Group will be available, in a meeting room, for 1 hour
    * Members of the Experiment Computing Controls team take it turn to be the host of the “drop-in” session
 * During that 1 hour, any scientist (or a support technician) can drop-in to seek advice or ask questions about IBEX.
 * If scientists or technicians turn up to ask questions, that's fine - we try to answer the questions.  If no-one turns up, that's also fine.
@@ -17,13 +22,12 @@ rest of the Computing Controls Group
 * Scientists have suggested that holding these sessions in the afternoon is more convenient (because experiment 
 handovers usually take place in the morning).
 
-## Drop-in Session Principles ##
+## Future Timetable ##
 This host should book the room and e-mail Instrument Scientists and Support Technicians a few days ahead time.
 The dates below are suggested dates - they can be adjusted to suit cycles and other events.
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-13/02/2019 | 11:00 AM | R3, `2.09` | Chris |
 13/03/2019 | 11:00 AM | R80, `CR17` | Dom |
 17/04/2019 | HH:MM PM | R3, `CRxx` | Tom |
 15/05/2019 | HH:MM PM | R3, `CRxx` | Freddie |
@@ -34,3 +38,11 @@ Date | Time | Location | Host |
 16/10/2019 | HH:MM PM | R80, `CRxx` | Kathryn |
 13/11/2019 | HH:MM PM | R3, `CRxx` | Chris |
 11/12/2019 | HH:MM PM | R80, `CRxx` | Dom |
+
+## Process for Host
+
+1. *1 Month before* 
+- Create a room booking for the given time
+- Send a calandar invite to instrument scientists (see last invite + newly migrated instruments)
+1. *2 weeks before* Send a reminder email
+1. *On the day* Send a reminder email
