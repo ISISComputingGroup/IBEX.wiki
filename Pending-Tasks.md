@@ -10,7 +10,7 @@ Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://githu
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
 6 to 8 March | ENGINX | Configure the Eulerian Cradle in IBEX | [#4074](https://github.com/ISISComputingGroup/IBEX/issues/4074) | David
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
-Beamoff day | MAPS and MERLIN | update ISISICP | [#4071](https://github.com/ISISComputingGroup/IBEX/issues/4071) | Freddie
+Beamoff day | MAPS, MERLIN, OFFSPEC, SURF | update ISISICP | [#4071](https://github.com/ISISComputingGroup/IBEX/issues/4071) | Freddie
 Shutdown | EMMA | Power cycle to fix DRAC unless it recovers | [#593](https://github.com/ISISComputingGroup/ControlsWork/issues/593) | Chris
 Maintenance Day | MERLIN & LET | Install JMX remote monitoring | [#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606) with a few to fix [#4018](https://github.com/ISISComputingGroup/IBEX/issues/4018) | |
 Maintenance Day | MUSR | Update CAEN IOC and add nagios heartbeat logging |  | |
