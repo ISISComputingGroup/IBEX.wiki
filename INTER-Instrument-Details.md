@@ -109,7 +109,8 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
    * According to the manufacturer's web-site the SHT7x series of devices is "end-of-life" as of 31/12/2018.
 
 ##### Note: Biologic #####
-[Biologic SP200](https://www.bio-logic.net/products/multichannel-conductivity/sp-200-potentiostat-galvanostat/) is a potentiostat. 
+[Biologic SP200](https://www.bio-logic.net/products/multichannel-conductivity/sp-200-potentiostat-galvanostat/) is a potentiostat.
+   * See also [#618](https://github.com/ISISComputingGroup/IBEX/issues/618)
 
 ##### Note: Peristaltic Pumps #####
 1. [Watson Marlow 323 Peristaltic Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
