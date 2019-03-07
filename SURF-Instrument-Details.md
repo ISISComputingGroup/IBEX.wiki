@@ -30,7 +30,7 @@ Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 Keithley | 2410 | Source Meter | RS-232 | #1826 | [see Keithley note](#note-keithley)
 Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#note-keyence)
 Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#note-nima-trough)
-Watson Marlow | 323 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
+Watson Marlow | 323 | Peristaltic Pump | ??? | | [see Peristaltic Pumps note](#note-peristaltic-pumps)
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 
@@ -106,13 +106,16 @@ Nima Trough: SECI uses a manufacturer supplied VI (see `C:\LabVIEW Modules\Drive
 **Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
 The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used to view graphs showing information about thin films.
 
+##### Note: Peristaltic Pumps #####
+1. [Watson Marlow 323 Peristaltic Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
+1. Check existing SECI VI for logic and manual: VI and manuals are located here: 
+   * `C:\LabVIEW Modules\Drivers\Watson Marlow 323 Pump`
+
 ##### Note: Syringe Pumps #####
-1. [Watson Marlow 323 Syringe Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
 1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.  See also [#3261](https://github.com/ISISComputingGroup/IBEX/issues/3261)
 1. The Watson Marlow and WPI Aladdin-1000 syringe pumps are the ones used most frequently on SURF (usually depending on which one is available).
 1. Check existing SECI VIs for logic and manual: VIs and manuals are located here: 
-   * `C:\LabVIEW Modules\Drivers\Watson Marlow 323 Pump`
    * `C:\LabVIEW Modules\Drivers\WPI Aladdin-1000 Syringe Pump`
    * `C:\LabVIEW Modules\Drivers\WPI SP2XX Pumps`
 
