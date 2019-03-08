@@ -2,7 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-Release | ALL | Prepare release for Cycle 2019/01 | [Release: Cycle 2019/01](https://github.com/ISISComputingGroup/IBEX/milestone/88)| | 
+14 May | ALL | Prepare release for Cycle 2019/01 | [Release: Cycle 2019/01](https://github.com/ISISComputingGroup/IBEX/milestone/88)| | 
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
 11/12 March | Polaris | Set up induction furnace | [#3990](https://github.com/ISISComputingGroup/IBEX/issues/3990) | Tom |
