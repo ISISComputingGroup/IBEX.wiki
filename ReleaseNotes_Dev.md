@@ -67,6 +67,7 @@ Changes made for a particular instrument
 | ------ | ------| ------------- |
 |[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX: Scaling factor for units is available |
 |[#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)|Minor| Add sample holder maximum temperatures |
+|[#4034](https://github.com/ISISComputingGroup/IBEX/issues/4034)| Minor | Added a De-Energise switch for Galil motors to Motor Details page |
 
 ###  IBEX Client
 
