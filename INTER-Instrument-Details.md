@@ -124,7 +124,7 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 
 ##### Note: ISIS Environment Monitor #####
 1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.  
-   * Supsect this is the Sensirion SHT75 device.
+   * Suspect this is the Sensirion SHT75 device.
 
 ##### Note: Vacuum Chamber #####
 1.  Vacuum chamber – specialist setup using HV and vacuum with some safety trips integrated (instrument scientists says this is be a high priority to enable in IBEX).  
