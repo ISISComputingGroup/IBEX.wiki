@@ -29,6 +29,7 @@
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
 |[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
+|[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
 
 Change Types: 
 
