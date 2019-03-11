@@ -12,8 +12,6 @@
 
 ### Specific question(s) for Instruments
 
-#### IRIS
-* In relation to the TLCCR long tail and Vac bin (Small project number 747) - the small project mentions `in-situ calorimetric measurements in parallel to neutron spectroscopy`. Is there any extra data we need to be collecting? Is there any additional control/readback required within scripting/IBEX?
 
 ## Timetable
 
