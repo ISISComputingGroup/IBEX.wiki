@@ -75,6 +75,7 @@ Changes made for a particular instrument
 | ------ | ----  | ------------- |
 |[#3986](https://github.com/ISISComputingGroup/IBEX/issues/3986)| Patch | Add beam energy, bunch length and extract delay parameters to beam status view. |
 |[#2281](https://github.com/ISISComputingGroup/IBEX/issues/2281)| Minor | Add ability to zoom and set custom scales on detector spectra plots |
+|[#3764](https://github.com/ISISComputingGroup/IBEX/issues/3764)| Minor | IBEX GUI: Fixed bug that resulted slowdown of jaws OPI |
 
 ### Interfaces
 
