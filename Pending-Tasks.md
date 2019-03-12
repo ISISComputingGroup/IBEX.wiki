@@ -9,7 +9,7 @@ Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISCom
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
-Beamoff day | MAPS, MERLIN, OFFSPEC, SURF | update ISISICP | [#4071](https://github.com/ISISComputingGroup/IBEX/issues/4071) | Freddie
+Beamoff day | MAPS, MERLIN, OFFSPEC, SURF, ZOOM, VESUVIO | update ISISICP | [#4071](https://github.com/ISISComputingGroup/IBEX/issues/4071) | Freddie
 Shutdown | EMMA | Power cycle to fix DRAC unless it recovers | [#593](https://github.com/ISISComputingGroup/ControlsWork/issues/593) | Chris
 Maintenance Day | LARMOR, ZOOM, maybe LET | Install JMX remote monitoring | [#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606) with a view to fix [#4018](https://github.com/ISISComputingGroup/IBEX/issues/4018) | |
 Maintenance Day | MUSR | Update CAEN IOC and add nagios heartbeat logging |  | |
