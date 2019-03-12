@@ -16,3 +16,4 @@ Maintenance Day | MERLIN & LET | Install JMX remote monitoring | [#3606](https:/
 Maintenance Day | MUSR | Update CAEN IOC and add nagios heartbeat logging |  | |
 Beamoff day | various | update ISISICP | [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087) | Freddie
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | David
+Beamoff day | All | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John
