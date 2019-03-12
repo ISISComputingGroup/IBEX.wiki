@@ -25,8 +25,8 @@
 |[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881)| Minor | IOC: Knauer 1050 can now pump for a set time/volume or continuously |
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
-|[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
 |[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
+|[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Patch | Add "user" PVs to the IPS driver so that users only need to look at one field value  |
 
 Change Types: 
 
@@ -66,6 +66,7 @@ Changes made for a particular instrument
 |[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX: Scaling factor for units is available |
 |[#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)|Minor| Add sample holder maximum temperatures |
 |[#4034](https://github.com/ISISComputingGroup/IBEX/issues/4034)| Minor | Added a De-Energise switch for Galil motors to Motor Details page |
+|[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
 
 ###  IBEX Client
 
