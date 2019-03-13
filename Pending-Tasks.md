@@ -5,7 +5,7 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 14 May | ALL | Prepare release for Cycle 2019/01 | [Release: Cycle 2019/01](https://github.com/ISISComputingGroup/IBEX/milestone/88)| | 
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
-13 March | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
+when asked | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
