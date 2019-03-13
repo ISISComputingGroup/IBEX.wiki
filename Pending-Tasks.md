@@ -10,9 +10,8 @@ Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://githu
 Maintenance Day | IMAT | Fix admin profile to prevent App log error messages | [#586](https://github.com/ISISComputingGroup/ControlsWork/issues/586) | Chris
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 Shutdown | EMMA | Power cycle to fix DRAC unless it recovers | [#593](https://github.com/ISISComputingGroup/ControlsWork/issues/593) | Chris
-Maintenance Day | LARMOR, ZOOM, maybe LET | Install JMX remote monitoring | [#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606) with a view to fix [#4018](https://github.com/ISISComputingGroup/IBEX/issues/4018) | |
 Maintenance Day | MUSR | Update CAEN IOC and add nagios heartbeat logging |  | |
-Beamoff day | various | update ISISICP | [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087) | Freddie
+When asked | SANDALS | update ISISICP | [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087) | Freddie
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
 When asked | IMAT, SANDALS | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John
 Beamoff day | MARI | setup lakeshore 336 | [#4117](https://github.com/ISISComputingGroup/IBEX/issues/4117) | 
