@@ -102,9 +102,10 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
    1. The Keyence LK-G is always in position on the instrument, although not always used.
 
 ##### Note: Nima Trough #####
-Nima Trough: SECI uses a manufacturer supplied VI (see `C:\LabVIEW Modules\Drivers\Nima Trough`).  We may need to do the same in IBEX (via lvDCOM).<br>
-**Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
-The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used to view graphs showing information about thin films.
+Nima Trough: SECI uses a manufacturer supplied VI (see `C:\LabVIEW Modules\Drivers\Nima Trough`).  We may need to do the same in IBEX (via lvDCOM).
+   * **Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
+   * The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used to view graphs showing information about thin films.
+   * The manufacturer has made additional software available for download.  A copy of this software is located in `\\isis\shares\ISIS_Experimental_Controls\NIMA Trough\Nima_TR8.1.zip`.
 
 ##### Note: Peristaltic Pumps #####
 1. [Watson Marlow 323 Peristaltic Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
