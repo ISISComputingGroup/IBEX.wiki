@@ -15,5 +15,5 @@ Maintenance Day | LARMOR, ZOOM, maybe LET | Install JMX remote monitoring | [#36
 Maintenance Day | MUSR | Update CAEN IOC and add nagios heartbeat logging |  | |
 Beamoff day | various | update ISISICP | [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087) | Freddie
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
-Beamoff day | All | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John
+When asked | IMAT, SANDALS | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John
 Beamoff day | MARI | setup lakeshore 336 | [#4117](https://github.com/ISISComputingGroup/IBEX/issues/4117) | 
