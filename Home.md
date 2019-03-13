@@ -63,7 +63,7 @@ A | [MERLIN](MERLIN-Instrument-Details)             | [5.2.0](Release-Notes-v5.2
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | [MAPS](MAPS-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | [CRISP](Crisp-Instrument-Details)             | [4.4.1](Release-Notes-v4.4.1) |  client 4.4.3 + genie_python 4.4.2 |
-A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)|
+A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)<br/> Log blocks (whole blockserver replaced) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)|
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [MARI](MARI-Instrument-Details)               | [5.2.0](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
