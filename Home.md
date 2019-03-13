@@ -67,7 +67,7 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) | Log blocks (New inst servers) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/> ISISICP Update (https://github.com/ISISComputingGroup/IBEX/issues/4087)[#4087]  |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) |   |
 A | [MARI](MARI-Instrument-Details)               | [5.2.0](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974)<br/> Log blocks [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) |
-A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) + Mezei Spin Flipper |
 **TEST** |||
 . | DEMO                     | [4.4.1](Release-Notes-v4.4.1) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
