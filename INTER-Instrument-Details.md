@@ -44,7 +44,6 @@ See multi-detector and single-detector below.
 ##### Note: Choppers #####
 INTER has a Mk3 chopper.<br>
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about INTER jaws.
 
@@ -94,8 +93,11 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
    1. The Keyence LK-G is always in position on the instrument, although not always used.
 
 ##### Note: Nima Trough #####
-Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
-**Note:** NIMA Technologies Ltd no longer seem to be in business (their domain name is up for sale).
+Nima Trough: SECI uses a manufacturer supplied VI (see `C:\LabVIEW Modules\Drivers\Nima Trough`).  We may need to do the same in IBEX (via lvDCOM).
+   * **Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
+   * The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used to view graphs showing information about thin films.
+   * The manufacturer has made additional software available for download.  A copy of this software is located in `\\isis\shares\ISIS_Experimental_Controls\NIMA Trough\Nima_TR8.1.zip`.
+
 
 ##### Note: Thurlby #####
 Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
