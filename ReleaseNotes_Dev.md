@@ -69,6 +69,7 @@ Changes made for a particular instrument
 |[#4034](https://github.com/ISISComputingGroup/IBEX/issues/4034)| Minor | Added a De-Energise switch for Galil motors to Motor Details page |
 |[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
 |[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
+|[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Add options for hardware & software flow control to be enabled (default is off) |
 
 ###  IBEX Client
 
