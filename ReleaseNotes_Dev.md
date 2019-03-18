@@ -78,6 +78,7 @@ Changes made for a particular instrument
 |[#3764](https://github.com/ISISComputingGroup/IBEX/issues/3764)| Minor | IBEX GUI: Fixed bug that resulted slowdown of jaws OPI |
 |[#3605](https://github.com/ISISComputingGroup/IBEX/issues/3605)| Minor | IOC's auto-start/restart by default when added to a configuration. |
 |[#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606)| Minor | Can now view CPU and memory usage of the GUI remotely for debugging purposes |
+|[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS IOC can now always show field, regardless of mode |
 
 ### Interfaces
 
