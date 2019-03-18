@@ -183,6 +183,8 @@ SANS2D has the following devices under motion control:
 1. XYZ stage
 1. 5 guide stages - driven by [Baldor drives](#sans2d-baldor-drives).
 
+Specialist requirements:
+1. There is a requirement within SANS2D to inhibit the movement of the detectors when they are powered (the CAEN HV is ON)
 
 ## SANS2D SECI Configs ##
 Document information about SANS2D SECI configs here.
