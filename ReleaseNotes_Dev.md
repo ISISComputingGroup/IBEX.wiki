@@ -26,8 +26,6 @@
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
 |[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
 |[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
-|[#3506](https://github.com/ISISComputingGroup/IBEX/issues/3506)| Minor | Update dependencies (`MySQL 8`, `Eclipse 4.8`, `ActiveMQ 5.15.7`, `Tycho 1.2`, `Jacoco 0.8.2`, `JeroMQ 0.5.0`, `PyDev 6.5.0`, `Py4j 0.10.8`, `CS-Studio 4.6`)  |
-
 
 Change Types: 
 
@@ -117,7 +115,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-
+|[#3506](https://github.com/ISISComputingGroup/IBEX/issues/3506)| Minor | Update dependencies (`MySQL 8`, `Eclipse 4.8`, `ActiveMQ 5.15.7`, `Tycho 1.2`, `Jacoco 0.8.2`, `JeroMQ 0.5.0`, `PyDev 6.5.0`, `Py4j 0.10.8`, `CS-Studio 4.6`)  |
 
 Change Types: 
 
