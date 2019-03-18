@@ -127,19 +127,23 @@ Change Types:
 
 what | version | where | last updated/checked
 ---- | ------- | ----- | --------------------
+`EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
 `git` | 2.19.1-64 | system | -
-`MySQL` | 5.7.22 | system | 2018-06-01
+`Eclipse` | 4.8 | system | 2019-03-18
+`CS-Studio` | 4.6 | GUI | 2019-03-18
+`MySQL` | 8.0.15.0 | system | 2019-03-18
 `MySQL connector/j` | 5.1.46 | gui databases plugin and EPICS\ISIS\IocLogServer | 2018-06-01
 `Java JRE` | 1.8.0 update 171 | system | 	2018-06-01
-`ActiveMQ` | 5.15.4 | GUI, server | 2018-06-01
-`EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
-`joda-time` | 2.10 | GUI, sever | 2018-06-01
-`commons-codec`  | 1.11  | GUI, sever | 2018-06-01
+`ActiveMQ` | 5.15.7 | GUI, server | 2019-03-18
+`jeromq` | 0.5.0 | GUI | 2019-03-18
+`Tycho` | 1.2 | various | 2019-03-018
+`Jacoco` | 0.8.2 | GUI | 2019-03-18
+`joda-time` | 2.10 | GUI, server | 2018-06-01
+`commons-codec`  | 1.11  | GUI, server | 2018-06-01
 `log4j` | 2.3 | GUI | 2018-06-01
-`jeromq` | 0.4.2 | GUI | 2018-06-01 0.4.3 is unreleased
 `opal` | 1.0.0 | GUI | see ticket  #3270
-`pydev` | ? (6.3.1 for E4) | GUI as target | out of date (7/3/2014 for e4)
-`pydev` in E4 | 6.3.1 | GUI as target | 7/3/2014
+`pydev` | 6.5.0 | GUI as target | 2019-03-18
+`py4j` | 0.10.8 | GUI | 2019-03-18
 `target platform` | various | GUI | not updated because getting E4 out
 `genie_python` packages | various | genie_python\package_builder\build_python.bat | 9/2017
 `genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
