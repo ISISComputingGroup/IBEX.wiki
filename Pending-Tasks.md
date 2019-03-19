@@ -13,4 +13,4 @@ When asked | SANDALS | update ISISICP | [#4087](https://github.com/ISISComputing
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
 When asked | SANDALS | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John |
 Shutdown | ENGIN-X | update ISISICP | [#4144](https://github.com/ISISComputingGroup/IBEX/issues/4144) | |
-22nd March | ZOOM | update Knauer HPLC driver | [#4143](https://github.com/ISISComputingGroup/IBEX/issues/4143) |
+22nd March (morning) | ZOOM | update Knauer HPLC driver | [#4143](https://github.com/ISISComputingGroup/IBEX/issues/4143) |
