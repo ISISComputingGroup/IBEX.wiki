@@ -25,7 +25,6 @@
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
 |[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
-|[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
 
 Change Types: 
 
@@ -68,6 +67,7 @@ Changes made for a particular instrument
 |[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
 |[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
 |[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Add options for hardware & software flow control to be enabled (default is off) |
+|[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
 
 ###  IBEX Client
 
