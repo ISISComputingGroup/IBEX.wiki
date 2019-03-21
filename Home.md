@@ -81,6 +81,7 @@ A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts
 . | WISH                        | *not currently running IBEX* | None |
 . | [POLREF](POLREF-Instrument-Details)             | *not currently running IBEX* | None |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)             | *not currently running IBEX* | None |
+. | [DETMON](DETMON-Instrument-Details)             | *not currently running IBEX* | None |
 
 
 [Return to Contents](#tocContents)
