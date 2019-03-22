@@ -66,12 +66,12 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX: Scaling factor for units is available |
-|[#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)|Minor| Add sample holder maximum temperatures |
+|[#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)|Minor| POLARIS induction furnace: Add sample holder maximum temperatures |
 |[#4034](https://github.com/ISISComputingGroup/IBEX/issues/4034)| Minor | Added a De-Energise switch for Galil motors to Motor Details page |
 |[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
 |[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
-|[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Add options for hardware & software flow control to be enabled (default is off) |
-|[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
+|[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Julabo water baths: Add options for hardware & software flow control to be enabled (default is off) |
+|[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the Muon front end separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
 |[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS IOC will now report either the persistent or supplied field automatically depending on it's mode. |
 
