@@ -26,6 +26,8 @@
 |[#3992](https://github.com/ISISComputingGroup/IBEX/issues/3992)| Minor | Add support for Lakeshore 340 temperature controller. |
 |[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton fridge will now automatically set closed loop to on when sending a temperature setpoint. Add ability to save which PID table to use as part of configuration. |
 |[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
+|[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
+|[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper: limit amplitude to 3A, and delta T to less than zero. |
 
 Change Types: 
 
@@ -71,7 +73,6 @@ Changes made for a particular instrument
 |[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
 |[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS IOC will now report either the persistent or supplied field automatically depending on it's mode. |
-|[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
 
 ###  IBEX Client
 
