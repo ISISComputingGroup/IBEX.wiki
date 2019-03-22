@@ -28,6 +28,7 @@
 |[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
 |[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
 |[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper: limit amplitude to 3A, and delta T to less than zero. |
+|[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Fix issue with keyboard interrupts in python console. Update various python dependencies: `numpy 1.13.3 -> 1.16.2`, `scipy 0.19.1 -> 1.2.1`, `pcaspy 0.6.5 -> 0.7.1`, `cachannel 3.0.2 -> 3.0.4`, `ipython 4.2 -> 5.8`, `watchdog 0.8.3 -> 0.9.0`, `gitpython 2.1.8 -> 2.1.11`, `requests 2.18.4 -> 2.20.1`, `stomp.py 4.1.18 -> 4.1.21` |
 
 Change Types: 
 
