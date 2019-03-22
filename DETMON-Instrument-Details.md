@@ -67,3 +67,8 @@ Power Down Mode | PDwn | Any Variation | Integer
 * Whilst IBEX and NeXus files provide a solution, the data is being logged into a database, and longer term, either logging to a different database or forwarding the data that way may be more suitable – this should be explored mid-long term, but IBEX at least provided short term
 * The number of blocks would need to be created by scripting, and the majority should likely be hidden from use on IBEX.
 * The sheer number of blocks did raise a concern as to whether or not IBEX could deal with the numbers, as such some testing and proving will be needed
+   * to get an idea of the potential numbers of blocks, assume every instrument has one fully populated CAEN crate
+   * if every channel is defined as a block (so that it can be recorded in a Nexus file), that's
+      * `35 x 8 x 23` = `6440` blocks
+   * clearly `6440` blocks is an over-estimate, but it illustrates the scale of the problem
+
