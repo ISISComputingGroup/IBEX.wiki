@@ -15,16 +15,16 @@ Parameter | Variable | What to record | Type
 --- | --- | --- | ---
 ON/OFF available in network | ConnStatus | Any variation | String
 Crate fan status | HVFanStat | Any variation | String
-Crate fan speed	 | HVFanSpeed | Any variation >±5% | String
+Crate fan speed | HVFanSpeed | Any variation >+-5% | String
 Which slots are used in the crate | | Any variation | 
 Model Name | ModelName | Any variation | String
 Software Release | SwRelease | Any variation | String
 Power Supply Status | HvPwSM | Any Variation | String
 IP address | IPAddr | Any Variation | String
 Boards slots | Slots | Any Variation | Integer
-CPU Load | CPULoad | Any Variation>=±??? | Integer
-Commands in the queue | CmdQueueStatus | Any Variation>=±??? | Integer
-Memory Status | MemoryStatus | Any Variation >=±??? | Integer
+CPU Load | CPULoad | Any Variation>=+-??? | Integer
+Commands in the queue | CmdQueueStatus | Any Variation>=+-??? | Integer
+Memory Status | MemoryStatus | Any Variation >=+-??? | Integer
 
 #### Boards ####
 
@@ -34,7 +34,7 @@ Model | Model | Any Variation | String
 Firmware release | Fmw Release | Any Variation | String
 Serial Number | SerNum | Any Variation | Integer
 Number of Channels | NrOfCh | Any Variation | Integer
-Temperature | Temp | Any variation >= ±1 ˚C | Float
+Temperature | Temp | Any variation >= +-1 ˚C | Float
 Max Voltage | HVMax | Any Variation | Float
 Board Status | BdStatus | Any Variation | Integer
 
@@ -51,8 +51,8 @@ Rump Up speed | RUp | Any Variation | Float
 Rump Down speed | RDWn | Any Variation | Float
 Trip time | Trip | Any Variation | Float
 Max Voltage Software limit | SVMax | Any Variation | Float
-Monitor Voltage | VMon | Any Variation >= ±1 V | Float
-Monitor Current | IMon | Any Variation >= ±2 μA | Float
+Monitor Voltage | VMon | Any Variation >= +-1 V | Float
+Monitor Current | IMon | Any Variation >= +-2 μA | Float
 Status | Status | Any Variation | Integer
 Power Down Mode | PDwn | Any Variation | Integer
 
