@@ -34,7 +34,7 @@ Model | Model | Any Variation | String
 Firmware release | Fmw Release | Any Variation | String
 Serial Number | SerNum | Any Variation | Integer
 Number of Channels | NrOfCh | Any Variation | Integer
-Temperature | Temp | Any variation >= +-1 ˚C | Float
+Temperature | Temp | Any variation >= +-1 deg C | Float
 Max Voltage | HVMax | Any Variation | Float
 Board Status | BdStatus | Any Variation | Integer
 
@@ -52,7 +52,7 @@ Rump Down speed | RDWn | Any Variation | Float
 Trip time | Trip | Any Variation | Float
 Max Voltage Software limit | SVMax | Any Variation | Float
 Monitor Voltage | VMon | Any Variation >= +-1 V | Float
-Monitor Current | IMon | Any Variation >= +-2 μA | Float
+Monitor Current | IMon | Any Variation >= +-2 uA | Float
 Status | Status | Any Variation | Integer
 Power Down Mode | PDwn | Any Variation | Integer
 
