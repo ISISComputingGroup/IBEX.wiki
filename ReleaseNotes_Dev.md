@@ -23,6 +23,9 @@
 |[#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)| Minor | IOC: NIMA Trough device is now available |
 |[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881)| Minor | IOC: Knauer 1050 can now pump for a set time/volume or continuously |
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
+|[#3992](https://github.com/ISISComputingGroup/IBEX/issues/3992)| Minor | Add support for Lakeshore 340 temperature controller. |
+|[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton fridge will now automatically set closed loop to on when sending a temperature setpoint. Add ability to save which PID table to use as part of configuration. |
+|[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
 
 Change Types: 
 
@@ -67,6 +70,8 @@ Changes made for a particular instrument
 |[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Add options for hardware & software flow control to be enabled (default is off) |
 |[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
+|[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS IOC will now report either the persistent or supplied field automatically depending on it's mode. |
+|[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
 
 ###  IBEX Client
 
@@ -77,7 +82,6 @@ Changes made for a particular instrument
 |[#3764](https://github.com/ISISComputingGroup/IBEX/issues/3764)| Minor | IBEX GUI: Fixed bug that resulted slowdown of jaws OPI |
 |[#3605](https://github.com/ISISComputingGroup/IBEX/issues/3605)| Minor | IOC's auto-start/restart by default when added to a configuration. |
 |[#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606)| Minor | Can now view CPU and memory usage of the GUI remotely for debugging purposes |
-|[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS IOC can now always show field, regardless of mode |
 |[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
 
 ### Interfaces
