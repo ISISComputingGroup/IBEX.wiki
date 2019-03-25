@@ -3,6 +3,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 14 May | ALL | Prepare release for Cycle 2019/01 | [Release: Cycle 2019/01](https://github.com/ISISComputingGroup/IBEX/milestone/88)| | 
+12 April | ALL | Prepare release for new Muon servers | [Release: Muon FE Servers](https://github.com/ISISComputingGroup/IBEX/milestone/94)| |
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| John | 
 when asked | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
