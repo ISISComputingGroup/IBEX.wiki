@@ -15,5 +15,5 @@ When asked | SANDALS | update Blockserver code | [#4090](https://github.com/ISIS
 Shutdown | ENGIN-X | update ISISICP | [#4144](https://github.com/ISISComputingGroup/IBEX/issues/4144) | |
 from 25/03/2019 | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | 
 25th March | INES | Install/configure nGEM detector | [#4039](https://github.com/ISISComputingGroup/IBEX/issues/4039) | Freddie |
-25th March | POLARIS | Updtaes for the settings of the configs etc for a gas panel experiment | | |
+25th March | POLARIS | Updtaes for the settings of the configs etc for a gas panel experiment | [#4197](https://github.com/ISISComputingGroup/IBEX/issues/4197) | |
 
