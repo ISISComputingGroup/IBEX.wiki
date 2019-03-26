@@ -95,7 +95,7 @@ Changes made for a particular instrument
 |[#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974)| Patch | Fixed bug where scripts directory was not getting appended to load_script |
 |[#3998](https://github.com/ISISComputingGroup/IBEX/issues/3998)| Minor | Send TCPIP command added to genie python |
 |[#3953](https://github.com/ISISComputingGroup/IBEX/issues/3953)|Minor| IBEX GUI: During Python console start-up the location of instrument scripts is displayed |
-|[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Fix issue with keyboard interrupts in python console. Update various python dependencies: `numpy 1.13.3 -> 1.16.2`, `scipy 0.19.1 -> 1.2.1`, `pcaspy 0.6.5 -> 0.7.1`, `cachannel 3.0.2 -> 3.0.4`, `ipython 4.2 -> 5.8`, `watchdog 0.8.3 -> 0.9.0`, `gitpython 2.1.8 -> 2.1.11`, `requests 2.18.4 -> 2.20.1`, `stomp.py 4.1.18 -> 4.1.21` |
+|[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Fix issue with keyboard interrupts in python console. |
 
 
 ### Development & Deployment process
@@ -111,6 +111,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#3506](https://github.com/ISISComputingGroup/IBEX/issues/3506)| Minor | Update dependencies (`MySQL 8`, `Eclipse 4.8`, `ActiveMQ 5.15.7`, `Tycho 1.2`, `Jacoco 0.8.2`, `JeroMQ 0.5.0`, `PyDev 6.5.0`, `Py4j 0.10.8`, `CS-Studio 4.6`)  |
+|[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Update various python dependencies: `numpy 1.13.3 -> 1.16.2`, `scipy 0.19.1 -> 1.2.1`, `pcaspy 0.6.5 -> 0.7.1`, `cachannel 3.0.2 -> 3.0.4`, `ipython 4.2 -> 5.8`, `watchdog 0.8.3 -> 0.9.0`, `gitpython 2.1.8 -> 2.1.11`, `requests 2.18.4 -> 2.20.1`, `stomp.py 4.1.18 -> 4.1.21` |
 
 Change Types: 
 
