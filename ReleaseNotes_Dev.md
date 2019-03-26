@@ -148,4 +148,13 @@ what | version | where | last updated/checked
 # genie_python Dependencies
 what | version | last updated/checked
 ---- | ------- | --------------------
-`unittest-xml-reporting` | 2.2 | 2018-09-24
+`unittest-xml-reporting` | 2.2 | 2018-09-24 |
+`numpy` | 1.16.2 | March 2019 |
+`scipy` | 1.2.1 | March 2019 |
+`pcaspy` | 0.7.1 | March 2019 |
+`CaChannel` | 3.0.4 | March 2019 |
+`iPython` | 5.8 | March 2019 |
+`watchdog` | 0.9.0 | March 2019 |
+`gitpython` | 2.1.11 | March 2019 |
+`requests` | 2.20.1 | March 2019 |
+`stomp.py` | 4.1.21 | March 2019 |
