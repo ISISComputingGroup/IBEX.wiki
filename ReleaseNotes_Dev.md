@@ -151,7 +151,7 @@ Dependency | Version | last updated/checked
 | `opal` | 1.0.0 | see ticket  #3270 |
 | `log4j` | 2.3 | 2018-06-01 |
 | `ActiveMQ` | 5.15.7 | March 2019 |
-| `joda-time` | 2.10 | server | 2018-06-01 |
+| `joda-time` | 2.10 | 2018-06-01 |
 | `commons-codec` | 1.11 | 2018-06-01 |
 
 ### genie_python Dependencies
