@@ -28,7 +28,6 @@
 |[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
 |[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
 |[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper: limit amplitude to 3A, and delta T to less than zero. |
-|[#4152](https://github.com/ISISComputingGroup/IBEX/issues/4152)| Patch | Fix exception when using `g.cset` with keyword arguments. |
 
 Change Types: 
 
@@ -96,7 +95,7 @@ Changes made for a particular instrument
 |[#3998](https://github.com/ISISComputingGroup/IBEX/issues/3998)| Minor | Send TCPIP command added to genie python |
 |[#3953](https://github.com/ISISComputingGroup/IBEX/issues/3953)|Minor| IBEX GUI: During Python console start-up the location of instrument scripts is displayed |
 |[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Fix issue with keyboard interrupts in python console. |
-
+|[#4152](https://github.com/ISISComputingGroup/IBEX/issues/4152)| Patch | Fix exception when using `g.cset` with keyword arguments. |
 
 ### Development & Deployment process
 
