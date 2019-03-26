@@ -55,25 +55,21 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-
-### Features
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
+| MUONFE | [#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975) | Patch | Add aliases to the Muon front end separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
+| LET | [#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
+| LET | [#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS driver will now report either the persistent or supplied field automatically depending on it's mode. |
+| POLARIS | [#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)| Minor | Induction furnace: add options to select sample holder and read thermocouple faults |
 
 ### Devices
 
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-|[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX: Scaling factor for units is available |
-|[#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)|Minor| POLARIS induction furnace: Add sample holder maximum temperatures |
-|[#4034](https://github.com/ISISComputingGroup/IBEX/issues/4034)| Minor | Added a De-Energise switch for Galil motors to Motor Details page |
-|[#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
-|[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | Added IOC for JASCO PU-4180 HPLC Pump |
-|[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Julabo water baths: Add options for hardware & software flow control to be enabled (default is off) |
-|[#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975)| Patch | Add aliases to the Muon front end separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
-|[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | IOC: Knauer Electric Valve Drive K-6 is available |
-|[#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS IOC will now report either the persistent or supplied field automatically depending on it's mode. |
+| Ticket | Type | Device | Change |
+| ------ | --- |------| ------------- |
+|[#3969](https://github.com/ISISComputingGroup/IBEX/issues/3969)|Minor| Moxa ioLogik 12XX | Scaling factor for units is available |
+|[#4034](https://github.com/ISISComputingGroup/IBEX/issues/4034)| Minor | Galil motors | Added a De-Energise switch to Motor Details page |
+|[#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)| Minor | JASCO PU-4180 | Added support for JASCO PU-4180 HPLC Pump |
+|[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Julabo water baths | Add options for hardware & software flow control to be enabled (default is off) |
+|[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | Knauer K-6 | Added support for Knauer Electric Valve Drive K-6 |
+|[#4063](https://github.com/ISISComputingGroup/IBEX/issues/4063)| Patch | Keithley 2400 | Minor improvements to user interface. |
 
 ###  IBEX Client
 
@@ -81,9 +77,7 @@ Changes made for a particular instrument
 | ------ | ----  | ------------- |
 |[#3986](https://github.com/ISISComputingGroup/IBEX/issues/3986)| Patch | Add beam energy, bunch length and extract delay parameters to beam status view. |
 |[#2281](https://github.com/ISISComputingGroup/IBEX/issues/2281)| Minor | Add ability to zoom and set custom scales on detector spectra plots |
-|[#3764](https://github.com/ISISComputingGroup/IBEX/issues/3764)| Minor | IBEX GUI: Fixed bug that resulted slowdown of jaws OPI |
 |[#3605](https://github.com/ISISComputingGroup/IBEX/issues/3605)| Minor | IOC's auto-start/restart by default when added to a configuration. |
-|[#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606)| Minor | Can now view CPU and memory usage of the GUI remotely for debugging purposes |
 |[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
 
 ### Interfaces
@@ -96,6 +90,8 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#3859](https://github.com/ISISComputingGroup/IBEX/issues/3859)| Patch | Adds appropriate memory usage limits to Java processes |
+|[#3764](https://github.com/ISISComputingGroup/IBEX/issues/3764)| Minor | IBEX GUI: Fixed bug that resulted slowdown of jaws OPI |
+|[#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606)| Minor | Can now view CPU and memory usage of the GUI remotely for debugging purposes |
 
 ### genie_python
 
