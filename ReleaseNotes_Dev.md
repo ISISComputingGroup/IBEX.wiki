@@ -120,41 +120,51 @@ Change Types:
 
 # Dependencies
 
+### Server dependencies
+
 what | version | where | last updated/checked
 ---- | ------- | ----- | --------------------
-`EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
-`git` | 2.19.1-64 | system | -
-`Eclipse` | 4.8 | system | 2019-03-18
-`CS-Studio` | 4.6 | GUI | 2019-03-18
-`MySQL` | 8.0.15.0 | system | 2019-03-18
-`MySQL connector/j` | 5.1.46 | gui databases plugin and EPICS\ISIS\IocLogServer | 2018-06-01
-`Java JRE` | 1.8.0 update 171 | system | 	2018-06-01
-`ActiveMQ` | 5.15.7 | GUI, server | 2019-03-18
-`jeromq` | 0.5.0 | GUI | 2019-03-18
-`Tycho` | 1.2 | various | 2019-03-018
-`Jacoco` | 0.8.2 | GUI | 2019-03-18
-`joda-time` | 2.10 | GUI, server | 2018-06-01
-`commons-codec`  | 1.11  | GUI, server | 2018-06-01
-`log4j` | 2.3 | GUI | 2018-06-01
-`opal` | 1.0.0 | GUI | see ticket  #3270
-`pydev` | 6.5.0 | GUI as target | 2019-03-18
-`py4j` | 0.10.8 | GUI | 2019-03-18
-`target platform` | various | GUI | not updated because getting E4 out
-`genie_python` packages | various | genie_python\package_builder\build_python.bat | 9/2017
-`genie_python_3` packages | various | genie_python\package_builder\build_python_3.bat and requirements.txt | 9/2017
-`seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
-`csm` epics support module | 4-3 | EPICS | out of date there is at least 4-4 | - 
+| `EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
+| `git` | 2.19.1-64 | system | -
+| `MySQL` | 8.0.15.0 | system | 2019-03-18
+| `MySQL connector/j` | 5.1.46 | EPICS\ISIS\IocLogServer | 2018-06-01
+| `Java JRE` | 1.8.0 update 171 | system | 2018-06-01
+| `ActiveMQ` | 5.15.7 | server | 2019-03-18
+| `joda-time` | 2.10 | server | 2018-06-01
+| `commons-codec`  | 1.11  | server | 2018-06-01
+| `seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
+| `csm` epics support module | 4-3 | EPICS | out of date there is at least 4-4 | - 
 
-# genie_python Dependencies
+### GUI Dependencies
+
+Dependency | Version | last updated/checked
+---- | ------- | --------------------
+| `Java` | OpenJDK version 1.8.0_202 | March 2019 |
+| `Eclipse RCP` | 4.8 | March 2019 |
+| `CS-Studio` | 4.6 | March 2019 |
+| `MySQL connector/j` | 5.1.46 | March 2019 |
+| `py4j` | 0.10.8 | March 2019 |
+| `tycho` | 1.2 | March 2019 |
+| `jeroMQ` | 0.5.0 | March 2019 |
+| `jacoco` | 0.8.2 | March 2019 |
+| `pydev` | 6.5.0 | March 2019 |
+| `opal` | 1.0.0 | see ticket  #3270 |
+| `log4j` | 2.3 | 2018-06-01 |
+| `ActiveMQ` | 5.15.7 | March 2019 |
+| `joda-time` | 2.10 | server | 2018-06-01 |
+| `commons-codec` | 1.11 | 2018-06-01 |
+
+### genie_python Dependencies
+
 what | version | last updated/checked
 ---- | ------- | --------------------
-`unittest-xml-reporting` | 2.2 | 2018-09-24 |
-`numpy` | 1.16.2 | March 2019 |
-`scipy` | 1.2.1 | March 2019 |
-`pcaspy` | 0.7.1 | March 2019 |
-`CaChannel` | 3.0.4 | March 2019 |
-`iPython` | 5.8 | March 2019 |
-`watchdog` | 0.9.0 | March 2019 |
-`gitpython` | 2.1.11 | March 2019 |
-`requests` | 2.20.1 | March 2019 |
-`stomp.py` | 4.1.21 | March 2019 |
+| `unittest-xml-reporting` | 2.2 | 2018-09-24 |
+| `numpy` | 1.16.2 | March 2019 |
+| `scipy` | 1.2.1 | March 2019 |
+| `pcaspy` | 0.7.1 | March 2019 |
+| `CaChannel` | 3.0.4 | March 2019 |
+| `iPython` | 5.8 | March 2019 |
+| `watchdog` | 0.9.0 | March 2019 |
+| `gitpython` | 2.1.11 | March 2019 |
+| `requests` | 2.20.1 | March 2019 |
+| `stomp.py` | 4.1.21 | March 2019 | 
