@@ -55,10 +55,10 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-| MUONFE | [#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975) | Patch | Add aliases to the Muon front end separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on muonfe Feb 2019) |
-| LET | [#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper. |
-| LET | [#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS driver will now report either the persistent or supplied field automatically depending on it's mode. |
-| POLARIS | [#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)| Minor | Induction furnace: add options to select sample holder and read thermocouple faults |
+| MUONFE | [#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975) | Patch | Add aliases to the Muon front end separator and NGPS iocs for compatibility with the labview wrapper (note: this was patched on MUONFE Feb 2019) |
+| LET | [#3738](https://github.com/ISISComputingGroup/IBEX/issues/3738)| Minor | Add support for Mezei spin flipper (note: this was patched on LET Mar 2019). |
+| LET | [#3995](https://github.com/ISISComputingGroup/IBEX/issues/3995)| Minor | IPS driver will now report either the persistent or supplied field automatically depending on it's mode (note: this was patched on LET Mar 2019). |
+| POLARIS | [#4042](https://github.com/ISISComputingGroup/IBEX/issues/4042)| Minor | Induction furnace: add options to select sample holder and read thermocouple faults (note: this was patched on POLARIS Mar 2019) |
 
 ### Devices
 
