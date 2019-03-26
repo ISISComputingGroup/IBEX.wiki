@@ -80,11 +80,6 @@ Changes made for a particular instrument
 |[#3605](https://github.com/ISISComputingGroup/IBEX/issues/3605)| Minor | IOC's auto-start/restart by default when added to a configuration. |
 |[#4059](https://github.com/ISISComputingGroup/IBEX/issues/4059)| Minor | Added duplicate PV Values button. |
 
-### Interfaces
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-
 ### Performance
 
 | Ticket | Type  | Change |
@@ -101,12 +96,6 @@ Changes made for a particular instrument
 |[#3998](https://github.com/ISISComputingGroup/IBEX/issues/3998)| Minor | Send TCPIP command added to genie python |
 |[#3953](https://github.com/ISISComputingGroup/IBEX/issues/3953)|Minor| IBEX GUI: During Python console start-up the location of instrument scripts is displayed |
 |[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Fix issue with keyboard interrupts in python console. Update various python dependencies: `numpy 1.13.3 -> 1.16.2`, `scipy 0.19.1 -> 1.2.1`, `pcaspy 0.6.5 -> 0.7.1`, `cachannel 3.0.2 -> 3.0.4`, `ipython 4.2 -> 5.8`, `watchdog 0.8.3 -> 0.9.0`, `gitpython 2.1.8 -> 2.1.11`, `requests 2.18.4 -> 2.20.1`, `stomp.py 4.1.18 -> 4.1.21` |
-
-
-### IBEX Server
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
 
 
 ### Development & Deployment process
