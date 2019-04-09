@@ -68,8 +68,8 @@ Changes made for a particular instrument
 |[#3971](https://github.com/ISISComputingGroup/IBEX/issues/3971)| Patch | Julabo water baths | Add options for hardware & software flow control to be enabled (default is off) |
 |[#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)| Minor | Knauer K-6 | Added support for Knauer Electric Valve Drive K-6 |
 |[#4063](https://github.com/ISISComputingGroup/IBEX/issues/4063)| Patch | Keithley 2400 | Minor improvements to user interface. |
-|[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper: limit amplitude to 3A, and delta T to less than zero. |
-| [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Calculate temperature and drift values for Keithley 2700 IOC |
+|[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper | Limit amplitude to 3A, and delta T to less than zero. |
+| [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Keithley 2700| Calculate temperature and drift values |
 
 ###  IBEX Client
 
