@@ -27,6 +27,7 @@
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 |[#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN PSU: Read individual interlocks |
 |[#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN PSU: Read cahngeover state |
+|[3539](https://github.com/ISISComputingGroup/IBEX/issues/3539)| Minor | Reflectometry: When issuing a move, unchanged components will not move. |
 
 Change Types: 
 
