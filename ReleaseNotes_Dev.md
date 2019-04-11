@@ -24,9 +24,9 @@
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
 |[#3992](https://github.com/ISISComputingGroup/IBEX/issues/3992)| Minor | Add support for Lakeshore 340 temperature controller. |
 |[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton fridge will now automatically set closed loop to on when sending a temperature setpoint. Add ability to save which PID table to use as part of configuration. |
-|[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
 |[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
+|[#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN PSU: Read individual interlocks |
 
 Change Types: 
 
@@ -70,6 +70,7 @@ Changes made for a particular instrument
 |[#4063](https://github.com/ISISComputingGroup/IBEX/issues/4063)| Patch | Keithley 2400 | Minor improvements to user interface. |
 |[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper | Limit amplitude to 3A, and delta T to less than zero. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Keithley 2700| Calculate temperature and drift values |
+|[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
 
 ###  IBEX Client
 
