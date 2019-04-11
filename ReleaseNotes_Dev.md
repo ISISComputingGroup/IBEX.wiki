@@ -27,7 +27,6 @@
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 |[#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN PSU: Read individual interlocks |
 |[#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN PSU: Read cahngeover state |
-|[3539](https://github.com/ISISComputingGroup/IBEX/issues/3539)| Minor | Reflectometry: When issuing a move, unchanged components will not move. |
 
 Change Types: 
 
@@ -116,6 +115,7 @@ Changes made for a particular instrument
 |[#3506](https://github.com/ISISComputingGroup/IBEX/issues/3506)| Minor | Update dependencies (`MySQL 8`, `Eclipse 4.8`, `ActiveMQ 5.15.7`, `Tycho 1.2`, `Jacoco 0.8.2`, `JeroMQ 0.5.0`, `PyDev 6.5.0`, `Py4j 0.10.8`, `CS-Studio 4.6`)  |
 |[#4070](https://github.com/ISISComputingGroup/IBEX/issues/4070)| Patch | Update various python dependencies: `numpy 1.16.2`, `scipy 1.2.1`, `pcaspy 0.7.1`, `cachannel 3.0.4`, `ipython 5.8`, `watchdog 0.9.0`, `gitpython 2.1.11`, `requests 2.20.1`, `stomp.py 4.1.21` |
 |[#3987](https://github.com/ISISComputingGroup/IBEX/issues/3987)| Patch | Beckhoff PLC code build pipeline in Jenkins |
+|[3539](https://github.com/ISISComputingGroup/IBEX/issues/3539)| Minor | Reflectometry: When issuing a move, unchanged components will not move. |
 
 Change Types: 
 
