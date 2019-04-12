@@ -106,7 +106,7 @@ Changes made for a particular instrument
 | ------ | ------| ------------- |
 |[#3862](https://github.com/ISISComputingGroup/IBEX/issues/3862)| Minor | System Tests: New tests to determine if memory limits reached for large configuration |
 |[#4201](https://github.com/ISISComputingGroup/IBEX/issues/4201)| Patch | Fix build failure when `sh.exe` is on the system path |
-
+|[#4248](https://github.com/ISISComputingGroup/IBEX/issues/4248)| Minor | GUI: Fixed build due to CSS repositories becoming incompatible |
 
 ### Other
 
