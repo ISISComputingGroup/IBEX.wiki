@@ -70,7 +70,7 @@ Changes made for a particular instrument
 |[#4063](https://github.com/ISISComputingGroup/IBEX/issues/4063)| Patch | Keithley 2400 | Minor improvements to user interface. |
 |[#4124](https://github.com/ISISComputingGroup/IBEX/issues/4124)| Patch | Spin flipper | Limit amplitude to 3A, and delta T to less than zero. |
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Keithley 2700| Calculate temperature and drift values |
-|[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer: Add code to recover from dropped sample and sample changer power-cycle. |
+|[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer | Add code to recover from dropped sample and sample changer power-cycle. |
 |[#3992](https://github.com/ISISComputingGroup/IBEX/issues/3992)| Minor | Lakeshore 340 | Add support for Lakeshore 340 temperature controller. |
 
 ###  IBEX Client
