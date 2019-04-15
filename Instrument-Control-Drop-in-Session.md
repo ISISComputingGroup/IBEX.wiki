@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 13/03/2019
-- Time: 11:00 AM
-- Place: R80, `CR17` 
-- Host: Dom
+- Date: 17/04/2019
+- Time: 15:00 PM
+- Place: R3, G.06
+- Host: Tom
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
