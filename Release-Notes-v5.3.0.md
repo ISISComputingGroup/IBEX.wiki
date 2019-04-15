@@ -41,6 +41,7 @@ Changes made for a particular instrument
 |[#3859](https://github.com/ISISComputingGroup/IBEX/issues/3859)| Patch | Adds appropriate memory usage limits to Java processes |
 |[#3764](https://github.com/ISISComputingGroup/IBEX/issues/3764)| Minor | IBEX GUI: Fixed bug that resulted slowdown of jaws OPI |
 |[#3606](https://github.com/ISISComputingGroup/IBEX/issues/3606)| Minor | Can now view CPU and memory usage of the GUI remotely for debugging purposes |
+|[#3877](https://github.com/ISISComputingGroup/IBEX/issues/3877)| Patch | Client will now generate better diagnostic information if it crashes in native code. |
 
 ### genie_python
 
