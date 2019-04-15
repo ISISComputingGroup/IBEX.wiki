@@ -92,6 +92,7 @@ A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V5.3.0  | 12-04-2019 | [v5.3.0](https://github.com/ISISComputingGroup/EPICS/tree/v5.3.0) | [v5.3.0](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.3.0) | [v5.3.0](https://github.com/ISISComputingGroup/genie_python/tree/v5.3.0) | [Release Notes v5.3.0](Release-Notes-v5.3.0) | 
 | V5.2.0  | 29-01-2019 | [`c1518a2`](https://github.com/ISISComputingGroup/EPICS/tree/v5.2.0) | [`8edfc63`](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.2.0) | [`5de4d52`](https://github.com/ISISComputingGroup/genie_python/tree/v5.2.0) | [Release Notes v5.2.0](Release-Notes-v5.2.0) | 
 | V5.1.0  | 28-08-2018 | [`9d5d2df`](https://github.com/ISISComputingGroup/EPICS/tree/v5.1.0) | [`836f10f`](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.1.0) | [`f77ee7c`](https://github.com/ISISComputingGroup/genie_python/tree/v5.1.0) | [Release Notes v5.1.0](Release-Notes-v5.1.0) | 
 | V5.0.1  | 28-08-2018 | [`610750`](https://github.com/ISISComputingGroup/EPICS/tree/v5.0.1) | [`eb658f1`](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.0.1) | [`b08f89f`](https://github.com/ISISComputingGroup/genie_python/tree/v5.0.1) | [Release Notes v5.0.1](Release-Notes-v5.0.1) | 
