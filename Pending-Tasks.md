@@ -9,7 +9,6 @@ Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISCom
 when asked | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
-Shutdown | POLREF | Sort out nest of vipers (network cables) behind rack | [#598](https://github.com/ISISComputingGroup/ControlsWork/issues/598),[#600](https://github.com/ISISComputingGroup/ControlsWork/issues/600)  | Chris
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
 When asked | SANDALS | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John |
 Before end of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
