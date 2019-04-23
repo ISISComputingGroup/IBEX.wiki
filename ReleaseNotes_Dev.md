@@ -26,7 +26,7 @@
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 |[#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN PSU: Read individual interlocks |
 |[#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN PSU: Read changeover state |
-|[#4266](https://github.com/ISISComputingGroup/IBEX/issues/4266)| Minor | Utilities: error_setter.template remove unused alias |
+
 
 Change Types: 
 
@@ -84,6 +84,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+|[#4266](https://github.com/ISISComputingGroup/IBEX/issues/4266)| Minor | Utilities: error_setter.template remove unused alias |
 
 Change Types: 
 
