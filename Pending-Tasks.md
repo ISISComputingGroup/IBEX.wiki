@@ -10,7 +10,6 @@ when asked | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.
 Shutdown | Let & Engin-X setup | Move MySQL installation | [#4015](https://github.com/ISISComputingGroup/IBEX/issues/4015)
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
-When asked | SANDALS | update Blockserver code | [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090) | John |
 Before end of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
 Shutdown | INES | Trim message log mysql schema and check if we can remove eurotherm from config | [#4200](https://github.com/ISISComputingGroup/IBEX/issues/4200) | |
 Shutdown from 08/04/2019 | Rotating sample changer | Test the 'dropped sample' behaviour on actual hardware GEM/POLARIS | [#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028) | |
