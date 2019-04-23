@@ -78,6 +78,7 @@ A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
 1 |[MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-375  | Latest CAEN which to report errors when the crate is unavailable |
 . | [POLREF](POLREF-Instrument-Details)             | [5.0.0](Release-Notes-v5.0.0) running ISISDAE, SECI2IBEX (JASCO iniment) | None |
+. | [INTER](INTER-Instrument-Details)             | [5.0.0](Release-Notes-v5.0.0) running ISISDAE, SECI2IBEX (JASCO iniment) | None |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO iniment) | None |
 . | [SURF](SURF-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO iniment) | None |
 
