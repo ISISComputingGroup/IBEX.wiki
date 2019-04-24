@@ -26,6 +26,8 @@
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 |[#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN PSU: Read individual interlocks |
 |[#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN PSU: Read changeover state |
+|[#4227](https://github.com/ISISComputingGroup/IBEX/issues/4227)| Minor | IBEX GUI : ICT503 IPS locked control mode removed |
+
 
 
 Change Types: 
