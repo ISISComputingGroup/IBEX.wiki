@@ -80,7 +80,7 @@ A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts
 . | [POLREF](POLREF-Instrument-Details)             | [5.0.0](Release-Notes-v5.0.0) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
 . | [INTER](INTER-Instrument-Details)             | [5.0.0](Release-Notes-v5.0.0) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
-. | [SURF](SURF-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO iniment) | None |
+. | [SURF](SURF-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
 
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
