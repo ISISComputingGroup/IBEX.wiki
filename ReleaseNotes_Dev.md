@@ -75,6 +75,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+|[#4281](https://github.com/ISISComputingGroup/IBEX/issues/4281)| Minor | Genie_python: h5py package added so HDF5 binary data format are readable |
 
 ### Development & Deployment process
 
