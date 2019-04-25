@@ -6,7 +6,6 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 12 April | MUONFE, RIKENFE| Prepare release for new Muon servers | [Release: Muon FE Servers](https://github.com/ISISComputingGroup/IBEX/milestone/94) <br> [#4157](https://github.com/ISISComputingGroup/IBEX/issues/4157)<br> [#4159](https://github.com/ISISComputingGroup/IBEX/issues/4159) | |
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210)| Alistair | 
-when asked | SANDALS | Julabo (oil bath) configuration | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901)
 from 18/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
 Before end of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
