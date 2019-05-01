@@ -61,7 +61,10 @@ Changes made for a particular instrument
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
-|[#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)| Minor | NIMA Trough | Support added. |
+| [#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)| Minor | NIMA Trough | Support added. |
+| [#4198](https://github.com/ISISComputingGroup/IBEX/issues/4198) | Minor | JASCO 4180 | Create "User" and "Advanced" panels |
+| [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199) | Minor | JASCO 4180 | Can reset device state remotely |
+| [#4284](https://github.com/ISISComputingGroup/IBEX/issues/4284) | Minor | JASCO 4180 | Descriptive string for device status |
 
 ###  IBEX Client
 
@@ -93,6 +96,7 @@ Changes made for a particular instrument
 | [#4279](https://github.com/ISISComputingGroup/IBEX/issues/4279) | Minor | ISISDAE: Added tests for sample parameters |
 | [#4083](https://github.com/ISISComputingGroup/IBEX/issues/4083) | Minor | ISISDAE: Changed mechanism for sending sample parameters |
 | [#4302](https://github.com/ISISComputingGroup/IBEX/issues/4302) | Minor | `config_env` does not quit if it fails to find programs. |
+
 
 Change Types: 
 
