@@ -65,12 +65,13 @@ Changes made for a particular instrument
 | [#4198](https://github.com/ISISComputingGroup/IBEX/issues/4198) | Minor | JASCO 4180 | Create "User" and "Advanced" panels |
 | [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199) | Minor | JASCO 4180 | Can reset device state remotely |
 | [#4284](https://github.com/ISISComputingGroup/IBEX/issues/4284) | Minor | JASCO 4180 | Descriptive string for device status |
+|[#4227](https://github.com/ISISComputingGroup/IBEX/issues/4227)| Minor | ICT503 & IPS | Remove "locked" control mode from user interface. |
 
 ###  IBEX Client
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#4227](https://github.com/ISISComputingGroup/IBEX/issues/4227)| Minor | IBEX GUI : ICT503 and IPS devices have had their locked control mode removed |
+
 
 ### Performance
 
