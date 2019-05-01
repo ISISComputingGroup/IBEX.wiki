@@ -22,7 +22,6 @@
 |[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881)| Minor | IOC: Knauer 1050 can now pump for a set time/volume or continuously |
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
 |[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton fridge will now automatically set closed loop to on when sending a temperature setpoint. Add ability to save which PID table to use as part of configuration. |
-|[#4135](https://github.com/ISISComputingGroup/IBEX/issues/4135)| Minor | Implement upgrade script to automatically upgrade instruments to MySQL 8 - see [update dependencies ticket](https://github.com/ISISComputingGroup/IBEX/issues/3506). |
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 |[#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN PSU: Read individual interlocks |
 |[#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN PSU: Read changeover state |
