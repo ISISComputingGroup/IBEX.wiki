@@ -92,6 +92,7 @@ Changes made for a particular instrument
 |[#4266](https://github.com/ISISComputingGroup/IBEX/issues/4266)| Minor | Utilities: error_setter.template remove unused alias |
 | [#4279](https://github.com/ISISComputingGroup/IBEX/issues/4279) | Minor | ISISDAE: Added tests for sample parameters |
 | [#4083](https://github.com/ISISComputingGroup/IBEX/issues/4083) | Minor | ISISDAE: Changed mechanism for sending sample parameters |
+| [#4302](https://github.com/ISISComputingGroup/IBEX/issues/4302) | Minor | `config_env` does not quit if it fails to find programs. |
 
 Change Types: 
 
