@@ -9,6 +9,5 @@ Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISCom
 From 25/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 End of April/May shutdown | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
 End of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
-Shutdown | INES | Trim message log mysql schema and check if we can r
-emove eurotherm from config | [#4200](https://github.com/ISISComputingGroup/IBEX/issues/4200) | |
+Shutdown | INES | Trim message log mysql schema and check if we can remove eurotherm from config | [#4200](https://github.com/ISISComputingGroup/IBEX/issues/4200) | |
 9/5/2019 | SANDALS | Set up oil bath | [#3901](https://github.com/ISISComputingGroup/IBEX/issues/3901) | John
