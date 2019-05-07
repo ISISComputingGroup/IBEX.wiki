@@ -21,7 +21,6 @@
 |[#3964](https://github.com/ISISComputingGroup/IBEX/issues/3964)|Minor| Eurotherm: OPI redesign to clarify ramp & temperature set-points |
 |[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881)| Minor | IOC: Knauer 1050 can now pump for a set time/volume or continuously |
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
-|[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton fridge will now automatically set closed loop to on when sending a temperature setpoint. Add ability to save which PID table to use as part of configuration. |
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 
 Change Types: 
@@ -64,6 +63,7 @@ Changes made for a particular instrument
 | [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199) | Minor | JASCO 4180 | Can reset device state remotely |
 | [#4284](https://github.com/ISISComputingGroup/IBEX/issues/4284) | Minor | JASCO 4180 | Descriptive string for device status |
 |[#4227](https://github.com/ISISComputingGroup/IBEX/issues/4227)| Minor | ITC503 & IPS | Remove "locked" control mode from user interface. |
+|[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton dilution fridge | Now automatically turns closed loop on when sending a temperature setpoint. Add ability to save PID table as part of configuration. |
 
 ###  IBEX Client
 
