@@ -23,9 +23,6 @@
 |[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)| Minor | IBEX GUI: Knauer 1050 updated OPI |
 |[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton fridge will now automatically set closed loop to on when sending a temperature setpoint. Add ability to save which PID table to use as part of configuration. |
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
-|[#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN PSU: Read changeover state |
-
-
 
 Change Types: 
 
@@ -56,6 +53,7 @@ Changes made for a particular instrument
 | LET | [#4123](https://github.com/ISISComputingGroup/IBEX/issues/4123) | Patch | Astrium Chopper: Mitigated hardware bug in choppers causing chopper phase to be incorrect in some cases. |
 | LET | [#4102](https://github.com/ISISComputingGroup/IBEX/issues/4102) | Patch | Fixed sporadic Python interpreter crash when `park_choppers` is called |
 | RIKENFE | [#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN power supplies: Read individual interlocks |
+| RIKENFE | [#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN power supplies: Read state of RB2 and port 3/4 changeover switches (states now published as `RKNPS_01:RB2:MODE` and `RKNPS_01:PORT3_4:MODE`) |
 
 ### Devices
 
