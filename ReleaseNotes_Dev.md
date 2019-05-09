@@ -33,13 +33,7 @@ Change Types:
 
 ### Do not add extra items to this list! Any new instructions must be part of the upgrade script (if they cannot be scripted, add a prompt into the upgrade script containing the instructions that someone needs to manually perform).
 
-> - Ticket 2548: Inform instrument scientists that `genie_python` has been updated. In the latest version, type checking on blocks is more strict. Specifically, floats cannot be passed to enumerated record types. If they do, they'll get an error message `Expected int, got float`
 > - Ticket 3077: Switch Iris sample changer configurations to use homing mode 3.
-
-### All instruments
-
-- Ticket 1197: At next instrument scientist meeting, ask whether they'd like to migrate to the new sample stack
-
 
 # Changes merged into master
 
