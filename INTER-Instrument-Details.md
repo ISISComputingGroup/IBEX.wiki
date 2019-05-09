@@ -143,6 +143,7 @@ There will be, essentially, 3 modes of operation:
 
 In modes 2 and 3 several beamline components need to track: intermediate slit (S1b), slit 2, sample monitor, sample height, slit 3 and detector.
 
+In May 2019, SECI was updated to handle the new mirror guides.  IBEX will need to replicate the new fucntionality in SECI.  The is a document [describing the SECI changes](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/INTER/INTER%20SECI%20changes.docx).
 
 ## INTER SECI Configs ##
 Document information about INTER SECI configs here.
