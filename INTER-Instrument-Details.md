@@ -134,7 +134,7 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
    * Is the vacuum chamber related to the INTER High Voltage VI (listed below)?
 
 ## INTER Mirror Guides ##
-INTER is due to get new mirror guides (prior to Cycle 2019/01).  These will be operational by the time INTER migrates to IBEX.  There is a [sketch showing the three mirror guide sections](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/INTER/Defined%20Axis%20and%20Rotations.pdf) (MG1 - MG3).  MG1 is fixed; it requires no control.  MG2 and MG3 are moveable and, therefore, do require control.
+INTER is due to get new mirror guides (prior to Cycle 2019/01).  These will be operational (under SECI) before INTER is migrated to IBEX.  There is a [sketch showing the three mirror guide sections](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/INTER/Defined%20Axis%20and%20Rotations.pdf) (MG1 - MG3).  MG1 is fixed; it requires no control.  MG2 and MG3 are moveable and, therefore, do require control.
 
 There will be, essentially, 3 modes of operation:
    1. **no bounce:** all three sections centred in height around the incident beam height  to allow straight through beam on sample
