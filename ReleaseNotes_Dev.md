@@ -59,6 +59,7 @@ Changes made for a particular instrument
 | [#4284](https://github.com/ISISComputingGroup/IBEX/issues/4284) | Minor | JASCO 4180 | Descriptive string for device status |
 |[#4227](https://github.com/ISISComputingGroup/IBEX/issues/4227)| Minor | ITC503 & IPS | Remove "locked" control mode from user interface. |
 |[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton dilution fridge | Now automatically turns closed loop on when sending a temperature setpoint. Add ability to save PID table as part of configuration. |
+|[#4027](https://github.com/ISISComputingGroup/IBEX/issues/4027)| Patch | LET Collimator | Collimator does not stop on IOC restarts |
 
 ###  IBEX Client
 
