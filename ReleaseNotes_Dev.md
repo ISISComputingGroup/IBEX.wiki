@@ -91,6 +91,7 @@ Changes made for a particular instrument
 | [#4302](https://github.com/ISISComputingGroup/IBEX/issues/4302) | Minor | `config_env` does not quit if it fails to find programs. |
 | [#4110](https://github.com/ISISComputingGroup/IBEX/issues/4110) | Minor | Fixed various bugs where things were not being correctly restarted on config change |
 | [#4218](https://github.com/ISISComputingGroup/IBEX/issues/4218) | Patch | Start a limited number of procserv processes on mini-instruments (i.e. instruments that use IBEX iocs under SECI). |
+| [#4237](https://github.com/ISISComputingGroup/IBEX/issues/4237) | Minor | Start datastreaming software by default. |
 
 Change Types: 
 
