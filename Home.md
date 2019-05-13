@@ -71,6 +71,7 @@ A | [MARI](MARI-Instrument-Details)               | [5.2.0](Release-Notes-v5.2.0
 A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) + [Mezei Spin Flipper](https://github.com/ISISComputingGroup/IBEX/issues/3738) |
 **TEST** |||
 . | DEMO                     | [5.3.0](Release-Notes-v5.3.0) | |
+. | SCIDEMO                  | [5.4.0](Release-Notes-v5.4.0) | |
 . | NDXTEST1                 | Unknown | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
