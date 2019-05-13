@@ -18,7 +18,6 @@ ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-sys
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG26x | Vacuum Gauge | RS-232 | EPICS | [see Vacuum Pump note](#note-vacuum-pump)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
-ISIS | Candlestick |   |   |   | [see Candlestick note](#note-candlestick)
 ISIS | NIMROD Sample Changer | Sample Changer | RS-232 | | [see NIMROD Sample Changer note](#note-sample-changer)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
@@ -46,9 +45,6 @@ TPG26x support was originally implemented via [#1411](https://github.com/ISISCom
 
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/SANS2D_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
-
-##### Note: Candlestick #####
-The candlestick is a simple device used to hold 3 temperature sensors (which are connected to Eurotherms).  The candlestick has a horizontal translation stage (Galil).
 
 ##### Note: NIMROD Sample Changer #####
 The NIMROD sample changer is a two-axis sample changer controlled by a Galil.
@@ -108,8 +104,10 @@ The "dry_run" feature used on SANDALS scripts could be handy for NIMROD too.
 NIMROD tends to use a lot of different pumps (e.g. Oerlikon, Edwards, Pfeiffer).  Worth having support for a variety of pumps to make switching between pumps easy.
 
 #### Gas Panel ####
-NIMROD will be getting a new gas panel system, which will use an MKS PR4000-B pressure controller.  IBEX will need to display pressure readings (up to 4).
+NIMROD will be getting a new gas panel system, which will use two MKS PR4000-B pressure controllers.  IBEX will need to display pressure readings (up to 4, 2 from each).
 
 #### Neutron Camera ####
 There is a plan to install a neutron camera on NIMROD.  The camera would be a Neutron Optics device.  It will be mounted on a simple axis to move it in/out of the beam.
 
+#### Electrochemical Cell Positioner ####
+A device is being built to position an electrochemical cell in the beam.  This is a single linear axis with continuous positioning.  We need not concern ourselves with the cell itself as this will be controlled by the users.
