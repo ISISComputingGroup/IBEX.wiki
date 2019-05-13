@@ -72,7 +72,7 @@ A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts
 **TEST** |||
 . | DEMO                     | [5.3.0](Release-Notes-v5.3.0) | |
 . | SCIDEMO                  | [5.4.0](Release-Notes-v5.4.0) | |
-. | NDXTEST1                 | Unknown | config not pushed to git |
+. | NDXTEST1                 | [5.4.0](Release-Notes-v5.4.0) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
