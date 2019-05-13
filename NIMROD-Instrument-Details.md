@@ -18,7 +18,7 @@ ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-sys
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG26x | Vacuum Gauge | RS-232 | EPICS | [see Vacuum Pump note](#note-vacuum-pump)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
-ISIS | NIMROD Sample Changer | Sample Changer | RS-232 | | [see NIMROD Sample Changer note](#note-sample-changer)
+ISIS | NIMROD Sample Changer | Sample Changer | RS-232 | | [see NIMROD Sample Changer note](#note-nimrod-sample-changer)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Oerlikon | Centre One | Pressure Gauge | RS-232 | EPICS | [see Oerlikon note](#note-oerlikon)
