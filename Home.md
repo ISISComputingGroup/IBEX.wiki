@@ -82,7 +82,6 @@ A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts
 . | [INTER](INTER-Instrument-Details)             | [5.0.0](Release-Notes-v5.0.0) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.3.0](Release-Notes-v5.3.0) running ISISDAE, SECI2IBEX, JSCO4180_01 | Patch: Jasco submodule with changes from [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199) |
 . | [SURF](SURF-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
-
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
