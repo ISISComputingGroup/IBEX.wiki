@@ -24,6 +24,7 @@
 |[#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160)| Patch | Muon Separator: Prevent stability always reading 5s |
 |[#3688](https://github.com/ISISComputingGroup/IBEX/issues/3688)| Minor | Genie Python: change_tables now confirms files exist and have all written correctly, new get_<file_type>_table methods for detector/spectra/wiring |
 |[#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333)| Minor | IBEX GUI: MUONFE updated overview OPI |
+|[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry: initialise parameter SPs on IOC startup |
 
 Change Types: 
 
