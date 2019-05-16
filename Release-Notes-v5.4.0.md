@@ -10,6 +10,7 @@ Changes made for a particular instrument
 | LET | [#4102](https://github.com/ISISComputingGroup/IBEX/issues/4102) | Patch | Fixed Python interpreter crash when `park_choppers` is called |
 | RIKENFE | [#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN power supplies: Read individual interlocks |
 | RIKENFE | [#3490](https://github.com/ISISComputingGroup/IBEX/issues/3490)| Patch | RIKEN power supplies: Read state of RB2 and port 3/4 changeover switches (states now published as `RKNPS_01:RB2:MODE` and `RKNPS_01:PORT3_4:MODE`) |
+| LET/MERLIN | [#4027](https://github.com/ISISComputingGroup/IBEX/issues/4027)| Patch | Oscillating collimator does not stop on IOC restarts |
 
 ### Devices
 
@@ -21,7 +22,6 @@ Changes made for a particular instrument
 | [#4284](https://github.com/ISISComputingGroup/IBEX/issues/4284) | Minor | JASCO 4180 | Descriptive string for device status |
 |[#4227](https://github.com/ISISComputingGroup/IBEX/issues/4227)| Minor | ITC503 & IPS | Remove "locked" control mode from user interface. |
 |[#4103](https://github.com/ISISComputingGroup/IBEX/issues/4103)| Patch | Triton dilution fridge | Now automatically turns closed loop on when sending a temperature setpoint. Add ability to save PID table as part of configuration. |
-|[#4027](https://github.com/ISISComputingGroup/IBEX/issues/4027)| Patch | LET Collimator | Collimator does not stop on IOC restarts |
 
 
 ### genie_python
