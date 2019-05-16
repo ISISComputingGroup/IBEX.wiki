@@ -25,6 +25,8 @@
 |[#3688](https://github.com/ISISComputingGroup/IBEX/issues/3688)| Minor | Genie Python: change_tables now confirms files exist and have all written correctly, new get_<file_type>_table methods for detector/spectra/wiring |
 |[#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333)| Minor | IBEX GUI: MUONFE updated overview OPI |
 |[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry: initialise parameter SPs on IOC startup |
+|[#3751](https://github.com/ISISComputingGroup/IBEX/issues/3751)| Minor | IBEX GUI: Emma Fermi Chopper Lift OPI, chopper movement disabled when levitation complete. |
+
 
 Change Types: 
 
