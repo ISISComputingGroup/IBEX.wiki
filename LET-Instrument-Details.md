@@ -42,7 +42,7 @@ LET currently has 2 high-speed SKF choppers (same as IMAT).  These are currently
    * [MBScope](http://www.skf.com/uk/products/magnetic-systems/software-downloads/MBScope-Beamline-software.html) software for SKF magnetic bearing choppers.
 
 ##### Note: High-Speed Astrium Disk Chopper #####
-LET currently has 2 high-speed Astrium choppers.  ~These are due to be replaced by 2 new SKF choppers with 9-12 months (from September 2017).~  Latest news: The Astrium choppers will be replaced by SKG G5 choppers in early 2020 (one might even be replaced as early as August 2019).
+LET currently has 2 high-speed Astrium choppers.  These are due to be replaced by 2 new SKF G5 choppers ~within 9-12 months (from September 2017).~  Latest news: The Astrium choppers will be replaced in early 2020 ~(one might even be replaced as early as August 2019).~, but more likely is chopper 5 in January/February shutdown and chopper 1 in the long shutdown.
 
 The Astrium choppers are currently controlled by 2 VMs running on NDHLET (one VM per chopper).  The VMs communicate with the choppers, via a MOXA, using a .NET connection.
 
