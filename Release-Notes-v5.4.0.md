@@ -5,7 +5,7 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-| Polaris | [#3958](https://github.com/ISISComputingGroup/IBEX/issues/3958) | Minor | IBEX GUI : Polaris: Consolidate GUI into one page, the Jaws Manager. |
+| POLARIS | [#3958](https://github.com/ISISComputingGroup/IBEX/issues/3958) | Minor | IBEX GUI : Polaris: Consolidate GUI into one page, the Jaws Manager. |
 | LET | [#4123](https://github.com/ISISComputingGroup/IBEX/issues/4123) | Patch | Astrium Chopper: Mitigated hardware bug in choppers causing chopper phase to be incorrect in some cases. |
 | LET | [#4102](https://github.com/ISISComputingGroup/IBEX/issues/4102) | Patch | Fixed Python interpreter crash when `park_choppers` is called |
 | RIKENFE | [#4091](https://github.com/ISISComputingGroup/IBEX/issues/4091)| Patch | RIKEN power supplies: Read individual interlocks |
