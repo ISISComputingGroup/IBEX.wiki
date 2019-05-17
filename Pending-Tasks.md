@@ -2,11 +2,11 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-14 May | ALL | Prepare release for Cycle 2019/01 | [Release: Cycle 2019/01](https://github.com/ISISComputingGroup/IBEX/milestone/88)| | 
-Before 30/4/2019 | MUONFE, RIKENFE| Prepare release for new Muon servers | [Release: Muon FE Servers](https://github.com/ISISComputingGroup/IBEX/milestone/94) <br> [#4157](https://github.com/ISISComputingGroup/IBEX/issues/4157)<br> [#4159](https://github.com/ISISComputingGroup/IBEX/issues/4159) | |
 Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Release | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | Alistair | 
 From 20/05/2019 | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111) | |
 From 27/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 End of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
 Shutdown | INES | Trim message log mysql schema and check if we can remove eurotherm from config | [#4200](https://github.com/ISISComputingGroup/IBEX/issues/4200) | |
+Tue 21st May | IRIS_SETUP | Do IBEX deployment and windows updates | |
+Mon 20th May | HIFI/MUONFE/RIKENFE | Do windows updates | |
