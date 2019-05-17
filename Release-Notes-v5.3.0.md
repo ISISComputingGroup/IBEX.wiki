@@ -24,6 +24,7 @@ Changes made for a particular instrument
 | [#2994](https://github.com/ISISComputingGroup/IBEX/issues/2994) | Minor | Keithley 2700| Calculate temperature and drift values |
 |[#4028](https://github.com/ISISComputingGroup/IBEX/issues/4028)| Patch | GEM/HRPD/POLARIS sample changer | Add code to recover from dropped sample and sample changer power-cycle. |
 |[#3992](https://github.com/ISISComputingGroup/IBEX/issues/3992)| Minor | Lakeshore 340 | Add support for Lakeshore 340 temperature controller. |
+|[#4073](https://github.com/ISISComputingGroup/IBEX/issues/4073)| Patch | CAEN HV | Make communications to the CAEN more reliable |
 
 ###  IBEX Client
 
