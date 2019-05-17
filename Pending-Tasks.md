@@ -10,3 +10,4 @@ End of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switc
 Shutdown | INES | Trim message log mysql schema and check if we can remove eurotherm from config | [#4200](https://github.com/ISISComputingGroup/IBEX/issues/4200) | |
 Tue 21st May | IRIS_SETUP | Do IBEX deployment and windows updates | |
 Mon 20th May | HIFI/MUONFE/RIKENFE | Do windows updates | |
+Mon 20th May | LET/EMMA-A | Do windows updates and IBEX updates | |
