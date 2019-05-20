@@ -8,6 +8,5 @@ From 20/05/2019 | IMAT | Re-Enable T0 Chopper in SKF G5 IOC | [#4111](https://gi
 From 27/05/2019 | POLARIS | Edit base component for MK3 Chopper | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079) |
 End of shutdown | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
 Shutdown | INES | Trim message log mysql schema and check if we can remove eurotherm from config | [#4200](https://github.com/ISISComputingGroup/IBEX/issues/4200) | |
-Tue 21st May | IRIS_SETUP | Do IBEX deployment and windows updates | |
 Mon 20th May | HIFI/MUONFE/RIKENFE | Do windows updates | |
-Mon 20th May | LET/EMMA-A | Do windows updates and IBEX updates | |
+Mon 20th May | LET/EMMA-A/IRIS_SETUP | Do windows updates and IBEX updates | |
