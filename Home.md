@@ -68,7 +68,7 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) | Log blocks (New inst servers) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/> ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)  |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) | Log blocks (whole blockserver replaced) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/>ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)<br/>Apply MEDIUMBLOB fix [#3701](https://github.com/ISISComputingGroup/IBEX/issues/3701) |
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
-A |[LET](LET-Instrument-Details) | [5.2.1](Release-Notes-v5.2.0) | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) + [Mezei Spin Flipper](https://github.com/ISISComputingGroup/IBEX/issues/3738) |
+A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) |  |
 **TEST** |||
 . | DEMO                     | [5.3.0](Release-Notes-v5.3.0) | |
 . | SCIDEMO                  | [5.4.0](Release-Notes-v5.4.0) | |
