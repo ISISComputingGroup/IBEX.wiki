@@ -66,7 +66,7 @@ A | [MAPS](MAPS-Instrument-Details)             | [5.2.0](Release-Notes-v5.2.0) 
 A | [CRISP](Crisp-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.1.0](Release-Notes-v5.1.0) | [vertical jaws patch](https://github.com/ISISComputingGroup/IBEX/issues/3717)<br/> Log blocks (whole blockserver replaced) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)|
 A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) | Log blocks (New inst servers) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/> ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)  |
-A | [TOSCA](TOSCA-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) | Log blocks (whole blockserver replaced) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/>ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)<br/>Apply MEDIUMBLOB fix [#3701](https://github.com/ISISComputingGroup/IBEX/issues/3701) |
+A | [TOSCA](TOSCA-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) |  |
 **TEST** |||
