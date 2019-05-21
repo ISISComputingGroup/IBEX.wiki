@@ -49,7 +49,7 @@ A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.4.0](Release-Notes-v5.4
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [GEM](GEM-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | |
 A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)<br/> Log blocks (whole blockserver replaced) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/> ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)  |
-A | [IMAT](IMAT-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  | 
 A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | |
