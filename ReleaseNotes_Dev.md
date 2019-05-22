@@ -48,6 +48,7 @@ Changes made for a particular instrument
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
+|[#3484](https://github.com/ISISComputingGroup/IBEX/issues/3484)| Minor | Added support for TPG 36x. |
 
 ###  IBEX Client
 
