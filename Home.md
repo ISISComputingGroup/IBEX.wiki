@@ -59,14 +59,14 @@ A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.2.1](Release-Notes-v5.2
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.3.0](Release-Notes-v5.3.0)  | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | |
-A | SELAB | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599) |
+A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  |
 A | SOFTMAT | [5.4.0](Release-Notes-v5.4.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [MAPS](MAPS-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [CRISP](Crisp-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) |  |
-A | [INES](Ines-Instrument-Details)               | [5.1.0](Release-Notes-v5.1.0) | Log blocks (New inst servers) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/> ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)  |
+A | [INES](Ines-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) |  |
