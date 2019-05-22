@@ -48,7 +48,8 @@ Changes made for a particular instrument
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
-|[#3484](https://github.com/ISISComputingGroup/IBEX/issues/3484)| Minor | Added support for TPG 36x. |
+|[#3484](https://github.com/ISISComputingGroup/IBEX/issues/3484)| Minor | TPG36X | Added support. |
+|[#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720)| Minor | Danfysik model 8500 | Added support. |
 
 ###  IBEX Client
 
