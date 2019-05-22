@@ -48,7 +48,7 @@ A | [EMMA](EMMA-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [GEM](GEM-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | |
-A | [HRPD](HRPD-Instrument-Details)                 | [5.0.1](Release-Notes-v5.0.1) | GUI Address list [#3592](https://github.com/ISISComputingGroup/IBEX/issues/3592)<br/>Calibration files [#3601](https://github.com/ISISComputingGroup/IBEX/issues/3601)<br/>IOC Log messages to DB [#3599](https://github.com/ISISComputingGroup/IBEX/issues/3599)<br/> Log blocks (whole blockserver replaced) [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/> ISISICP Update [#4087](https://github.com/ISISComputingGroup/IBEX/issues/4087)  |
+A | [HRPD](HRPD-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  | 
 A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
@@ -78,11 +78,11 @@ A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) |  |
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
-1 |[MUSR](MUSR-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using BUILD-375  | Latest CAEN which to report errors when the crate is unavailable |
-. | [POLREF](POLREF-Instrument-Details)             | [5.3.0](Release-Notes-v5.3.0) running ISISDAE, SECI2IBEX, JSCO4180_01 | Patch: Jasco submodule with changes from [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199) |
-. | [INTER](INTER-Instrument-Details)             | [5.0.0](Release-Notes-v5.0.0) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
-. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.3.0](Release-Notes-v5.3.0) running ISISDAE, SECI2IBEX, JSCO4180_01 | Patch: Jasco submodule with changes from [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199) |
-. | [SURF](SURF-Instrument-Details)            | [5.0.1](Release-Notes-v5.0.1) running ISISDAE, SECI2IBEX (JASCO imminent) | None |
+1 |[MUSR](MUSR-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running HVCAEN_01 |  |
+. | [POLREF](POLREF-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
+. | [INTER](INTER-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
+. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
+. | [SURF](SURF-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
