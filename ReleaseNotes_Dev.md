@@ -26,7 +26,7 @@
 |[#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333)| Minor | IBEX GUI: MUONFE updated overview OPI |
 |[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry: initialise parameter setpoints on IOC startup |
 |[#3895](https://github.com/ISISComputingGroup/IBEX/issues/3895)| Minor | Added `waitfor_pv` command in genie_python.advanced module |
-
+|[#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347)| Patch | Only forward data to kafka on real instruments |
 
 
 
