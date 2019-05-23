@@ -53,10 +53,10 @@ A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4
 A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  | 
 A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | |
-A | [LOQ](LOQ-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | [#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720) Danfysik 8500 protocol |
-A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.3.0](Release-Notes-v5.3.0) | [#3944 ](https://github.com/ISISComputingGroup/IBEX/issues/3944) & PSU hotfixes [#3975](https://github.com/ISISComputingGroup/IBEX/issues/3975) & Separator filtering [#3880 ](https://github.com/ISISComputingGroup/IBEX/issues/3880)|
+A | [LOQ](LOQ-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | [#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720) and [#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355) Danfysik 8500 protocol |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.3.0](Release-Notes-v5.3.0) | )|
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.2.1](Release-Notes-v5.2.0)  | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974)<br/>Log blocks [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/>ISISICP Update [#4087] |
-A | [RIKENFE](RIKEN-Instrument-Details)           | [5.3.0](Release-Notes-v5.3.0)  | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974) |
+A | [RIKENFE](RIKEN-Instrument-Details)           | [5.3.0](Release-Notes-v5.3.0)  | |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  |
@@ -71,7 +71,7 @@ A | [TOSCA](TOSCA-Instrument-Details)               | [5.4.0](Release-Notes-v5.4
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) |  |
 **TEST** |||
-. | DEMO                     | [5.3.0](Release-Notes-v5.3.0) | |
+. | DEMO                     | [5.4.0](Release-Notes-v5.4.0) | |
 . | SCIDEMO                  | [5.4.0](Release-Notes-v5.4.0) | |
 . | NDXTEST1                 | [5.4.0](Release-Notes-v5.4.0) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
