@@ -50,6 +50,7 @@ Changes made for a particular instrument
 | ------ | --- |------| ------------- |
 |[#3484](https://github.com/ISISComputingGroup/IBEX/issues/3484)| Minor | TPG36X | Added support. |
 |[#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720)| Minor | Danfysik model 8500 | Added support. |
+|[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | Danfysik  | Various small bug fixes for calibrated Danfysiks |
 
 ###  IBEX Client
 
