@@ -42,6 +42,7 @@ PEARL uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
 <a name="noteJaws"></a>
 ##### Note: Jaws #####
 Jaws are driven by LinMot P0x-23 motors. 
+PEARL has custom screens for controlling the jaws - see `C:\LabVIEW Modules\Instruments\PEARL\PEARL Jaws\Screens`
 
 <a name="noteMk3Chopper"></a>
 ##### Note: ISIS Mk3 Choppers #####
@@ -66,7 +67,7 @@ Three Eurotherms in use on PEARL.  Used to control temperature of all top-loadin
 ##### Note: Sorensen #####
 Sorensen appear to have been taken over by [AMETEK](http://www.programmablepower.com/brands/sorensen.htm).<br>
 Document information about Sorensen device in use on PEARL here. <br>
-VI for Sorensen PSU is here: C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT PSU Controller
+VI for Sorensen PSU is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT PSU Controller`
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
@@ -75,15 +76,18 @@ VI for Sorensen PSU is here: C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT 
 <a name="notePressTrans"></a>
 ##### Note: PEARL Pressure Transducer #####
 Document information about PEARL Pressure Transducer (MMP 200 or 210) device in use on PEARL here.
+VI for PEARL Pressure Transducer is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Transducer`
 
 <a name="notePCController"></a>
 ##### Note: Pressure Cell Controller #####
-Document information about ISIS Pressure Cell Controller device in use on PEARL here.  Check existing VIs. 
+Document information about ISIS Pressure Cell Controller device in use on PEARL here. 
+VI for PEARL Pressure Cell Controller is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Cell Controller`
 
 <a name="notePTController"></a>
 ##### Note: PEARL Temperature Controller #####
-Document information about ISIS Temperature Controller device in use on PEARL here.  Check existing VIs. 
-1. Based in a [NI cDAQ 9181](http://www.ni.com/en-gb/support/model.cdaq-9181.html) device.
+Document information about ISIS Temperature Controller device in use on PEARL here. 
+1. Based on a [NI cDAQ 9181](http://www.ni.com/en-gb/support/model.cdaq-9181.html) device.
+1. VI for PEARL Temperature Controller is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Temperature`
 
 <a name="noteColdValve"></a>
 ##### Note: Cold Valve #####
@@ -92,12 +96,14 @@ Document information about ISIS Cold Valve here.
 ## PEARL Notes ##
 PEARL has the following specialist panels:
 1. PEARL Alignment
+   * see `C:\LabVIEW Modules\Instruments\PEARL\PEARL Alignment`
 1. PEARL Beam Dimensions
 
 Compare with similar systems on GEM and POLARIS.
 
 PEARL has the following devices under motion control:
 1. Jaws
+   * see `C:\LabVIEW Modules\Instruments\PEARL\PEARL Jaws\Screens`
 1. Rotation stage
 1. XYZ stage
 
