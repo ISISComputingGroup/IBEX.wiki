@@ -65,7 +65,8 @@ Three Eurotherms in use on PEARL.  Used to control temperature of all top-loadin
 <a name="noteSorensen"></a>
 ##### Note: Sorensen #####
 Sorensen appear to have been taken over by [AMETEK](http://www.programmablepower.com/brands/sorensen.htm).<br>
-Document information about Sorensen device in use on PEARL here.  Check existing VIs.
+Document information about Sorensen device in use on PEARL here. <br>
+VI for Sorensen PSU is here: C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT PSU Controller
 
 <a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
