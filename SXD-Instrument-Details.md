@@ -77,15 +77,23 @@ SXD has the following specialist panels/systems:
 1. SXD Atto Cube
    * see [see Atto Cube note](#noteAttoCube)
 1. SXD Jaws (Linmot)
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD Jaws\Screens`
 1. SXD Centre Stick (PM600)
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD Centre Stick`
 1. SXD Compact Focussing Device (PM600)
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD Compact Focusing Device`
 1. SXD Furnace (PM600)
    * This implies that a Furnace is in use - check that it can be controlled via a Eurotherm.
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD Furnace`
 1. SXD CCR (PM600)
 1. SXD PE CCR (PM600)
    * These two items imply that CCRs are in use - check that they can be controlled via a Eurotherm.
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD CCR` and `C:\LabVIEW Modules\Instruments\SXD\SXD PE CCR`
 1. SXD Keithley Source (Keithley 2410)
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD Keithley Source`
 1. Parma Sample Changer (PM600)
+    * Is the the SXD Foil Changer?  See `C:\LabVIEW Modules\Instruments\SXD\SXD Foil Changer`
+    * What about `C:\LabVIEW Modules\Parma Sample Changer` and `C:\LabVIEW Modules\Parma Sample Changer (Axis 2)`?
 
 SXD has the following devices under motion control:
 1. goniometer
