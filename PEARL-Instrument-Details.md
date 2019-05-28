@@ -58,6 +58,7 @@ PEARL has two ISIS Mk3 choppers.
 ##### Note: Pace #####
 1. [Pace 5000 Pneumatic Modular Pressure Controller](https://www.industrial.ai/measurement-sensing/druck-pressure-measurement/test-and-calibration/pressure-controllers-pace/pace5000)
 1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\PACE5000 Pressure Controller)
+1. VI for Pace 5000 is located here: `C:\LabVIEW Modules\Drivers\PACE 5000`
 
 <a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
