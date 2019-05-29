@@ -99,6 +99,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
 1. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
    * see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+1. See also [#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784)
 
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
