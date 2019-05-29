@@ -108,9 +108,16 @@ Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hi
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
+1. See also [#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781)
 
 ##### Note: Knauer HPLC #####
-Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
+Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  
+1. Check existing SECI VI for logic and manual.
+1. Support for Knauer HPLC 1050 is implemented via the following tickets:
+[#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262), 
+[#3782](https://github.com/ISISComputingGroup/IBEX/issues/3782), 
+[#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881), 
+[#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)
 
 ##### Note: Jasco #####
 Jasco LC-4000 HPLC pump.  See [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923).
