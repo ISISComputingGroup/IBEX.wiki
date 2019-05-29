@@ -160,6 +160,7 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 
 ##### Note: Syringe Pumps #####
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
+1. See also [#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)
 
 ## SANS2D Notes ##
 SANS2D has the following specialist panels/systems:
