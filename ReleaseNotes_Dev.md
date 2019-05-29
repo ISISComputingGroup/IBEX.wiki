@@ -29,7 +29,6 @@
 |[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO: explicitly specify calculation method for pump duration/volume in timed mode |
 
 
-
 Change Types: 
 
 * Major - Backward compatible breaking change
@@ -78,6 +77,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+|[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice now actually stops it rather than restart |
 
 Change Types: 
 
