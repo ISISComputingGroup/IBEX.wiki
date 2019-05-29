@@ -34,7 +34,7 @@ Julabo | FPW55-SL | Water Bath | RS-232 | | [see Water Baths note](#note-water-b
 Anton Paar | Viscotherm VT2 | Water Bath | RS-232 | | [see Water Baths note](#note-water-baths)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
-Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
+~Hitachi~ | ~L-7100~ | ~HPLC pump~ | ~???~ | | [see Hitachi note](#note-hitachi)
 [Jasco](https://jascoinc.com/products/chromatography/)| LC-4000 | HPLC pump| ??? | | [see Jasco note](#note-jasco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#note-kepco)
@@ -102,8 +102,8 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 1. See also [#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784)
 
 ##### Note: Hitachi #####
-Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
-   * SANS2D don't intend to use this device in the near future.  They are more likely to use the [Knauer](#note-knauer-hplc) or Jasco HPLC pumps.
+Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).
+   * Hitachi pumps are being retired.  SANS2D will not be using Hitach pumps in future.  They will use the [Knauer](#note-knauer-hplc) or Jasco HPLC pumps.
 
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
