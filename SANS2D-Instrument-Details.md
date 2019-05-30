@@ -18,6 +18,8 @@ SANS2D will migrate from the SECI control system to the IBEX control system in M
 ## SANS2D Equipment ##
 The equipment listed below is used on SANS2D. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
 
+See also [SANS2D Migration Notes](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/SANS2D%20Migration%20to%20IBEX%20Notes.docx)
+
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
@@ -147,6 +149,7 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: Goudsmit Magnet #####
 1. [Goudsmit Magnet](https://www.isis.stfc.ac.uk/Pages/Goudsmit-Electromagnet.aspx).
 1. [Goudsmit Magnet User Manual](https://www.isis.stfc.ac.uk/Pages/goudsmit-electromagnet6531.pdf).
+1. Used in conjunction with a Danfysik PSU.
 
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
@@ -155,8 +158,7 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 
 ##### Note: Ordela Detector #####
 1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
-1. Is this the same type of detector as LOQ?
-   * On LOQ: data is acquired from the Ordela Detector by an [NI FieldPoint](http://sine.ni.com/nips/cds/view/p/lang/en/nid/1206) device.
+1. The ORDELA device is no longer used on SANS2D.
 
 ##### Note: Couette Cell #####
 1.  The Couette Cell is driven by a [McLennan PM1000](#note-mclennan) (compatible with a PM600).
