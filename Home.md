@@ -33,12 +33,12 @@ The [[Instrument Migration Plan|Instrument-Migration-Plan]] page describes the c
 [Return to Contents](#tocContents)
 
 <a name="tocNetworkSummary"></a>
-## Instrument Network Summary ##
+## Instrument Network Summary
 The [[Instrument Network Summary|Instrument-Network Summary]] page summarises information about the network on each instrument (e.g. is the network private).<br>
 [Return to Contents](#tocContents)
 
 <a name="tocInstrumentInfo"></a>
-## Instrument Information / Hotfixes##
+## Instrument Information / Hotfixes
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instrument described below.
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
