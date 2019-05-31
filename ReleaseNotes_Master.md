@@ -1,4 +1,4 @@
-# Changes merged into master
+Changes merged into master but not in an official release yet.
 
 ### Instrument Specific Changes
 Changes made for a particular instrument
