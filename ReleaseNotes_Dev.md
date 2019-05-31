@@ -1,4 +1,4 @@
-These changes in software but still on a branch. Once they have been reviewed and merged these tickets will be put on the [Release Notes Master page][ReleaseNotes_Master]
+These changes in software but still on a branch. Once they have been reviewed and merged these tickets will be put on the [Release Notes Master page](ReleaseNotes_Master)
 
 ## Summary of all changes
 
