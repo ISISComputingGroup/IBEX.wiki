@@ -99,6 +99,8 @@ Both the OMEGA™ iBTHX and OMEGA™ PAC devices (see above) have proved unrelia
 ##### Note: Water Baths #####
 LOQ routinely uses 2 Julabo Water Baths. Both are Model FP-51's. In an emergency (ie, a bath failure) we would use Julabos from the ISIS inventory which include Model FP-50's and Model FP-52's.
 
+> The LOQ Julabo baths act in a pair, and depend on the external/internal status. If the baths are not behaving as you would expect, check whether internal and external have been flipped. We will check out of cycle if this could be caused by IBEX rebooting.
+
 ##### Note: Julabo Valve #####
 **There is an electrically-operated solenoid valve to allow scripted control of which Julabo Water Bath is thermostating the Sample Changer. This is implemented in SECI and will need replicating in Ibex.**<br>
 A similar device could also be used on SANS2D, so a driver for the Julabo Valve will be valuable elsewhere.
