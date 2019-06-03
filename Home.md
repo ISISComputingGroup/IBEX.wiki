@@ -69,7 +69,7 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0
 A | [INES](Ines-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) |  |
-A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) |  |
+A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) | Hotfix for [4380](https://github.com/ISISComputingGroup/IBEX/issues/4380) |
 **TEST** |||
 . | DEMO                     | [5.4.0](Release-Notes-v5.4.0) | |
 . | SCIDEMO                  | [5.4.0](Release-Notes-v5.4.0) | |
