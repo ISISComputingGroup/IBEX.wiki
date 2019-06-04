@@ -5,7 +5,7 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-|[#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079)| Patch | Move configurations to Mk3 Chopper |
+| Polaris | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079)| Patch | Move configurations to Mk3 Chopper |
 
 ### Devices
 
