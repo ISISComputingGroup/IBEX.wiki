@@ -5,6 +5,7 @@ Changes made for a particular instrument
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
+|[#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079)| Patch | Move configurations to Mk3 Chopper |
 
 ### Devices
 
@@ -43,6 +44,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice now actually stops it rather than restart |
+|[#4229](https://github.com/ISISComputingGroup/IBEX/issues/4229)| Minor | Update SNL to version 2.2 |
 
 Change Types: 
 
