@@ -24,7 +24,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 |[#3688](https://github.com/ISISComputingGroup/IBEX/issues/3688)| Minor | Genie Python: change_tables now confirms files exist and have all written correctly, new get_<file_type>_table methods for detector/spectra/wiring |
 |[#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333)| Minor | IBEX GUI: MUONFE updated overview OPI |
 |[#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347)| Patch | Only forward data to kafka on real instruments |
-|[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO: explicitly specify calculation method for pump duration/volume in timed mode |
 |[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry: revert motor velocities after move |
 |[#4386](https://github.com/ISISComputingGroup/IBEX/issues/4386)| Minor | POLARIS: Address T0 chopper comms issues |
 
