@@ -1,21 +1,22 @@
-
 Date | What
 ---  | ----
-2018-02-06 | Cycle 2017/04 Start
-2018-02-15 | Sprint start/end
-2018-03-15 | Sprint start/end
-2018-03-25 | Cycle 2017/04 End
-2018-04-12 | Sprint start/end
-2018-04-17 | Cycle 2018/01a Start
-2018-04-12 | Sprint start/end
-2018-05-10 | Sprint start/end
-2018-06-05 | Cycle 2018/01 Start
-2018-06-07 | Sprint start/end
-2018-07-05 | Sprint start/end
-2018-07-13 | Cycle 2018/01 End
-2018-08-02 | Sprint start/end
-2018-08-30 | Sprint start/end
-2018-09-11 | Cycle 2018/02 Start
-2018-09-27 | Sprint start/end
-2018-10-26 | Cycle 2018/02 End
-
+2019-05-16 | Sprint end/start
+2019-06-04 | Cycle 2019/01 Start
+2019-06-20 | Sprint end/start
+2019-07-18 | Sprint end/start
+2019-07-19 | Cycle 2019/01 End
+2019-08-15 | Sprint end/start
+2019-09-10 | Cycle 2019/02 Start
+2019-09-12 | Sprint end/start
+2019-10-10 | Sprint end/start
+2019-10-25 | Cycle 2019/02 End
+2019-11-07 | Sprint end/start
+2019-11-12 | Cycle 2019/03 Start
+2019-12-05 | Sprint end/start
+2019-12-20 | Cycle 2019/03 End
+2020-01-09 | Sprint end/start
+2020-02-06 | Sprint end/start
+2020-02-11 | Cycle 2019/04 Start
+2020-03-05 | Sprint end/start
+2019-03-27 | Cycle 2019/04 End
+2020-04-02 | Sprint end/start
