@@ -18,5 +18,5 @@ Date | What
 2020-02-06 | Sprint end/start
 2020-02-11 | Cycle 2019/04 Start
 2020-03-05 | Sprint end/start
-2019-03-27 | Cycle 2019/04 End
+2020-03-27 | Cycle 2019/04 End
 2020-04-02 | Sprint end/start
