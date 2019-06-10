@@ -27,6 +27,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 |[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry: revert motor velocities after move |
 |[#4386](https://github.com/ISISComputingGroup/IBEX/issues/4386)| Minor | POLARIS: Address T0 chopper comms issues |
 |[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
+|[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct timezones used by log plotter in GUI. |
 
 Change Types: 
 
