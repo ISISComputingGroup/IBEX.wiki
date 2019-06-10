@@ -5,3 +5,4 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 Summer Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 After cycle | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | Alistair | 
 After cycle | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
+Maintenance day | VESUVIO | Update to IBEX 5.4 | [#4357](https://github.com/ISISComputingGroup/IBEX/issues/4357) | 
