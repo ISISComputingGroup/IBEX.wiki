@@ -24,6 +24,7 @@ Changes made for a particular instrument
 | ------ | ----  | ------------- |
 |[#3751](https://github.com/ISISComputingGroup/IBEX/issues/3751)| Minor | IBEX GUI: Emma Fermi Chopper Lift OPI, chopper movement disabled when levitation complete. |
 |[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO: explicitly specify calculation method for pump duration/volume in timed mode |
+|[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
 
 ### Performance
 
