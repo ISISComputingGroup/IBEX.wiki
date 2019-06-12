@@ -17,6 +17,7 @@ Changes made for a particular instrument
 |[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry | initialise parameter setpoints on IOC startup |
 |[#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365)| Patch | DAE | Fix deadlock when ending a run. |
 |[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Minor | OBIS Laser | Added support for the Coherent OBIS laser |
+|[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Minor | Aladdin 1000 Syringe Pump | Added support |
 
 ###  IBEX Client
 
