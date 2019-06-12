@@ -28,7 +28,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 |[#4386](https://github.com/ISISComputingGroup/IBEX/issues/4386)| Minor | POLARIS: Address T0 chopper comms issues |
 |[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
 |[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
-
+|[#4147](https://github.com/ISISComputingGroup/IBEX/issues/4147)| Patch | Added system tests for waitfor_block. |
 
 Change Types: 
 
