@@ -9,3 +9,4 @@ Maintenance day | VESUVIO | Update to IBEX 5.4 | [#4357](https://github.com/ISIS
 09/08/2019 | ALL | Create IBEX 5.5 Release | [#4422](https://github.com/ISISComputingGroup/IBEX/issues/4422) | 
 16/08/2019 | ALL | Deploy IBEX 5.5 Release | [#4423](https://github.com/ISISComputingGroup/IBEX/issues/4423) | 
 Maintenance day | Merlin | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | 
+Maintenance day | Polaris | Rename chopper component | [#4381](https://github.com/ISISComputingGroup/IBEX/issues/4381) | 
