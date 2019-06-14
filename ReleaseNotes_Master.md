@@ -28,6 +28,8 @@ Changes made for a particular instrument
 |[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
 |[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
 |[#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper on IMAT. |
+|[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
+|[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
 
 ### Performance
 
