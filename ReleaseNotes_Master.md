@@ -27,6 +27,7 @@ Changes made for a particular instrument
 |[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO: explicitly specify calculation method for pump duration/volume in timed mode |
 |[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
 |[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
+|[#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper on IMAT. |
 
 ### Performance
 
