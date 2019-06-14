@@ -31,6 +31,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 |[#4147](https://github.com/ISISComputingGroup/IBEX/issues/4147)| Patch | Added system tests for waitfor_block. |
 |[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one. |
 |[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button. |
+|[#3708](https://github.com/ISISComputingGroup/IBEX/issues/3708)| Minor | IBEX GUI: IOCs in components now listed as in config. |
 
 Change Types: 
 
