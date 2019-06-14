@@ -28,8 +28,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 |[#4386](https://github.com/ISISComputingGroup/IBEX/issues/4386)| Minor | POLARIS: Address T0 chopper comms issues |
 |[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
 |[#4147](https://github.com/ISISComputingGroup/IBEX/issues/4147)| Patch | Added system tests for waitfor_block. |
-|[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one. |
-|[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button. |
 |[#3708](https://github.com/ISISComputingGroup/IBEX/issues/3708)| Minor | IBEX GUI: IOCs in components now listed as in config. |
 |[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Reflectometry IBEX GUI: Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
 |[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialog to display help information and resized About dialog to fit Java Path. |
