@@ -1,5 +1,9 @@
 These changes in software but still on a branch. Once they have been reviewed and merged these tickets will be put on the [Release Notes Master page](ReleaseNotes_Master)
 
+## Update Information
+
+As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will need the `jaws.cmd` updated in `C:\Instrument\settings` to that in `EPICS\support\motorExtensions`.
+
 ## Summary of all changes
 
 | Ticket | Type  | Change |
