@@ -54,6 +54,7 @@ Changes made for a particular instrument
 | ------ | ------| ------------- |
 |[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice now actually stops it rather than restart |
 |[#4229](https://github.com/ISISComputingGroup/IBEX/issues/4229)| Minor | Update SNL to version 2.2 |
+|[#4402](https://github.com/ISISComputingGroup/IBEX/issues/4402)| Minor | Fixed RB number populator pushing to database|
 
 Change Types: 
 
