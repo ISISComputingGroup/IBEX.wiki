@@ -50,7 +50,7 @@ A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [5.4.0](Release-Notes-v5.4
 A | [GEM](GEM-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [HRPD](HRPD-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) | 
+A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> Client install 5.4.1 | 
 A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  |
 A | [LOQ](LOQ-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | [#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720) <br/> [#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355) Danfysik 8500 protocol  <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)|
