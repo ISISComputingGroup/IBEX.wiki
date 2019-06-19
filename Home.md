@@ -58,7 +58,7 @@ A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.3.0](Release-Notes-v5.3
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.2.1](Release-Notes-v5.2.0)  | Genie scripts dir [#3974](https://github.com/ISISComputingGroup/IBEX/issues/3974)<br/>Log blocks [#4090](https://github.com/ISISComputingGroup/IBEX/issues/4090)<br/>ISISICP Update [#4087]<br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [RIKENFE](RIKEN-Instrument-Details)           | [5.3.0](Release-Notes-v5.3.0)  | |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-A | [POLARIS](POLARIS-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
+A | [POLARIS](POLARIS-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> Client install 5.4.1 |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  |
 A | SOFTMAT | [5.4.0](Release-Notes-v5.4.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [Fix for slow Eurotherm OPI](https://github.com/ISISComputingGroup/ibex_gui/commit/b46d428c1ca60cd17314a19ba7a7bc2c4dc79df8) |
