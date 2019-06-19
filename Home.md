@@ -65,7 +65,7 @@ A | [MERLIN](MERLIN-Instrument-Details)             | [5.4.0](Release-Notes-v5.4
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [MAPS](MAPS-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [CRISP](Crisp-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-A | [OSIRIS](Osiris-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
+A | [OSIRIS](Osiris-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> Client install 5.4.1 |
 A | [INES](Ines-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> Client install 5.4.1 |
