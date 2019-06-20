@@ -36,6 +36,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Reflectometry IBEX GUI: Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
 |[#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager |
 |[#4414](https://github.com/ISISComputingGroup/IBEX/issues/4414)| Minor | IBEX GUI: Added ability to view configs and components without edit access. |
+|[#4408](https://github.com/ISISComputingGroup/IBEX/issues/4408)| Minor | Experiment database populator: reduced calls to BusApps. |
 
 Change Types: 
 
