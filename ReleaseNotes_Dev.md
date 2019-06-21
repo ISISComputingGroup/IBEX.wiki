@@ -37,6 +37,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager |
 |[#4414](https://github.com/ISISComputingGroup/IBEX/issues/4414)| Minor | IBEX GUI: Added ability to view configs and components without edit access. |
 |[#4408](https://github.com/ISISComputingGroup/IBEX/issues/4408)| Minor | Experiment database populator: reduced calls to BusApps. |
+|[#3991](https://github.com/ISISComputingGroup/IBEX/issues/3991)| Minor | Added integration tests for beckhoff motion controllers. |
 
 Change Types: 
 
