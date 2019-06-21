@@ -42,6 +42,7 @@ Changes made for a particular instrument
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#3895](https://github.com/ISISComputingGroup/IBEX/issues/3895)| Minor | Added `waitfor_pv` command in genie_python.advanced module |
+|[#4391](https://github.com/ISISComputingGroup/IBEX/issues/4391)| Patch | Fixed broken autocomplete for load_script method. |
 
 ### Development & Deployment process
 
