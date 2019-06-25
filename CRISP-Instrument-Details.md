@@ -22,8 +22,8 @@ Oxford Instruments | Blue Cryostat| Cryogenic System |   |  | [see Oxford Instru
    |   | Closed Cycle Refrigerator | | | | [see CCR note](#noteCCR)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Grant Instruments | ??? | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+~Grant Instruments~ | ??? | ~Water Bath~ | RS-232 | | [see Water Bath note](#noteWaterBath)
+~Haake~ | ~N6~ | ~Water Bath~ | RS-232 | | [see Water Bath note](#noteWaterBath)
 Keithley | 2000 | Multimeter | RS-232 | | [see Keithley note](#noteKeithley)
 Keithley | 2602 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 Hirst | GM05 | Gaussmeter | ??? | | [see Hirst note](#noteHirst)
@@ -71,8 +71,10 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Water Baths #####
 CRISP uses two types of water bath
 1. Julabo (which model(s)?)
-1. [Grant Water Bath](http://www2.grantinstruments.com/) (which model(s)?)
+1. [Grant Water Bath](http://www2.grantinstruments.com/)
+   * Update (25-06-2019): Grant water baths are no longer used.  No longer any need to support them.  See [#4457](https://github.com/ISISComputingGroup/IBEX/issues/4457)
 1. Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.
+   * Update (25-06-2019): Haake water baths are no longer used.  No longer any need to support them.  See [#4456](https://github.com/ISISComputingGroup/IBEX/issues/4456)
 
 <a name="noteKeithley"></a>
 ##### Note: Keithley #####
