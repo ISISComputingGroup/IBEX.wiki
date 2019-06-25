@@ -2,11 +2,12 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
-Summer Shutdown | Emma | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
-After cycle | Vesuvio | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | Alistair | 
+Summer Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
+After cycle | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | Alistair | 
 After cycle | LOQ | Reboot ibex server to see if a Julabo control mode switches from external to internal | | Alistair | 
 09/08/2019 | ALL | Create IBEX 5.5 Release | [#4422](https://github.com/ISISComputingGroup/IBEX/issues/4422) | 
 16/08/2019 | ALL | Deploy IBEX 5.5 Release | [#4423](https://github.com/ISISComputingGroup/IBEX/issues/4423) | 
-Shutdown | Merlin | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | 
+Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | 
 Maintenance Day | SURF | Install IBEX | | John / Thomas
-Maintenance Day | Tosca | Trim Mysql db | | |
+Maintenance Day | TOSCA | Trim Mysql db | | |
+Maintenance Day | IMAT | Trim Mysql db | | |
