@@ -9,3 +9,4 @@ After cycle | LOQ | Reboot ibex server to see if a Julabo control mode switches 
 16/08/2019 | ALL | Deploy IBEX 5.5 Release | [#4423](https://github.com/ISISComputingGroup/IBEX/issues/4423) | 
 Shutdown | Merlin | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | 
 Maintenance Day | SURF | Install IBEX | | John / Thomas
+Maintenance Day | Tosca | Trim Mysql db | | |
