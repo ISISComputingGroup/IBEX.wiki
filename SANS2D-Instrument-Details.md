@@ -105,7 +105,8 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).
-   * Hitachi pumps are being retired.  SANS2D will not be using Hitachi pumps in future.  They will use the [Knauer](#note-knauer-hplc) or Jasco HPLC pumps.
+   * Update (27-06-2019): Hitachi pumps are being retired.  No longer any need to support them.  See [#3780](https://github.com/ISISComputingGroup/IBEX/issues/3780)
+   * SANS2D will not be using Hitachi pumps in future.  They will use the [Knauer](#note-knauer-hplc) or Jasco HPLC pumps.
 
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
