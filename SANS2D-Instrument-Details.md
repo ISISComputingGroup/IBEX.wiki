@@ -123,7 +123,8 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
 [#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004)
 
 ##### Note: Jasco #####
-Jasco LC-4000 HPLC pump.  See [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923), [#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004), [#4198](https://github.com/ISISComputingGroup/IBEX/issues/4198), [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199).
+[JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/modules/hplc-pumps/) is a new (for ISIS) model of HPLC pump.  Jasco pumps are replacing the old Hitachi pumps.
+   * See [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923), [#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004), [#4198](https://github.com/ISISComputingGroup/IBEX/issues/4198), [#4199](https://github.com/ISISComputingGroup/IBEX/issues/4199).
 
 ##### Note: Keithley #####
 1. [Keithley 2400 Source Meter](http://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter)
