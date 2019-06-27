@@ -88,7 +88,7 @@ Knauer HPLC 1050 pump [Knauer HPLC 1050 is discontinued.](https://www.knauer.net
    * Knauer HPLC pumps are often used in pairs - so two IOCs will be needed.
 
 ##### Note: JASCO HPLC Pump #####
-[JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/modules/hplc-pumps/) is a new (for ISIS) model of HPLC pump.
+[JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/modules/hplc-pumps/) is a new (for ISIS) model of HPLC pump.  Jasco pumps are replacing the old Hitachi pumps.
    * See `C:\LabVIEW Modules\Drivers\Jasco PU-4180 HPLC Pump\Documentation` for documentation.
    * See also [#3743](https://github.com/ISISComputingGroup/IBEX/issues/3743) and [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)
 
