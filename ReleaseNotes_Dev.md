@@ -40,6 +40,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened. |
 |[#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784)| Minor | IOC, IBEX GUI. TTI355 PSU now supported with IOC and OPI. |
 |[#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306)| Minor | Theta readback works when there is a detector offset |
+|[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
 
 Change Types: 
 
