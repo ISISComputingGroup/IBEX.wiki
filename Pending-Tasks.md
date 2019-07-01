@@ -12,3 +12,4 @@ Maintenance Day | SURF | Install IBEX | | John / Thomas
 Maintenance Day | TOSCA | Trim Mysql db | | |
 Maintenance Day | IMAT | Trim Mysql db | | |
 Maintenance Day | IRIS_SETUP | Trim Mysql db | | |
+Maintenance Day | OSIRIS | Trim Mysql db | | |
