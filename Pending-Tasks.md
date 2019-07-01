@@ -11,4 +11,4 @@ Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/
 Maintenance Day | SURF | Install IBEX | | John / Thomas
 Maintenance Day | TOSCA | Trim Mysql db | | |
 Maintenance Day | IMAT | Trim Mysql db | | |
-28/06/2019 | IMAT | Help set up the Pi rotation stage | | |
+Maintenance Day | IRIS_SETUP | Trim Mysql db | | |
