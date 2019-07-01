@@ -52,6 +52,7 @@ Changes made for a particular instrument
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+|[#4041](https://github.com/ISISComputingGroup/IBEX/issues/4041)| Patch | IOC generator does not write over existing git repositories |
 
 ### Other
 
