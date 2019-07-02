@@ -10,4 +10,4 @@ After cycle | LOQ | Reboot ibex server to see if a Julabo control mode switches 
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | 
 Maintenance Day | SURF | Install IBEX | | John / Thomas
 Maintenance Day | IMAT | Trim Mysql db | | |
-Maintenance Day | SANS2D | Update ISISCP to workaround DAE bad proton values | | Freddie |
+Maintenance Day | SANS2D | Update ISISCP to enable workaround DAE bad proton values | | Freddie |
