@@ -30,7 +30,8 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 Huber|  | Sample Stack | Ethernet |  | [see Huber note](#note-huber)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS] | [see McLennan note](#note-mclennan)
 Newport | SMC100 | Motion Controller | RS-232 | [EPICS] | [see Newport note](#note-newport)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | "big" jaws | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+JJ-XRay| "little" jaws | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 ISIS | ??? | ISIS Vacuum System |  |  | [see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
@@ -65,8 +66,8 @@ SANS2D has a Mk3 chopper.<br>
 
 ##### Note: Jaws #####
 SANS2D has two sets of jaws:
-1. One set of "small" JJ-XRay jaws, controlled by Galil
-2. One set of "large" jaws, which are located in the tank.  Also controlled by Galil.
+1. One set of "small" or "little" JJ-XRay jaws, controlled by Galil.  These are only used for GISANS experiments.  When not in use they are not installed on the instrument. 
+2. One set of "large" or "big" jaws, which are located in the tank.  Also controlled by Galil.
 
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
