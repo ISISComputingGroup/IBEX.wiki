@@ -40,22 +40,24 @@ Date | Time | Location | Host |
 
 ## Process for Host
 
-1. *1 Month before* 
-- Create a room booking for the given time
-- Send a calendar invitation to all instrument scientists (see below for draught message)
-1. *2 weeks before* Send a reminder email
-1. *On the day* Send a reminder email
+1. *1 Month before*
+   * Create a room booking for the given time
+   * Send a calendar invitation to all instrument scientists (see below for draught message)
+1. *2 weeks before*
+   * Send a reminder email
+1. *On the day*
+   * Send a reminder email
 
 ### Draught email/meeting invitation
-```
+> 
 Hello all,
 
 I would like to invite you to the next scheduled instrument control drop-in session. There will be a member of the team in the location on the date referenced below to listen to any questions, concerns or feedback relating to the IBEX and SECI control systems.
 
-When: _Insert date and time here_
-Where: _Insert location here_
+When: **_Insert date and time here_**
+
+Where: **_Insert location here_**
 
 Look forward to seeing you there!
 
-_Insert Hostname here_
-```
+**_Insert Hostname here_**
