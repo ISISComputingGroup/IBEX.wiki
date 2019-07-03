@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 22/05/2019
-- Time: 14:00 PM
-- Place: R3, G.06
-- Host: Freddie
+- Date: 16/07/2019
+- Time: 11:00 PM
+- Place: R3, 2.10
+- Host: David
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -31,7 +31,7 @@ Date | Time | Location | Host |
 17/04/2019 | 15:00 PM | R3, `G.06` | Tom |
 22/05/2019 | 14:00    | R3, `G.06` | Freddie |
 12/06/2019 | HH:MM PM | R80, `CRxx` | John |
-17/07/2019 | HH:MM PM | R3, `CRxx` | David |
+16/07/2019 | 11:00 AM | R3, `2.10` | David |
 14/08/2019 | HH:MM PM | R80, `CRxx` | Thomas |
 18/09/2019 | HH:MM PM | R3, `CRxx` | Alistair |
 16/10/2019 | HH:MM PM | R80, `CRxx` | Kathryn |
