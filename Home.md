@@ -83,7 +83,7 @@ A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) | Hotfix for [4
 . | [INTER](INTER-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
 . | [SURF](SURF-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)|
-A | [EMMA](EMMA-Instrument-Details) <br/> (full instrument installed) |
+A | [EMMA](EMMA-Instrument-Details) <br/> (full instrument installed. Not done updated ICP, moved wiring tables, config motion, nagios) |
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
