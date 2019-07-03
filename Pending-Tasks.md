@@ -11,6 +11,6 @@ Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/
 Maintenance Day | SURF | Install IBEX | | John / Thomas
 Maintenance Day | IMAT | Trim Mysql db | | |
 Maintenance Day | SANS2D | Update ISISCP to enable workaround for DAE bad proton values | | Freddie |
-Maintenance Day | VESUVIO| Configure furnace | [#4483](https://github.com/ISISComputingGroup/IBEX/issues/4483) | |
+Maintenance Day | VESUVIO| Configure furnace | [#4483](https://github.com/ISISComputingGroup/IBEX/issues/4483) | Tom |
 
 
