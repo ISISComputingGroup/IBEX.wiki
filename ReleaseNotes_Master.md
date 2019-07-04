@@ -39,6 +39,7 @@ Changes made for a particular instrument
 |[#3708](https://github.com/ISISComputingGroup/IBEX/issues/3708)| Minor | IBEX GUI: Component IOCs now listed as "in config" in start/stop IOC dialog. |
 |[#4252](https://github.com/ISISComputingGroup/IBEX/issues/4252)| Patch | Reflectometry OPI: Setpoint changes on the Jaws IOC do not propagate up to reflectometry parameters. |
 |[#3778](https://github.com/ISISComputingGroup/IBEX/issues/3778)| Patch | IBEX GUI: Fixed bug where block tool-tips incorrectly displayed "disconnected". |
+|[#4414](https://github.com/ISISComputingGroup/IBEX/issues/4414)| Minor | IBEX GUI: Added ability to view configs and components without edit access. |
 
 ### Performance
 
