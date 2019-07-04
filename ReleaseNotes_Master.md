@@ -19,7 +19,7 @@ Changes made for a particular instrument
 |[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Minor | OBIS Laser | Added support for the Coherent OBIS laser |
 |[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Minor | Aladdin 1000 Syringe Pump | Added support |
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Minor | Keyence LK-G | Added support. |
-
+|[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | ITC | Made some minor edits to the OPI/IOC, changed the voltage setpoint to heater percentage |
 
 ###  IBEX Client
 
