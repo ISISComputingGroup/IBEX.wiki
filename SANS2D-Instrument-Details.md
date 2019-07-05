@@ -27,12 +27,16 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-chopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+ISIS |  | Aperture | N/A |     | [see Aperture note](#note-aperture-plates)
+ISIS |  | Waveguide | N/A |     | [see Waveguide note](#note-waveguides)
+ISIS |  | Gate Valve | N/A |     | [see Gate Valve note](#note-gate-valve)
+ISIS |  | Snout Valve | N/A |     | [see Snout Valve note](#note-snout-valve)
 Huber|  | Sample Stack | Ethernet |  | [see Huber note](#note-huber)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS] | [see McLennan note](#note-mclennan)
 Newport | SMC100 | Motion Controller | RS-232 | [EPICS] | [see Newport note](#note-newport)
 ISIS | "big" jaws | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 JJ-XRay| "little" jaws | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
-ISIS | ??? | ISIS Vacuum System |  |  | [see Vacuum System note](#note-vacuum-system)
+FINS | ??? | PLC |  |  | [see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Julabo | FPW55-SL | Water Bath | RS-232 | | [see Water Baths note](#note-water-baths)
@@ -57,17 +61,54 @@ ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#note-ordela-
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#note-couette-cell)
 ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#note-t-jump-cell)
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
+ISIS |  | Detector Trolleys |  | | [see Detector Trolleys note](#note-detector-trolleys)
+ISIS |  | Baffle Trolleys |  | | [see Baffle Trolleys note](#note-baffle-trolleys)
+ISIS |  | Beamstops |  | | [see Beamstops note](#note-beamstops)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
 ##### Note: Chopper #####
-SANS2D has a Mk3 chopper.<br>
+SANS2D has a Mk3 double-disk chopper.<br>
+
+##### Note: Aperture Plates #####
+SANS2D has 5 moveable aperture plates:
+1. All plates are controlled by Galils. 
+1. Plate positions (UP, CENTRE, DOWN) are defined as motion set-points.
+1. Plates can also be driven to any position in their range (but this is not usual).  Plates are sometimes scanned, to check the motion set-points are still valid.
+1. Plates are homed by driving the plate to a top limit switch, then driving down to a home switch.
+1. Motors must remain energised after moving to prevent plates from falling under their own gravity.
+1. Plates **MUST NOT** be moved when the vacuum on (there is an inhibit signal from the vacuum PLC to prevent motion).
+1. There is a 6th aperture plate (between moveable plates 1 and 2), but its position is fixed.
+
+##### Note: Waveguides #####
+SANS2D has 5 moveable waveguides.  Each guide contains two channels - a collimation channel and a guide (super-mirror) channel:
+1. All waveguides are driven by Baldor drives.
+   * the Baldor drives are slaved to Galil controllers (so they appear to IBEX as Galils)
+   * the waveguides are very heavy (> 3 tonnes) - that's why they need Baldor drives to move them.
+1. Waveguide positions are defined as motion set-points.
+1. Waveguides can also be driven to any position in their range (but this is not usual).  Plates are sometimes scanned, to check the motion set-points are still valid.
+1. Waveguides are homed by driving to a low limit switch, then driving up to a home switch.
+1. Waveguides **MUST NOT** be moved when the vacuum on (there is an inhibit signal from the vacuum PLC to prevent motion).
+
+##### Note: Gate Valve #####
+SANS2D has a gate valve.  Its purpose is to allow the scientists to isolate the apertures/waveguide section of SANS2D from the "snout" section.
+1. The gate valve can only be controlled manually.  There is no requirement for it to be controlled by IBEX.
+
+##### Note: Snout Valve (V8) #####
+The snout valve is used to vent the snout section of SANS2D (once it has been isolated from the apertures/waveguide section by the gate valve).
+1. The snout valve can only be controlled manually.  However, it is monitored by the PLC; IBEX should display the monitored values to the user.
+
+##### Note: Scraper Aperture #####
+SANS2D has a scraper aperture.  
+1. Driven by a Galil.
+1. Positions are defined as motion set-points.
+1. Scraper can also be driven to any position in its range (but this is not usual).  Scraper is sometimes scanned, to check the motion set-points are still valid.
 
 ##### Note: Jaws #####
 SANS2D has two sets of jaws:
 1. One set of "small" or "little" JJ-XRay jaws, controlled by Galil.  These are only used for GISANS experiments.  When not in use they are not installed on the instrument. 
-2. One set of "large" or "big" jaws, which are located in the tank.  Also controlled by Galil.
+2. One set of "large" or "big" jaws, which are located inside the tank.  Also controlled by Galil.
 
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
@@ -85,6 +126,8 @@ Support for McLennan devices is well established (see [#1099](https://github.com
 1. See also [#824](https://github.com/ISISComputingGroup/IBEX/issues/824)
 
 ##### Note: Vacuum System #####
+The vacuum system on SANS2D is controlled by a FINS PLC.  IBEX does not control the PLC, but it should display information from the PLC.
+
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
 ##### Note: Eurotherm #####
@@ -176,6 +219,23 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: Syringe Pumps #####
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
 1. See also [#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)
+
+##### Note: Detector Trolleys #####
+SANS2D has two detector trolleys (in the vacuum tank).  One for the front detector, one for the rear detector.  The trolleys allow the detectors to be move longitudinally along the vacuum tank (z-direction in SANS2D geometry).  The detector trolleys also support beamstops.
+   * driven by Galils
+
+##### Note: Baffle Trolleys #####
+SANS2D has two baffle trolleys (in the vacuum tank).  One for the front baffle, one for the rear baffle.  The baffles are both positioned between the front and rear detectors.  The baffle trolleys allow the baffles to be move longitudinally along the vacuum tank (z-direction in SANS2D geometry).  
+   * driven by Galils
+
+##### Note: Beamstops #####
+SANS2D has beamstops on the front and rear detectors
+1. Front Detector:
+   * has a single beamstop, mounted on the detector trolley.  Rotates in the plane of the detector array.
+   * has a strip beamstop, mounted on the detector trolley.  Moves linearly across of the detector array.  Primarily used for commissioning purposes (usually "parked" out of the way).
+1. Rear Detector: 
+   * has three beamstops, mounted on a pillar attached to the detector trolley.  Pillar moves linearly across the face of the detector array.  The individual beam stops move independently up/down on the pillar.
+   * has a strip beamstop, mounted on the detector trolley.  Moves linearly across of the detector array.  Primarily used for commissioning purposes (usually "parked" out of the way).
 
 ## SANS2D Notes ##
 SANS2D has the following specialist panels/systems:
