@@ -95,8 +95,8 @@ SANS2D has 5 moveable waveguides.  Each guide contains two channels - a collimat
 SANS2D has a gate valve.  Its purpose is to allow the scientists to isolate the apertures/waveguide section of SANS2D from the "snout" section.
 1. The gate valve can only be controlled manually.  There is no requirement for it to be controlled by IBEX.
 
-##### Note: Snout Valve (V8) #####
-The snout valve is used to vent the snout section of SANS2D (once it has been isolated from the apertures/waveguide section by the gate valve).
+##### Note: Snout Valve #####
+The snout valve (also known as the V8 valve) is used to vent the snout section of SANS2D (once it has been isolated from the apertures/waveguide section by the gate valve).
 1. The snout valve can only be controlled manually.  However, it is monitored by the PLC; IBEX should display the monitored values to the user.
 
 ##### Note: Scraper Aperture #####
