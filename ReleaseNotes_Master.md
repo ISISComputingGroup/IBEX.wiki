@@ -20,6 +20,7 @@ Changes made for a particular instrument
 |[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Minor | Aladdin 1000 Syringe Pump | Added support |
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Minor | Keyence LK-G | Added support. |
 |[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | ITC | Made some minor edits to the OPI/IOC, changed the voltage setpoint to heater percentage |
+|[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry: revert motor velocities after move to original values. |
 
 ###  IBEX Client
 
@@ -32,7 +33,7 @@ Changes made for a particular instrument
 |[#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper on IMAT. |
 |[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
 |[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
-|[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialog to display help information and resized About dialog to fit Java Path. |
+|[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialogue to display help information and resized About dialogue to fit Java Path. |
 |[#4426](https://github.com/ISISComputingGroup/IBEX/issues/4426)| Patch | IBEX GUI: Added IPS non-persistent mode warning message. |
 |[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Reflectometry IBEX GUI: Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
 |[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
