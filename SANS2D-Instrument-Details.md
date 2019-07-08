@@ -109,6 +109,7 @@ SANS2D has a scraper aperture.
 SANS2D has two sets of jaws:
 1. One set of "small" or "little" JJ-XRay jaws, controlled by Galil.  These are only used for GISANS experiments.  When not in use they are not installed on the instrument. 
 2. One set of "large" or "big" jaws, which are located inside the tank.  Also controlled by Galil.
+   * The "zero-position" of the big jaws is set to be on the centre line of the vacuum tank.  However, because the detectors on SANS2D are normally offset to the left (looking towards the rear of the tank (i.e. in the direction that neutrons travel)), the big jaws are normally set to the left of the centre line of the tank.
 
 ##### Note: Huber #####
 1. [Huber](http://www.xhuber.de/en/home/).
