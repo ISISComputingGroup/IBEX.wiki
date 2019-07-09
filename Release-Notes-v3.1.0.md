@@ -198,7 +198,7 @@ The `IFDMC01` macro and the `MTR0x0x` need to be changed to the appropriate valu
 |  [#1967](https://github.com/ISISComputingGroup/IBEX/issues/1967) | Minor | Fixed bug in getting local PV in genie python |
 |  [#1934](https://github.com/ISISComputingGroup/IBEX/issues/1934) | Patch | Fixed a bug where ampersands were appearing on perspective buttons. |
 |  [#1944](https://github.com/ISISComputingGroup/IBEX/issues/1944) | Minor | Fixed bug where a git lock can stop the device screens PVs being populated. |
-|  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Addes volumetric rig emulator, added lewis to genie_python, and removed plankton from sub modules |
+|  [#1881](https://github.com/ISISComputingGroup/IBEX/issues/1881) | Minor | Added volumetric rig emulator, added lewis to genie_python, and removed plankton from sub modules |
 |  [#1611](https://github.com/ISISComputingGroup/IBEX/issues/1611) | Minor | Duplicate component names in synoptic editor gives a better error message |
 |  [#1840](https://github.com/ISISComputingGroup/IBEX/issues/1840) | Patch | Update OPI for muon front end. |
 |  [#1940](https://github.com/ISISComputingGroup/IBEX/issues/1940) | Minor | Added java version and path to the Help->About menu |
