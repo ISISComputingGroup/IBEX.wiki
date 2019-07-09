@@ -12,6 +12,6 @@ $(IFDMC01) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:ZL
 $(IFDMC02) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:XRAIL,mAXIS=MTR0201")
 $(IFDMC02) dbLoadRecords("$(AXIS)/db/axis.db","P=$(MYPVPREFIX)MOT:,AXIS=STACK:YRAIL,mAXIS=MTR0202")
 ```
-This will set up the first 7 motors on one GALIL controller, and the last two motors (which relate to movement along/perpendicular to a set of rails) on another GALIL controller. Depending on the final setup, these values will need to be adjected so that each PV points at the correct controller.
+This will set up the first 7 motors on one GALIL controller, and the last two motors (which relate to movement along/perpendicular to a set of rails) on another GALIL controller. Depending on the final setup, these values will need to be adjusted so that each PV points at the correct controller.
 
 NOTE: `STACK:XRAIL` is not actually a galil controller, but a Beckhoff motor controller. From IBEX's perspective, this is a read only device (a separate, independent system will be used to set the values). 
