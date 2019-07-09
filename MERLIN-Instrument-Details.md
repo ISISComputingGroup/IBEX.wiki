@@ -57,7 +57,7 @@ The fermi chopper originally exhibited strange behaviour (Ticket 2628) because t
 
 <a name="noteFermiLift"></a>
 ##### Note: MERLIN Fermi Chopper Lift #####
-A lift is used to raise/lower the Femi chopper.  Lowered means the Fermi chopper is in the beam; raised means it is out of the beam.  It would be helpful if the lift can report its status to the IBEX GUI.<br>
+A lift is used to raise/lower the Fermi chopper.  Lowered means the Fermi chopper is in the beam; raised means it is out of the beam.  It would be helpful if the lift can report its status to the IBEX GUI.<br>
 Lift is controlled by a PLC, therefore IBEX can report status of lift by interrogating the PLC.  IBEX will not be able to change the lift position - that will have to be done on the PLC control panel.  Make/type of PLC - to be determined.<br>
 Given the above, the requirement that "The Fermi chopper must not be operated (i.e. it must not be spinning) when it is in the raised position.  Lift controls should not be accessible to the user." is automatically satisfied.<br>
 
