@@ -31,8 +31,8 @@ Computer control of the equipment listed below is is considered a "nice-to-have"
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 Leica | TM5100A | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
-xxxx | xxxxxxxxxxx | Function Generator | TBD | TBD | 
-xxxx | xxxxxxxxxxx | Oscilloscope | TBD | TBD | 
+xxxx | xxxx | Function Generator | TBD | TBD | 
+xxxx | xxxx | Oscilloscope | TBD | TBD | 
 [TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
 Berkeley | MCP Detector | Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 Basler | Pilot | Camera | GigE | TBD | [see Basler Pilot Camera note](#noteBaslerCamera) 
