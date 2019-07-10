@@ -10,5 +10,6 @@ After cycle | LOQ | Reboot ibex server to see if a Julabo control mode switches 
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) |
 Shutdown | MERLIN, MARI | Add `ISISDAE_01__ISISDAE_MAX_NTC=30000` to `globals.txt` | [#4496](https://github.com/ISISComputingGroup/IBEX/issues/4496) | Tom |
 10/7/2019 (morning) | LET | Add `ISISDAE_01__ISISDAE_MAX_NTC=30000` and `ISISDAE_01__EPICS_CA_MAX_ARRAY_BYTES=1500000` to `globals.txt`, then restart `ISISDAE` ioc and check spectra plots work and update. Contact: David Voneshen | [#4496](https://github.com/ISISComputingGroup/IBEX/issues/4496) | Tom |
+12-16 Aug | TS2 | Chilled water off, power down as much equipment as possible in A/C rooms | |  | 
 
 
