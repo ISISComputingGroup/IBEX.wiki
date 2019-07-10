@@ -56,7 +56,9 @@ Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford I
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Birmingham | 17T Magnet | Super conducting magnet | RS-232 |  | [see Birmingham Magnet note](#note-birmingham-magnet)
 Goudsmit | 2T Magnet | Electromagnet | RS-232 |  | [see Goudsmit Magnet note](#note-goudsmit-magnet)
-Omega | iBTHX | Transmitter | Ethernet | | [see Omega note](#note-omega)
+~Omega~ | ~iBTHX~ | ~Transmitter~ | ~Ethernet~ | | [see Omega note](#note-omega)
+Superlogics| 8018R | Thermocouple | RS-485 | | [see Superlogics note](#note-superlogics)
+Superlogics| 8520 | Converter | RS-232| | [see Superlogics note](#note-superlogics)
 ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#note-ordela-detector)
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#note-couette-cell)
 ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#note-t-jump-cell)
@@ -200,10 +202,15 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 1. [Goudsmit Magnet User Manual](https://www.isis.stfc.ac.uk/Pages/goudsmit-electromagnet6531.pdf).
 1. Used in conjunction with a Danfysik PSU.
 
-##### Note: Omega #####
-[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.
+##### ~Note: Omega~ #####
+~[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.~
 
-**NOTE:** LOQ has switched from the OMEGA™ iBTHX (because it is unreliable) to MOXA ioLogik devices.  Should we do the same on SANS2D?
+~**NOTE:** LOQ has switched from the OMEGA™ iBTHX (because it is unreliable) to MOXA ioLogik devices.  Should we do the same on SANS2D?~
+
+##### Note: Superlogics #####
+A Superlogics thermocouple 8018R device is used to monitor temperatures on SANS2D.  The 8018R device has a RS-485 interface.  A Superlogics RS-485/RS-232 converter is used to convert the interface to RS-232.
+1. [Superlogics 8018R Thermocouple](https://www.superlogics.com/data-acquisition-99/data-acq-sensor-specific/sensor-specific-rs485/8018r.html).
+1. [Superlogics 8520 Converter](https://www.superlogics.com/data-acquisition-99/data-acq-converters/8520.html).
 
 ##### Note: Ordela Detector #####
 1. [ORDELA](http://www.ordela.com/) (Oak Ridge Detector Laboratory) is a manufacturer of area-detector devices.  It is a spin-off from Oak Ridge National Laboratory.
