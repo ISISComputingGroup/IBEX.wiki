@@ -209,7 +209,7 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 
 ##### Note: Superlogics #####
 A Superlogics thermocouple 8018R device is used to monitor temperatures on SANS2D.  The 8018R device has a RS-485 interface.  A Superlogics RS-485/RS-232 converter is used to convert the interface to RS-232.
-1. [Superlogics 8018R Thermocouple](https://www.superlogics.com/data-acquisition-99/data-acq-sensor-specific/sensor-specific-rs485/8018r.html).
+1. [Superlogics 8018R Thermocouple](https://www.superlogics.com/data-acquisition-99/data-acq-sensor-specific/sensor-specific-rs485/8018r.html).  The 8018R supports up to 8 input channels.
 1. [Superlogics 8520 Converter](https://www.superlogics.com/data-acquisition-99/data-acq-converters/8520.html).
 
 ##### Note: Ordela Detector #####
