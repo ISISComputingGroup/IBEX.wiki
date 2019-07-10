@@ -59,7 +59,7 @@ Goudsmit | 2T Magnet | Electromagnet | RS-232 |  | [see Goudsmit Magnet note](#n
 ~Omega~ | ~iBTHX~ | ~Transmitter~ | ~Ethernet~ | | [see Omega note](#note-omega)
 Superlogics| 8018R | Thermocouple | RS-485 | | [see Superlogics note](#note-superlogics)
 Superlogics| 8520 | Converter | RS-232| | [see Superlogics note](#note-superlogics)
-ORDELA | 2100N | Ordela Detector |  | | [see Ordela Detector note](#note-ordela-detector)
+~ORDELA~ | ~2100N~ | ~Ordela Detector~ |  | | [see Ordela Detector note](#note-ordela-detector)
 ISIS | LOQ | Couette Cell |  | | [see Couette Cell note](#note-couette-cell)
 ISIS | LOQ | T-Jump Cell |  | | [see T-Jump Cell note](#note-t-jump-cell)
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
