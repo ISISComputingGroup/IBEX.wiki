@@ -49,7 +49,7 @@ A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.4.0](Release-Notes-v5.4
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [5.4.0](Release-Notes-v5.4.0) |  |
 A | [GEM](GEM-Instrument-Details)                   | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)|
 A | [HRPD](HRPD-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) |  |
-A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) [#4511](https://github.com/ISISComputingGroup/IBEX/issues/4511)|
+A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) [#4511](https://github.com/ISISComputingGroup/IBEX/issues/4511) [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 | 
 A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)<br/> reinstalled journal parser |
