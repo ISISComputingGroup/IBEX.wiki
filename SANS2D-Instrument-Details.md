@@ -205,6 +205,7 @@ The Birmingham 17T magnet is a superconducting magnet owned by the University of
 1. [Goudsmit Magnet](https://www.isis.stfc.ac.uk/Pages/Goudsmit-Electromagnet.aspx).
 1. [Goudsmit Magnet User Manual](https://www.isis.stfc.ac.uk/Pages/goudsmit-electromagnet6531.pdf).
 1. Used in conjunction with a Danfysik PSU.
+1. Further information is available here: `C:\LabVIEW Modules\Large Scale Structures\Goudsmit_magnet`.
 
 ##### ~Note: Omega~ #####
 ~[OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the LOQnet.~
