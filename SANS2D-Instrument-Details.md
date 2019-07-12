@@ -245,10 +245,10 @@ SANS2D has two baffle trolleys (in the vacuum tank).  One for the front baffle, 
 SANS2D has beamstops on the front and rear detectors
 1. Front Detector:
    * has a single beamstop, mounted on the detector trolley.  Rotates in the plane of the detector array.
-   * has a strip beamstop, mounted on the detector trolley.  Moves linearly across of the detector array.  Primarily used for commissioning purposes (usually "parked" out of the way).
+   * has a strip beamstop, mounted on the detector trolley.  Moves linearly across the face of the detector array.  Primarily used for commissioning purposes (usually "parked" out of the way).
 1. Rear Detector: 
    * has three beamstops, mounted on a pillar attached to the detector trolley.  Pillar moves linearly across the face of the detector array.  The individual beam stops move independently up/down on the pillar.
-   * has a strip beamstop, mounted on the detector trolley.  Moves linearly across of the detector array.  Primarily used for commissioning purposes (usually "parked" out of the way).
+   * has a strip beamstop, mounted on the detector trolley.  Moves linearly across the face of the detector array.  Primarily used for commissioning purposes (usually "parked" out of the way).
 
 ## SANS2D Notes ##
 SANS2D has the following specialist panels/systems:
