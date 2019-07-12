@@ -21,6 +21,9 @@ Changes made for a particular instrument
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Minor | Keyence LK-G | Added support. |
 |[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | ITC | Made some minor edits to the OPI/IOC, changed the voltage setpoint to heater percentage |
 |[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry: revert motor velocities after move to original values. |
+|[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Reflectometry: Do not move parameters not in mode |
+|[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Reflectometry: Stop synchronising some axes (Piezo motor speeds) |
+
 
 ###  IBEX Client
 
