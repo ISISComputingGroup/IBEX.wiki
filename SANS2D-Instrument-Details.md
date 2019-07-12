@@ -144,7 +144,9 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 
 ##### Note: KEPCO #####
 1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
+   * LabVIEW VI is here: `C:\LabVIEW Modules\Drivers\KEPCO 100-10MG`
 1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.
+   * LabVIEW VI is here: `C:\LabVIEW Modules\Drivers\Kepco 4886 Serial`
 
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
