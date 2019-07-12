@@ -182,7 +182,8 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
 1. See also [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176)
 
 ##### Note: Neocera #####
-Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+* Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+* An IOC & OPI for the Neocera were created in ticket [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828)
 
 ##### Note: Linkam #####
 There are VIs for this.<br>
