@@ -198,7 +198,7 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 
 ##### Note: Birmingham Magnet #####
-The Birmingham 17T magnet is a superconducting magnet owned by the University of Birmingham.  It gets loaned out to various facilities around the country, including ISIS.
+The Birmingham 17T magnet is a superconducting magnet owned by the University of Birmingham.  The magnet comes with its own control devices & PC, all mounted in a rack.  It gets loaned out to various facilities around the country, including ISIS.  IBEX only needs to communicate with the Birmingham control PC.
 1. There is information about the Birmingham 17T magnet here: `C:\LabVIEW Modules\Drivers\Birmingham 17T Magnet`.
 1. Further discussion of the Birmingham 17T magnet in [#4523](https://github.com/ISISComputingGroup/IBEX/issues/4523).
 
