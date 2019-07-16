@@ -38,6 +38,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306)| Minor | Theta readback works when there is a detector offset |
 |[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
 |[#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | IBEX GUI: Added the ability to filter the journal table. |
+|[#4374](https://github.com/ISISComputingGroup/IBEX/issues/4374)| Minor | ConfigChecker: added test for having multiple instances of same IOC in a configuration. |
 
 Change Types: 
 
