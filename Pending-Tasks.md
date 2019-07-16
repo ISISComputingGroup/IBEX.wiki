@@ -10,5 +10,6 @@ After cycle | LOQ | Reboot ibex server to see if a Julabo control mode switches 
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) |
 Shutdown | MERLIN, MARI, LET | Add `ISISDAE_01__ISISDAE_MAX_NTC=30000` to `globals.txt` | [#4496](https://github.com/ISISComputingGroup/IBEX/issues/4496) | Tom |
 12-16 Aug | TS2 | Chilled water off, power down as much equipment as possible in A/C rooms | |  | 
+Shutdown | LET | Clear bad autosave files from `C:\instrument\var\autosave\astrium` | [#4270](https://github.com/ISISComputingGroup/IBEX/issues/4270) | Tom | 
 
 
