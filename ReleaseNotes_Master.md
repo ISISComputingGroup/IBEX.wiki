@@ -45,6 +45,7 @@ Changes made for a particular instrument
 |[#3778](https://github.com/ISISComputingGroup/IBEX/issues/3778)| Patch | IBEX GUI: Fixed bug where block tool-tips incorrectly displayed "disconnected". |
 |[#4414](https://github.com/ISISComputingGroup/IBEX/issues/4414)| Minor | IBEX GUI: Added ability to view configs and components without edit access. |
 |[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened, blocks can be added to existing axes in right click menu. |
+|[#4345](https://github.com/ISISComputingGroup/IBEX/issues/4345)| Minor | Macros in device screens are now editable in the table. |
 
 ### Performance
 
