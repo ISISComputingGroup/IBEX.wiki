@@ -33,13 +33,12 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager |
 |[#4408](https://github.com/ISISComputingGroup/IBEX/issues/4408)| Minor | Experiment database populator: reduced calls to BusApps. |
 |[#3991](https://github.com/ISISComputingGroup/IBEX/issues/3991)| Minor | Added integration tests for beckhoff motion controllers. |
-|[#4308](https://github.com/ISISComputingGroup/IBEX/issues/4308)| Minor | Matplotlib: Old plots are closed when over the limit. |
 |[#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784)| Minor | IOC, IBEX GUI. TTI355 PSU now supported with IOC and OPI. |
 |[#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306)| Minor | Theta readback works when there is a detector offset |
-|[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
 |[#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | IBEX GUI: Added the ability to filter the journal table. |
 |[#4374](https://github.com/ISISComputingGroup/IBEX/issues/4374)| Minor | ConfigChecker: added test for having multiple instances of same IOC in a configuration. |
 |[#4537](https://github.com/ISISComputingGroup/IBEX/issues/4537)| Minor | GUI build: added check which fails build if icon is red square. |
+|[#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146)| Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
 
 Change Types: 
 
