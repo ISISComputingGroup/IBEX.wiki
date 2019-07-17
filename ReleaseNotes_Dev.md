@@ -39,6 +39,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
 |[#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | IBEX GUI: Added the ability to filter the journal table. |
 |[#4374](https://github.com/ISISComputingGroup/IBEX/issues/4374)| Minor | ConfigChecker: added test for having multiple instances of same IOC in a configuration. |
+|[#4537](https://github.com/ISISComputingGroup/IBEX/issues/4537)| Minor | GUI build: added check which fails build if icon is red square. |
 
 Change Types: 
 
