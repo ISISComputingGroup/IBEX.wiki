@@ -39,6 +39,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4374](https://github.com/ISISComputingGroup/IBEX/issues/4374)| Minor | ConfigChecker: added test for having multiple instances of same IOC in a configuration. |
 |[#4537](https://github.com/ISISComputingGroup/IBEX/issues/4537)| Minor | GUI build: added check which fails build if icon is red square. |
 |[#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146)| Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
+|[#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202)| Minor | IBEX GUI: warning given if an action would result in duplicate IOCs in a configuration. |
 
 Change Types: 
 
