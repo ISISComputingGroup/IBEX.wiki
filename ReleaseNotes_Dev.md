@@ -39,6 +39,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146)| Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
 |[#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202)| Minor | IBEX GUI: warning given if an action would result in duplicate IOCs in a configuration. |
 |[#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739)| Minor | Implement support for Mercury Heliox sorption insert |
+[#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786)| Minor | Implement support for Watson-Marlow 323 Peristaltic pump |
 
 Change Types: 
 
