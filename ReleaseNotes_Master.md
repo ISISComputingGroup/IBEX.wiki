@@ -48,6 +48,7 @@ Changes made for a particular instrument
 |[#4345](https://github.com/ISISComputingGroup/IBEX/issues/4345)| Minor | Macros in device screens are now editable in the table. |
 |[#4308](https://github.com/ISISComputingGroup/IBEX/issues/4308)| Minor | Matplotlib: Old plots are closed when over the limit. |
 |[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
+|[#2704](https://github.com/ISISComputingGroup/IBEX/issues/2704) and [#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | Added the ability to filter and search the journal table. |
 
 ### Performance
 
