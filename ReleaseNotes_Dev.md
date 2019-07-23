@@ -35,7 +35,6 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#3991](https://github.com/ISISComputingGroup/IBEX/issues/3991)| Minor | Added integration tests for beckhoff motion controllers. |
 |[#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784)| Minor | IOC, IBEX GUI. TTI355 PSU now supported with IOC and OPI. |
 |[#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306)| Minor | Theta readback works when there is a detector offset |
-|[#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | IBEX GUI: Added the ability to filter the journal table. |
 |[#4374](https://github.com/ISISComputingGroup/IBEX/issues/4374)| Minor | ConfigChecker: added test for having multiple instances of same IOC in a configuration. |
 |[#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146)| Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
 |[#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202)| Minor | IBEX GUI: warning given if an action would result in duplicate IOCs in a configuration. |
