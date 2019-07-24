@@ -6,6 +6,9 @@ Changes made for a particular instrument
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
 | Polaris | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079)| Patch | Move configurations to Mk3 Chopper |
+| Nimrod | [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager |
+| Imat | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper. |
+| Emma | [#3751](https://github.com/ISISComputingGroup/IBEX/issues/3751)| Minor | Fermi Chopper Lift OPI: lift movement disabled when chopper levitation complete. |
 
 ### Devices
 
@@ -13,32 +16,30 @@ Changes made for a particular instrument
 | ------ | --- |------| ------------- |
 |[#3484](https://github.com/ISISComputingGroup/IBEX/issues/3484)| Minor | TPG36X | Added support. |
 |[#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720)| Minor | Danfysik model 8500 | Added support. |
-|[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | Danfysik  | Various small bug fixes for calibrated Danfysiks |
-|[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry | initialise parameter setpoints on IOC startup |
-|[#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365)| Patch | DAE | Fix deadlock when ending a run. |
-|[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Minor | OBIS Laser | Added support for the Coherent OBIS laser |
-|[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Minor | Aladdin 1000 Syringe Pump | Added support |
+| [#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739) | Minor | Oxford Instruments Mercury Heliox | Added support. |
+|[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Minor | Aladdin 1000 Syringe Pump | Added support. |
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Minor | Keyence LK-G | Added support. |
-|[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | ITC | Made some minor edits to the OPI/IOC, changed the voltage setpoint to heater percentage |
-|[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry: revert motor velocities after move to original values. |
-|[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Reflectometry: Do not move parameters not in mode |
-|[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Reflectometry: Stop synchronising some axes (Piezo motor speeds) |
-|[#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager | Added support |
+|[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Minor | Coherent OBIS Laser | Added support. |
+|[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | Danfysik (calibrated) | Various small bug fixes for calibrated Danfysiks |
+|[#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365)| Patch | DAE | Fix deadlock when ending a run. |
+|[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | Oxford Instruments ITC503 | Minor edits to the OPI/IOC, corrected voltage setpoint to heater percentage setpoint. |
+|[#4426](https://github.com/ISISComputingGroup/IBEX/issues/4426)| Patch | Oxford Instruments IPS | Added warning message to OPI if running in non-persistent mode. |
+|[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry | revert motor velocities after move to original values. |
+|[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Reflectometry | Do not move parameters not in mode |
+|[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Reflectometry | Stop synchronising some axes (Piezo motor speeds) |
+|[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry | initialise parameter setpoints on IOC startup |
 
 
 ###  IBEX Client
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#3751](https://github.com/ISISComputingGroup/IBEX/issues/3751)| Minor | IBEX GUI: Emma Fermi Chopper Lift OPI, chopper movement disabled when levitation complete. |
 |[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO: explicitly specify calculation method for pump duration/volume in timed mode |
 |[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
 |[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
-|[#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper on IMAT. |
 |[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
 |[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
 |[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialogue to display help information and resized About dialogue to fit Java Path. |
-|[#4426](https://github.com/ISISComputingGroup/IBEX/issues/4426)| Patch | IBEX GUI: Added IPS non-persistent mode warning message. |
 |[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Reflectometry IBEX GUI: Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
 |[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
 |[#3708](https://github.com/ISISComputingGroup/IBEX/issues/3708)| Minor | IBEX GUI: Component IOCs now listed as "in config" in start/stop IOC dialog. |
