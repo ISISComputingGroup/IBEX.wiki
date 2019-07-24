@@ -23,6 +23,7 @@ Changes made for a particular instrument
 |[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Reflectometry: revert motor velocities after move to original values. |
 |[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Reflectometry: Do not move parameters not in mode |
 |[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Reflectometry: Stop synchronising some axes (Piezo motor speeds) |
+|[#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager | Added support |
 
 
 ###  IBEX Client
