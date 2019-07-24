@@ -40,6 +40,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202)| Minor | IBEX GUI: warning given if an action would result in duplicate IOCs in a configuration. |
 |[#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739)| Minor | Implement support for Mercury Heliox sorption insert |
 [#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786)| Minor | Implement support for Watson-Marlow 323 Peristaltic pump |
+[#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295)| Minor | Reflectometry: Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI.  |
 
 Change Types: 
 
