@@ -30,7 +30,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 |[#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347)| Patch | Only forward data to kafka on real instruments |
 |[#4386](https://github.com/ISISComputingGroup/IBEX/issues/4386)| Minor | POLARIS: Address T0 chopper comms issues |
 |[#4147](https://github.com/ISISComputingGroup/IBEX/issues/4147)| Patch | Added system tests for waitfor_block. |
-|[#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager |
+
 |[#4408](https://github.com/ISISComputingGroup/IBEX/issues/4408)| Minor | Experiment database populator: reduced calls to BusApps. |
 |[#3991](https://github.com/ISISComputingGroup/IBEX/issues/3991)| Minor | Added integration tests for beckhoff motion controllers. |
 |[#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784)| Minor | IOC, IBEX GUI. TTI355 PSU now supported with IOC and OPI. |
