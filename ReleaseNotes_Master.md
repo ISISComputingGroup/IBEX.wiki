@@ -20,6 +20,7 @@ Changes made for a particular instrument
 |[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Minor | Aladdin 1000 Syringe Pump | Added support. |
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Minor | Keyence LK-G | Added support. |
 |[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Minor | Coherent OBIS Laser | Added support. |
+| [#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786) | Minor | Watson-Marlow 323 Peristaltic pump | Added support. |
 |[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | Danfysik (calibrated) | Various small bug fixes for calibrated Danfysiks |
 |[#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365)| Patch | DAE | Fix deadlock when ending a run. |
 |[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | Oxford Instruments ITC503 | Minor edits to the OPI/IOC, corrected voltage setpoint to heater percentage setpoint. |
