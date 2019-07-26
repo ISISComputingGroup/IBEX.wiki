@@ -9,5 +9,6 @@ After cycle | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISI
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) |
 Shutdown | MERLIN, MARI, LET | Add `ISISDAE_01__ISISDAE_MAX_NTC=30000` to `globals.txt` | [#4496](https://github.com/ISISComputingGroup/IBEX/issues/4496) | Tom |
 12-16 Aug | TS2 | Chilled water off, power down as much equipment as possible in A/C rooms | |  |
+Before cycle start | HIFI | Reenable access security on beamline moxa | | Tom |
 
 
