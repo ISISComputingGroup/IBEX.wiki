@@ -144,7 +144,7 @@ Monitoring only, no control required.
 ##### Note: Monitor #####
 Location: Tank<br>
 Due: Day 1<br>
-In/Out positioning - c.f. [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details),others<br>
+In/Out positioning - c.f. [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details), [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details),others<br>
 
 <a name="noteDMS"></a>
 ##### Note: Detector Motion System (DMS) #####
