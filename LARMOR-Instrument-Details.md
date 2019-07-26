@@ -93,7 +93,7 @@ ISIS Bench Air Line Control
 <a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
 Location: TBC - alongside PLCs<br>
-[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details),[IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
+[LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details), [IMAT](https://github.com/ISISComputingGroup/IBEX/wiki/IMAT-Instrument-Details)<br>
 Due: Day 1<br>
 
 <a name="noteJulabo"></a>
