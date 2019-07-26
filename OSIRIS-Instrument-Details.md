@@ -53,7 +53,7 @@ Three model 218 temperature controllers in total, each with 8 active channels.  
 1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx).  The [3 LakeShore devices](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OSIRIS/OSIRIS_3x_LakeShore_218.jpg), are mounted in the OSIRIS rack.
 
 ##### Note: Neocera #####
-1. [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+1. [Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 1. See also [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828)
 
 ##### Note: CryoValve Controller #####
