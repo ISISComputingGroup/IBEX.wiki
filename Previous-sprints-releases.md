@@ -19,7 +19,7 @@ None all in [release v5.1.0](Release-Notes-v5.1.0)
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 2018-12-03 11:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-03:ENGIN-X-IMAT-HRPD-Demo---Aaron-Dom)
+ENGIN-X/IMAT/HRPD          | Aaron, Dom            | 2018-12-03 11:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-03:ENGIN-X-IMAT-HRPD-Demo)
 GEM/POLARIS/SANDALS/INES        | John, Gareth     | 2018-11-23 14:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-11-23:-GEM-SANDALS-POLARIS-INES-demo)
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF            | Thomas, Alistair      |  2018-12-04 11:00     | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2018-12-04---ALF-MAPS-MERLIN-demo)
