@@ -23,7 +23,7 @@ Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Oerlikon | Centre One | Pressure Gauge | RS-232 | EPICS | [see Oerlikon note](#note-oerlikon)
 MKS | PDR2000 | Pressure Transducer | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS note](#note-mks)
-MKS | [PR4000B](https://www.mksinst.com/product/Product.aspx?ProductID=831) | Digital Pressure Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS note](#note-mks)
+MKS | [PR4000B](https://www.mksinst.com/f/pr4000b-digital-power-supply) | Digital Pressure Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS note](#note-mks)
 
 ##### Note: DAE #####
 Main Detector banks + fixed monitors.
@@ -63,8 +63,8 @@ Oerlikon Centre-One pressure gauges appear to obsolete. <br>
 There is a manual here: `C:\LabVIEW Modules\Drivers\Oerlikon Centre One`
 
 ##### Note: MKS #####
-The [MKS PDR2000A](http://www.mksinst.com/product/Product.aspx?ProductID=175) Pressure Transducer provides power and readout up to two (2) Baratron® pressure transducers.<br>
-The [MKS PR4000B](https://www.mksinst.com/product/Product.aspx?ProductID=831) Digital Power Supply and Display module is available with either one or two channels.  The single-channel version controls one pressure transducer or one mass flow controller.  The two-channel version supports up to two pressure transducers or two mass flow controllers, or one of each.
+The [MKS PDR2000A](https://www.mksinst.com/f/pdr2000a-2-channel-digital-power-supply-and-display) Pressure Transducer provides power and readout up to two (2) Baratron® pressure transducers.<br>
+The [MKS PR4000B](https://www.mksinst.com/f/pr4000b-digital-power-supply) Digital Power Supply and Display module is available with either one or two channels.  The single-channel version controls one pressure transducer or one mass flow controller.  The two-channel version supports up to two pressure transducers or two mass flow controllers, or one of each.
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS%20Instruments) for a variety of MKS devices (although there is a driver for a PR4000B pressure transducer, there does not appear to be one for a PDR2000). 
 The manual for the MKS PR4000B is here: `\\isis\shares\ISIS_Experimental_Controls\MKS_PR4000B_Controller`.<br>
