@@ -126,7 +126,7 @@ The Stress Rig is driven from its own PC (fitted with a GPIB card).  IBEX commun
 <a name="noteTheodolite"></a>
 ##### Note: Theodolite #####
 ENGIN-X has a Leica Theodolite TM5100A, which is used to survey the instrument.  There is currently a VI to control the Theodolite from LabVIEW, but none of the current ENGIN-X team has ever needed to use the Theodolite.<br>
-The [Leica web-site](http://www.leica-geosystems.us/en/index.htm) no longer lists a TM5100A model of theodolite.  It does, however, list a [TM6100A](http://www.leica-geosystems.us/en/Leica-TM6100A_788.htm) model.
+The [Leica web-site](https://leica-geosystems.com/en-gb) no longer lists a TM5100A model of theodolite.  It does, however, list a [TM6100A](http://www.leica-geosystems.us/en/Leica-TM6100A_788.htm) model.
 
 <a name="noteThermocoupleBox"></a>
 ##### Note: Thermocouple Box #####
