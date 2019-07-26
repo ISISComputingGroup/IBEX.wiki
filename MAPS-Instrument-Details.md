@@ -71,7 +71,7 @@ Eurotherms in use on MAPS.  Used to control temperature of all top-loading CCRs,
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
-Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
 ## MAPS SECI Configs ##
 MAPS has a number of SECI configurations, which need to be migrated.
