@@ -65,7 +65,7 @@ Eurotherms are in use on MARI.  Used to control temperature of all top-loading C
 MARI has a single, fixed transmission monitor.
 
 ##### Note: Neocera #####
-Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
 ##### Note: Sample Changer #####
 This is a single-axis cryogenic sample changer with up to 4 positions (sample cans).<br>
