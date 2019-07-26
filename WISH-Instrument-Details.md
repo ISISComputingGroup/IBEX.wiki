@@ -70,7 +70,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
-1. [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+1. [Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 1. See also [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828)
 
 <a name="noteOxfordInstruments"></a>
