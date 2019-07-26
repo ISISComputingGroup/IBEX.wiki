@@ -60,7 +60,7 @@ See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826)
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
-Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
 <a name="noteAttoCube"></a>
 ##### Note: Atto Cube #####
