@@ -94,7 +94,7 @@ Need to check if MUSR does use Danfysik 8000 or a different model of PSU.
 
 <a name="noteGossen"></a>
 ##### Note: Gossen #####
-1. [Gossen 64D 42P PSU](https://www.gossenmetrawatt.com/english/produkte/msp64d.htm)
+1. [Gossen 64D 42P PSU](https://www.sagatron-shop.de/Gossen-Metrawatt/Laboratory-power-supply/MSP-64D-KONSTANTER/GOSSEN-MSP-64D-Lab-Power-Supply.html)
 
 <a name="noteMetroLab"></a>
 ##### Note: MetroLab #####
