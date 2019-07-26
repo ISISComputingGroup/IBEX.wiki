@@ -104,7 +104,7 @@ MERLIN will soon have a dedicated Orange Cryostat: [models](http://www.isis.stfc
 
 <a name="noteNeocera"></a>
 ##### Note: Neocera #####
-Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+Neocera is used only occasionally.  [Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
 <a name="noteMcWhan"></a>
 ##### Note: McWhan #####
