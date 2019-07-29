@@ -68,7 +68,7 @@ There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`. H
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
 ##### Note: Neocera #####
-Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
 ##### Note: Oxford ICE Cube #####
 What is the Oxford ICE Cube?  LabVIEW drivers are located here: `C:\LabVIEW Modules\Drivers\ICEOxford`
