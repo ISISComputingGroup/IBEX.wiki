@@ -47,7 +47,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/HIFI/HIFI_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
 ##### Note: Aeroflex/IFR #####
-Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://avcomm.viavisolutions.com/component/edocman/2030-manuals) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
+Aeroflex has been through a complicated series of sales in recent years.  The [Aeroflex manuals](https://www.avionteq.com/document/IFR-2030-opt-006-specification-sheet.pdf) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
 
 There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`. However, there is a driver for an Aeroflex 2030 in `C:\LabVIEW Modules\Drivers\Aeroflex 2030`.
 
