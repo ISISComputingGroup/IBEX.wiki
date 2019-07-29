@@ -4,7 +4,7 @@
 
 * For ticket 1138: 
     1. Copy `...\EPICS\support\barndoors\master\settings\*.cmd` to `C:\Instrument\Settings\config\NDEMUONFE\configurations\galil`.
-    1. Run the motor configuration script [Config file](release/MUONFE Galil Config.txt)
+    1. Run the motor configuration script [Config file](release/MUONFE%20Galil%20Config.txt)
 * For ticket 1210:
     1. Add EXCLUSIVE1=:MFE to globals.txt
     1. Create gwext.acf and gwext.pvlist files in Settings\config\NDEMUONFE\AccessSecurity with the contents of [ACF](release/MFE.acf) and [PVLIST](release/MFE.pvlist) respectively
