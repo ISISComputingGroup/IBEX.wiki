@@ -183,7 +183,7 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
 
 ##### Note: Neocera #####
 * Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
-* An IOC & OPI for the Neocera were created in ticket [#1828](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
+* An IOC & OPI for the Neocera were created in ticket [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828)
 
 ##### Note: Linkam #####
 There are VIs for this.<br>
