@@ -49,7 +49,7 @@ EMU uses Julabo water baths
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
 ##### Note: Neocera #####
-Low temperature experiments?[Neocera LTC-21 Manual](http://www.learningace.com/doc/1930968/c158a999ade262112ff5748f23dbcb60/ltc-21-manual)
+Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
 ##### Note: Oxford ICE Cube #####
 1. The ICE Fridge is a dilution fridge.  
