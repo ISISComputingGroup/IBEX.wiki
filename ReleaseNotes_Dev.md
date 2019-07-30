@@ -39,6 +39,7 @@ As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will n
 | [#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202) | Minor | IBEX GUI: warning given if an action would result in duplicate IOCs in a configuration. |
 | [#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295) | Minor | Reflectometry: Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI. |
 | [#4605](https://github.com/ISISComputingGroup/IBEX/issues/4605) | Minor | IBEX GUI: switching to a new configuration upon saving it for the first time now works correctly |
+| [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562) | Minor | Added customisable buttons to the GUI banner. |
 
 Change Types: 
 
