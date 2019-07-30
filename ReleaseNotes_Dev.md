@@ -4,7 +4,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 
 As of [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112) GEM will need the `jaws.cmd` updated in `C:\Instrument\settings` to that in `EPICS\support\motorExtensions`.
 
-When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), ask the scientists whether they would like any customisation of their GUI banner (PV displays, new buttons, button size/colour).
+When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), ask the scientists whether they would like any customisation of their GUI banner (PV displays, new buttons, button size/colour). With [#2442](https://github.com/ISISComputingGroup/IBEX/issues/2442) instrument-specific records can be defined which could be used for buttons.
 
 ## Summary of all changes
 
@@ -42,6 +42,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295) | Minor | Reflectometry: Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI. |
 | [#4605](https://github.com/ISISComputingGroup/IBEX/issues/4605) | Minor | IBEX GUI: switching to a new configuration upon saving it for the first time now works correctly |
 | [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562) | Minor | Added customisable buttons to the GUI banner. |
+| [#2442](https://github.com/ISISComputingGroup/IBEX/issues/2442) | Minor | INSTETC loads custom_records.db in the configurations directory for defining instrument-specific records |
 
 Change Types: 
 
