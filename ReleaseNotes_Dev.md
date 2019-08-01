@@ -43,6 +43,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4605](https://github.com/ISISComputingGroup/IBEX/issues/4605) | Minor | IBEX GUI: switching to a new configuration upon saving it for the first time now works correctly |
 | [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562) | Minor | Added customisable buttons to the GUI banner. |
 | [#2442](https://github.com/ISISComputingGroup/IBEX/issues/2442) | Minor | INSTETC loads custom_records.db in the configurations directory for defining instrument-specific records |
+| [#4541](https://github.com/ISISComputingGroup/IBEX/issues/4541) | Minor | Reflectometry: backlash is now taken into account when calculating move duration |
 
 Change Types: 
 
