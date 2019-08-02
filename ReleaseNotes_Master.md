@@ -29,6 +29,7 @@ Changes made for a particular instrument
 |[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Reflectometry | Do not move parameters not in mode |
 |[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Reflectometry | Stop synchronising some axes (Piezo motor speeds) |
 |[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry | initialise parameter setpoints on IOC startup |
+|[#4549](https://github.com/ISISComputingGroup/IBEX/issues/4549)| Minor | Oxford Instruments Mercury Heliox | Adds refrigerant regeneration logic |
 
 
 ###  IBEX Client
