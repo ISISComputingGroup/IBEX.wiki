@@ -54,6 +54,7 @@ Changes made for a particular instrument
 |[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
 |[#2704](https://github.com/ISISComputingGroup/IBEX/issues/2704) and [#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | Added the ability to filter and search the journal table. |
 |[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Patch | Cache the velocity to restore in the reflectometry server instead of reading it each time. |
+| [#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146) | Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
 
 ### Performance
 
