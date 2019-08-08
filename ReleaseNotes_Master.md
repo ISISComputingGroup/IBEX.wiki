@@ -30,7 +30,7 @@ Changes made for a particular instrument
 |[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Reflectometry | Stop synchronising some axes (Piezo motor speeds) |
 |[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | Reflectometry | initialise parameter setpoints on IOC startup |
 |[#4549](https://github.com/ISISComputingGroup/IBEX/issues/4549)| Minor | Oxford Instruments Mercury Heliox | Adds refrigerant regeneration logic |
-
+| [#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295) | Minor | Reflectometry | Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI. |
 
 ###  IBEX Client
 
