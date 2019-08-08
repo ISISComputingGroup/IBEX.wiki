@@ -43,6 +43,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#2442](https://github.com/ISISComputingGroup/IBEX/issues/2442) | Minor | INSTETC loads custom_records.db in the configurations directory for defining instrument-specific records |
 | [#4541](https://github.com/ISISComputingGroup/IBEX/issues/4541) | Minor | Reflectometry: backlash is now taken into account when calculating move duration |
 | [#4604](https://github.com/ISISComputingGroup/IBEX/issues/4604) | Minor | IBEX Utils: Allow alternative install source prefix |
+| [#4624](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | IBEX GUI: Improvements to setting IOC macros |
 
 Change Types: 
 
