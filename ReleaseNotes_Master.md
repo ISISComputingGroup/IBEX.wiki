@@ -4,12 +4,6 @@ Changes merged into master but not in an official release yet.
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-| Polaris | [#4079](https://github.com/ISISComputingGroup/IBEX/issues/4079)| Patch | Move configurations to Mk3 Chopper |
-| Nimrod | [#4112](https://github.com/ISISComputingGroup/IBEX/issues/4112)| Minor | Added support for NIMROD jaws manager |
-| Imat | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper. |
-| Emma | [#3751](https://github.com/ISISComputingGroup/IBEX/issues/3751)| Minor | Fermi Chopper Lift OPI: lift movement disabled when chopper levitation complete. |
-| Muon front end | [#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160) | Patch | Muon Separator: Prevent stability always reading 5s |
-| Muon front end | [#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333) | Minor | IBEX GUI: MUONFE updated overview OPI |
 
 # Devices
 
@@ -17,48 +11,16 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Device |
 | ------ | ------|
-|[#3484](https://github.com/ISISComputingGroup/IBEX/issues/3484)| TPG36X pressure readout |
-|[#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720)| Danfysik model 8500 power supply |
-| [#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739) |Oxford Instruments Mercury Heliox He3 Fridge |
-|[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Aladdin 1000 Syringe Pump |
-|[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Keyence LK-G positioning sensor |
-|[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Coherent OBIS Laser controller |
-|[#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786) | Watson-Marlow 323 Peristaltic pump |
-|[#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784) | TTI355 power supply |
 
 ### Modified devices
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
-|[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | Danfysik (calibrated) | Various small bug fixes for calibrated Danfysiks |
-|[#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365)| Patch | DAE | Fix deadlock when ending a run. |
-|[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | Oxford Instruments ITC503 | Corrected voltage setpoint to heater percentage setpoint. |
-|[#4426](https://github.com/ISISComputingGroup/IBEX/issues/4426)| Patch | Oxford Instruments IPS | Added warning message to OPI if running in non-persistent mode. |
-| [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Eurotherm | Fix potential issues possibly leading to an accidental ramp. |
-| [#3964](https://github.com/ISISComputingGroup/IBEX/issues/3964) | Minor | Eurotherm | OPI redesign to clarify ramp & temperature set-points |
-| [#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881) | Minor | Knauer 1050 | Can now pump for a set time/volume or continuously |
-| [#3991](https://github.com/ISISComputingGroup/IBEX/issues/3991) | Minor | Beckhoff motors | Added integration tests for beckhoff motion controllers. |
-|[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO | Explicitly specify calculation method for pump duration/volume in timed mode |
-
 
 ### Reflectometry server
 
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
-| [#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306) | Minor | Theta readback works when there is a detector offset |
-| [#4541](https://github.com/ISISComputingGroup/IBEX/issues/4541) | Minor | Backlash is now taken into account when calculating move duration |
-| [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometry server to IBEX |
-| [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | beamline now configures using a python script in root config directory |
-| [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | server appears to start and stop, with parameters that are interesting and archived |
-| [#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295) | Minor | Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI. |
-|[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Revert motor velocities after move to original values. |
-|[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Do not move parameters not in mode |
-|[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Stop synchronising some axes (Piezo motor speeds) |
-|[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | initialise parameter setpoints on IOC startup |
-| [#3890](https://github.com/ISISComputingGroup/IBEX/issues/3890) | Minor | Disable mode added to unlink components |
-| [#3889](https://github.com/ISISComputingGroup/IBEX/issues/3889) | Minor | Place components in and out of the beam in the reflectometry server |
-|[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
-|[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Patch | Cache the velocity to restore in the reflectometry server instead of reading it each time. |
 
 #  IBEX Client
 
@@ -66,51 +28,22 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#3708](https://github.com/ISISComputingGroup/IBEX/issues/3708)| Minor | IBEX GUI: Component IOCs now listed as "in config" in start/stop IOC dialog. |
-|[#3778](https://github.com/ISISComputingGroup/IBEX/issues/3778)| Patch | IBEX GUI: Fixed bug where block tool-tips incorrectly displayed "disconnected". |
-|[#4414](https://github.com/ISISComputingGroup/IBEX/issues/4414)| Minor | IBEX GUI: Added ability to view configs and components without edit access. |
-|[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
-|[#4345](https://github.com/ISISComputingGroup/IBEX/issues/4345)| Minor | Macros in device screens are now editable in the table. |
-| [#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202) | Minor | Warning given if an action would result in duplicate IOCs in a configuration. |
-| [#4605](https://github.com/ISISComputingGroup/IBEX/issues/4605) | Minor | Switching to a new configuration upon saving it for the first time now works correctly |
+
 
 ### Other
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
-|[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
-|[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
-|[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialogue to display help information and resized About dialogue to fit Java Path. |
-|[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
-|[#4252](https://github.com/ISISComputingGroup/IBEX/issues/4252)| Patch | Reflectometry OPI: Setpoint changes on the Jaws IOC do not propagate up to reflectometry parameters. |
-|[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened, blocks can be added to existing axes in right click menu. |
-|[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
-|[#2704](https://github.com/ISISComputingGroup/IBEX/issues/2704) and [#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | Added the ability to filter and search the journal table. |
-| [#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146) | Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
-| [#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172) | Minor | Add heartbeat to remaining XYGraphs  |
 
 # genie_python
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-|[#3895](https://github.com/ISISComputingGroup/IBEX/issues/3895)| Minor | Added `waitfor_pv` command in `genie_python.advanced` module |
-|[#4391](https://github.com/ISISComputingGroup/IBEX/issues/4391)| Patch | Fixed broken autocomplete for load_script method. |
-| [#3960](https://github.com/ISISComputingGroup/IBEX/issues/3960) | Minor | `cset`/`cget` issue a warning if block is in alarm |
-| [#3688](https://github.com/ISISComputingGroup/IBEX/issues/3688) | Minor | `change_tables` now confirms files exist and have all written correctly, new get_<file_type>_table methods for detector/spectra/wiring |
-|[#4308](https://github.com/ISISComputingGroup/IBEX/issues/4308)| Minor | Matplotlib: Old plots are closed when over the limit. |
 
 # Other
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-|[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice quickly now actually stops it rather than restarting |
-|[#4402](https://github.com/ISISComputingGroup/IBEX/issues/4402)| Minor | Fixed RB number populator pushing to database|
-|[#4435](https://github.com/ISISComputingGroup/IBEX/issues/4435)| Minor | Add serial port test tool |
-| [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
-| [#2788](https://github.com/ISISComputingGroup/IBEX/issues/2788) | Patch | Fixed logging IOC messages to have correct time |
-| [#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347) | Patch | Only forward neutron data to kafka on real instruments |
-| [#4408](https://github.com/ISISComputingGroup/IBEX/issues/4408) | Minor | Experiment database populator: reduced calls to BusApps. |
 
 Change Types: 
 
