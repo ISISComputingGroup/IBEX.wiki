@@ -21,7 +21,7 @@ Changes merged into master but not in an official release yet.
 |[#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720)| Danfysik model 8500 power supply |
 | [#3739](https://github.com/ISISComputingGroup/IBEX/issues/3739) |Oxford Instruments Mercury Heliox He3 Fridge |
 |[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Aladdin 1000 Syringe Pump |
-|[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Keyence LK-G |
+|[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Keyence LK-G positioning sensor |
 |[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Coherent OBIS Laser controller |
 | [#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786) | Watson-Marlow 323 Peristaltic pump |
 | [#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784) | TTI355 power supply |
@@ -32,13 +32,13 @@ Changes merged into master but not in an official release yet.
 | ------ | --- |------| ------------- |
 |[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | Danfysik (calibrated) | Various small bug fixes for calibrated Danfysiks |
 |[#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365)| Patch | DAE | Fix deadlock when ending a run. |
-|[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | Oxford Instruments ITC503 | Minor edits to the OPI/IOC, corrected voltage setpoint to heater percentage setpoint. |
+|[#4033](https://github.com/ISISComputingGroup/IBEX/issues/4033)| Patch | Oxford Instruments ITC503 | Corrected voltage setpoint to heater percentage setpoint. |
 |[#4426](https://github.com/ISISComputingGroup/IBEX/issues/4426)| Patch | Oxford Instruments IPS | Added warning message to OPI if running in non-persistent mode. |
 | [#3134](https://github.com/ISISComputingGroup/IBEX/issues/3134) | Minor | Eurotherm | Fix potential issues possibly leading to an accidental ramp. |
 | [#3964](https://github.com/ISISComputingGroup/IBEX/issues/3964) | Minor | Eurotherm | OPI redesign to clarify ramp & temperature set-points |
-| [#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881) | Minor | Knauer 1050 | can now pump for a set time/volume or continuously |
-| [#4004](https://github.com/ISISComputingGroup/IBEX/issues/4004) | Minor | Knauer 1050 | updated OPI |
+| [#3881](https://github.com/ISISComputingGroup/IBEX/issues/3881) | Minor | Knauer 1050 | Can now pump for a set time/volume or continuously |
 | [#3991](https://github.com/ISISComputingGroup/IBEX/issues/3991) | Minor | Beckhoff motors | Added integration tests for beckhoff motion controllers. |
+|[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO | Explicitly specify calculation method for pump duration/volume in timed mode |
 
 
 ### Reflectometry server
@@ -58,11 +58,10 @@ Changes merged into master but not in an official release yet.
 | [#3890](https://github.com/ISISComputingGroup/IBEX/issues/3890) | Minor | Disable mode added to unlink components |
 | [#3889](https://github.com/ISISComputingGroup/IBEX/issues/3889) | Minor | Place components in and out of the beam in the reflectometry server |
 
-###  IBEX Client
+#  IBEX Client
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#4029](https://github.com/ISISComputingGroup/IBEX/issues/4029)| Minor | JASCO: explicitly specify calculation method for pump duration/volume in timed mode |
 |[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
 |[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
 |[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
