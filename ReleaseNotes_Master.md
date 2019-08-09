@@ -23,8 +23,8 @@ Changes merged into master but not in an official release yet.
 |[#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)| Aladdin 1000 Syringe Pump |
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Keyence LK-G positioning sensor |
 |[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Coherent OBIS Laser controller |
-| [#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786) | Watson-Marlow 323 Peristaltic pump |
-| [#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784) | TTI355 power supply |
+|[#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786) | Watson-Marlow 323 Peristaltic pump |
+|[#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784) | TTI355 power supply |
 
 ### Modified devices
 
