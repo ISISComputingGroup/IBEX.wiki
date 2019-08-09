@@ -1,5 +1,3 @@
-Changes merged into master but not in an official release yet.
-
 # Instrument Specific Changes
 
 | Instrument| Ticket | Type  | Change |
