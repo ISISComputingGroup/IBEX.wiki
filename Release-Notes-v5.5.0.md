@@ -143,7 +143,7 @@ what | version | where | last updated/checked
 | `git` | 2.19.1-64 | system | -
 | `MySQL` | 8.0.15.0 | system | 2019-03-18
 | `MySQL connector/j` | 5.1.46 | EPICS\ISIS\IocLogServer | 2018-06-01
-| `Java JRE` | 1.8.0 update 171 | system | 2018-06-01
+| `Java (OpenJDK) JRE` | 1.8 update 212 | system | 2019-08-09
 | `ActiveMQ` | 5.15.7 | server | 2019-03-18
 | `joda-time` | 2.10 | server | 2018-06-01
 | `commons-codec`  | 1.11  | server | 2018-06-01
