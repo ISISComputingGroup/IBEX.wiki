@@ -97,6 +97,7 @@ A | [EMMA](EMMA-Instrument-Details) <br/> (full instrument installed. Not done u
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V5.5.0  | 09-08-2019 | [v5.5.0](https://github.com/ISISComputingGroup/EPICS/tree/Release_5.5.0) | [v5.5.0](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_5.5.0) | [v5.5.0](https://github.com/ISISComputingGroup/genie_python/tree/Release_5.5.0) | [Release Notes v5.5.0](Release-Notes-v5.5.0) | 
 | V5.4.0  | 10-05-2019 | [v5.4.0](https://github.com/ISISComputingGroup/EPICS/tree/v5.4.0) | [v5.4.0](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.4.0) | [v5.4.0](https://github.com/ISISComputingGroup/genie_python/tree/v5.4.0) | [Release Notes v5.4.0](Release-Notes-v5.4.0) | 
 | V5.3.0  | 12-04-2019 | [v5.3.0](https://github.com/ISISComputingGroup/EPICS/tree/v5.3.0) | [v5.3.0](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.3.0) | [v5.3.0](https://github.com/ISISComputingGroup/genie_python/tree/v5.3.0) | [Release Notes v5.3.0](Release-Notes-v5.3.0) | 
 | V5.2.0  | 29-01-2019 | [`c1518a2`](https://github.com/ISISComputingGroup/EPICS/tree/v5.2.0) | [`8edfc63`](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_5.2.0) | [`5de4d52`](https://github.com/ISISComputingGroup/genie_python/tree/v5.2.0) | [Release Notes v5.2.0](Release-Notes-v5.2.0) | 
