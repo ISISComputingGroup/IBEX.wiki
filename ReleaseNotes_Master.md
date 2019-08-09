@@ -1,6 +1,6 @@
 Changes merged into master but not in an official release yet.
 
-## Instrument Specific Changes
+# Instrument Specific Changes
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
@@ -11,7 +11,7 @@ Changes merged into master but not in an official release yet.
 | Muon front end | [#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160) | Patch | Muon Separator: Prevent stability always reading 5s |
 | Muon front end | [#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333) | Minor | IBEX GUI: MUONFE updated overview OPI |
 
-## Devices
+# Devices
 
 ### Newly supported devices
 
@@ -57,64 +57,59 @@ Changes merged into master but not in an official release yet.
 |[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | initialise parameter setpoints on IOC startup |
 | [#3890](https://github.com/ISISComputingGroup/IBEX/issues/3890) | Minor | Disable mode added to unlink components |
 | [#3889](https://github.com/ISISComputingGroup/IBEX/issues/3889) | Minor | Place components in and out of the beam in the reflectometry server |
+|[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
+|[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Patch | Cache the velocity to restore in the reflectometry server instead of reading it each time. |
 
 #  IBEX Client
 
+### Configurations
+
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
-|[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
-|[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
-|[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
-|[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialogue to display help information and resized About dialogue to fit Java Path. |
-|[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Reflectometry IBEX GUI: Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
-|[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
 |[#3708](https://github.com/ISISComputingGroup/IBEX/issues/3708)| Minor | IBEX GUI: Component IOCs now listed as "in config" in start/stop IOC dialog. |
-|[#4252](https://github.com/ISISComputingGroup/IBEX/issues/4252)| Patch | Reflectometry OPI: Setpoint changes on the Jaws IOC do not propagate up to reflectometry parameters. |
 |[#3778](https://github.com/ISISComputingGroup/IBEX/issues/3778)| Patch | IBEX GUI: Fixed bug where block tool-tips incorrectly displayed "disconnected". |
 |[#4414](https://github.com/ISISComputingGroup/IBEX/issues/4414)| Minor | IBEX GUI: Added ability to view configs and components without edit access. |
-|[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened, blocks can be added to existing axes in right click menu. |
+|[#4346](https://github.com/ISISComputingGroup/IBEX/issues/4346)| Minor | OPI macros now have defaults defined. |
 |[#4345](https://github.com/ISISComputingGroup/IBEX/issues/4345)| Minor | Macros in device screens are now editable in the table. |
-|[#4308](https://github.com/ISISComputingGroup/IBEX/issues/4308)| Minor | Matplotlib: Old plots are closed when over the limit. |
-|[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
-|[#2704](https://github.com/ISISComputingGroup/IBEX/issues/2704) and [#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | Added the ability to filter and search the journal table. |
-|[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Patch | Cache the velocity to restore in the reflectometry server instead of reading it each time. |
-| [#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146) | Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
-| [#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172) | Minor | Add heartbeat to remaining XYGraphs  |
 | [#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202) | Minor | Warning given if an action would result in duplicate IOCs in a configuration. |
 | [#4605](https://github.com/ISISComputingGroup/IBEX/issues/4605) | Minor | Switching to a new configuration upon saving it for the first time now works correctly |
-
-### Performance
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-
-### genie_python
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-|[#3895](https://github.com/ISISComputingGroup/IBEX/issues/3895)| Minor | Added `waitfor_pv` command in genie_python.advanced module |
-|[#4391](https://github.com/ISISComputingGroup/IBEX/issues/4391)| Patch | Fixed broken autocomplete for load_script method. |
-| [#3960](https://github.com/ISISComputingGroup/IBEX/issues/3960) | Minor | Genie Python: CSET/CGET issue a warning if block is in alarm |
-| [#3688](https://github.com/ISISComputingGroup/IBEX/issues/3688) | Minor | Genie Python: change_tables now confirms files exist and have all written correctly, new get_<file_type>_table methods for detector/spectra/wiring |
-
-### Development & Deployment process
-
-| Ticket | Type  | Change |
-| ------ | ------| ------------- |
-|[#4041](https://github.com/ISISComputingGroup/IBEX/issues/4041)| Patch | IOC generator does not write over existing git repositories |
 
 ### Other
 
 | Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+|[#4406](https://github.com/ISISComputingGroup/IBEX/issues/4406)| Patch | Correct time zone used by log plotter in GUI. |
+|[#3416](https://github.com/ISISComputingGroup/IBEX/issues/3416)| Minor | Made two home buttons into one in motor OPI. |
+|[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
+|[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialogue to display help information and resized About dialogue to fit Java Path. |
+|[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
+|[#4252](https://github.com/ISISComputingGroup/IBEX/issues/4252)| Patch | Reflectometry OPI: Setpoint changes on the Jaws IOC do not propagate up to reflectometry parameters. |
+|[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened, blocks can be added to existing axes in right click menu. |
+|[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
+|[#2704](https://github.com/ISISComputingGroup/IBEX/issues/2704) and [#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | Added the ability to filter and search the journal table. |
+| [#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146) | Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
+| [#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172) | Minor | Add heartbeat to remaining XYGraphs  |
+
+# genie_python
+
+| Ticket | Type  | Change |
 | ------ | ------| ------------- |
-|[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice now actually stops it rather than restart |
-|[#4229](https://github.com/ISISComputingGroup/IBEX/issues/4229)| Minor | Update SNL to version 2.2 |
+|[#3895](https://github.com/ISISComputingGroup/IBEX/issues/3895)| Minor | Added `waitfor_pv` command in `genie_python.advanced` module |
+|[#4391](https://github.com/ISISComputingGroup/IBEX/issues/4391)| Patch | Fixed broken autocomplete for load_script method. |
+| [#3960](https://github.com/ISISComputingGroup/IBEX/issues/3960) | Minor | `cset`/`cget` issue a warning if block is in alarm |
+| [#3688](https://github.com/ISISComputingGroup/IBEX/issues/3688) | Minor | `change_tables` now confirms files exist and have all written correctly, new get_<file_type>_table methods for detector/spectra/wiring |
+|[#4308](https://github.com/ISISComputingGroup/IBEX/issues/4308)| Minor | Matplotlib: Old plots are closed when over the limit. |
+
+# Other
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+|[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice quickly now actually stops it rather than restarting |
 |[#4402](https://github.com/ISISComputingGroup/IBEX/issues/4402)| Minor | Fixed RB number populator pushing to database|
 |[#4435](https://github.com/ISISComputingGroup/IBEX/issues/4435)| Minor | Add serial port test tool |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#2788](https://github.com/ISISComputingGroup/IBEX/issues/2788) | Patch | Fixed logging IOC messages to have correct time |
-| [#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347) | Patch | Only forward data to kafka on real instruments |
+| [#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347) | Patch | Only forward neutron data to kafka on real instruments |
 | [#4408](https://github.com/ISISComputingGroup/IBEX/issues/4408) | Minor | Experiment database populator: reduced calls to BusApps. |
 
 Change Types: 
@@ -165,11 +160,12 @@ This list can be generated by running `python -m pip freeze`.
 
 ```
 argh==0.26.2
+backport-ipaddress==0.1
 backports-abc==0.5
 backports.functools-lru-cache==1.5
 backports.shutil-get-terminal-size==1.0.0
 CaChannel==3.0.4
-certifi==2019.3.9
+certifi==2019.6.16
 chardet==3.0.4
 colorama==0.4.1
 contextlib2==0.5.5
@@ -189,11 +185,11 @@ ipython==5.8.0
 ipython-genutils==0.2.0
 Jinja2==2.10.1
 json-rpc==1.12.1
-kafka==1.3.5
+kafka-python==1.4.6
 kiwisolver==1.1.0
 ldap3==2.6
 lewis==1.2.0
-lxml==4.3.3
+lxml==4.3.4
 MarkupSafe==1.1.1
 matplotlib==2.2.3
 mock==3.0.5
@@ -211,14 +207,14 @@ pickleshare==0.7.5
 Pillow==6.0.0
 ply==3.11
 prompt-toolkit==1.0.16
-protobuf==3.7.1
-psutil==5.6.2
+protobuf==3.8.0
+psutil==5.6.3
 py4j==0.10.8.1
 pyasn1==0.4.5
-pyepics==3.3.3
+pyepics==3.4.0
 pyfits==3.5
 pygame==1.9.6
-Pygments==2.4.0
+Pygments==2.4.2
 PyHamcrest==1.9.0
 PyOpenGL==3.1.0
 pyparsing==2.4.0
@@ -229,12 +225,12 @@ python-dateutil==2.8.0
 python-redmine==2.2.1
 pytz==2019.1
 pywin32==218
-PyYAML==5.1
+PyYAML==5.1.1
 pyzmq==18.0.1
-reportlab==3.5.21
+reportlab==3.5.23
 requests==2.20.1
 rsa==4.0
-rst2pdf==0.94
+rst2pdf==0.94.1
 scandir==1.10.0
 scanf==1.5.2
 scipy==1.2.1
@@ -247,7 +243,7 @@ smmap2==2.0.5
 stomp.py==4.1.21
 tornado==5.1.1
 traitlets==4.3.2
-Unidecode==1.0.23
+Unidecode==1.1.1
 unittest-xml-reporting==2.5.1
 urllib3==1.24.3
 watchdog==0.9.0
