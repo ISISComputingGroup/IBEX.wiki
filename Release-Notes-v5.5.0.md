@@ -22,7 +22,7 @@
 |[#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)| Keyence LK-G positioning sensor |
 |[#4038](https://github.com/ISISComputingGroup/IBEX/issues/4038)| Coherent OBIS Laser controller |
 | [#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786) | Watson-Marlow 323 Peristaltic pump |
-| [#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784) | TTI355 power supply |
+| [#3784](https://github.com/ISISComputingGroup/IBEX/issues/3784) | Thurlby TTI355 power supply |
 
 ### Modified devices
 
