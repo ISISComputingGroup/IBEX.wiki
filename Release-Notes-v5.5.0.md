@@ -41,22 +41,22 @@
 
 ### Reflectometry server
 
-| Ticket | Type | Change |
-| ------ | --- | ------------- |
-| [#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306) | Minor | Theta readback works when there is a detector offset |
-| [#4541](https://github.com/ISISComputingGroup/IBEX/issues/4541) | Minor | Backlash is now taken into account when calculating move duration |
-| [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Minor | Add reflectometry server to IBEX |
-| [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | Major | beamline now configures using a python script in root config directory |
-| [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | Minor | server appears to start and stop, with parameters that are interesting and archived |
-| [#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295) | Minor | Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI. |
-|[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Minor | Revert motor velocities after move to original values. |
-|[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Minor | Do not move parameters not in mode |
-|[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Minor | Stop synchronising some axes (Piezo motor speeds) |
-|[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| Minor | initialise parameter setpoints on IOC startup |
-| [#3890](https://github.com/ISISComputingGroup/IBEX/issues/3890) | Minor | Disable mode added to unlink components |
-| [#3889](https://github.com/ISISComputingGroup/IBEX/issues/3889) | Minor | Place components in and out of the beam in the reflectometry server |
-|[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Minor | Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
-|[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Patch | Cache the velocity to restore in the reflectometry server instead of reading it each time. |
+| Ticket | Change |
+| ------ | ------------- |
+| [#4306](https://github.com/ISISComputingGroup/IBEX/issues/4306) | Theta readback works when there is a detector offset |
+| [#4541](https://github.com/ISISComputingGroup/IBEX/issues/4541) | Backlash is now taken into account when calculating move duration |
+| [#3533](https://github.com/ISISComputingGroup/IBEX/issues/3533) | Add reflectometry server to IBEX |
+| [#3466](https://github.com/ISISComputingGroup/IBEX/issues/3466) | beamline now configures using a python script in root config directory |
+| [#3586](https://github.com/ISISComputingGroup/IBEX/issues/3586) | server appears to start and stop, with parameters that are interesting and archived |
+| [#4295](https://github.com/ISISComputingGroup/IBEX/issues/4295) | Parameters now have `CHANGING` to indicate their changing status and `RBV:AT_SP` to confirm if a set point target has been reached within tolerance. Support for a visual representation of this has been added to the GUI. |
+|[#4045](https://github.com/ISISComputingGroup/IBEX/issues/4045)| Revert motor velocities after move to original values. |
+|[#4394](https://github.com/ISISComputingGroup/IBEX/issues/4394)| Do not move parameters not in mode |
+|[#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310)| Stop synchronising some axes (Piezo motor speeds) |
+|[#3542](https://github.com/ISISComputingGroup/IBEX/issues/3542)| initialise parameter setpoints on IOC startup |
+| [#3890](https://github.com/ISISComputingGroup/IBEX/issues/3890) | Disable mode added to unlink components |
+| [#3889](https://github.com/ISISComputingGroup/IBEX/issues/3889) | Place components in and out of the beam in the reflectometry server |
+|[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
+|[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Cache the velocity to restore in the reflectometry server instead of reading it each time. |
 
 #  IBEX Client
 
