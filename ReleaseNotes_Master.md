@@ -34,6 +34,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#4140](https://github.com/ISISComputingGroup/IBEX/issues/4140) | Minor | Adding `@block_name@` to a title will autofill the block value. See https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Add-blocks-to-run-title |
 
 # genie_python
 
