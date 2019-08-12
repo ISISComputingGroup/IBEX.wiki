@@ -28,7 +28,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-
+| [#3359](https://github.com/ISISComputingGroup/IBEX/issues/3359) | Minor | Scripts in the script server queue can be dragged and dropped |
 
 ### Other
 
