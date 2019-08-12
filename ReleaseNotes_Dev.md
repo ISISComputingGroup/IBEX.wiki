@@ -17,7 +17,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#2442](https://github.com/ISISComputingGroup/IBEX/issues/2442) | Minor | INSTETC loads custom_records.db in the configurations directory for defining instrument-specific records |
 | [#4624](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | IBEX GUI: Improvements to setting IOC macros |
 | [#4619](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | IBEX GUI: Added coloured border around PVs in the synoptic to indicate alarms |
-| [#3359](https://github.com/ISISComputingGroup/IBEX/issues/3359) | Minor | IBEX GUI: Scripts in the script server queue can be dragged and dropped |
 | [#4190](https://github.com/ISISComputingGroup/IBEX/issues/4190) | Minor | Reflectometry: beamline message PV changed from string to char array, increasing max message length |
 | [#4056](https://github.com/ISISComputingGroup/IBEX/issues/4056) | Minor | Nimrod gas panel: add support for MKS PR4000B controller |
 | [#4239](https://github.com/ISISComputingGroup/IBEX/issues/4239) | Patch | IBEX GUI: fix increasing memory usage when repeatedly editing configurations |
