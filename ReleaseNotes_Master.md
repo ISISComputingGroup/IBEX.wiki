@@ -31,7 +31,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#3359](https://github.com/ISISComputingGroup/IBEX/issues/3359) | Minor | Scripts in the script server queue can be dragged and dropped |
-| [#4335](https://github.com/ISISComputingGroup/IBEX/issues/4335) | Minor | IBEX GUI: Added a button to collapse and expand the perspective switcher sidebar to make more space |
+| [#4335](https://github.com/ISISComputingGroup/IBEX/issues/4335) | Minor | Added a button to collapse and expand the perspective switcher sidebar to make more space |
 
 ### Other
 
