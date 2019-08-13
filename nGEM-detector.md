@@ -10,4 +10,4 @@ Normally there will be two shortcuts on the desktop to start these. If it has mo
 
 After a run is ended data is copied to `C:\Users\det_mgr\nGEM_data` on the laptop into a directory with the instrument run number added. 
 
-The port exposed by the vendor ngem server application started by detector group shouldnot change, but if you need to it is specified within the NGEMIP ioc macro. The hostname should remain as localhost.
+The port exposed by the vendor ngem server application started by detector group should not change, but if you need to it is specified within the NGEMIP ioc macro. The hostname should remain as localhost.
