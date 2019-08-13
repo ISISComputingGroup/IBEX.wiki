@@ -17,6 +17,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
+| [#4533](https://github.com/ISISComputingGroup/IBEX/issues/4533) | Minor | Jaws | Split jaws so that they could be run across motors |
 
 ### Reflectometry server
 
