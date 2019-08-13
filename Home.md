@@ -72,7 +72,7 @@ A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0
 A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) | Hotfix for [4380](https://github.com/ISISComputingGroup/IBEX/issues/4380) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) |
 **TEST** |||
 . | DEMO                     | [5.5.0](Release-Notes-v5.5.0) | |
-. | SCIDEMO                  | [5.4.0](Release-Notes-v5.4.0) | |
+. | SCIDEMO                  | [5.5.0](Release-Notes-v5.5.0) | |
 . | NDXTEST1                 | [5.4.0](Release-Notes-v5.4.0) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
