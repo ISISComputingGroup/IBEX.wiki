@@ -20,7 +20,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4190](https://github.com/ISISComputingGroup/IBEX/issues/4190) | Minor | Reflectometry: beamline message PV changed from string to char array, increasing max message length |
 | [#4239](https://github.com/ISISComputingGroup/IBEX/issues/4239) | Patch | IBEX GUI: fix increasing memory usage when repeatedly editing configurations |
 | [#4636](https://github.com/ISISComputingGroup/IBEX/issues/4636) | Patch | Twincat IOC now has standard prefixes for PVs |
-| [#4335](https://github.com/ISISComputingGroup/IBEX/issues/4335) | Minor | IBEX GUI: Added a button to collapse and expand the perspective switcher sidebar to make more space |
 
 Change Types: 
 
