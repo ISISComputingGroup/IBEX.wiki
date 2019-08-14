@@ -4,7 +4,7 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Summer Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 After cycle | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISISComputingGroup/IBEX/issues/3210) | Alistair |
-16/08/2019 | ALL | Deploy IBEX 5.5 Release | [#4423](https://github.com/ISISComputingGroup/IBEX/issues/4423) | |
+16/08/2019 | ALL | Deploy IBEX Release 5.5.0 | [#4423](https://github.com/ISISComputingGroup/IBEX/issues/4423) | |
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | |
 12-16 Aug | TS2 | Chilled water off, power down as much equipment as possible in A/C rooms | |  |
 
