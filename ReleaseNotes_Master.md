@@ -23,6 +23,8 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
+| [#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310) | Minor | Reflectometry: Add option for non-synchronized motor axes |
+
 
 #  IBEX Client
 
