@@ -90,7 +90,7 @@
 | [#4202](https://github.com/ISISComputingGroup/IBEX/issues/4202) | Minor | Warning given if an action would result in duplicate IOCs in a configuration. |
 | [#4605](https://github.com/ISISComputingGroup/IBEX/issues/4605) | Minor | Switching to a new configuration upon saving it for the first time now works correctly |
 
-### Other
+### Other client changes
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
