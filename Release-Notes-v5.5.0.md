@@ -24,7 +24,7 @@
 | Imat | [#4111](https://github.com/ISISComputingGroup/IBEX/issues/4111)| Patch | Correct OPI for T0 chopper. |
 | Emma | [#3751](https://github.com/ISISComputingGroup/IBEX/issues/3751)| Minor | Fermi Chopper Lift OPI: lift movement disabled when chopper levitation complete. |
 | Muon front end | [#4160](https://github.com/ISISComputingGroup/IBEX/issues/4160) | Patch | Muon Separator: Prevent stability always reading 5s |
-| Muon front end | [#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333) | Minor | Updated overview OPI |
+| Muon front end | [#4333](https://github.com/ISISComputingGroup/IBEX/issues/4333) | Minor | Updated overview OPI for new power supplies |
 
 # Devices
 
