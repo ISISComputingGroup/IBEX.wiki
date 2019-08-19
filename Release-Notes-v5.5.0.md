@@ -74,6 +74,7 @@
 | [#3889](https://github.com/ISISComputingGroup/IBEX/issues/3889) | Place components in and out of the beam in the reflectometry server |
 |[#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)| Parameters now displayed in the same order as specified in the config, parameters in mode have an M marker displayed. |
 |[#4603](https://github.com/ISISComputingGroup/IBEX/issues/4603)| Cache the velocity to restore in the reflectometry server instead of reading it each time. |
+|[#4252](https://github.com/ISISComputingGroup/IBEX/issues/4252)| Setpoint changes on the Jaws IOC do not propagate up to reflectometry parameters. |
 
 #  IBEX Client
 
@@ -98,9 +99,7 @@
 |[#3511](https://github.com/ISISComputingGroup/IBEX/issues/3511)| Minor | Fixed bug with disabled more details button in motor OPI. |
 |[#4138](https://github.com/ISISComputingGroup/IBEX/issues/4138)| Minor | IBEX GUI: Made dialogue to display help information and resized About dialogue to fit Java Path. |
 |[#4297](https://github.com/ISISComputingGroup/IBEX/issues/4297)| Minor | IBEX GUI: Add TS1 TS2 Beam currents to graph view|
-|[#4252](https://github.com/ISISComputingGroup/IBEX/issues/4252)| Patch | Reflectometry OPI: Setpoint changes on the Jaws IOC do not propagate up to reflectometry parameters. |
-|[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened, blocks can be added to existing axes in right click menu. |
-|[#4164](https://github.com/ISISComputingGroup/IBEX/issues/4164)| Minor | Add IBEX script generator build framework |
+|[#3585](https://github.com/ISISComputingGroup/IBEX/issues/3585)| Minor | IBEX GUI: Graphs now auto-scale once when opened and then do not autoscale again. Blocks can be plotted on existing axes in right click menu. |
 |[#2704](https://github.com/ISISComputingGroup/IBEX/issues/2704) and [#2705](https://github.com/ISISComputingGroup/IBEX/issues/2705)| Minor | Added the ability to filter and search the journal table. |
 | [#4146](https://github.com/ISISComputingGroup/IBEX/issues/4146) | Patch | Python scripting in GUI: limit output in scripting console to prevent excessive memory use. |
 | [#3172](https://github.com/ISISComputingGroup/IBEX/issues/3172) | Minor | Add heartbeat to remaining XYGraphs  |
@@ -122,6 +121,7 @@
 |[#4116](https://github.com/ISISComputingGroup/IBEX/issues/4116)| Patch | Asking an IOC to stop twice quickly now actually stops it rather than restarting |
 |[#4402](https://github.com/ISISComputingGroup/IBEX/issues/4402)| Minor | Fixed RB number populator pushing to database|
 |[#4435](https://github.com/ISISComputingGroup/IBEX/issues/4435)| Minor | Add serial port test tool |
+|[#4435](https://github.com/ISISComputingGroup/IBEX/issues/4435)| Minor | Fix an infrequent issue with MOXA ports becoming "stuck" causing devices to no longer communicate. |
 | [#2669](https://github.com/ISISComputingGroup/IBEX/issues/2669) | Major | Centralised the way data is pushed to the instrument experiment users database. |
 | [#2788](https://github.com/ISISComputingGroup/IBEX/issues/2788) | Patch | Fixed logging IOC messages to have correct time |
 | [#4347](https://github.com/ISISComputingGroup/IBEX/issues/4347) | Patch | Only forward neutron data to kafka on real instruments |
