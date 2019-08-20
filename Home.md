@@ -53,10 +53,10 @@ A | [IMAT](IMAT-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4
 A | [IRIS](IRIS-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 | 
 A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)<br/> reinstalled journal parser |
-A | [LOQ](LOQ-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | [#3720](https://github.com/ISISComputingGroup/IBEX/issues/3720) <br/> [#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355) Danfysik 8500 protocol  <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)|
+A | [LOQ](LOQ-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.5.0](Release-Notes-v5.5.0) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0)  | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 <br/> [#4365](https://github.com/ISISComputingGroup/IBEX/issues/4365) |
-A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | |
+A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4661](https://github.com/ISISComputingGroup/IBEX/issues/4661) |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  |
