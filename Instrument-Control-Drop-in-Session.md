@@ -34,7 +34,7 @@ Date | Time | Location | Host |
 16/07/2019 | 11:00 AM | R3, `2.10` | David |
 14/08/2019 | HH:MM PM | R80, `CRxx` | Thomas |
 18/09/2019 | 13:00    | R3, `CR11` | Alistair |
-16/10/2019 | HH:MM PM | R80, `CRxx` | Kathryn |
+17/10/2019 | 14:00 | R80, `CR17` | Kathryn |
 13/11/2019 | HH:MM PM | R3, `CRxx` | Chris |
 11/12/2019 | HH:MM PM | R80, `CRxx` | Dom |
 
