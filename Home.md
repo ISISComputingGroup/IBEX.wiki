@@ -70,6 +70,7 @@ A | [INES](Ines-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MARI](MARI-Instrument-Details)               | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 |
 A |[LET](LET-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) | Hotfix for [4380](https://github.com/ISISComputingGroup/IBEX/issues/4380) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) |
+A |[NIMROD](NIMROD-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | |
 **TEST** |||
 . | DEMO                     | [5.5.0](Release-Notes-v5.5.0) | |
 . | SCIDEMO                  | [5.5.0](Release-Notes-v5.5.0) | |
