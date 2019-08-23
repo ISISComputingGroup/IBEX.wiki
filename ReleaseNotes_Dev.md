@@ -19,7 +19,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4619](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | IBEX GUI: Added coloured border around PVs in the synoptic to indicate alarms |
 | [#4190](https://github.com/ISISComputingGroup/IBEX/issues/4190) | Minor | Reflectometry: beamline message PV changed from string to char array, increasing max message length |
 | [#4239](https://github.com/ISISComputingGroup/IBEX/issues/4239) | Patch | IBEX GUI: fix increasing memory usage when repeatedly editing configurations |
-| [#4636](https://github.com/ISISComputingGroup/IBEX/issues/4636) | Patch | Twincat IOC now has standard prefixes for PVs |
 | [#4647](https://github.com/ISISComputingGroup/IBEX/issues/4647) | Patch | IBEX GUI: Fixed bug with reordering blocks in groups |
 | [#4303](https://github.com/ISISComputingGroup/IBEX/issues/4303) | Minor | Added support for CRISP coarse jaws |
 
