@@ -43,14 +43,14 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)|
-A | [EMMA](EMMA-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)|
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)|
-A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [5.5.0](Release-Notes-v5.5.0) |  |
+A | [ALF](ALF-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | |
+A | [EMMA](EMMA-Instrument-Details)                 | [5.4.0](Release-Notes-v5.4.0) | |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [5.5.0](Release-Notes-v5.5.0) | |
+A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [5.5.0](Release-Notes-v5.5.0) | |
 A | [GEM](GEM-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | |
-A | [HRPD](HRPD-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) |  |
-A | [IMAT](IMAT-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) [#4511](https://github.com/ISISComputingGroup/IBEX/issues/4511) [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) |
-A | [IRIS](IRIS-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.5.0 | 
+A | [HRPD](HRPD-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | |
+A | [IMAT](IMAT-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | |
+A | [IRIS](IRIS-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | | 
 A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)<br/> reinstalled journal parser |
 A | [LOQ](LOQ-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | |
@@ -66,7 +66,7 @@ A | [SANDALS](SANDALS-Instrument-Details)             | [5.5.0](Release-Notes-v5
 A | [MAPS](MAPS-Instrument-Details)             | [5.5.0](Release-Notes-v5.5.0) | |
 A | [CRISP](Crisp-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Latest Reflectometry IOC & OPI (including [#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)) |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 |
-A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) |
+A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MARI](MARI-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A |[LET](LET-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | |
