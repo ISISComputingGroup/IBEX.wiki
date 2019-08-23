@@ -51,7 +51,7 @@ A | [GEM](GEM-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5
 A | [HRPD](HRPD-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) |  |
 A | [IMAT](IMAT-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) [#4511](https://github.com/ISISComputingGroup/IBEX/issues/4511) [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.5.0 | 
-A | IRIS_SETUP | [5.4.0](Release-Notes-v5.4.0) | |
+A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)<br/> reinstalled journal parser |
 A | [LOQ](LOQ-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.5.0](Release-Notes-v5.5.0) | |
