@@ -18,6 +18,8 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
 | [#4533](https://github.com/ISISComputingGroup/IBEX/issues/4533) | Minor | Jaws | Split jaws so that they could be run across motors |
+| [#4636](https://github.com/ISISComputingGroup/IBEX/issues/4636) | Patch | Twincat IOC | Now has standard prefixes for PVs |
+| [#4618](https://github.com/ISISComputingGroup/IBEX/issues/4618) | Patch | Attocube | Correctly reports connection errors |
 
 ### Reflectometry server
 
