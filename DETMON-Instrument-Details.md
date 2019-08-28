@@ -1,9 +1,9 @@
 ## Background & Timeline ##
-DETMON is a support system for use by the detector teams to monitor and view the status of the HV crates that are in use across ISIS.
+DETMON is a support system for use by the detector teams to monitor and view the status of the HV (High Voltage) crates that are in use across ISIS.
 A pilot system should be created before Cycle 2019-01, the final system does not at present have a dead line.
 
 ## Equipment ##
-The only equipment to consider for this system are CAEN crates, however, there are about 30+ of them to consider.
+The only equipment to consider for this system are CAEN crates (types of HV crate), however, there are about 30+ of them to consider.
 
 ## System Requirements ##
 ### Monitoring ###
