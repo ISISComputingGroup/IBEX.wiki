@@ -18,7 +18,7 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          | Tom, Kathryn |                      | [Link]()
+ENGIN-X/IMAT/HRPD          | Tom, Kathryn | 11 September 14:00 R3 2.09                      | [Link]()
 GEM/POLARIS/SANDALS/INES   | Kathryn, Dom         |                      | [Link]()
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   | David, John          |                      | [Link]()
