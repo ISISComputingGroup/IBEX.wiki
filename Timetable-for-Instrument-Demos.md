@@ -21,9 +21,9 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 ENGIN-X/IMAT/HRPD          |                       |                      | [Link]()
 GEM/POLARIS/SANDALS/INES   |                       |                      | [Link]()
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF            |                       |                      | [Link]()
+MAPS/MERLIN/ALF/MARI/LET   |                       |                      | [Link]()
 **Large Scale Structures** |                       |                      |
-LARMOR/ZOOM                |                       |                      | [Link]()
+LARMOR/ZOOM/LOQ            |                       |                      | [Link]()
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  |                       |                      | [Link]()
 **Other**                  |                       |                      |
