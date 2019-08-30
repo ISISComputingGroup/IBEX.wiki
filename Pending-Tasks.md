@@ -8,5 +8,5 @@ After cycle | VESUVIO | Update mode and offset. | [#3210](https://github.com/ISI
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | |
 28-29 Aug | MERLIN | Update NPORT software | [#4529](https://github.com/ISISComputingGroup/IBEX/issues/4529) | Chris |
 12-16 Aug | TS2 | Chilled water off, power down as much equipment as possible in A/C rooms | |  |
-**2 Sep** | POLARIS | Offline Experiment starting | [#4684](https://github.com/ISISComputingGroup/IBEX/issues/4864) | | |
+**2 Sep** | POLARIS | Offline Experiment starting | [#4684](https://github.com/ISISComputingGroup/IBEX/issues/4684) | | |
 
