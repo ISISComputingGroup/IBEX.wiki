@@ -18,16 +18,18 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          |                       |                      | [Link]()
-GEM/POLARIS/SANDALS/INES   |                       |                      | [Link]()
+ENGIN-X/IMAT/HRPD          | Tom, Kathryn |                      | [Link]()
+GEM/POLARIS/SANDALS/INES   | Kathryn, Dom         |                      | [Link]()
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF/MARI/LET   |                       |                      | [Link]()
+MAPS/MERLIN/ALF/MARI/LET   | David, John          |                      | [Link]()
 **Large Scale Structures** |                       |                      |
-LARMOR/ZOOM/LOQ            |                       |                      | [Link]()
+LARMOR/ZOOM/LOQ            | David, Aaron           |                      | [Link]()
 **Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  |                       |                      | [Link]()
+IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        |                      | [Link]()
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        |                       |                      | [Link]()
+EMMA/MUONFE/RIKENFE        | Freddie, John          |                      | [Link]()
+**Support groups**         |                       |                      |
+Cryogenics/SELAB/SOFTMAT/DETMON | Tom, Dom     |                      | [Link]()
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
