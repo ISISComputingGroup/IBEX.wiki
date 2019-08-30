@@ -29,7 +29,7 @@ IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        |                      | [Lin
 **Other**                  |                       |                      |
 EMMA/MUONFE/RIKENFE        | Freddie, John          |                      | [Link]()
 **Support groups**         |                       |                      |
-Cryogenics/SELAB/SOFTMAT/DETMON | Tom, Dom     |                      | [Link]()
+Cryogenics/SELAB/SOFTMAT | Tom, Dom     |                      | [Link]()
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
