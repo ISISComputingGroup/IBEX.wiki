@@ -70,7 +70,7 @@ A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MARI](MARI-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A |[LET](LET-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | |
-A |[NIMROD](NIMROD-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | |
+A |[NIMROD](NIMROD-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | Add MKSPR4KB, OERCONE iocs + opis. Use latest version of jaws manager GUI. |
 **TEST** |||
 . | DEMO                     | [5.5.0](Release-Notes-v5.5.0) | |
 . | SCIDEMO                  | [5.5.0](Release-Notes-v5.5.0) | |
