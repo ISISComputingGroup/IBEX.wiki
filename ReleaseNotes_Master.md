@@ -11,7 +11,8 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Device |
 | ------ | ------|
-| [#4056](https://github.com/ISISComputingGroup/IBEX/issues/4056) | Nimrod gas panel: add support for MKS PR4000B controller |
+| [#4056](https://github.com/ISISComputingGroup/IBEX/issues/4056) | MKS PR4000B gas panel controller |
+| [#4115](https://github.com/ISISComputingGroup/IBEX/issues/4115) | Oerlikon centre-one pressure gauge |
 
 ### Modified devices
 
