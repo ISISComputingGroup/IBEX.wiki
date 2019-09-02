@@ -88,7 +88,7 @@ A | [EMMA](EMMA-Instrument-Details) <br/> (full instrument installed. Not done u
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
-. | [DETMON](DETMON-Instrument-Details)             | *not currently running IBEX* | None |
+. | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) |
 
 
 [Return to Contents](#tocContents)
