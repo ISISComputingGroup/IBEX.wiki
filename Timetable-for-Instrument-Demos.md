@@ -19,7 +19,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
 ENGIN-X/IMAT/HRPD          | Tom, Kathryn | 11 September 14:00 R3 2.09                      | [Link]()
-GEM/POLARIS/SANDALS/INES   | Kathryn, Dom         | 12 September 13:00 R3 2.09                     | [Link]()
+GEM/POLARIS/SANDALS/INES   | Kathryn, Dom, James         | 12 September 13:00 R3 2.09                     | [Link]()
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   | David, John          |                      | [Link]()
 **Large Scale Structures** |                       |                      |
@@ -27,7 +27,7 @@ LARMOR/ZOOM/LOQ            | David, Aaron           |                      | [Li
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        |                      | [Link]()
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        | Freddie, John          |                      | [Link]()
+EMMA/MUONFE/RIKENFE        | Freddie, John, James          |                      | [Link]()
 **Support groups**         |                       |                      |
 Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      | [Link]()
 
