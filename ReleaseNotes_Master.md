@@ -11,8 +11,9 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Device |
 | ------ | ------|
-| [#4056](https://github.com/ISISComputingGroup/IBEX/issues/4056) | MKS PR4000B gas panel controller |
+| [#4056](https://github.com/ISISComputingGroup/IBEX/issues/4056) | MKS PR4000B gas panel |
 | [#4115](https://github.com/ISISComputingGroup/IBEX/issues/4115) | Oerlikon centre-one pressure gauge |
+| [#4011](https://github.com/ISISComputingGroup/IBEX/issues/4115) | Edwards turbo instrument controller |
 
 ### Modified devices
 
