@@ -21,7 +21,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 ENGIN-X/IMAT/HRPD          | Tom, Kathryn | 11 September 14:00 R3 2.09                      | [Link]()
 GEM/POLARIS/SANDALS/INES   | Kathryn, Dom, James         | 12 September 13:00 R3 2.09                     | [Link]()
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF/MARI/LET   | David, John          |                      | [Link]()
+MAPS/MERLIN/ALF/MARI/LET   | David, John, Chris    |                      | [Link]()
 **Large Scale Structures** |                       |                      |
 LARMOR/ZOOM/LOQ            | David, Aaron           |                      | [Link]()
 **Molecular Spectroscopy** |                       |                      |
