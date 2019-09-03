@@ -27,4 +27,23 @@ Sprint demos will:
 
 There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
+### Draught email/meeting invitation
+> 
+Dear all,
+
+We would like to schedule a quick meeting to demonstrate the new features of IBEX to you and to gather some feedback.
+
+In particular, this is an opportunity:
+-    For us to demonstrate the latest changes in IBEX
+-    For you to give us any feedback, good or bad, about IBEX
+-    For you to tell us about any new kit or changes to existing kit which may affect the control system
+-    For you to ask any questions you might have about IBEX
+-    For you to request any new features
+
+It would be useful for at least one representative from each instrument to come to this meeting if possible.  Please forward this invitation to anyone who we’ve inadvertently missed or you think should be there.
+
+Thanks in advance,
+
+**_Insert Hostname(s) here_**
+
 ## [Previous sprints/releases](Previous-sprints-releases)
