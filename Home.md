@@ -65,7 +65,7 @@ A | [MERLIN](MERLIN-Instrument-Details)             | [5.4.0](Release-Notes-v5.4
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MAPS](MAPS-Instrument-Details)             | [5.5.0](Release-Notes-v5.5.0) | |
 A | [CRISP](Crisp-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Latest Reflectometry IOC & OPI (including [#4264](https://github.com/ISISComputingGroup/IBEX/issues/4264)) |
-A | [OSIRIS](Osiris-Instrument-Details)           | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> Client install 5.4.1 |
+A | [OSIRIS](Osiris-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0) |  |
 A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MARI](MARI-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
