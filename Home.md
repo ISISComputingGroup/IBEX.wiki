@@ -52,7 +52,7 @@ A | [HRPD](HRPD-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5
 A | [IMAT](IMAT-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | | 
 A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | |
-A | [LARMOR](LARMOR-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464)<br/> reinstalled journal parser |
+A | [LARMOR](LARMOR-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) | |
 A | [LOQ](LOQ-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.5.0](Release-Notes-v5.5.0) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | |
