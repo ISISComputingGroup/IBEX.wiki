@@ -10,7 +10,7 @@ MAPS/MERLIN/ALF/MARI/LET   | David, John, Chris    | 13 September 15:00 CR21 | [
 **Large Scale Structures** |                       |                      |
 LARMOR/ZOOM/LOQ            | David, Aaron          | 16 September 16:00 R3 2.10 | [Link]()
 **Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        |                      | [Link]()
+IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 | [Link]()
 **Other**                  |                       |                      |
 EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 | [Link]()
 **Support groups**         |                       |                      |
