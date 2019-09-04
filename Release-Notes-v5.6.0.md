@@ -15,5 +15,5 @@ Release 5.6.0 is a minor release, adding support for additional devices to the [
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
 |[#4355](https://github.com/ISISComputingGroup/IBEX/issues/4355)| Minor | JASCO 4180 pump | Various fixes relating to the pump freezing and communications losses with the pump. |
-|[#4623](https://github.com/ISISComputingGroup/IBEX/issues/4623)| Patch | Attocube | Changes found during comissioning tests |
-|[#4303](https://github.com/ISISComputingGroup/IBEX/issues/4303)| Patch | Beckhoff | Changes found during comissioning tests |
+|[#4623](https://github.com/ISISComputingGroup/IBEX/issues/4623)| Patch | Attocube | Changes found during commissioning tests |
+|[#4303](https://github.com/ISISComputingGroup/IBEX/issues/4303)| Patch | Beckhoff | Changes found during commissioning tests |
