@@ -80,7 +80,7 @@ A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | |
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
 1 |[MUSR](MUSR-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running HVCAEN_01 |  |
-. | [POLREF](POLREF-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
+. | [POLREF](POLREF-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (maybe JSCO4180_01) |  |
 . | [INTER](INTER-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
 . | [SURF](SURF-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) <br/> installed full ibex for test run |
