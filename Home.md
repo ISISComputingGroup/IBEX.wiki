@@ -82,7 +82,7 @@ A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | [#4701]
 1 |[MUSR](MUSR-Instrument-Details) | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running HVCAEN_01 |  |
 . | [POLREF](POLREF-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (maybe JSCO4180_01) |  |
 . | [INTER](INTER-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
-. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.4.0](Release-Notes-v5.4.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
+. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
 . | [SURF](SURF-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 A | [EMMA](EMMA-Instrument-Details) <br/> (full instrument installed. Not done updated ICP, moved wiring tables, config motion, nagios) |
 **Not Running** |||
