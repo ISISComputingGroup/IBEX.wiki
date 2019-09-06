@@ -53,6 +53,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#4547](https://github.com/ISISComputingGroup/IBEX/issues/4547) | Minor | genie_python: `waitfor` checks for completion more frequently, pause, resume and abort no longer wait for state switch, set PV uses different underlying operation  |
 
 # Other
 
