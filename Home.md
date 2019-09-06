@@ -70,7 +70,7 @@ A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A | [MARI](MARI-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | |
 A |[LET](LET-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | |
-A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | |
+A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | [#4701](https://github.com/ISISComputingGroup/IBEX/issues/4701) |
 **TEST** |||
 . | DEMO                     | [5.5.0](Release-Notes-v5.5.0) | |
 . | SCIDEMO                  | [5.5.0](Release-Notes-v5.5.0) | |
