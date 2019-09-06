@@ -21,7 +21,7 @@ Oxford Instruments | ITC503 | Cryogenic System |   |  | [see Oxford Instruments 
 Sorensen | High-PT | PSU |  |  | [see Sorensen note](#noteSorensen)
 Pace | 5000 | Pressure Controller | RS-232 | #1827 | [see Pace note](#notePace)
 ISIS | PEARL | Pressure Cell Controller |  |  | [see Pressure Cell Controller note](#notePCController)
-ISIS | PEAL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#notePressTrans)
+ISIS | PEARL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#notePressTrans)
 ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#notePTController)
 ISIS | ??? | Cold Valve| | | [see Cold Valve note](#noteColdValve)
 
