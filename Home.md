@@ -84,7 +84,7 @@ A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | [#4701]
 . | [INTER](INTER-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 |  |
 . | [SURF](SURF-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
-A | [EMMA](EMMA-Instrument-Details) <br/> (full instrument installed. Not done updated ICP, moved wiring tables, config motion, nagios) |
+. | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
