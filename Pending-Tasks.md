@@ -4,4 +4,5 @@ Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Summer Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
 Shutdown | MERLIN | TPG300 | [#4395](https://github.com/ISISComputingGroup/IBEX/issues/4395) | |
+10/10/2019 | all | Send out invites for drop in session | - | On behalf of Kathryn |
 
