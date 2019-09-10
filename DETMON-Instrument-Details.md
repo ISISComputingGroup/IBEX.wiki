@@ -71,4 +71,4 @@ Power Down Mode | PDwn | Any Variation | Integer
    * if every channel is defined as a block (so that it can be recorded in a Nexus file), that's
       * `35 x 8 x 23` = `6440` blocks
    * clearly `6440` blocks is an over-estimate, but it illustrates the scale of the problem
-
+* Currently to tick over log files at midnight a cron job is used to end and begin a run
