@@ -3,18 +3,18 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          | Tom, Kathryn          | 11 September 14:00 R3 2.09                      | [Link]()
-GEM/POLARIS/SANDALS/INES   | Kathryn, Dom, James   | 12 September 13:00 R3 2.09                     | [Link]()
+ENGIN-X/IMAT/HRPD          | Tom, Kathryn          | 11 September 14:00 R3 2.09                      | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2019_09_11-HRPD-IMAT-ENGINX-demo)
+GEM/POLARIS/SANDALS/INES   | Kathryn, Dom, James   | 12 September 13:00 R3 2.09                     |
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF/MARI/LET   | David, John, Chris    | 13 September 15:00 CR21 | [Link]()
+MAPS/MERLIN/ALF/MARI/LET   | David, John, Chris    | 13 September 15:00 CR21 |
 **Large Scale Structures** |                       |                      |
-LARMOR/ZOOM/LOQ            | David, Aaron          | 16 September 16:00 R3 2.10 | [Link]()
+LARMOR/ZOOM/LOQ            | David, Aaron          | 16 September 16:00 R3 2.10 |
 **Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 | [Link]()
+IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 |
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 | [Link]()
+EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 |
 **Support groups**         |                       |                      |
-Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      | [Link]()
+Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
