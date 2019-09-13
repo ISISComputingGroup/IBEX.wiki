@@ -1,15 +1,15 @@
-## Feedback
+# Feedback
 
-# POLARIS
+## POLARIS
 
 - I would like to be able to see all my spectra (~3000) in the detector diagnostic screen.
 - [Had an issue with Jaws.](https://github.com/ISISComputingGroup/IBEX/issues/4377) Hasn't re-occurred but it's worrying. Given the nature of the problem there's little more we can do now other than chase it if it comes back. It looks almost certainly like a hardware issue.
 
-# GEM
+## GEM
 
 - The `set beamscraper jaws` in the jaws manager doesn't work
 
-# General
+## General
 
 - Because the jaws diagrams on OPIs use different scales on x and y it's not reflective of real life
 - When using the Eurotherm ramp with PID/output values from a file I can sometimes forget to turn the lookup button on. My current workflow is Change Table -> Turn lookup on -> Turn Ramp on. If I forget to do the second part I would like some sort of reminder. Maybe a message when I change the default file and have yet to turn lookup on?
