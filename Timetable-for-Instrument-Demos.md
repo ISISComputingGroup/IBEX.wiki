@@ -12,7 +12,7 @@ LARMOR/ZOOM/LOQ            | David, Aaron, James   | 16 September 16:00 R3 2.10 
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 |
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 |
+EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 | [Link](2019_09_16-EMMA-MUONFE-RIKENFE)
 **Support groups**         |                       |                      |
 Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      |
 
