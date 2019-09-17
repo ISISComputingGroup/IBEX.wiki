@@ -8,7 +8,7 @@ GEM/POLARIS/SANDALS/INES   | Kathryn, Dom          | 12 September 13:00 R3 2.09 
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   | David, John, Chris    | 13 September 15:00 CR21 | [Link](2019_09_13--MAPS-MERLIN-MARI-LET-ALF-Instrument-Demonstration)
 **Large Scale Structures** |                       |                      |
-LARMOR/ZOOM/LOQ            | David, Aaron, James   | 16 September 16:00 R3 2.10 |
+LARMOR/ZOOM/LOQ/(SANS2D)   | David, Aaron, James   | 16 September 16:00 R3 2.10 |  [Link](2019_09_16--LARMOR-ZOOM-LOQ-(SANS2D)-Instrument-Demonstration)
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 |
 **Other**                  |                       |                      |
