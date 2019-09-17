@@ -70,8 +70,8 @@ A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0
 A | [TOSCA](TOSCA-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [MARI](MARI-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A |[LET](LET-Instrument-Details) | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | [#4701](https://github.com/ISISComputingGroup/IBEX/issues/4701) <br\> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-. | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br\> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
+A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | [#4701](https://github.com/ISISComputingGroup/IBEX/issues/4701) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
+. | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 **TEST** |||
 . | DEMO                     | [5.5.0](Release-Notes-v5.5.0) | |
 . | SCIDEMO                  | [5.5.0](Release-Notes-v5.5.0) | |
