@@ -14,7 +14,7 @@ IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 |
 **Other**                  |                       |                      |
 EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 | [Link](2019_09_16-EMMA-MUONFE-RIKENFE)
 **Support groups**         |                       |                      |
-Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      |
+Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      | [Link](2019_09_18-support-groups) |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
