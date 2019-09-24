@@ -60,6 +60,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#4255](https://github.com/ISISComputingGroup/IBEX/issues/4255) | Minor | Update various dependencies for security, performance and functionality patches. Full dependency versions are listed below. |
 
 Change Types: 
 
