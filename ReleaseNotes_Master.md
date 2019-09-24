@@ -73,14 +73,13 @@ Change Types:
 
 what | version | where | last updated/checked
 ---- | ------- | ----- | --------------------
-| `EPICS` | 3.15.5 | server | 2018-06-01 (latest stable)
+| `EPICS` | 3.15.5 | server (`EPICS\base\master`) | 2018-06-01 (latest stable)
 | `git` | 2.19.1-64 | system | -
-| `MySQL` | 8.0.17 | system | 2019-09
-| `MySQL connector/j` | 8.0.17 | EPICS\ISIS\IocLogServer | 2019-09
-| `Java (OpenJDK) JRE` | 1.8 update 222 | system | 2019-09
-| `ActiveMQ` | 5.15.9 | server | 2019-09
-| `joda-time` | 2.10.3 | server | 2019-09
-| `commons-codec`  | 1.11  | server | 2018-06-01
+| `MySQL` | 8.0.17 | system (`C:\Instrument\Apps\MySQL`) | 2019-09
+| `MySQL connector/j` | 8.0.17 | server (`EPICS\ISIS\IocLogServer\master`) | 2019-09
+| `Java (OpenJDK) JRE` | 1.8 update 222 | system (`C:\Program Files\AdoptOpenJDK`) | 2019-09
+| `ActiveMQ` | 5.15.9 | server (`EPICS\ISIS\ActiveMQ\master`) | 2019-09
+| `joda-time` | 2.10.3 | server (`EPICS\ISIS\IocLogServer\master`) | 2019-09
 | `seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
 | `csm` epics support module | 4-3 | EPICS | out of date there is at least 4-4 | - 
 
@@ -89,19 +88,18 @@ what | version | where | last updated/checked
 Dependency | Version | last updated/checked
 ---- | ------- | --------------------
 | `Java` | OpenJDK version 11.0.4 | 2019-09 |
+| `maven` | 3.6.2 | 2019-09 |
 | `Eclipse RCP` | 4.12 | 2019-09 |
 | `CS-Studio` | 4.6 | 2019-09 |
 | `MySQL connector/j` | 8.0.17 | 2019-09 |
 | `py4j` | 0.10.8 | 2019-09 |
 | `tycho` | 1.4 | 2019-09 |
 | `jeroMQ` | 0.5.1 | 2019-09 |
-| `jacoco` | 0.8.2 | March 2019 |
-| `pydev` | 5.9.2 | March 2019 |
-| `opal` | 1.0.0 | see ticket  #3270 |
+| `pydev` | 5.9.2 | 2019-09 |
+| `opal` | 1.0.0 | See ticket [#3270](https://github.com/ISISComputingGroup/IBEX/issues/3270) |
 | `log4j` | 2.3 | 2019-09 |
 | `ActiveMQ` | 5.15.9 | 2019-09 |
 | `joda-time` | 2.10.3 | 2019-09 |
-| `commons-codec` | 1.11 | 2018-06-01 |
 
 ### genie_python Dependencies
 
