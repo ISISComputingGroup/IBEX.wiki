@@ -24,6 +24,7 @@ Changes merged into master but not in an official release yet.
 | [#4636](https://github.com/ISISComputingGroup/IBEX/issues/4636) | Patch | Twincat IOC | Now has standard prefixes for PVs |
 | [#4618](https://github.com/ISISComputingGroup/IBEX/issues/4618) | Patch | Attocube | Correctly reports connection errors |
 | [#4672](https://github.com/ISISComputingGroup/IBEX/issues/4672) | Patch | NIMROD Jaws Manager | Fixed a number of minor usability issues |
+| [#4695](https://github.com/ISISComputingGroup/IBEX/issues/4695) | Patch | Jaws | Copy archive deadbands from underlying motors to jaws. This is necessary to prevent excessive logging on jaw sets with noisy encoders. |
 
 ### Reflectometry server
 
@@ -61,6 +62,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#4255](https://github.com/ISISComputingGroup/IBEX/issues/4255) | Minor | Update various dependencies for security, performance and functionality patches. Full dependency versions are listed below. |
+| [#4599](https://github.com/ISISComputingGroup/IBEX/issues/4599) | Patch | Change build rules to be compatible with a future EPICS 7 migration. |
 
 Change Types: 
 
