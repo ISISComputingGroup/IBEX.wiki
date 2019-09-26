@@ -23,7 +23,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4623](https://github.com/ISISComputingGroup/IBEX/issues/4623) | Minor | Fixed some issues with the Attocube when power cycling |
 | [#4668](https://github.com/ISISComputingGroup/IBEX/issues/4668) | Patch | Make OPIs which rely on embedded scripts open significantly faster |
 | [#4774](https://github.com/ISISComputingGroup/IBEX/issues/4774) | Minor | IBEX GUI: Included tests for blocks |
-
+| [#3906](https://github.com/ISISComputingGroup/IBEX/issues/3906) | Minor | Reflectometry: Improved beamline tests |
 Change Types: 
 
 * Major - Backward compatible breaking change
