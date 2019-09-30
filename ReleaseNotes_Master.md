@@ -25,6 +25,7 @@ Changes merged into master but not in an official release yet.
 | [#4618](https://github.com/ISISComputingGroup/IBEX/issues/4618) | Patch | Attocube | Correctly reports connection errors |
 | [#4672](https://github.com/ISISComputingGroup/IBEX/issues/4672) | Patch | NIMROD Jaws Manager | Fixed a number of minor usability issues |
 | [#4695](https://github.com/ISISComputingGroup/IBEX/issues/4695) | Patch | Jaws | Copy archive deadbands from underlying motors to jaws. This is necessary to prevent excessive logging on jaw sets with noisy encoders. |
+| [#4184](https://github.com/ISISComputingGroup/IBEX/issues/4184) | Patch | HV CAEN | Allow a read-only option for remote monitoring of CAEN crates. |
 
 ### Reflectometry server
 
