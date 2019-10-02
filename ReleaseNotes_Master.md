@@ -64,6 +64,7 @@ Changes merged into master but not in an official release yet.
 | ------ | ------| ------------- |
 | [#4255](https://github.com/ISISComputingGroup/IBEX/issues/4255) | Minor | Update various dependencies for security, performance and functionality patches. Full dependency versions are listed below. |
 | [#4599](https://github.com/ISISComputingGroup/IBEX/issues/4599) | Patch | Change build rules to be compatible with a future EPICS 7 migration. |
+| [#4694](https://github.com/ISISComputingGroup/IBEX/issues/4694) | Patch | Added tests to confirm that access security on PVs works |
 
 Change Types: 
 
