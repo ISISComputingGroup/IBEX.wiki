@@ -11,15 +11,20 @@ The equipment listed below is used on EMU. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Motion note](#noteMotion)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Motion note](#note-motion)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Julabo | ??? | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
 ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-oxford-ice-cube)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#note-caen)
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#note-danfysik)
+TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#note-genesys) |
+[KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
+Kepco | BIT 4886 | I/F card | GPIB, RS-232 | | [see Kepco note](#note-kepco)
 Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
-Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | ITC503 | Temperature Controller |   |  | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Mercury | Pressure Controller |   |  | [see Oxford Instruments note](#note-oxford-instruments)
 Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#note-chell)
 [Stanford RS](http://www.thinksrs.com/) | DG645 | Delay Generator |  |  | [see Stanford RS note](#note-stanford-rs)
 Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-aeroflex)
@@ -27,9 +32,8 @@ Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-ae
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteMotion"></a>
 ##### Note: Motion #####
-There is a project relating to the motion on the South Side Muons in progress, this information may be out of date
+There is a project relating to the motion on the South Side Muons in progress, this information may be out of date.
 
 ##### Note: Choppers #####
 Muon instruments do not have choppers.
@@ -46,6 +50,7 @@ EMU uses Julabo water baths
 1. Julabo Water Bath
    * no information on specific Julabo Water Baths - maybe EMU uses water baths from the pool?
    * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands are used individual water baths.
+   * EMU may use oil or glycol as the coolant/heating medium (Julabo/Presto A40 device). 
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
 ##### Note: Neocera #####
@@ -69,12 +74,28 @@ LabVIEW client can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\I
 1. The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
 1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\CAEN\V895 16-Channel Discriminator
 
+##### Note: Danfysik #####
+Need to check which model of Danfysik is used on EMU.
+1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500.
+1. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+1. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
+
+##### Note: Genesys #####
+1. [TDK Lambda Genesys Power Supplies](https://uk.tdk-lambda.com/products/programmable-power-supplies/).
+1. [Safety, User and Programming Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
+1. See also [#983](https://github.com/ISISComputingGroup/IBEX/issues/983), [#2276](https://github.com/ISISComputingGroup/IBEX/issues/2276), [#2458](https://github.com/ISISComputingGroup/IBEX/issues/2458)
+
+##### Note: Kepco #####
+1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.  See also `C:\LabVIEW Modules\Drivers\Kepco 4886 Serial`
+1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
+
 ##### Note: Oxford Instruments #####
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
-1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
+1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
+1. Intelligent Pressure Controller - what do we know about this?
 
 ##### Note: Chell #####
 1. Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
