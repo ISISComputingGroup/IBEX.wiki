@@ -45,6 +45,7 @@ Changes merged into master but not in an official release yet.
 | [#4335](https://github.com/ISISComputingGroup/IBEX/issues/4335) | Minor | Added a button to collapse and expand the perspective switcher sidebar to make more space |
 | [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) | Minor | Fixed bug where trying to connect to a disconnected NICOS would cause handle leaks |
 | [#4239](https://github.com/ISISComputingGroup/IBEX/issues/4239) | Patch | Fix increasing memory usage when repeatedly editing configurations |
+| [#2911](https://github.com/ISISComputingGroup/IBEX/issues/2911) | Minor | Changes the text displayed when no blocks in config to instruct users on how to add blocks |
 
 ### Other
 
