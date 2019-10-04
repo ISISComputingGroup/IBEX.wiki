@@ -61,7 +61,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | SOFTMAT | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-A | [MERLIN](MERLIN-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [Fix for slow Eurotherm OPI](https://github.com/ISISComputingGroup/ibex_gui/commit/b46d428c1ca60cd17314a19ba7a7bc2c4dc79df8) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) |
+A | [MERLIN](MERLIN-Instrument-Details)             | [5.4.0](Release-Notes-v5.4.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) [Fix for slow Eurotherm OPI](https://github.com/ISISComputingGroup/ibex_gui/commit/b46d428c1ca60cd17314a19ba7a7bc2c4dc79df8) [#4464](https://github.com/ISISComputingGroup/IBEX/issues/4464) Version 5.6.0 of `ioc/master/MCLEN` and `support\motor\master\...\mclennan` |
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [MAPS](MAPS-Instrument-Details)             | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [CRISP](Crisp-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
