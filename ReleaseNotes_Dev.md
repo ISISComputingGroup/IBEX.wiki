@@ -24,7 +24,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4774](https://github.com/ISISComputingGroup/IBEX/issues/4774) | Minor | IBEX GUI: Included tests for blocks |
 | [#3906](https://github.com/ISISComputingGroup/IBEX/issues/3906) | Minor | Reflectometry: Improved beamline tests |
 | [#4797](https://github.com/ISISComputingGroup/IBEX/issues/4797) | Minor | Added PV for information on all Low Interesting PVs |
-| [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | Send remote and unlocked before write commands so scientists don't have to set it manually. Warns user in OPI of a clamped state |
+| [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503: Send remote and unlocked before write commands so scientists don't have to set it manually. IPS: Warns user in OPI of a clamped state |
 | [#4288](https://github.com/ISISComputingGroup/IBEX/issues/4288) | Minor | Partial conversion of the oercone ioc to a lua boot script |
 
 Change Types: 
