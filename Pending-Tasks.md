@@ -4,16 +4,14 @@ The purpose of this page is to document any tasks that need doing on a specific 
 Pending tasks are now listed in a Kanban board here: https://github.com/ISISComputingGroup/IBEX/projects/8
 
 Click on `+` to create a note in the appropriate column, type in a very simple note with the basic information (see table below for examples) using the format below.
-
-1. The date is only needed if the task cannot be put into a one of the pre-defined columns on the right hand side of the board.
-2. The URL to the ticket is not essential (if there is none relevant but should be supplied if available and more than one ticket URL can be listed.
-3. Unless required specifically, just leave the URL annotation as `[]`, the ticket will be picked up automatically.
-
 ```
 ***Specific Date Required***  NameOfBeamline
 Short Description of task  (Name of person to assign to this)
 [](URL to ticket)
 ```
+1. The date is only needed if the task cannot be put into a one of the pre-defined columns on the right hand side of the board.
+2. The URL to the ticket is not essential (if there is none relevant) but should be supplied if available and more than one ticket URL can be listed if needed.
+3. Unless required specifically, just leave the URL annotation as `[]`, the ticket will be picked up automatically.
 
 So for example, the third job in the examples listed below would look like this in the note:
 ```
