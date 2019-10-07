@@ -2,6 +2,7 @@ The purpose of this page is to document any tasks that need doing on a specific 
 
 ### Notes:
 Pending tasks are now listed in a Kanban board here: https://github.com/ISISComputingGroup/IBEX/projects/8
+
 Click on `+` to create a note in the appropriate column, type in a very simple note with the basic information (see table below for examples) using the format below.
 
 1. The date is only needed if the task cannot be put into a one of the pre-defined columns on the right hand side of the board.
