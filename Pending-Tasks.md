@@ -1,5 +1,9 @@
 The purpose of this page is to document any tasks that need doing on a specific date or time.  A typical pending task might be a small piece of mid-cycle work to finalise the installation & commissioning of a device on an instrument.  Use the table below to add new pending tasks.  When the task is done, it can be removed from the list.
 
+Pending tasks are now listed in a Kanban board here: https://github.com/ISISComputingGroup/IBEX/projects/8
+Click on `+` to create a note, type in the note with the basic information
+
+
 Date Required |  Instrument<br>/Area | Description | Ticket | Assign To |
 ------------- | ------------------ | ------------- | ------------- | ------------- 
 Summer Shutdown | EMMA-A | Test new galil driver | [#2830](https://github.com/ISISComputingGroup/IBEX/issues/2830)| | 
