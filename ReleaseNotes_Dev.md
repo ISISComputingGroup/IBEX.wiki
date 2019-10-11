@@ -28,6 +28,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4288](https://github.com/ISISComputingGroup/IBEX/issues/4288) | Minor | Partial conversion of the oercone ioc to a lua boot script |
 | [#4655](https://github.com/ISISComputingGroup/IBEX/issues/4655) | Minor | Added config checker tests that check how many non interesting PVs have a block on them in any component/configuration of an instrument. |
 | [#4497](https://github.com/ISISComputingGroup/IBEX/issues/4497) | Minor | Genie python waitfor no longer aborts under channel access, prints information to the user when necessary |
+| [#4550](https://github.com/ISISComputingGroup/IBEX/issues/4550) | Minor | Warning when searching to and from dates if to and from inputs are in wrong order |
 
 Change Types: 
 
