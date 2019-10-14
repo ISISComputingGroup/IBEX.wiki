@@ -27,9 +27,9 @@ Changes merged into master but not in an official release yet.
 | [#4672](https://github.com/ISISComputingGroup/IBEX/issues/4672) | Patch | NIMROD Jaws Manager | Fixed a number of minor usability issues |
 | [#4695](https://github.com/ISISComputingGroup/IBEX/issues/4695) | Patch | Jaws | Copy archive deadbands from underlying motors to jaws. This is necessary to prevent excessive logging on jaw sets with noisy encoders. |
 | [#4184](https://github.com/ISISComputingGroup/IBEX/issues/4184) | Patch | HV CAEN | Allow a read-only option for remote monitoring of CAEN crates. |
-| [#4348](https://github.com/ISISComputingGroup/IBEX/issues/4348) | Minor | Danfysik | Allow scientists to reset Danfysik interlocks on normal Danfysiks exactly the way it can be done on Riken Danfysik.
-| [#4267](https://github.com/ISISComputingGroup/IBEX/issues/4267) | Minor | Danfysik | Text on the Danfysik OPI now reads "interlock tripped" rather than "interlock" when the interlocks are bad.
-| [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious.
+| [#4348](https://github.com/ISISComputingGroup/IBEX/issues/4348) | Minor | Danfysik | Allow scientists to reset Danfysik interlocks on normal Danfysiks exactly the way it can be done on Riken Danfysik. |
+| [#4267](https://github.com/ISISComputingGroup/IBEX/issues/4267) | Minor | Danfysik | Text on the Danfysik OPI now reads "interlock tripped" rather than "interlock" when the interlocks are bad. |
+| [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious. |
 | [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
 
 ### Reflectometry server
