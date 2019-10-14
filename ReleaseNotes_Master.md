@@ -52,6 +52,7 @@ Changes merged into master but not in an official release yet.
 | [#4239](https://github.com/ISISComputingGroup/IBEX/issues/4239) | Patch | Fix increasing memory usage when repeatedly editing configurations |
 | [#2911](https://github.com/ISISComputingGroup/IBEX/issues/2911) | Minor | Changes the text displayed when no blocks in config to instruct users on how to add blocks |
 | [#4624](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | Add default values to IOC dialog, if available |
+| [#4794](https://github.com/ISISComputingGroup/IBEX/issues/4794) | Minor | Allow configurations and components to be marked as "protected". |
 
 ### Other
 
