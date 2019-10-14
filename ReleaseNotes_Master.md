@@ -53,6 +53,8 @@ Changes merged into master but not in an official release yet.
 | [#2911](https://github.com/ISISComputingGroup/IBEX/issues/2911) | Minor | Changes the text displayed when no blocks in config to instruct users on how to add blocks |
 | [#4624](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | Add default values to IOC dialog, if available |
 | [#4794](https://github.com/ISISComputingGroup/IBEX/issues/4794) | Minor | Allow configurations and components to be marked as "protected". |
+| [#4755](https://github.com/ISISComputingGroup/IBEX/issues/4755) | Minor | Added week view in the IBEX GUI Beam log |
+| [#3687](https://github.com/ISISComputingGroup/IBEX/issues/3687) | Minor | Synoptic editor now displays which synoptic is being edited |
 
 ### Other
 
@@ -60,7 +62,6 @@ Changes merged into master but not in an official release yet.
 | ------ | ----  | ------------- |
 | [#4140](https://github.com/ISISComputingGroup/IBEX/issues/4140) | Minor | Adding `@block_name@` to a title will automatically fill in the block value. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Add-blocks-to-run-title) |
 | [#3905](https://github.com/ISISComputingGroup/IBEX/issues/3905) | Minor | When a script is being run on the script server, the script server button on the perspective switcher shows either a pause or play button based on whether or not it is paused, and either flashes green or is highlighted with a steady green when script server is unfocussed, respectively. |
-| [#4755](https://github.com/ISISComputingGroup/IBEX/issues/4755) | Minor | Added week view in the IBEX GUI Beam log |
 
 # genie_python
 
