@@ -30,6 +30,7 @@ Changes merged into master but not in an official release yet.
 | [#4348](https://github.com/ISISComputingGroup/IBEX/issues/4348) | Minor | Danfysik | Allow scientists to reset Danfysik interlocks on normal Danfysiks exactly the way it can be done on Riken Danfysik.
 | [#4267](https://github.com/ISISComputingGroup/IBEX/issues/4267) | Minor | Danfysik | Text on the Danfysik OPI now reads "interlock tripped" rather than "interlock" when the interlocks are bad.
 | [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious.
+| [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
 
 ### Reflectometry server
 
