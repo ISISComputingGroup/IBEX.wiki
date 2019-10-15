@@ -76,6 +76,8 @@ Changes merged into master but not in an official release yet.
 | [#4255](https://github.com/ISISComputingGroup/IBEX/issues/4255) | Minor | Update various dependencies for security, performance and functionality patches. Full dependency versions are listed below. |
 | [#4599](https://github.com/ISISComputingGroup/IBEX/issues/4599) | Patch | Change build rules to be compatible with a future EPICS 7 migration. |
 | [#4694](https://github.com/ISISComputingGroup/IBEX/issues/4694) | Patch | Added tests to confirm that access security on PVs works |
+| [#4799](https://github.com/ISISComputingGroup/IBEX/issues/4799) | Minor | Made Beckhoff IOC tests fails with IOError if AutomationTools binary has not been built |
+| [#4797](https://github.com/ISISComputingGroup/IBEX/issues/4797) | Minor | Changed DB Server so that now it also creates a PV with information about all LOW Interesting PVs of that instrument, just as it did for high, medium or facility pvs. |
 
 Change Types: 
 
