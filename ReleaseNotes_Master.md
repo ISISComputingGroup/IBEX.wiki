@@ -63,6 +63,7 @@ Changes merged into master but not in an official release yet.
 | [#4140](https://github.com/ISISComputingGroup/IBEX/issues/4140) | Minor | Adding `@block_name@` to a title will automatically fill in the block value. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Add-blocks-to-run-title) |
 | [#3905](https://github.com/ISISComputingGroup/IBEX/issues/3905) | Minor | When a script is being run on the script server, the script server button on the perspective switcher shows either a pause or play button based on whether or not it is paused, and either flashes green or is highlighted with a steady green when script server is unfocussed, respectively. |
 | [#4550](https://github.com/ISISComputingGroup/IBEX/issues/4550) | Minor | Warning when searching to and from dates if to and from inputs are in wrong order |
+| [#4668](https://github.com/ISISComputingGroup/IBEX/issues/4668) | Patch | Make OPIs which rely on embedded scripts open significantly faster |
 
 # genie_python
 
