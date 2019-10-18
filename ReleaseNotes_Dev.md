@@ -27,6 +27,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4497](https://github.com/ISISComputingGroup/IBEX/issues/4497) | Minor | Genie python waitfor no longer aborts under channel access, prints information to the user when necessary |
 | [#4419](https://github.com/ISISComputingGroup/IBEX/issues/4419) | Minor | Split user/developer python. Developer python is now Python 3, and is used by the database server. |
 | [#4757](https://github.com/ISISComputingGroup/IBEX/issues/4757) | Minor | Added a couple labels and a text box tooltip to give users more information how to set Xpress run RB numbers. |
+| [#4786](https://github.com/ISISComputingGroup/IBEX/issues/4786) | Minor | Adds a git hook which creates a dummy button in all the OPIS to stop them from moving focus |
 
 Change Types: 
 
