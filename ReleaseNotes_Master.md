@@ -64,6 +64,7 @@ Changes merged into master but not in an official release yet.
 | [#3359](https://github.com/ISISComputingGroup/IBEX/issues/3359) | Minor | Scripts in the script server queue can be dragged and dropped |
 | [#4335](https://github.com/ISISComputingGroup/IBEX/issues/4335) | Minor | Added a button to collapse and expand the perspective switcher sidebar to make more space |
 | [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) | Minor | Fixed bug where trying to connect to a disconnected NICOS would cause handle leaks |
+| [#4786](https://github.com/ISISComputingGroup/IBEX/issues/4786) | Minor | Adds a git hook which creates a dummy button in all the OPIS to stop them from moving focus. Dummy buttons created on all opis. |
 
 # genie_python
 
