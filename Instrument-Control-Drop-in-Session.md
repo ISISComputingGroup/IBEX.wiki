@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 17/10/19
-- Time: 14:00
-- Place: R80, CR17
-- Host: Kathryn
+- Date: 13/11/2019
+- Time: 11:00
+- Place: R2, 2.10
+- Host: Chris
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
