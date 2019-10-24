@@ -2,7 +2,7 @@
 
 - Date: 13/11/2019
 - Time: 11:00
-- Place: R2, 2.10
+- Place: R3, 2.10
 - Host: Chris
 
 ## Principles ##
