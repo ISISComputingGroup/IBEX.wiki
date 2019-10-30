@@ -26,7 +26,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4497](https://github.com/ISISComputingGroup/IBEX/issues/4497) | Minor | Genie python waitfor no longer aborts under channel access, prints information to the user when necessary |
 | [#4419](https://github.com/ISISComputingGroup/IBEX/issues/4419) | Minor | Split user/developer python. Developer python is now Python 3, and is used by the database server. |
 | [#4861](https://github.com/ISISComputingGroup/IBEX/issues/4861) | Minor | Auto deploy isisicp on build servers. |
-| [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Genie python to use pylint as linting library |
+| [#4731](https://github.com/ISISComputingGroup/IBEX/issues/4731) | Patch  | Jaws Manager can now set Beam Scraper Jaws |
 
 Change Types: 
 
