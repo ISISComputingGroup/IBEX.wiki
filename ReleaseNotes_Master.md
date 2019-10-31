@@ -5,6 +5,7 @@ Changes merged into master but not in an official release yet.
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
 | LARMOR | [#4770](https://github.com/ISISComputingGroup/IBEX/issues/4770) | Patch | Remove code for X-Y beamstop, as this design is no longer in use. |
+| GEM | [#4731](https://github.com/ISISComputingGroup/IBEX/issues/4731) | Patch  | Fix bug preventing beamscraper jaws from being set from jaws manager screen |
 
 # Devices
 
