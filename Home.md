@@ -52,7 +52,7 @@ A | [HRPD](HRPD-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5
 A | [IMAT](IMAT-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) | 
 A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
-A | [LARMOR](LARMOR-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
+A | [LARMOR](LARMOR-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)<br/> [4720](https://github.com/ISISComputingGroup/IBEX/issues/4720)<br/> [4872](https://github.com/ISISComputingGroup/IBEX/issues/4872) |
 A | [LOQ](LOQ-Instrument-Details)                   | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) |
