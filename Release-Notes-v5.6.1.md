@@ -31,7 +31,7 @@
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
-| [#4908](https://github.com/ISISComputingGroup/IBEX/issues/4908) | Patch | Mclennan home position only set when limit switch reached |
+| [#4908](https://github.com/ISISComputingGroup/IBEX/issues/4908) | Patch | Mclennan | Home position only set when limit switch reached |
 
 ### Reflectometry server
 
