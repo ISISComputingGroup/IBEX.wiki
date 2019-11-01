@@ -31,6 +31,7 @@
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
+| [#4908](https://github.com/ISISComputingGroup/IBEX/issues/4908) | Patch | Mclennan home position only set when limit switch reached |
 
 ### Reflectometry server
 
@@ -53,6 +54,7 @@
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#4911](https://github.com/ISISComputingGroup/IBEX/issues/4911) | Patch | Fix for cset/cget |
 
 # Other
 
