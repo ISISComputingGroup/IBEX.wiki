@@ -87,6 +87,7 @@ Changes merged into master but not in an official release yet.
 | [#4799](https://github.com/ISISComputingGroup/IBEX/issues/4799) | Minor | Made Beckhoff IOC tests fails with IOError if AutomationTools binary has not been built |
 | [#4797](https://github.com/ISISComputingGroup/IBEX/issues/4797) | Minor | Changed DB Server so that now it also creates a PV with information about all LOW Interesting PVs of that instrument, just as it did for high, medium or facility pvs. |
 | [#4655](https://github.com/ISISComputingGroup/IBEX/issues/4655) | Minor | Added config checker tests that check how many non interesting PVs have a block on them in any component/configuration of an instrument. |
+| [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 
 Change Types: 
 
