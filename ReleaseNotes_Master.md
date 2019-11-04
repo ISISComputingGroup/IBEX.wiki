@@ -67,6 +67,7 @@ Changes merged into master but not in an official release yet.
 | [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) | Minor | Fixed bug where trying to connect to a disconnected NICOS would cause handle leaks |
 | [#4786](https://github.com/ISISComputingGroup/IBEX/issues/4786) | Minor | Adds a git hook which creates a dummy button in all the OPIS to stop them from moving focus. Dummy buttons created on all opis. |
 | [#4757](https://github.com/ISISComputingGroup/IBEX/issues/4757) | Minor | Added a couple labels and a text box tooltip to give users more information how to set Xpress run RB numbers. |
+| [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 
 # genie_python
 
@@ -87,7 +88,7 @@ Changes merged into master but not in an official release yet.
 | [#4799](https://github.com/ISISComputingGroup/IBEX/issues/4799) | Minor | Made Beckhoff IOC tests fails with IOError if AutomationTools binary has not been built |
 | [#4797](https://github.com/ISISComputingGroup/IBEX/issues/4797) | Minor | Changed DB Server so that now it also creates a PV with information about all LOW Interesting PVs of that instrument, just as it did for high, medium or facility pvs. |
 | [#4655](https://github.com/ISISComputingGroup/IBEX/issues/4655) | Minor | Added config checker tests that check how many non interesting PVs have a block on them in any component/configuration of an instrument. |
-| [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
+
 
 Change Types: 
 
