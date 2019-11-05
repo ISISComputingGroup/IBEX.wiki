@@ -23,7 +23,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4774](https://github.com/ISISComputingGroup/IBEX/issues/4774) | Minor | IBEX GUI: Included tests for blocks |
 | [#3906](https://github.com/ISISComputingGroup/IBEX/issues/3906) | Minor | Reflectometry: Improved beamline tests |
 | [#4288](https://github.com/ISISComputingGroup/IBEX/issues/4288) | Minor | Partial conversion of the oercone ioc to a lua boot script |
-| [#4419](https://github.com/ISISComputingGroup/IBEX/issues/4419) | Minor | Split user/developer python. Developer python is now Python 3, and is used by the database server. |
 | [#4861](https://github.com/ISISComputingGroup/IBEX/issues/4861) | Minor | Auto deploy isisicp on build servers. |
 | [#4165](https://github.com/ISISComputingGroup/IBEX/issues/4165) | Minor | Script generator now loads it's config from file |
 
