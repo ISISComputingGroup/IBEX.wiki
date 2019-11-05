@@ -33,7 +33,6 @@ Changes merged into master but not in an official release yet.
 | [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious. |
 | [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
 | [#4921](https://github.com/ISISComputingGroup/IBEX/issues/4921) | Minor | Motors | Bugfix prevents motor positions being written on IOC init. |
-| [#4864](https://github.com/ISISComputingGroup/IBEX/issues/4864) | Minor | Keyence LKG | Hotfixes from testing |
 
 ### Reflectometry server
 
@@ -70,6 +69,7 @@ Changes merged into master but not in an official release yet.
 | [#4786](https://github.com/ISISComputingGroup/IBEX/issues/4786) | Minor | Adds a git hook which creates a dummy button in all the OPIS to stop them from moving focus. Dummy buttons created on all opis. |
 | [#4757](https://github.com/ISISComputingGroup/IBEX/issues/4757) | Minor | Added a couple labels and a text box tooltip to give users more information how to set Xpress run RB numbers. |
 | [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
+| [#4166](https://github.com/ISISComputingGroup/IBEX/issues/4166) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
 
 # genie_python
 
@@ -79,7 +79,6 @@ Changes merged into master but not in an official release yet.
 | [#4911](https://github.com/ISISComputingGroup/IBEX/issues/4911) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
 | [#4911](https://github.com/ISISComputingGroup/IBEX/issues/4911) | Minor | Retry indefinitely with error message on cget, cshow, cset, get_sample_pars, set_sample_pars, get_beamline_pars and set_beamline_pars so that if PV does not exist in blockserver command will pause until it is available and contains sensible data. |
 | [#4497](https://github.com/ISISComputingGroup/IBEX/issues/4497) | Minor | Genie python waitfor no longer aborts under channel access, prints information to the user when necessary |
-| [#4166](https://github.com/ISISComputingGroup/IBEX/issues/4166) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
 
 
 # Other
