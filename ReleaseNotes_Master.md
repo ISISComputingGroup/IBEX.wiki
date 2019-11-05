@@ -78,6 +78,7 @@ Changes merged into master but not in an official release yet.
 | [#4911](https://github.com/ISISComputingGroup/IBEX/issues/4911) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
 | [#4911](https://github.com/ISISComputingGroup/IBEX/issues/4911) | Minor | Retry indefinitely with error message on cget, cshow, cset, get_sample_pars, set_sample_pars, get_beamline_pars and set_beamline_pars so that if PV does not exist in blockserver command will pause until it is available and contains sensible data. |
 | [#4497](https://github.com/ISISComputingGroup/IBEX/issues/4497) | Minor | Genie python waitfor no longer aborts under channel access, prints information to the user when necessary |
+| [#4166](https://github.com/ISISComputingGroup/IBEX/issues/4166) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
 
 
 # Other
