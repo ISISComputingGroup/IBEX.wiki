@@ -34,6 +34,7 @@ Changes merged into master but not in an official release yet.
 | [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
 | [#4921](https://github.com/ISISComputingGroup/IBEX/issues/4921) | Minor | Motors | Bugfix prevents motor positions being written on IOC init. |
 | [#4864](https://github.com/ISISComputingGroup/IBEX/issues/4864) | Minor | Keyence LKG | Hotfixes after testing |
+| [#4665](https://github.com/ISISComputingGroup/IBEX/issues/4665) | Minor | LinMot | Create emulator and tests |
 
 ### Reflectometry server
 
