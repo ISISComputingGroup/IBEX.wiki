@@ -33,6 +33,7 @@ Changes merged into master but not in an official release yet.
 | [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious. |
 | [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
 | [#4921](https://github.com/ISISComputingGroup/IBEX/issues/4921) | Minor | Motors | Bugfix prevents motor positions being written on IOC init. |
+| [#4864](https://github.com/ISISComputingGroup/IBEX/issues/4864) | Minor | Keyence LKG | Hotfixes after testing |
 
 ### Reflectometry server
 
