@@ -11,7 +11,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#3243](https://github.com/ISISComputingGroup/IBEX/issues/3243) | Minor | Web Dashboard: flag an error if instrument time and webserver time are different |
-| [#651](https://github.com/ISISComputingGroup/IBEX/issues/651)   | Minor | HIFI Cryomag IOC/emulator/OPI/tests |
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor | Added IOC to display Status of the Kicker PSU |
 | [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562) | Minor | Added customisable buttons to the GUI banner. |
 | [#2442](https://github.com/ISISComputingGroup/IBEX/issues/2442) | Minor | INSTETC loads custom_records.db in the configurations directory for defining instrument-specific records |
