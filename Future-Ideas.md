@@ -131,7 +131,7 @@ A suggestion is to have beamline/base equipment on one tab in the synoptic persp
 There is much scope for improvement in the web dashboard in terms of functionality and presentation. This work could include:<br>
 - Using bootstrap to make the dashboard prettier & responsive to different screen sizes with little effort
 - Using [WebEpics](https://github.com/AustralianSynchrotron/web-epics) to monitor PVs
-- Providing data visualisation (e.g. using [Grafana](https://grafana.com/)) 
+- Providing data visualisation (e.g. using [Grafana](https://grafana.com/) or [nivo](https://nivo.rocks)) 
 - There is a number of tickets related to the web dashboard in the backlog.
 
 Since performance is an essential requirement, it should be ensured that a low-bandwidth version of the web dashboard remains available.
