@@ -60,8 +60,8 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
    * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands is used by these water baths.
 1. Grant Water Bath (no longer supported at ISIS) ~(apparently the following Grant water bath: WB27)~
    * Update (25-06-2019): Grant water baths are no longer used.  No longer any need to support them.  See [#4457](https://github.com/ISISComputingGroup/IBEX/issues/4457)
-1. Haake Water Bath (apparently the following Haake water bath: WB9)
-   1. Haake N6 Water Bath (no longer supported at ISIS).  ~Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.~
+1. Haake Water Bath (no longer supported at ISIS)
+   1. ~Haake N6 Water Bath (apparently the following Haake water bath: WB9).  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.~
    * Update (25-06-2019): Haake water baths are no longer used.  No longer any need to support them.  See [#4456](https://github.com/ISISComputingGroup/IBEX/issues/4456)
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
