@@ -24,7 +24,7 @@ Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
 [Linkam](http://www.linkam.co.uk/) | T95 |  | RS232 |  |[see Linkam note](#note-linkam)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-HPLC)
-Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#noteHitachi)
+~Hitachi~ | ~L-7100~ | ~HPLC pump~ | ~???~ | | [see Hitachi note](#noteHitachi)
 [Jasco](https://jascoinc.com/products/chromatography/)| PU-4180 | HPLC pump| ??? | | [see JASCO HPLC note](#note-jasco-hplc-pump)
 Keyence | LK-G | Positioning Sensor | RS-232 |  | [see Keyence note](#note-keyence)
 Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#note-nima-trough)
@@ -66,7 +66,7 @@ INTER uses Julabo water baths
 See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695), [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) and [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176).
 
 ##### Note: Hitachi #####
-Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
+Hitachi L-7100 HPLC pump (no longer supported at ISIS).  ~Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.~
 
 ##### Note: Linkam #####
 There are VIs for this.<br>
