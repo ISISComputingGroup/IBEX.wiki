@@ -22,12 +22,12 @@ Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#no
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#note-water-baths)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-water-baths)
-Haake | N6 | Water Bath | RS-232 | | [see Haake note](#note-water-baths)
+~Haake~ | ~N6~ | ~Water Bath~ | ~RS-232~ | | [see Haake note](#note-water-baths)
 Keithley | 2400 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
 Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
 [Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauer-hplc)
-Hitachi | L-7100 | HPLC pump| ??? | | [see Hitachi note](#note-hitachi)
+~Hitachi~ | ~L-7100~ | ~HPLC pump~ | ~???~ | | [see Hitachi note](#note-hitachi)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#note-kepco)
 LakeShore | 327 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore)
@@ -71,9 +71,9 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Water Baths #####
 1. Julabo Water Bath (apparently the following Julabos: WB23 )
    * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands is used by these water baths.
-1. Haake Water Bath (apparently the following Haake water bath: ???)
-   1. Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual.
-1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
+1. Haake Water Bath (no longer supported at ISIS)
+   1. ~Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual~.
+1. ~See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list~
 
 ##### Note: KEPCO #####
 1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).
@@ -85,7 +85,7 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695), [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) and [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176).
 
 ##### Note: Hitachi #####
-Hitachi L-7100 HPLC pump.  Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.
+Hitachi L-7100 HPLC pump (no longer supported at ISIS).  ~Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.~
 
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
