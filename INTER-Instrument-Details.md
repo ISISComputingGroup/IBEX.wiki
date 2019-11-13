@@ -76,9 +76,11 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 ##### Note: Knauer #####
 Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
 K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
+   1. Support now implemented (28-03-2019).  See [#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781).
 
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
+   1. Support now implemented (04-01-2019).  See [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262).
 
 ##### Note: JASCO HPLC Pump #####
 [JASCO HPLC pump](https://jascoinc.com/products/chromatography/hplc/modules/hplc-pumps/) is a new (for ISIS) model of HPLC pump.
@@ -91,13 +93,14 @@ Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/d
    1. See `C:\LabVIEW Modules\Instruments\INTER\Keyence LK-G` for existing VI.
    1. Current models of [Keyence LK-G laser sensors](https://www.keyence.co.uk/products/measure/laser-1d/index.jsp)
    1. The Keyence LK-G is always in position on the instrument, although not always used.
+   1. Now implemented (24-07-2019).  See [#3745](https://github.com/ISISComputingGroup/IBEX/issues/3745)
 
 ##### Note: Nima Trough #####
 Nima Trough: SECI uses a manufacturer supplied VI (see `C:\LabVIEW Modules\Drivers\Nima Trough`).  We may need to do the same in IBEX (via lvDCOM).
    * **Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
    * The NIMA trough is used regularly on SURF.  The manufacturer supplied VI is used to view graphs showing information about thin films.
    * The manufacturer has made additional software available for download.  A copy of this software is located in `\\isis\shares\ISIS_Experimental_Controls\NIMA Trough\Nima_TR8.1.zip`.
-
+   * Support now implemented (25-05-2019).  See [#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)
 
 ##### Note: Thurlby #####
 Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
@@ -105,6 +108,7 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 
 ##### Note: Omega #####
 [OMEGA™ iBTHX transmitter](https://www.omega.co.uk/pptst/IBTX_IBTHX.html) is a device to monitor and record barometric pressure, temperature, relative humidity, and dew point over an Ethernet network or the Internet.
+   * OMEGA devices have proved unreliable on other instruments (e.g. ZOOM, LOQ).  Consider other types of device.
 
 ##### Note: Sensirion #####
 [Sensirion SHT75](https://www.sensirion.com/en/environmental-sensors/humidity-sensors/pintype-digital-humidity-sensors/) is a device to monitor and record humidity, temperature,… etc.
@@ -116,10 +120,13 @@ Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issue
 
 ##### Note: Peristaltic Pumps #####
 1. [Watson Marlow 323 Peristaltic Pump](http://www.watson-marlow.com/gb-en/range/watson-marlow/300-tube-pumps/323d/)
+   * Support now implemented (14-08-2019).  See [#3786](https://github.com/ISISComputingGroup/IBEX/issues/3786)
 
 ##### Note: Syringe Pumps #####
 1. [WPI Aladdin-1000 Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps/al1000-220.aspx)
+   * Support now implemented (20-06-2019).  See [#3787](https://github.com/ISISComputingGroup/IBEX/issues/3787)
 1. [WPI SP2xx Syringe Pump](https://www.wpi-europe.com/products/pumps-and-microinjection/laboratory-syringe-pumps.aspx) - check specific model.
+   * Support now implemented (05-07-2018).  See [#3261](https://github.com/ISISComputingGroup/IBEX/issues/3261)
 
 ##### Note: Weeder #####
 1. [Weeder WTDAC-M](https://weedtech.com/wtdac-m.html) analog output card.
