@@ -17,27 +17,27 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#noteChopper)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-chopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Julabo | FL1703 | Re-circulating Cooler | RS-232 | | [see Julabo note](#noteJulabo)
-Julabo | FL300 | Re-circulating Cooler | RS-232 | | [see Julabo note](#noteJulabo)
-Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#noteJulabo)
-Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#noteJulabo)
-Keithley | 2400 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
-[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#noteKnauer)
-[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#noteKnauerHPLC)
-~Hitachi~ | ~L-7100~ | ~HPLC pump~ | ??? | | [see Hitachi note](#noteHitachi)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Julabo | FL1703 | Re-circulating Cooler | RS-232 | | [see Julabo note](#note-julabo)
+Julabo | FL300 | Re-circulating Cooler | RS-232 | | [see Julabo note](#note-julabo)
+Julabo | FP-50 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
+Julabo | FP-52 | Water Bath | RS-232 | | [see Julabo note](#note-julabo)
+Keithley | 2400 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
+[Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#note-knauer)
+[Knauer](http://www.knauer.net/) | 1050 | HPLC pump | ??? | | [see Knauer HPLC note](#note-knauerHPLC)
+~Hitachi~ | ~L-7100~ | ~HPLC pump~ | ??? | | [see Hitachi note](#note-hitachi)
 [Jasco](https://jascoinc.com/products/chromatography/)| PU-4180 | HPLC pump| ??? | | [see JASCO HPLC note](#note-jasco-hplc-pump)
 Nima Trough | ??? | Trough | ??? | | [see Nima Trough note](#note-nima-trough)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BIT 4886 | I/F card | GPIB, RS-232 |  |[see Kepco note](#note-kepco)
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 50-2M-4886 | Bi-Polar Power Supply | RS232 | |[see Kepco note](#note-kepco)
-Delta-Elektronika | SM300-5 | PSU | ??? | | [see Delta Elektronika note](#noteDeltaElek)
+Delta-Elektronika | SM300-5 | PSU | ??? | | [see Delta Elektronika note](#note-delta-elektronika )
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 Thurlby | TGA1240 | Arbitrary Waveform Generator | ??? | | [see Thurlby note](#note-thurlby)
 Thurlby | TSX3510P | PSU | ??? | | [see Thurlby note](#note-thurlby)
@@ -49,23 +49,18 @@ Watson Marlow | 323 | Peristaltic Pump | ??? | | [see Peristaltic Pumps note](#n
 WPI | Aladdin-1000 | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 WPI | SP2xx | Syringe Pump | ??? | | [see Syringe Pumps note](#note-syringe-pumps)
 
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteChopper"></a>
 ##### Note: Choppers #####
 OFFSPEC has a Mk3 chopper.<br>
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about OFFSPEC jaws.
 
-<a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/OFFSPEC/OFFSPEC_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
@@ -76,18 +71,15 @@ OFFSPEC uses Julabo water baths & re-circulating coolers
 1. [Julabo FL300](https://www.julabo.com/en/products/recirculating-coolers/fl300-recirculating-cooler)
 1. Julabo Water Bath (which models?)
 
-<a name="noteKepco"></a>
 ##### Note: KEPCO #####
 1. [Kepco BOP 100-10MG PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#3005](https://github.com/ISISComputingGroup/IBEX/issues/3005)
 1. [Kepco BIT 4886](http://www.kepcopower.com/bit.htm) is an interface card for Kepco bi-polar ([BOP](http://www.kepcopower.com/bop.htm)) power supplies.
 1. [KEPCO BOP 50-2M-4886 PSU](http://www.kepcopower.com/bophimod.htm).<br>  See also [#188](https://github.com/ISISComputingGroup/IBEX/issues/188) & [#200](https://github.com/ISISComputingGroup/IBEX/issues/200)
 
-<a name="noteKeithley"></a>
 ##### Note: Keithley #####
 1. [Keithley 2400 Series Source Meter](https://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).<br>
 See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695), [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) and [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176).
 
-<a name="noteHitachi"></a>
 ##### Note: Hitachi #####
 Hitachi L-7100 HPLC pump (no longer supported at ISIS).  ~Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs (may be obsolete).  Check existing SECI VI for logic and manual.~
 
@@ -96,18 +88,15 @@ Hitachi L-7100 HPLC pump (no longer supported at ISIS).  ~Can't find L-7100 on [
    * See `C:\LabVIEW Modules\Drivers\Jasco PU-4180 HPLC Pump\Documentation` for documentation.
    * See also [#3743](https://github.com/ISISComputingGroup/IBEX/issues/3743) & [#3923](https://github.com/ISISComputingGroup/IBEX/issues/3923)
 
-<a name="noteKnauer"></a>
 ##### Note: Knauer #####
 1. Knauer K-6 Electric Valve Drive.  [Knauer web site](https://www.knauer.net)<br>
    * K-6 model appears to have been superseded.  Check existing SECI VI for logic and manual.
    * Support now implemented (28-03-2019).  See [#3781](https://github.com/ISISComputingGroup/IBEX/issues/3781).
 
-<a name="noteKnauerHPLC"></a>
 ##### Note: Knauer HPLC #####
 Knauer HPLC 1050 [Knauer HPLC 1050 is discontinued.](https://www.knauer.net/en/discontinued-smartline-pump-1050-successor-azura-p-61l/p14161).  Check existing SECI VI for logic and manual.
    1. Support now implemented (04-01-2019).  See [#3262](https://github.com/ISISComputingGroup/IBEX/issues/3262).
 
-<a name="noteNimaTrough"></a>
 ##### Note: Nima Trough #####
 Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same in IBEX (via lvDCOM).<br>
    * **Note:** NIMA Technologies Ltd now seems to be part of [Biolin Scientific](https://www.biolinscientific.com/ksvnima).<br>
@@ -115,11 +104,9 @@ Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same i
    * The manufacturer has made additional software available for download.  A copy of this software is located in `\\isis\shares\ISIS_Experimental_Controls\NIMA Trough\Nima_TR8.1.zip`.
    * Support now implemented (25-05-2019).  See [#3783](https://github.com/ISISComputingGroup/IBEX/issues/3783)
 
-<a name="noteDeltaElek"></a>
 ##### Note: Delta-Elektronika #####
 1. Delta-Elektronika SM300-5 is listed on page for [Delta-Elektronika SM1500 series](http://www.delta-elektronika.nl/en/products/dc-power-supplies-1500w-sm1500-series.html) products.
 
-<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
 1. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
@@ -127,13 +114,10 @@ Nima Trough: SECI used a manufacturer supplied VI.  We may need to do the same i
 1. [Thurlby TGA1240 Arbitrary Waveform Generator](https://www.aimtti.com/product-category/arbitrary-generators/aim-tga1240series)
 1. [Thurlby TSX3510P DC Power Supply](https://www.aimtti.com/product-category/dc-power-supplies/aim-tsxseries)
 
-<a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
 1. Support for Mercury Temperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
 
-<a name="noteLinkam"></a>
 ##### Note: Linkam #####
 There are VIs for this.<br>
 See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/) and tickets [#1106](https://github.com/ISISComputingGroup/IBEX/issues/1106), [#1496](https://github.com/ISISComputingGroup/IBEX/issues/1496), [#1509](https://github.com/ISISComputingGroup/IBEX/issues/1509).
@@ -152,7 +136,6 @@ See also [Linkam T95 controller](http://www.linkam.co.uk/t95-system-controllers/
 1. Tektronix Function Generator: [AFG 3021B](https://www.tek.com/datasheet/afg3000-series)
    * See also [#237](https://github.com/ISISComputingGroup/IBEX/issues/237)
 
-<a name="noteISISEnvironmentMonitor"></a>
 ##### Note: ISIS Environment Monitor #####
 1. The ISIS Environment Monitor is a device to monitor various environmental properties (temperature, pressure, humidity, etc).  There is an existing list of commands and a VI to work from.
 
