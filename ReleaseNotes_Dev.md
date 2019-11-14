@@ -26,7 +26,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4165](https://github.com/ISISComputingGroup/IBEX/issues/4165) | Minor | Script generator now loads it's config from file |
 | [#3892](https://github.com/ISISComputingGroup/IBEX/issues/3892) | Minor | Reflectometry parameters reflect alarms of underlying motors. |
 | [#4014](https://github.com/ISISComputingGroup/IBEX/issues/4014) | Minor | genie_python: always returns a distribution |
-| [#4910](https://github.com/ISISComputingGroup/IBEX/issues/4910) | Minor | Script Generatore: Bundle python with GUI |
+| [#4910](https://github.com/ISISComputingGroup/IBEX/issues/4910) | Minor | Script Generator: Bundle python with GUI |
 
 Change Types: 
 
