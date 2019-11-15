@@ -73,6 +73,7 @@ Changes merged into master but not in an official release yet.
 | [#4757](https://github.com/ISISComputingGroup/IBEX/issues/4757) | Minor | Added a couple labels and a text box tooltip to give users more information how to set Xpress run RB numbers. |
 | [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 | [#4166](https://github.com/ISISComputingGroup/IBEX/issues/4166) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
+| [#4722](https://github.com/ISISComputingGroup/IBEX/issues/4722) | Patch | Log plotter no longer breaks when zooming out quickly |
 
 # genie_python
 
