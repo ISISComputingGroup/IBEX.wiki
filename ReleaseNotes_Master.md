@@ -43,7 +43,8 @@ Changes merged into master but not in an official release yet.
 | ------ | --- | ------------- |
 | [#4310](https://github.com/ISISComputingGroup/IBEX/issues/4310) | Minor | Reflectometry: Add option for non-synchronized motor axes |
 | [#4322](https://github.com/ISISComputingGroup/IBEX/issues/4322) | Minor | Reflectometry: Changed "MOVE" in PV names to "ACTION" |
-| [#899](https://github.com/ISISComputingGroup/IBEX/issues/4899) | Minor | Remove crash when components start out of the beam |
+| [#4899](https://github.com/ISISComputingGroup/IBEX/issues/4899) | Minor | Remove crash when components start out of the beam |
+| [#4588](https://github.com/ISISComputingGroup/IBEX/issues/4588) | Minor | Prevent IOC crash on connection loss |
 
 #  IBEX Client
 
