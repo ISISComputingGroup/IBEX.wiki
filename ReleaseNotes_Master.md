@@ -86,7 +86,7 @@ Changes merged into master but not in an official release yet.
 | [#4419](https://github.com/ISISComputingGroup/IBEX/issues/4419) | Minor | Split user/developer python. Developer python is now Python 3, and is used by the database server. |
 | [#4874](https://github.com/ISISComputingGroup/IBEX/issues/4874) | Patch | Fig bug preventing scripts from being loaded using `g.load_script` after using `from __future__ import unicode literals` in a python session. |
 | [#4014](https://github.com/ISISComputingGroup/IBEX/issues/4014) | Minor | genie_python: always return a distribution when getting spectrum data|
-
+| [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Lint user scripts on load_script |
 
 # Other
 
