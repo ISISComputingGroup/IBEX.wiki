@@ -5,12 +5,13 @@ Board is on [git hub](https://github.com/ISISComputingGroup/IBEX/projects/8)
 ## Create a ticket 
 
 In general create a ticket for the task and put it in the correct column on the board:
-    1. Date:
-        - if it fits in a named column add it to that
-        - otherwise add the date to the title and add to Pending column
-    1. Assign:
-        - Assign the ticket to the person who will do it
-    1. Points - add points count
+
+1. Date on which the ticket needs to be done:
+    - if it fits in a named column add it to that, no extra date information is needed
+    - otherwise add the date to the title and add to Pending column
+1. Assign:
+    - Assign the ticket to the person who will do it
+1. Points - add points count
 
 ## Do a ticket
 
