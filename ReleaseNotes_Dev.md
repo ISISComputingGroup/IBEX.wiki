@@ -26,6 +26,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#3892](https://github.com/ISISComputingGroup/IBEX/issues/3892) | Minor | Reflectometry parameters reflect alarms of underlying motors. |
 | [#4910](https://github.com/ISISComputingGroup/IBEX/issues/4910) | Minor | Script Generator: Bundle python with GUI |
 | [#4127](https://github.com/ISISComputingGroup/IBEX/issues/4127) | Minor | Reflectometry: Server waits for motor IOCs on startup |
+| [#4736](https://github.com/ISISComputingGroup/IBEX/issues/4736) | Patch | Fix CTRL-C no longer killing a script correctly after pressing the reset layout button. |
 
 Change Types: 
 
