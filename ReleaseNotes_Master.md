@@ -33,9 +33,10 @@ Changes merged into master but not in an official release yet.
 | [#4267](https://github.com/ISISComputingGroup/IBEX/issues/4267) | Minor | Danfysik | Text on the Danfysik OPI now reads "interlock tripped" rather than "interlock" when the interlocks are bad. |
 | [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious. |
 | [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
-| [#4921](https://github.com/ISISComputingGroup/IBEX/issues/4921) | Minor | Motors | Bugfix prevents motor positions being written on IOC init. |
+| [#4921](https://github.com/ISISComputingGroup/IBEX/issues/4921) | Minor | Motors | Prevent motor positions being written on IOC init. |
 | [#4864](https://github.com/ISISComputingGroup/IBEX/issues/4864) | Minor | Keyence LKG | Hotfixes after testing |
 | [#4665](https://github.com/ISISComputingGroup/IBEX/issues/4665) | Minor | LinMot | Create emulator and tests |
+| [#4908](https://github.com/ISISComputingGroup/IBEX/issues/4908) | Patch | McLennan | Prevent McLennan motors from redefining position if the motion stops for a reason other than hitting a limit switch |
 
 ### Reflectometry server
 
