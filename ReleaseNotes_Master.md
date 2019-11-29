@@ -7,6 +7,7 @@ Changes merged into master but not in an official release yet.
 | LARMOR | [#4770](https://github.com/ISISComputingGroup/IBEX/issues/4770) | Patch | Remove code for X-Y beamstop, as this design is no longer in use. |
 | GEM | [#4731](https://github.com/ISISComputingGroup/IBEX/issues/4731) | Patch  | Fix bug preventing beamscraper jaws from being set from jaws manager screen |
 | HIFI | [#651](https://github.com/ISISComputingGroup/IBEX/issues/651) | Minor | HIFI Cryomag skeleton of IOC/emulator/OPI/tests |
+| NIMROD | [#4672](https://github.com/ISISComputingGroup/IBEX/issues/4672) | Patch | NIMROD Jaws Manager - Fixed a number of minor usability issues |
 
 # Devices
 
@@ -26,7 +27,6 @@ Changes merged into master but not in an official release yet.
 | [#4533](https://github.com/ISISComputingGroup/IBEX/issues/4533) | Minor | Jaws | Split jaws so that they could be run across motors |
 | [#4636](https://github.com/ISISComputingGroup/IBEX/issues/4636) | Patch | Twincat IOC | Now has standard prefixes for PVs |
 | [#4618](https://github.com/ISISComputingGroup/IBEX/issues/4618) | Patch | Attocube | Correctly reports connection errors |
-| [#4672](https://github.com/ISISComputingGroup/IBEX/issues/4672) | Patch | NIMROD Jaws Manager | Fixed a number of minor usability issues |
 | [#4695](https://github.com/ISISComputingGroup/IBEX/issues/4695) | Patch | Jaws | Copy archive deadbands from underlying motors to jaws. This is necessary to prevent excessive logging on jaw sets with noisy encoders. |
 | [#4184](https://github.com/ISISComputingGroup/IBEX/issues/4184) | Patch | HV CAEN | Allow a read-only option for remote monitoring of CAEN crates. |
 | [#4348](https://github.com/ISISComputingGroup/IBEX/issues/4348) | Minor | Danfysik | Allow scientists to reset Danfysik interlocks on normal Danfysiks exactly the way it can be done on Riken Danfysik. |
@@ -57,6 +57,7 @@ Changes merged into master but not in an official release yet.
 | [#4624](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | Add default values to IOC dialog, if available |
 | [#4794](https://github.com/ISISComputingGroup/IBEX/issues/4794) | Minor | Allow configurations and components to be marked as "protected". |
 | [#3687](https://github.com/ISISComputingGroup/IBEX/issues/3687) | Minor | Synoptic editor now displays which synoptic is being edited |
+| [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 
 ### Other
 
@@ -69,12 +70,11 @@ Changes merged into master but not in an official release yet.
 | [#4755](https://github.com/ISISComputingGroup/IBEX/issues/4755) | Minor | Added week view in the IBEX GUI Beam log |
 | [#3359](https://github.com/ISISComputingGroup/IBEX/issues/3359) | Minor | Scripts in the script server queue can be dragged and dropped |
 | [#4335](https://github.com/ISISComputingGroup/IBEX/issues/4335) | Minor | Added a button to collapse and expand the perspective switcher sidebar to make more space |
-| [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) | Minor | Fixed bug where trying to connect to a disconnected NICOS would cause handle leaks |
+| [#4513](https://github.com/ISISComputingGroup/IBEX/issues/4513) | Minor | Fixed bug where trying to connect to a disconnected NICOS script server would cause handle leaks |
 | [#4786](https://github.com/ISISComputingGroup/IBEX/issues/4786) | Minor | Adds a git hook which creates a dummy button in all the OPIS to stop them from moving focus. Dummy buttons created on all opis. |
-| [#4757](https://github.com/ISISComputingGroup/IBEX/issues/4757) | Minor | Added a couple labels and a text box tooltip to give users more information how to set Xpress run RB numbers. |
-| [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
+| [#4757](https://github.com/ISISComputingGroup/IBEX/issues/4757) | Minor | Clarify how to set Xpress run RB numbers. |
 | [#4166](https://github.com/ISISComputingGroup/IBEX/issues/4166) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
-| [#4722](https://github.com/ISISComputingGroup/IBEX/issues/4722) | Patch | Log plotter no longer breaks when zooming out quickly |
+| [#4722](https://github.com/ISISComputingGroup/IBEX/issues/4722) | Patch | Fixed deadlock in log plotter after zooming out quickly, which meant that no historic data could be loaded |
 | [#4165](https://github.com/ISISComputingGroup/IBEX/issues/4165) | Minor | Script generator now loads it's config from file |
 | [#4736](https://github.com/ISISComputingGroup/IBEX/issues/4736) | Patch | Fix CTRL-C no longer killing a script correctly after pressing the reset layout button. |
 | [#3773](https://github.com/ISISComputingGroup/IBEX/issues/3773) | Patch | Scripting window no longer appears in non-scripting perspectives when switching rapidly. |
