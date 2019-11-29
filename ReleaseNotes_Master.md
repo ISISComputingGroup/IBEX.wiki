@@ -76,6 +76,8 @@ Changes merged into master but not in an official release yet.
 | [#4166](https://github.com/ISISComputingGroup/IBEX/issues/4166) | Minor | Added data table to script generator and related actions, as well as the ability to drop and rebuild a table for a different action in the code (not the gui). |
 | [#4722](https://github.com/ISISComputingGroup/IBEX/issues/4722) | Patch | Log plotter no longer breaks when zooming out quickly |
 | [#4165](https://github.com/ISISComputingGroup/IBEX/issues/4165) | Minor | Script generator now loads it's config from file |
+| [#4736](https://github.com/ISISComputingGroup/IBEX/issues/4736) | Patch | Fix CTRL-C no longer killing a script correctly after pressing the reset layout button. |
+| [#3773](https://github.com/ISISComputingGroup/IBEX/issues/3773) | Patch | Scripting window no longer appears in non-scripting perspectives when switching rapidly. |
 
 # genie_python
 
