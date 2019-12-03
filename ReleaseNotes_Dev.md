@@ -26,7 +26,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#3892](https://github.com/ISISComputingGroup/IBEX/issues/3892) | Minor | Reflectometry parameters reflect alarms of underlying motors. |
 | [#4910](https://github.com/ISISComputingGroup/IBEX/issues/4910) | Minor | Script Generator: Bundle python with GUI |
 | [#4127](https://github.com/ISISComputingGroup/IBEX/issues/4127) | Minor | Reflectometry: Server waits for motor IOCs on startup |
-| [#4703](https://github.com/ISISComputingGroup/IBEX/issues/4703) | Minor | When a block goes into alarm run control now stops data collection if last-known-good-value was within run control limits, else it is suspended. cget returns alarm status of block/pv and prints a warning if in alarm. cshow now prints alarm. Web dashboard blocks display INVALID/LINK_ALARM with link to explanation. |
+| [#4703](https://github.com/ISISComputingGroup/IBEX/issues/4703) | Minor | When a block goes into alarm run control now stops data collection if last-known-good-value was within run control limits, else it is suspended. cget returns alarm status of block/pv and prints a warning if in alarm. cshow now prints alarm. Web dashboard blocks display INVALID/LINK_ALARM with link to explanation. GUI now displays invalid blocks with a purple border and the text is "invalid". In an OPI a readback field displays last know good value and has a purple border. Hovering over a readback field will now also display the alarm status. |
 
 Change Types: 
 
