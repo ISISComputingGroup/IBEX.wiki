@@ -37,12 +37,24 @@ Date | Time | Location | Host |
 17/10/2019 | 14:00 | R80, `CR17` | Kathryn |
 13/11/2019 | 11:00 AM | R3, `2.10` | Chris |
 11/12/2019 | HH:MM PM | R80, `CRxx` | Dom |
+dd/01/2020 | HH:MM PM | Location | Tom |
+dd/02/2020 | HH:MM PM | Location | Freddie |
+dd/03/2020 | HH:MM PM | Location | John |
+dd/04/2020 | HH:MM PM | Location | David |
+dd/05/2020 | HH:MM PM | Location | Thomas |
+dd/06/2020 | HH:MM PM | Location | Alistair |
+dd/07/2020 | HH:MM PM | Location | Kathryn |
+dd/08/2020 | HH:MM PM | Location | Chris |
+dd/09/2020 | HH:MM PM | Location | Tom |
+dd/10/2020 | HH:MM PM | Location | Freddie |
+dd/11/2020 | HH:MM PM | Location | John |
+dd/12/2020 | HH:MM PM | Location | David |
 
 ## Process for Host
 
 1. *1 Month before*
    * Create a room booking for the given time
-   * Send a calendar invitation to all instrument scientists (see below for draught message)
+   * Send a calendar invitation to all instrument scientists (see below for draft message)
 1. *2 weeks before*
    * Send a reminder email
 1. *On the day*
