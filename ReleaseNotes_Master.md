@@ -46,6 +46,8 @@ Changes merged into master but not in an official release yet.
 | [#4322](https://github.com/ISISComputingGroup/IBEX/issues/4322) | Minor | Reflectometry: Changed "MOVE" in PV names to "ACTION" |
 | [#4899](https://github.com/ISISComputingGroup/IBEX/issues/4899) | Minor | Remove crash when components start out of the beam |
 | [#4588](https://github.com/ISISComputingGroup/IBEX/issues/4588) | Minor | Prevent IOC crash on connection loss |
+| [#4127](https://github.com/ISISComputingGroup/IBEX/issues/4127) | Minor | Reflectometry: Server waits for motor IOCs on startup |
+
 
 #  IBEX Client
 
