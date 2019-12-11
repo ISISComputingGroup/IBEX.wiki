@@ -28,6 +28,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4703](https://github.com/ISISComputingGroup/IBEX/issues/4703) | Minor | When a block goes into alarm run control now stops data collection if last-known-good-value was within run control limits, else it is suspended. cget returns alarm status of block/pv and prints a warning if in alarm. cshow now prints alarm. Web dashboard blocks display INVALID/LINK_ALARM with link to explanation. GUI now displays invalid blocks with a purple border and the text is "invalid". In an OPI a readback field displays last know good value and has a purple border. Hovering over a readback field will now also display the alarm status. |
 | [#4975](https://github.com/ISISComputingGroup/IBEX/issues/4975) | Minor | Reflectometry: PV Wrapper sets a minimum motor velocity to prevent stalling. |
 | [#4913](https://github.com/ISISComputingGroup/IBEX/issues/4913) | Minor | Specific muon begin and end commands |
+| [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator now checks if parameters are valid and displays to the user if not. Structure also created for script generation in java classes |
 
 Change Types: 
 
