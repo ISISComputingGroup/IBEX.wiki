@@ -62,6 +62,7 @@ Changes merged into master but not in an official release yet.
 | [#4794](https://github.com/ISISComputingGroup/IBEX/issues/4794) | Minor | Allow configurations and components to be marked as "protected". |
 | [#3687](https://github.com/ISISComputingGroup/IBEX/issues/3687) | Minor | Synoptic editor now displays which synoptic is being edited |
 | [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
+| [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | When in manager mode can edit and delete protected configs. When not in manager mode cannot edit and delete protected configs but can "save as" a new unprotected config based on an old config with a new name. |
 
 ### Other
 
