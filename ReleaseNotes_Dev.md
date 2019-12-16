@@ -29,7 +29,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4913](https://github.com/ISISComputingGroup/IBEX/issues/4913) | Minor | Specific muon begin and end commands |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator now checks if parameters are valid and displays to the user if not. Structure also created for script generation in java classes |
 | [#3876](https://github.com/ISISComputingGroup/IBEX/issues/3876) | Minor | IOC for ICE Dilution fridge used on Muon beamlines. |
-| [#3904](https://github.com/ISISComputingGroup/IBEX/issues/3904) | Minor | Add put log to Reflectometer IOC. |
+| [#3904](https://github.com/ISISComputingGroup/IBEX/issues/3904) | Minor | Add put log to Reflectometry IOC. |
 
 
 
