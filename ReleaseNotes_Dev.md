@@ -30,7 +30,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator now checks if parameters are valid and displays to the user if not. Structure also created for script generation in java classes |
 | [#3904](https://github.com/ISISComputingGroup/IBEX/issues/3904) | Minor | Add put log to Reflectometry IOC. |
 | [#5009](https://github.com/ISISComputingGroup/IBEX/issues/5009) | Minor | Add LVDCOM IOC for muon jaws. |
-
+| [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator is now able to generate python scripts for use in the scripting window |
 
 
 Change Types: 
