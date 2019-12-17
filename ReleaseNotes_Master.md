@@ -39,6 +39,7 @@ Changes merged into master but not in an official release yet.
 | [#4665](https://github.com/ISISComputingGroup/IBEX/issues/4665) | Minor | LinMot | Create emulator and tests |
 | [#4908](https://github.com/ISISComputingGroup/IBEX/issues/4908) | Patch | McLennan | Prevent McLennan motors from redefining position if the motion stops for a reason other than hitting a limit switch |
 | [#5028](https://github.com/ISISComputingGroup/IBEX/issues/5028) | Minor | Cryo Valve | Added alarm to pv |
+| [#4872](https://github.com/ISISComputingGroup/IBEX/issues/4872) | Minor | Jasco 4180 | Fixed bug when you did not set the flowrate and then started to pump for a given time or volume, the calculation was wrong because of invalid setpoint. Changed it so now the calculation uses the setpoint RBV. |
 
 ### Reflectometry server
 
