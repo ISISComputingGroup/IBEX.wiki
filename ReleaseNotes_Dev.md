@@ -31,7 +31,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#3904](https://github.com/ISISComputingGroup/IBEX/issues/3904) | Minor | Add put log to Reflectometry IOC. |
 | [#5009](https://github.com/ISISComputingGroup/IBEX/issues/5009) | Minor | Add LVDCOM IOC for muon jaws. |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator is now able to generate python scripts for use in the scripting window |
-| [#4895](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Genie Python now py2/3 compatible |
 
 
 Change Types: 
