@@ -101,6 +101,7 @@ Changes merged into master but not in an official release yet.
 | [#4014](https://github.com/ISISComputingGroup/IBEX/issues/4014) | Minor | genie_python: always return a distribution when getting spectrum data|
 | [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Lint user scripts on load_script |
 | [#4914](https://github.com/ISISComputingGroup/IBEX/issues/4914) | Minor | New waitfor functionality: waitfor_mevent where millions of events are waited for |
+| [#4895](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Genie Python now py2/3 compatible |
 
 # Other
 
