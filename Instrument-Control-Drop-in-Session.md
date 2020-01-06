@@ -36,8 +36,8 @@ Date | Time | Location | Host |
 18/09/2019 | 13:00    | R3, `CR11` | Alistair |
 17/10/2019 | 14:00 | R80, `CR17` | Kathryn |
 13/11/2019 | 11:00 AM | R3, `2.10` | Chris |
-11/12/2019 | HH:MM PM | R80, `CRxx` | Dom |
-dd/01/2020 | HH:MM PM | Location | who? |
+11/12/2019 | HH:MM PM | R80, `CRxx` | Dom - Did not happen|
+09/01/2020 | 13:00 | R80, `CR17` | Dom |
 dd/02/2020 | HH:MM PM | Location | who? |
 dd/03/2020 | HH:MM PM | Location | who? |
 dd/04/2020 | HH:MM PM | Location | who? |
