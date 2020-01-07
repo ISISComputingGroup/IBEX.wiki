@@ -36,19 +36,21 @@ Date | Time | Location | Host |
 18/09/2019 | 13:00    | R3, `CR11` | Alistair |
 17/10/2019 | 14:00 | R80, `CR17` | Kathryn |
 13/11/2019 | 11:00 AM | R3, `2.10` | Chris |
-11/12/2019 | HH:MM PM | R80, `CRxx` | Dom - Did not happen|
+~11/12/2019~ | ~HH:MM PM~ | ~R80, `CRxx`~ | Dom - Did not happen |
 09/01/2020 | 13:00 | R80, `CR17` | Dom |
-dd/02/2020 | HH:MM PM | Location | who? |
-dd/03/2020 | HH:MM PM | Location | who? |
-dd/04/2020 | HH:MM PM | Location | who? |
-dd/05/2020 | HH:MM PM | Location | who? |
-dd/06/2020 | HH:MM PM | Location | who? |
-dd/07/2020 | HH:MM PM | Location | who? |
-dd/08/2020 | HH:MM PM | Location | who? |
-dd/09/2020 | HH:MM PM | Location | who? |
-dd/10/2020 | HH:MM PM | Location | who? |
-dd/11/2020 | HH:MM PM | Location | who? |
-dd/12/2020 | HH:MM PM | Location | who? |
+dd/02/2020 | HH:MM PM | Location | Tom |
+dd/03/2020 | HH:MM PM | Location | Freddie |
+dd/04/2020 | HH:MM PM | Location | John |
+dd/05/2020 | HH:MM PM | Location | David |
+dd/06/2020 | HH:MM PM | Location | Alistair |
+dd/07/2020 | HH:MM PM | Location | Thomas |
+dd/08/2020 | HH:MM PM | Location | James |
+dd/09/2020 | HH:MM PM | Location | Aaron |
+dd/10/2020 | HH:MM PM | Location | Chris (C) |
+dd/11/2020 | HH:MM PM | Location | Bishal |
+dd/12/2020 | HH:MM PM | Location | Kathryn |
+dd/01/2021 | HH:MM PM | Location | Chris (M-S) |
+dd/02/2021 | HH:MM PM | Location | Dom |
 
 ## Process for Host
 
