@@ -52,6 +52,11 @@ Changes merged into master but not in an official release yet.
 | [#4899](https://github.com/ISISComputingGroup/IBEX/issues/4899) | Minor | Remove crash when components start out of the beam |
 | [#4588](https://github.com/ISISComputingGroup/IBEX/issues/4588) | Minor | Prevent IOC crash on connection loss |
 | [#4127](https://github.com/ISISComputingGroup/IBEX/issues/4127) | Minor | Reflectometry: Server waits for motor IOCs on startup |
+| [#4190](https://github.com/ISISComputingGroup/IBEX/issues/4190) | Minor | Reflectometry: beamline message PV changed from string to char array, increasing max message length |
+| [#3906](https://github.com/ISISComputingGroup/IBEX/issues/3906) | Minor | Reflectometry: Improved beamline tests |
+| [#3892](https://github.com/ISISComputingGroup/IBEX/issues/3892) | Minor | Reflectometry parameters reflect alarms of underlying motors. |
+| [#4975](https://github.com/ISISComputingGroup/IBEX/issues/4975) | Minor | Reflectometry: PV Wrapper sets a minimum motor velocity to prevent stalling. |
+| [#3904](https://github.com/ISISComputingGroup/IBEX/issues/3904) | Minor | Add put log to Reflectometry IOC. |
 
 
 #  IBEX Client
@@ -65,6 +70,7 @@ Changes merged into master but not in an official release yet.
 | [#4624](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | Add default values to IOC dialog, if available |
 | [#4794](https://github.com/ISISComputingGroup/IBEX/issues/4794) | Minor | Allow configurations and components to be marked as "protected". |
 | [#3687](https://github.com/ISISComputingGroup/IBEX/issues/3687) | Minor | Synoptic editor now displays which synoptic is being edited |
+| [#4619](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | IBEX GUI: Added coloured border around PVs in the synoptic to indicate alarms |
 | [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 | [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | When in manager mode can edit and delete protected configs. When not in manager mode cannot edit and delete protected configs but can "save as" a new unprotected config based on an old config with a new name. |
 
