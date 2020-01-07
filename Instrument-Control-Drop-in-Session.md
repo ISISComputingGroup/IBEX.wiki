@@ -23,7 +23,7 @@ rest of the Computing Controls Group
 handovers usually take place in the morning).
 
 ## Future Timetable ##
-This host should book the room and invite Instrument Scientists and Support Technicians (see [Process for Host](#note-process-for-host)).  The dates below are suggested dates - they can be adjusted to suit cycles and other events.
+This host should book the room and invite Instrument Scientists and Support Technicians (see [Process for Host](#note-process-for-host)).  The dates below are suggested dates - they can be adjusted to suit cycles and other events.  If you can't make a particular date, just arrange to swap with someone and update the table below.
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
