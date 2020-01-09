@@ -3,7 +3,7 @@
 - Date: 09/01/2020
 - Time: 13:00
 - Place: R80, CR17
-- Host: Dom
+- Host: Alistair
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -37,12 +37,12 @@ Date | Time | Location | Host |
 17/10/2019 | 14:00 | R80, `CR17` | Kathryn |
 13/11/2019 | 11:00 AM | R3, `2.10` | Chris |
 ~11/12/2019~ | ~HH:MM PM~ | ~R80, `CRxx`~ | Dom - Did not happen |
-09/01/2020 | 13:00 | R80, `CR17` | Dom |
+09/01/2020 | 13:00 | R80, `CR17` | Alistair|
 dd/02/2020 | HH:MM PM | Location | Tom |
 dd/03/2020 | HH:MM PM | Location | Freddie |
 dd/04/2020 | HH:MM PM | Location | John |
 dd/05/2020 | HH:MM PM | Location | David |
-dd/06/2020 | HH:MM PM | Location | Alistair |
+dd/06/2020 | HH:MM PM | Location | Dom |
 dd/07/2020 | HH:MM PM | Location | Thomas |
 dd/08/2020 | HH:MM PM | Location | James |
 dd/09/2020 | HH:MM PM | Location | Aaron |
