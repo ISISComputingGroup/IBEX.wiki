@@ -26,6 +26,8 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#5009](https://github.com/ISISComputingGroup/IBEX/issues/5009) | Minor | Add LVDCOM IOC for muon jaws. |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator is now able to generate python scripts for use in the scripting window |
 | [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
+| [#4896](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Convert JSON bourne to Python 3 |
+| [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 
 Change Types: 
 
