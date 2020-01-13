@@ -22,6 +22,7 @@ Changes merged into master but not in an official release yet.
 | [#3876](https://github.com/ISISComputingGroup/IBEX/issues/3876) | ICE Dilution fridge |
 | [#4838](https://github.com/ISISComputingGroup/IBEX/issues/4838) | Muon zero field system: NI-DAQ magnetometer |
 | [#4855](https://github.com/ISISComputingGroup/IBEX/issues/4855) | Muon zero field system: Zero field controller |
+| [#5009](https://github.com/ISISComputingGroup/IBEX/issues/5009) | Muon Jaws |
 
 ### Modified devices
 
