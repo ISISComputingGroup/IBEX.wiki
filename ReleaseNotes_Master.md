@@ -123,6 +123,7 @@ Changes merged into master but not in an official release yet.
 | [#4655](https://github.com/ISISComputingGroup/IBEX/issues/4655) | Minor | Added config checker tests that check how many non interesting PVs have a block on them in any component/configuration of an instrument. |
 | [#3125](https://github.com/ISISComputingGroup/IBEX/issues/3125) | Major | Start of remote IOC server, allow IOCs to be run on remote machines but controlled as if they are on an instrument machine. |
 | [#4983](https://github.com/ISISComputingGroup/IBEX/issues/4983) | Patch | Update name of EPICS timezone record to be E7 compatible |
+| [#5073](https://github.com/ISISComputingGroup/IBEX/issues/5073) | Minor | Alarm Server console level logging is set to INFO instead of FINE so that excessive logging does not fill up disk space on EMU. |
 
 Change Types: 
 
