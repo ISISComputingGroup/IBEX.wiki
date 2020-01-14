@@ -43,8 +43,8 @@ Changes merged into master but not in an official release yet.
 | [#4908](https://github.com/ISISComputingGroup/IBEX/issues/4908) | Patch | McLennan | Prevent McLennan motors from redefining position if the motion stops for a reason other than hitting a limit switch |
 | [#5028](https://github.com/ISISComputingGroup/IBEX/issues/5028) | Minor | Cryo Valve | Added alarm to pv |
 | [#4872](https://github.com/ISISComputingGroup/IBEX/issues/4872) | Minor | Jasco 4180 | Fixed bug when you did not set the flowrate and then started to pump for a given time or volume, the calculation was wrong because of invalid setpoint. Changed it so now the calculation uses the setpoint RBV. |
-| [#1286](https://github.com/ISISComputingGroup/IBEX/issues/1286) | Minor | Mercury ItC | Support pressure cards through lvdCom of labview vi. |
-| [#5043](https://github.com/ISISComputingGroup/IBEX/issues/5043) | Minor | TDK Lambda Genesys PSU | Changes to OPI & IOC for EMU migration|
+| [#1286](https://github.com/ISISComputingGroup/IBEX/issues/1286) | Minor | Mercury ITC | Add support for pressure cards. |
+| [#5043](https://github.com/ISISComputingGroup/IBEX/issues/5043) | Minor | TDK Lambda Genesys PSU | Power supply can now be calibrated to display field in Gauss. Explicit maximum fields & currents can be provided via configuration macros. |
 
 ### Reflectometry server
 
@@ -97,6 +97,8 @@ Changes merged into master but not in an official release yet.
 | [#4165](https://github.com/ISISComputingGroup/IBEX/issues/4165) | Minor | Script generator now loads it's config from file |
 | [#4736](https://github.com/ISISComputingGroup/IBEX/issues/4736) | Patch | Fix CTRL-C no longer killing a script correctly after pressing the reset layout button. |
 | [#3773](https://github.com/ISISComputingGroup/IBEX/issues/3773) | Patch | Scripting window no longer appears in non-scripting perspectives when switching rapidly. |
+| [#4910](https://github.com/ISISComputingGroup/IBEX/issues/4910) | Minor | Script Generator: Bundle python with GUI |
+| [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator now checks if parameters are valid and displays to the user if not. Structure also created for script generation in java classes |
 
 # genie_python
 
