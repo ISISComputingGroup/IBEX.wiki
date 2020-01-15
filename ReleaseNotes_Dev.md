@@ -26,6 +26,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4896](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Convert JSON bourne to Python 3 |
 | [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 | [#4992](https://github.com/ISISComputingGroup/IBEX/issues/4992) | Minor | Genie Python console now shows exceptions if it can not change the number of periods or the period number. |
+| [#4992](https://github.com/ISISComputingGroup/IBEX/issues/4992) | Minor | Minor changes to the ICE dilution fridge to fix problems found while testing the IOC on the real hardware. |
 
 Change Types: 
 
