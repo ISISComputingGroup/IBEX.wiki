@@ -28,6 +28,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4992](https://github.com/ISISComputingGroup/IBEX/issues/4992) | Minor | Genie Python console now shows exceptions if it can not change the number of periods or the period number. |
 | [#4926](https://github.com/ISISComputingGroup/IBEX/issues/4926) | Minor | Minor changes to the ICE dilution fridge to fix problems found while testing the IOC on the real hardware. |
 | [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | Minor changes to IBEX GUI to give the user feedback about whether they can currently save a configuration or not
+| [#4796](https://github.com/ISISComputingGroup/IBEX/issues/5042) | Minor | Various minor improvements to Danfysik IOC & OPI
 
 Change Types: 
 
