@@ -23,7 +23,6 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4913](https://github.com/ISISComputingGroup/IBEX/issues/4913) | Minor | Specific muon begin and end commands |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator is now able to generate python scripts for use in the scripting window |
 | [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
-| [#4896](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Convert JSON bourne to Python 3 |
 | [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 | [#4992](https://github.com/ISISComputingGroup/IBEX/issues/4992) | Minor | Genie Python console now shows exceptions if it can not change the number of periods or the period number. |
 | [#4926](https://github.com/ISISComputingGroup/IBEX/issues/4926) | Minor | Minor changes to the ICE dilution fridge to fix problems found while testing the IOC on the real hardware. |
