@@ -45,7 +45,7 @@ Changes merged into master but not in an official release yet.
 | [#4872](https://github.com/ISISComputingGroup/IBEX/issues/4872) | Minor | Jasco 4180 | Fixed bug when you did not set the flowrate and then started to pump for a given time or volume, the calculation was wrong because of invalid setpoint. Changed it so now the calculation uses the setpoint RBV. |
 | [#1286](https://github.com/ISISComputingGroup/IBEX/issues/1286) | Minor | Mercury ITC | Add support for pressure cards. |
 | [#5043](https://github.com/ISISComputingGroup/IBEX/issues/5043) | Minor | TDK Lambda Genesys PSU | Power supply can now be calibrated to display field in Gauss. Explicit maximum fields & currents can be provided via configuration macros. |
-| [#3850](https://github.com/ISISComputingGroup/IBEX/issues/3850) | Minor | DAQmx (affects muon seperator and zero field magnetometer) | Alarms on device are now forwarded to blocks/OPI |
+| [#3850](https://github.com/ISISComputingGroup/IBEX/issues/3850) | Minor | DAQmx (affects muon separator and zero field magnetometer) | Alarms on device are now forwarded to blocks/OPI |
 | [#4926](https://github.com/ISISComputingGroup/IBEX/issues/4926) | Patch | Muon ICE fridge | Minor changes to the ICE dilution fridge to fix problems found while testing the IOC on the real hardware. |
 
 ### Reflectometry server
