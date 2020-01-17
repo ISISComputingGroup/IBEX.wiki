@@ -115,6 +115,7 @@ Changes merged into master but not in an official release yet.
 | [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Lint user scripts on load_script |
 | [#4914](https://github.com/ISISComputingGroup/IBEX/issues/4914) | Minor | New waitfor functionality: waitfor_mevent where millions of events are waited for |
 | [#4895](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Genie Python now py2/3 compatible |
+| [#4913](https://github.com/ISISComputingGroup/IBEX/issues/4913) | Minor | Refactored how to add hooks in for begin, end etc. See [docs](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks) for details. |
 
 # Other
 
