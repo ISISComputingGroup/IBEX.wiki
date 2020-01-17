@@ -131,6 +131,7 @@ Changes merged into master but not in an official release yet.
 | [#4983](https://github.com/ISISComputingGroup/IBEX/issues/4983) | Patch | Update name of EPICS timezone record to be E7 compatible |
 | [#5073](https://github.com/ISISComputingGroup/IBEX/issues/5073) | Minor | Alarm Server console level logging is set to INFO instead of FINE so that excessive logging does not fill up disk space on EMU. |
 | [#4896](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Convert JSON bourne (the service responsible for the web dashboard) to Python 3 |
+| [#5052](https://github.com/ISISComputingGroup/IBEX/issues/5052) | Minor | Refactor Beckhoff test runner code to be more generic |
 
 Change Types: 
 
