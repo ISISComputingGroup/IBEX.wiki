@@ -21,7 +21,7 @@ Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford I
 Oxford Instruments | Heliox | He3 Refrigerator |  | | [see Oxford Instruments note](#noteOxfordInstruments)
 Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
-Gossen | 64D 42P | PSU | ??? | | [see Gossen note](#noteGossen)
+~Gossen~ | ~64D 42P~ | ~PSU~ | ~???~ | | [see Gossen note](#noteGossen)
 MetroLab | PT2025 | Teslameter | ??? | | [see MetroLab note](#noteMetroLab)
 
 <a name="noteDAE"></a>
@@ -94,7 +94,8 @@ Need to check if MUSR does use Danfysik 8000 or a different model of PSU.
 
 <a name="noteGossen"></a>
 ##### Note: Gossen #####
-1. [Gossen 64D 42P PSU](https://www.sagatron-shop.de/Gossen-Metrawatt/Laboratory-power-supply/MSP-64D-KONSTANTER/GOSSEN-MSP-64D-Lab-Power-Supply.html)
+1. ~[Gossen 64D 42P PSU](https://www.sagatron-shop.de/Gossen-Metrawatt/Laboratory-power-supply/MSP-64D-KONSTANTER/GOSSEN-MSP-64D-Lab-Power-Supply.html)~
+1. Gossen PSU is no longer used on MuSR (superseded by [Thurlby](#noteThurlby))
 
 <a name="noteMetroLab"></a>
 ##### Note: MetroLab #####
