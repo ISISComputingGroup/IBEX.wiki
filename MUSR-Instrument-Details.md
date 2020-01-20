@@ -112,9 +112,9 @@ MUSR has the following specialist panels:
 1. MUSR MUON Jaws (IOC)
 1. MUSR CAEN (IOC)
    * See [see CAEN note](#noteCAEN).  Check functionality against existing MUSR VI.
-1. MUSR Transverse Field (TTI EX355P or Gossen 64D 42P PSU)
+1. MUSR Transverse Field (TTI EX355P or ~Gossen 64D 42P PSU~)
    * See [see Thurlby note](#noteThurlby).  Check functionality against existing MUSR VI.
-   * See [see Gossen note](#noteGossen).  Check functionality against existing MUSR VI.
+   * ~See [see Gossen note](#noteGossen).  Check functionality against existing MUSR VI.~
 1. HIFI MetroLab PT2025
    * See [see MetroLab note](#noteMetroLab).  Check functionality against existing MUSR VI.
 1. MUON Magnets - Danfysik
