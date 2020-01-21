@@ -36,6 +36,7 @@ Changes merged into master but not in an official release yet.
 | [#4348](https://github.com/ISISComputingGroup/IBEX/issues/4348) | Minor | Danfysik | Allow scientists to reset Danfysik interlocks on normal Danfysiks exactly the way it can be done on Riken Danfysik. |
 | [#4267](https://github.com/ISISComputingGroup/IBEX/issues/4267) | Minor | Danfysik | Text on the Danfysik OPI now reads "interlock tripped" rather than "interlock" when the interlocks are bad. |
 | [#3583](https://github.com/ISISComputingGroup/IBEX/issues/3583) | Minor | Danfysik | Made power indicator more obvious. |
+| [#5042](https://github.com/ISISComputingGroup/IBEX/issues/5042) | Minor | Danfysik | Various minor improvements |
 | [#4452](https://github.com/ISISComputingGroup/IBEX/issues/4452) | Minor | IPS and ITC503 | Send remote and unlocked before write commands. IPS warns user if in "clamped" state. |
 | [#4921](https://github.com/ISISComputingGroup/IBEX/issues/4921) | Minor | Motors | Prevent motor positions being written on IOC init. |
 | [#4864](https://github.com/ISISComputingGroup/IBEX/issues/4864) | Minor | Keyence LKG | Hotfixes after testing |
