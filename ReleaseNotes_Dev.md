@@ -29,6 +29,7 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Genie python Script Checker Uses pylint to lint a script upon loading
 | [#4934](https://github.com/ISISComputingGroup/IBEX/issues/4934) | Minor | IBEX can now save load config with characters longer than 60 characters
 | [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
+| [#5102](https://github.com/ISISComputingGroup/IBEX/issues/5102) | Minor | Add `quiet` argument to `end()` command
 
 Change Types: 
 
