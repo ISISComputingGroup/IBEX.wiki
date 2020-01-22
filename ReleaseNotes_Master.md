@@ -79,6 +79,7 @@ Changes merged into master but not in an official release yet.
 | [#4619](https://github.com/ISISComputingGroup/IBEX/issues/4624) | Minor | IBEX GUI: Added coloured border around PVs in the synoptic to indicate alarms |
 | [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 | [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | When in manager mode can edit and delete protected configs. When not in manager mode cannot edit and delete protected configs but can "save as" a new unprotected config based on an old config with a new name. |
+| [#5014](https://github.com/ISISComputingGroup/IBEX/issues/5014) | Minor | Banner information is now configurable, slight changes in layout of banner for net instruments, muon instruments have different information displayed by default. |
 
 ### Other
 
