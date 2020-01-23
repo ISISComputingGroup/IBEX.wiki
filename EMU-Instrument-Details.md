@@ -25,6 +25,7 @@ Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instrumen
 Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | ITC503 | Temperature Controller |   |  | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments | Mercury | Pressure Controller |   |  | [see Oxford Instruments note](#note-oxford-instruments)
+Lakeshore | 372| Temperature Controller |   |  | [see Lakeshore note](#note-lakeshore )
 Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#note-chell)
 [Stanford RS](http://www.thinksrs.com/) | DG645 | Delay Generator |  |  | [see Stanford RS note](#note-stanford-rs)
 Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-aeroflex)
@@ -96,6 +97,11 @@ Need to check which model of Danfysik is used on EMU.
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
 1. Intelligent Pressure Controller - what do we know about this?
+
+##### Note: LakeShore #####
+1. There are [EPICS drivers](https://epics-controls.org/resources-and-support/modules/hardware-support/) for a variety of Lakeshore temperature controllers.
+1. [Model 372](https://www.lakeshore.com/products/categories/overview/temperature-products/ac-resistance-bridges/model-372-ac-resistance-bridge-temperature-controller) temperature controller.
+1. On muon instruments, the Triton fridges have an additional Lakeshore controller (the 372) to allow control and continuous readout of the sample temperature (the OI software doesn’t allow this using the in-built Lakeshore, despite the unit having a dedicated channel for the sample thermometry). 
 
 ##### Note: Chell #####
 1. Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
