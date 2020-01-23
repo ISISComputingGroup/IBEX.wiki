@@ -11,7 +11,7 @@ The equipment listed below is used on HIFI. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see motion note](#noteMotion)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see motion note](#note-motion)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
@@ -20,20 +20,20 @@ Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-ae
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
 Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
-LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#note-lakeshore )
-LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
 ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-oxford-ice-cube)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#note-caen)
-Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
 Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+LakeShore | 218 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#note-lakeshore )
+LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
+Lakeshore | 372 | Temperature Controller |   |  | [see Lakeshore note](#note-lakeshore )
 Metrolab | PT2025 | Teslameter |  | | [see Metrolab note](#note-metrolab)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteMotion"></a>
 ##### Note: Motion #####
 There is a project relating to the motion on the South Side Muons in progress, this information may be out of date
 
@@ -60,13 +60,6 @@ There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`. H
    * Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual (see `C:\LabVIEW Modules\Drivers\Haake N6`).
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
-##### Note: LakeShore #####
-1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx):
-2. [Model 336](http://www.lakeshore.com/products/cryogenic-temperature-controllers/model-336/Pages/Overview.aspx):
-3. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
-
-There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
-
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
@@ -83,6 +76,14 @@ See also `C:\LabVIEW Modules\Drivers\Caen`.
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
+
+##### Note: LakeShore #####
+1. [Model 218](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-218/Pages/Overview.aspx):
+1. [Model 336](http://www.lakeshore.com/products/cryogenic-temperature-controllers/model-336/Pages/Overview.aspx):
+1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
+1. On muon instruments, the Triton fridges have an additional Lakeshore controller (the 372) to allow control and continuous readout of the sample temperature (the OI software doesn’t allow this using the in-built Lakeshore, despite the unit having a dedicated channel for the sample thermometry). 
+1. [Model 372](https://www.lakeshore.com/products/categories/overview/temperature-products/ac-resistance-bridges/model-372-ac-resistance-bridge-temperature-controller) temperature controller.
+1. There are [EPICS drivers](https://epics-controls.org/resources-and-support/modules/hardware-support/) for a variety of Lakeshore temperature controllers.
 
 ##### Note: Metrolab #####
 1. [PT2025 NMR Precision Teslameter](https://www.metrolab.com/products/pt2025/)
