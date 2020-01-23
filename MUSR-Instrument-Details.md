@@ -11,18 +11,19 @@ The equipment listed below is used on MUSR. Please add new information (e.g. new
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see motion note](#noteMotion)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see motion note](#note-motion)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 ICE | ICECube Dilution Fridge | Oxford ICE Cube | RS-232 | | [see Oxford ICE Cube note](#note-Oxford-ICE-Cube)
-[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#noteCAEN)
-LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
-Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Heliox | He3 Refrigerator |  | | [see Oxford Instruments note](#noteOxfordInstruments)
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#noteDanfysik)
-~Gossen~ | ~64D 42P~ | ~PSU~ | ~???~ | | [see Gossen note](#noteGossen)
-MetroLab | PT2025 | Teslameter | ??? | | [see MetroLab note](#noteMetroLab)
+[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#note-cAEN)
+LakeShore | 340 | | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Heliox | He3 Refrigerator |  | | [see Oxford Instruments note](#note-oxford-instruments)
+Lakeshore | 372 | Temperature Controller |   |  | [see Lakeshore note](#note-lakeshore)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
+Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#note-danfysik)
+~Gossen~ | ~64D 42P~ | ~PSU~ | ~???~ | | [see Gossen note](#note-gossen)
+MetroLab | PT2025 | Teslameter | ??? | | [see MetroLab note](#note-metrolab)
 
 <a name="noteDAE"></a>
 ##### Note: DAE #####
@@ -32,20 +33,15 @@ See multi-detector and single-detector below.
 ##### Note: Motion #####
 There is a project relating to the motion on the South Side Muons in progress, this information may be out of date
 
-<a name="noteChopper"></a>
 ##### Note: Choppers #####
-MUSR has a Mk3 chopper.<br>
+MUSR does not have a chopper.
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about MUSR jaws.
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/MUSR/EMU_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="note-Oxford-ICE-Cube"></a>
-##### Note: Oxford ICE Cube #####
 ##### Note: Oxford ICE Cube #####
 1. The ICE Fridge is a dilution fridge.  
    1. **N.B.** It is **not** an Oxford Instruments device.  It is from a different manufacturer.  
@@ -60,13 +56,10 @@ Provide information about MUSR jaws.
 Documentation can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\Documentation`
 LabVIEW client can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\ICECube - Client.llb\ICECube - Client.vi`
 
-<a name="noteCAEN"></a>
 ##### Note: CAEN #####
 The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
 
-<a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
@@ -74,30 +67,26 @@ The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 1
 1. Support for Mercury Temperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
 1. Heliox devices are [He3 Refrigerators](https://nanoscience.oxinst.com/products/helium3-refrigerators/)
 
-<a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
-
 1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
+1. On muon instruments, the Triton fridges have an additional Lakeshore controller (the 372) to allow control and continuous readout of the sample temperature (the OI software doesn’t allow this using the in-built Lakeshore, despite the unit having a dedicated channel for the sample thermometry). 
+1. [Model 372](https://www.lakeshore.com/products/categories/overview/temperature-products/ac-resistance-bridges/model-372-ac-resistance-bridge-temperature-controller) temperature controller.
+1. There are [EPICS drivers](https://epics-controls.org/resources-and-support/modules/hardware-support/) for a variety of Lakeshore temperature controllers.
 
-<a name="noteThurlby"></a>
 ##### Note: Thurlby #####
-Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+1. Thurlby EX355P PSU - see [#155](https://github.com/ISISComputingGroup/IBEX/issues/155) and [#198](https://github.com/ISISComputingGroup/IBEX/issues/198).
+1. [Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
 
-[Thurlby Thandar Instruments EX355P PSU](https://www.aimtti.com/product-category/dc-power-supplies/aim-ex-rseries)
-
-<a name="noteDanfysik"></a>
 ##### Note: Danfysik #####
 Need to check if MUSR does use Danfysik 8000 or a different model of PSU.
 1. [Danfysik Power Supplies](http://www.danfysik.com/en/products/power-supplies/): model 8000 appears to have been superseded by model 8500.
 1. [User and Software Manuals](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FPower%20Supplies&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence) for System 8500.
 1. See [#1208](https://github.com/ISISComputingGroup/IBEX/issues/1208) for comms settings.
 
-<a name="noteGossen"></a>
 ##### Note: Gossen #####
 1. ~[Gossen 64D 42P PSU](https://www.sagatron-shop.de/Gossen-Metrawatt/Laboratory-power-supply/MSP-64D-KONSTANTER/GOSSEN-MSP-64D-Lab-Power-Supply.html)~
 1. Gossen PSU is no longer used on MuSR (superseded by [Thurlby](#noteThurlby))
 
-<a name="noteMetroLab"></a>
 ##### Note: MetroLab #####
 1. [MetroLab PT2025](https://www.metrolab.com/products/pt2025/)
 
