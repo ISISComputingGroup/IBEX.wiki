@@ -80,6 +80,7 @@ Changes merged into master but not in an official release yet.
 | [#4904](https://github.com/ISISComputingGroup/IBEX/issues/4904) | Minor | Can save configs with IOC macros set to default  |
 | [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | When in manager mode can edit and delete protected configs. When not in manager mode cannot edit and delete protected configs but can "save as" a new unprotected config based on an old config with a new name. |
 | [#5014](https://github.com/ISISComputingGroup/IBEX/issues/5014) | Minor | Banner information is now configurable, slight changes in layout of banner for neutron instruments, muon instruments have different information displayed by default. |
+| [#4703](https://github.com/ISISComputingGroup/IBEX/issues/4703) | Minor | When a block goes into alarm run control now stops data collection if last-known-good-value was within run control limits, else it is suspended. cget returns alarm status of block/pv and prints a warning if in alarm. cshow now prints alarm. Web dashboard blocks display INVALID/LINK_ALARM with link to explanation. GUI now displays invalid blocks with a purple border and the text is "invalid". In an OPI a readback field displays last know good value and has a purple border. Hovering over a readback field will now also display the alarm status. |
 
 ### Other
 
@@ -119,6 +120,8 @@ Changes merged into master but not in an official release yet.
 | [#4914](https://github.com/ISISComputingGroup/IBEX/issues/4914) | Minor | New waitfor functionality: waitfor_mevent where millions of events are waited for |
 | [#4895](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Genie Python now py2/3 compatible |
 | [#4913](https://github.com/ISISComputingGroup/IBEX/issues/4913) | Minor | Refactored how to add hooks in for begin, end etc. See [docs](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks) for details. |
+| [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Genie python Script Checker Uses pylint to lint a script upon loading
+| [#5102](https://github.com/ISISComputingGroup/IBEX/issues/5102) | Minor | Add `quiet` argument to `end()` command
 
 # Other
 
