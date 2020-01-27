@@ -19,15 +19,12 @@ When deploying [#3562](https://github.com/ISISComputingGroup/IBEX/issues/3562), 
 | [#4774](https://github.com/ISISComputingGroup/IBEX/issues/4774) | Minor | IBEX GUI: Included tests for blocks |
 | [#4288](https://github.com/ISISComputingGroup/IBEX/issues/4288) | Minor | Partial conversion of the oercone ioc to a lua boot script |
 | [#4861](https://github.com/ISISComputingGroup/IBEX/issues/4861) | Minor | Auto deploy isisicp on build servers. |
-| [#4703](https://github.com/ISISComputingGroup/IBEX/issues/4703) | Minor | When a block goes into alarm run control now stops data collection if last-known-good-value was within run control limits, else it is suspended. cget returns alarm status of block/pv and prints a warning if in alarm. cshow now prints alarm. Web dashboard blocks display INVALID/LINK_ALARM with link to explanation. GUI now displays invalid blocks with a purple border and the text is "invalid". In an OPI a readback field displays last know good value and has a purple border. Hovering over a readback field will now also display the alarm status. |
 | [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
 | [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 | [#4992](https://github.com/ISISComputingGroup/IBEX/issues/4992) | Minor | Genie Python console now shows exceptions if it can not change the number of periods or the period number. Also added system tests for change_period and change_num_soft_periods. |
 | [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | Minor changes to IBEX GUI to give the user feedback about whether they can currently save a configuration or not
-| [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Genie python Script Checker Uses pylint to lint a script upon loading
 | [#4934](https://github.com/ISISComputingGroup/IBEX/issues/4934) | Minor | IBEX can now save load config with characters longer than 60 characters
 | [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
-| [#5102](https://github.com/ISISComputingGroup/IBEX/issues/5102) | Minor | Add `quiet` argument to `end()` command
 
 Change Types: 
 
