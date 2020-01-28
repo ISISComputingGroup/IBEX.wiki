@@ -109,6 +109,7 @@ Changes merged into master but not in an official release yet.
 | [#4910](https://github.com/ISISComputingGroup/IBEX/issues/4910) | Minor | Script Generator: Bundle python with GUI |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator now checks if parameters are valid and displays to the user if not. Structure also created for script generation in java classes |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator is now able to generate python scripts for use in the scripting window |
+| [#5106](https://github.com/ISISComputingGroup/IBEX/issues/5106) | Minor | Scripting matoplotlib window now appears normal on start up, rather than being minimized on the right side.|
 
 # genie_python
 
