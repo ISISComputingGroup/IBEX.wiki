@@ -48,6 +48,8 @@ Changes merged into master but not in an official release yet.
 | [#5043](https://github.com/ISISComputingGroup/IBEX/issues/5043) | Minor | TDK Lambda Genesys PSU | Power supply can now be calibrated to display field in Gauss. Explicit maximum fields & currents can be provided via configuration macros. |
 | [#3850](https://github.com/ISISComputingGroup/IBEX/issues/3850) | Minor | DAQmx (affects muon separator and zero field magnetometer) | Alarms on device are now forwarded to blocks/OPI |
 | [#4926](https://github.com/ISISComputingGroup/IBEX/issues/4926) | Patch | Muon ICE fridge | Minor changes to the ICE dilution fridge to fix problems found while testing the IOC on the real hardware. |
+| [#4288](https://github.com/ISISComputingGroup/IBEX/issues/4288) | Minor | Oercone | Partial conversion of the oercone ioc to a lua boot script |
+| [#4623](https://github.com/ISISComputingGroup/IBEX/issues/4623) | Minor | Attocube | Axis are now powered on when moved and so can recover from hardware reset. |
 
 ### Reflectometry server
 
@@ -81,6 +83,8 @@ Changes merged into master but not in an official release yet.
 | [#4796](https://github.com/ISISComputingGroup/IBEX/issues/4796) | Minor | When in manager mode can edit and delete protected configs. When not in manager mode cannot edit and delete protected configs but can "save as" a new unprotected config based on an old config with a new name. |
 | [#5014](https://github.com/ISISComputingGroup/IBEX/issues/5014) | Minor | Banner information is now configurable, slight changes in layout of banner for neutron instruments, muon instruments have different information displayed by default. |
 | [#4703](https://github.com/ISISComputingGroup/IBEX/issues/4703) | Minor | When a block goes into alarm run control now stops data collection if last-known-good-value was within run control limits, else it is suspended. There is a new option to suspend data collection for alarmed values, regardless of the last known value. cget returns alarm status of block/pv and prints a warning if in alarm. cshow now prints alarm. Web dashboard blocks display INVALID/LINK_ALARM with link to explanation. GUI now displays invalid blocks with a purple border and the text is "invalid". In an OPI a readback field displays last know good value and has a purple border. Hovering over a readback field will now also display the alarm status. |
+| [#4774](https://github.com/ISISComputingGroup/IBEX/issues/4774) | Minor | Included tests for blocks panel so that they are run automatically. |
+| [#4647](https://github.com/ISISComputingGroup/IBEX/issues/4647) | Patch | Fixed bug with reordering blocks in groups |
 
 ### Other
 
