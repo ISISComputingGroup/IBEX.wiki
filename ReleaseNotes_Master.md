@@ -36,6 +36,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#5106](https://github.com/ISISComputingGroup/IBEX/issues/5106) | Minor | Scripting matoplotlib window now appears normal on start up, rather than being minimized on the right side.|
+| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script generator now shows help string|
 
 # genie_python
 
