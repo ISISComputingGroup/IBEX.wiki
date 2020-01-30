@@ -63,7 +63,7 @@ what | version | where | last updated/checked
 ---- | ------- | ----- | --------------------
 | `EPICS` | 3.15.5 | server (`EPICS\base\master`) | 2018-06-01 (latest stable)
 | `git` | 2.19.1-64 | system | -
-| `MySQL` | 8.0.17 | system (`C:\Instrument\Apps\MySQL`) | 2019-09
+| `MySQL` | 8.0.19 | system (`C:\Instrument\Apps\MySQL`) | 2020-01
 | `MySQL connector/j` | 8.0.17 | server (`EPICS\ISIS\IocLogServer\master`) | 2019-09
 | `Java (OpenJDK) JRE` | 1.8 update 222 | system (`C:\Program Files\AdoptOpenJDK`) | 2019-09
 | `ActiveMQ` | 5.15.9 | server (`EPICS\ISIS\ActiveMQ\master`) | 2019-09
