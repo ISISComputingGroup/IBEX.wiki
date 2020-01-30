@@ -8,7 +8,7 @@
   * [Other client changes](Release-Notes-v6.0.0#other)
 - [genie_python](Release-Notes-v6.0.0#genie_python)
 - [Other changes](Release-Notes-v6.0.0#other-1)
-- [Dependencies](Release-Notes-v6.0.0/_edit#dependencies)
+- [Dependencies](Release-Notes-v6.0.0#dependencies)
   * [Server dependencies](Release-Notes-v6.0.0#server-dependencies)
   * [Client dependencies](Release-Notes-v6.0.0#gui-dependencies)
   * [genie_python dependencies](Release-Notes-v6.0.0#genie_python-dependencies)
