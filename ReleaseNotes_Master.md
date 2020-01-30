@@ -47,7 +47,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-
+| [#5112](https://github.com/ISISComputingGroup/IBEX/issues/5112) | Minor | Changed all links in the GUI to point to internal pages and changed IE on instrument machines to only view internal pages |
 
 Change Types: 
 
