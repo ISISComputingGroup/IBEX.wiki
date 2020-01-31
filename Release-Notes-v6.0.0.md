@@ -124,6 +124,8 @@
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator now checks if parameters are valid and displays to the user if not. Structure also created for script generation in java classes |
 | [#4168](https://github.com/ISISComputingGroup/IBEX/issues/4168) | Minor | Script generator is now able to generate python scripts for use in the scripting window |
 | [#4774](https://github.com/ISISComputingGroup/IBEX/issues/4774) | Minor | Included tests for blocks panel so that they are run automatically. |
+| [#5106](https://github.com/ISISComputingGroup/IBEX/issues/5106) | Minor | Scripting matplotlib window now appears normal on start up, rather than being minimized on the right side.|
+| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script generator now shows help string |
 
 # genie_python
 
@@ -157,6 +159,7 @@
 | [#5073](https://github.com/ISISComputingGroup/IBEX/issues/5073) | Minor | Alarm Server console level logging is set to INFO instead of FINE so that excessive logging does not fill up disk space on EMU. |
 | [#4896](https://github.com/ISISComputingGroup/IBEX/issues/4896) | Minor | Convert JSON bourne (the service responsible for the web dashboard) to Python 3 |
 | [#5052](https://github.com/ISISComputingGroup/IBEX/issues/5052) | Minor | Refactor Beckhoff test runner code to be more generic |
+| [#5112](https://github.com/ISISComputingGroup/IBEX/issues/5112) | Minor | Changed all links in the GUI to point to internal pages and changed IE on instrument machines to only view internal pages |
 
 Change Types: 
 
