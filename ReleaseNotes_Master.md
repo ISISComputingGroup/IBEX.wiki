@@ -35,8 +35,6 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#5106](https://github.com/ISISComputingGroup/IBEX/issues/5106) | Minor | Scripting matplotlib window now appears normal on start up, rather than being minimized on the right side.|
-| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script generator now shows help string|
 
 # genie_python
 
@@ -47,7 +45,6 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| [#5112](https://github.com/ISISComputingGroup/IBEX/issues/5112) | Minor | Changed all links in the GUI to point to internal pages and changed IE on instrument machines to only view internal pages |
 
 Change Types: 
 
