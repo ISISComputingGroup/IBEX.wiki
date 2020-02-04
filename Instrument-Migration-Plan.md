@@ -18,5 +18,5 @@ Shutdown | 06-Jun-20 | 07-Sep-20 | 93 | INTER, SANS2D |
 2020/02 | 08-Sep-20 | 23-Oct-20 |    | |
 Shutdown | 24-Oct-20 | 09-Nov-20 | 16 | SXD, HIFI|
 2020/03 | 10-Nov-20 | 17-Dec-20 |    | |
-Long Shutdown | 18-Dec-20 | 06-Sep-21 | 262 | WISH, PEARL, ChipIR, ARGUS, CHRONUS, OFFSPEC |
+Long Shutdown | 18-Dec-20 | 06-Sep-21 | 262 | WISH, PEARL, ChipIR, <br>ARGUS, CHRONUS, OFFSPEC |
 
