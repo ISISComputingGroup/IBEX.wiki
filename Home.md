@@ -74,7 +74,7 @@ A |[NIMROD](NIMROD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) | [#4701]
 A |[EMU](EMU-Instrument-Details) | *dev release* | Patched support for: ICEFRDGE, ZFCNTRL, ZFMAGFLD, KEPCO, MUONJAWS, MUONTPAR, TDK_LAMBDA_GENESYS, DFKPS |
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 **TEST** |||
-. | DEMO                     | [5.5.0](Release-Notes-v5.5.0) | |
+. | DEMO                     | [6.0.0](Release-Notes-v6.0.0) | |
 . | SCIDEMO                  | [6.0.0](Release-Notes-v6.0.0) | |
 . | NDXTEST1                 | [5.4.0](Release-Notes-v5.4.0) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
