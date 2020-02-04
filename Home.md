@@ -49,7 +49,7 @@ A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | |
 A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | |
 A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [IMAT](IMAT-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
+A | [IMAT](IMAT-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) | 
 A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)|
 A | [LARMOR](LARMOR-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)<br/> [4720](https://github.com/ISISComputingGroup/IBEX/issues/4720)<br/> [4872](https://github.com/ISISComputingGroup/IBEX/issues/4872)<br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)<br/> [#4947](https://github.com/ISISComputingGroup/IBEX/issues/4947)|
