@@ -10,16 +10,13 @@ Duration of shutdown periods is in days.
 
 Cycle    | Start | Finish | Duration | Instruments to be migrated
 -------- | --------- | -------- | ------------- | ---------------------------------------
-2019/01 | 04-Jun-19 | 19-Jul-19 |    | | 
-Shutdown | 20-Jul-19 | 09-Sep-19 | 51 | NIMROD, SURF |
-2019/02 | 10-Sep-19 | 25-Oct-19 |    | | 
-Shutdown | 26-Oct-19 | 11-Nov-19 | 16 | POLREF, PEARL |
-2019/03 | 12-Nov-19 | 20-Dec-19 |    | |
-Shutdown | 21-Dec-19 | 10-Feb-20 | 51 | EMU, INTER, SANS2D |
+Shutdown | 21-Dec-19 | 10-Feb-20 | 51 | EMU, SURF |
 2019/04 | 11-Feb-20 | 27-Mar-20 |    | |
-Shutdown | 28-Mar-20 | 27-Apr-20 | 30 | OFFSPEC, SXD, WISH |
+Shutdown | 28-Mar-20 | 27-Apr-20 | 30 | POLREF, MuSR |
 2020/01 | 28-Apr-20 | 05-Jun-20 |    | |
-Shutdown | 06-Jun-20 | 13-Jul-20 | 37 | ARGUS, CHRONUS |
-2020/02 | 14-Jul-20 | 28-Aug-20 |    | |
-Long Shutdown | 29-Aug-20 | 01-May-21 | 245 | ChipIR, HIFI, MuSR |
+Shutdown | 06-Jun-20 | 07-Sep-20 | 93 | INTER, SANS2D |
+2020/02 | 08-Sep-20 | 23-Oct-20 |    | |
+Shutdown | 24-Oct-20 | 09-Nov-20 | 16 | SXD, HIFI|
+2020/03 | 10-Nov-20 | 17-Dec-20 |    | |
+Long Shutdown | 18-Dec-20 | 06-Sep-21 | 262 | WISH, PEARL, ChipIR, ARGUS, CHRONUS, OFFSPEC |
 
