@@ -57,7 +57,7 @@ A | [LOQ](LOQ-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4661](https://github.com/ISISComputingGroup/IBEX/issues/4661) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)|
 A | SOFTMAT | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
