@@ -45,7 +45,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | |
 A | [EMMA](EMMA-Instrument-Details)                 | [5.6.0](Release-Notes-v5.6.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | |
 A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | |
 A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
