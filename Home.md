@@ -84,7 +84,7 @@ A |[EMU](EMU-Instrument-Details) | *dev release* | Patched support for: ICEFRDGE
 1 |[MUSR](MUSR-Instrument-Details) | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running HVCAEN_01 |  |
 . | [POLREF](POLREF-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (maybe JSCO4180_01) |  |
 . | [INTER](INTER-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
-. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
+. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
 . | [SURF](SURF-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
 **Not Running** |||
