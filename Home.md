@@ -47,8 +47,8 @@ A | [ALF](ALF-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0
 A | [EMMA](EMMA-Instrument-Details)                 | [5.6.0](Release-Notes-v5.6.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | |
-A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | |
-A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
+A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
+A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
 A | [IMAT](IMAT-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | | 
 A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)|
@@ -63,7 +63,7 @@ A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  [#4393](https://github.com/ISISComp
 A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | |
 A | [SANDALS](SANDALS-Instrument-Details)             | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [MAPS](MAPS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | |
+A | [MAPS](MAPS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
 A | [CRISP](Crisp-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | |
 A | [OSIRIS](Osiris-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | [INES](Ines-Instrument-Details)               | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
