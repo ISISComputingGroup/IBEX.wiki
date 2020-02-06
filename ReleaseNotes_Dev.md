@@ -16,6 +16,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4934](https://github.com/ISISComputingGroup/IBEX/issues/4934) | Minor | IBEX can now save load config with characters longer than 60 characters
 | [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
 | [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script Generator shows help string 
+| [#5173](https://github.com/ISISComputingGroup/IBEX/issues/5173) | Minor | Support latest Visual Studio version
 
 Change Types: 
 
