@@ -69,6 +69,7 @@ what | version | where | last updated/checked
 | `csm` epics support module | 4-3 | EPICS | out of date there is at least 4-4 | - 
 | `asyn` epics support module | 4-38 | EPICS | 2020-02  
 | `areaDetector` epics support module | 3-8 | EPICS | 2020-02  
+| `sscan` epics support module | 2-11-3 | EPICS | 2020-02  
 
 ### GUI Dependencies
 
