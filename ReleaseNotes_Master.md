@@ -70,6 +70,7 @@ what | version | where | last updated/checked
 | `asyn` epics support module | 4-38 | EPICS | 2020-02  
 | `areaDetector` epics support module | 3-8 | EPICS | 2020-02  
 | `sscan` epics support module | 2-11-3 | EPICS | 2020-02  
+| `sequencer` epics support module | 2-2-8 | EPICS | 2020-02  
 
 ### GUI Dependencies
 
