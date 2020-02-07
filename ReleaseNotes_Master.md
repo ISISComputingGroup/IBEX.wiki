@@ -67,6 +67,8 @@ what | version | where | last updated/checked
 | `joda-time` | 2.10.3 | server (`EPICS\ISIS\IocLogServer\master`) | 2019-09
 | `seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
 | `csm` epics support module | 4-3 | EPICS | out of date there is at least 4-4 | - 
+| `asyn` epics support module | 4-38 | EPICS | 2020-02  
+| `areaDetector` epics support module | 3-8 | EPICS | 2020-02  
 
 ### GUI Dependencies
 
