@@ -19,6 +19,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5173](https://github.com/ISISComputingGroup/IBEX/issues/5173) | Minor | Support latest Visual Studio version
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5166](https://github.com/ISISComputingGroup/IBEX/issues/5166) | Minor | Script Generator: add link to user manual page
+| [#5141](https://github.com/ISISComputingGroup/IBEX/issues/5141) | Minor | Add the ability to prevent a run from beginning by setting begin_precmd with a function that returns a string explaining why not to begin the run
 
 Change Types: 
 
