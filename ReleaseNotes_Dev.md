@@ -18,6 +18,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script Generator shows help string 
 | [#5173](https://github.com/ISISComputingGroup/IBEX/issues/5173) | Minor | Support latest Visual Studio version
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
+| [#5166](https://github.com/ISISComputingGroup/IBEX/issues/5166) | Minor | Script Generator: add link to user manual page
 
 Change Types: 
 
