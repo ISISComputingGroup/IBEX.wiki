@@ -11,6 +11,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Device |
 | ------ | ------|
+| [#5103](https://github.com/ISISComputingGroup/IBEX/issues/5103) | Lakeshore 372 |
 
 ### Modified devices
 
