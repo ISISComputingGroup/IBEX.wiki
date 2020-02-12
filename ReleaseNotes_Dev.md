@@ -24,6 +24,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5057](https://github.com/ISISComputingGroup/IBEX/issues/5057) | Minor | Added a simple queued state machine to IOC for SMS series PSU |
 | [#5155](https://github.com/ISISComputingGroup/IBEX/issues/5155) | Patch | Edit Configuration dialog: the default synoptic config is now automatically selected |
 | [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | Minor | Adds LSI correlator IOC|
+| [#4892](https://github.com/ISISComputingGroup/IBEX/issues/4892) | Minor | Convert ConfigChecker to Python 3 |
 
 Change Types: 
 
