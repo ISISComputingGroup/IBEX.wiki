@@ -23,7 +23,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5141](https://github.com/ISISComputingGroup/IBEX/issues/5141) | Minor | Add the ability to prevent a run from beginning by setting begin_precmd with a function that returns a string explaining why not to begin the run
 | [#5057](https://github.com/ISISComputingGroup/IBEX/issues/5057) | Minor | Added a simple queued state machine to IOC for SMS series PSU |
 | [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | Minor | Adds LSI correlator IOC|
-| [#4892](https://github.com/ISISComputingGroup/IBEX/issues/4892) | Minor | Convert ConfigChecker to Python 3 |
 
 Change Types: 
 
