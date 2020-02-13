@@ -16,7 +16,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Julabo | ??? | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
 ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-oxford-ice-cube)
-[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#note-caen)
+[CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | USB VXI | |[see CAEN note](#note-caen)
 Danfysik | 8000 | PSU | RS232 | DFKPS | [see Danfysik note](#note-danfysik)
 TDK | Lambda Genesys | PSU | RS232 | TDK_ LAMBDA_ GENESYS | [see Genesys note](#note-genesys) |
 [KEPCO](http://www.kepcopower.com/bop.htm) | BOP 100-10MG | Bi-Polar Power Supply | RS232 | #187 |[see Kepco note](#note-kepco)
