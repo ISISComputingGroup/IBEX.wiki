@@ -57,7 +57,7 @@ A | [LOQ](LOQ-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [6.0.0](Release-Notes-v6.0.0) | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164)|
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4661](https://github.com/ISISComputingGroup/IBEX/issues/4661) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | DLS installed <br/> [#5156 smc setpoints](https://github.com/ISISComputingGroup/IBEX/issues/5165) |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#4918 DLS patch release](https://github.com/ISISComputingGroup/IBEX/issues/4918) <br/> [#5156 smc setpoints](https://github.com/ISISComputingGroup/IBEX/issues/5165) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)|
 A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
