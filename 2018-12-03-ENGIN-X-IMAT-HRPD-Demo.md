@@ -7,7 +7,7 @@ IMAT:
 
 ENGIN-X:
 * Can we have support for coloured printing for scripts? I.e., colour a specific functions output to blue.
-* They would like to have readback of their intemediate shutter.
+* They would like to have readback of their intermediate shutter.
 
 GENERAL:
 * The layout of views change be changed to fit the sub views that exist within them, however, they are not saved when moving between perspectives. Currently don't use these as it's tedious to re-configure each time. Making specific arrangements for multiple configurations is unfeasible.
