@@ -24,6 +24,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5057](https://github.com/ISISComputingGroup/IBEX/issues/5057) | Minor | Added a simple queued state machine to IOC for SMS series PSU |
 | [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | Minor | Adds LSI correlator IOC|
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table|
+| [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 
 Change Types: 
 
