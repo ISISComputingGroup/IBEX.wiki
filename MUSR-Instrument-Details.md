@@ -65,7 +65,7 @@ The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 1
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Support for Mercury Temperature Controller was created as part of [#2840](https://github.com/ISISComputingGroup/IBEX/issues/2840)
-1. Heliox devices are [He3 Refrigerators](https://nanoscience.oxinst.com/products/helium3-refrigerators/)
+1. Heliox devices are [He3 Refrigerators](https://nanoscience.oxinst.com/products/helium3-refrigerators/).  Now controlled via Triton.
 
 ##### Note: LakeShore #####
 1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
