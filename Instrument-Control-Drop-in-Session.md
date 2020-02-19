@@ -27,17 +27,6 @@ This host should book the room and invite Instrument Scientists and Support Tech
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-13/03/2019 | 11:00 AM | R80, `CR17` | Dom |
-17/04/2019 | 15:00 PM | R3, `G.06` | Tom |
-22/05/2019 | 14:00    | R3, `G.06` | Freddie |
-12/06/2019 | HH:MM PM | R80, `CRxx` | John |
-16/07/2019 | 11:00 AM | R3, `2.10` | David |
-14/08/2019 | HH:MM PM | R80, `CRxx` | Thomas |
-18/09/2019 | 13:00    | R3, `CR11` | Alistair |
-17/10/2019 | 14:00 | R80, `CR17` | Kathryn |
-13/11/2019 | 11:00 AM | R3, `2.10` | Chris |
-~11/12/2019~ | ~HH:MM PM~ | ~R80, `CRxx`~ | Dom - Did not happen |
-09/01/2020 | 13:00 | R80, `CR17` | Alistair|
 dd/02/2020 | HH:MM PM | Location | Tom |
 dd/03/2020 | HH:MM PM | Location | Freddie |
 dd/04/2020 | HH:MM PM | Location | John |
