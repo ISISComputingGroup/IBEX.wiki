@@ -3,18 +3,18 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          | Tom, Kathryn          | 11 September 14:00 R3 2.09                      | [Link](2019_09_11-HRPD-IMAT-ENGINX-demo)
-GEM/POLARIS/SANDALS/INES   | Kathryn, Dom          | 12 September 13:00 R3 2.09                     | [Link](2019_09_12-GEM-POLARIS-SANDALS-INES-demo)
+ENGIN-X/IMAT/HRPD          |           |                       | 
+GEM/POLARIS/SANDALS/INES   |           |                      | 
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF/MARI/LET   | David, John, Chris    | 13 September 15:00 CR21 | [Link](2019_09_13--MAPS-MERLIN-MARI-LET-ALF-Instrument-Demonstration)
+MAPS/MERLIN/ALF/MARI/LET   |     |  | 
 **Large Scale Structures** |                       |                      |
-LARMOR/ZOOM/LOQ/(SANS2D)   | David, Aaron, James   | 16 September 16:00 R3 2.10 |  [Link](2019_09_16--LARMOR-ZOOM-LOQ-(SANS2D)-Instrument-Demonstration)
+LARMOR/ZOOM/LOQ/(SANS2D)   |   |  |  
 **Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  | Aaron, Freddie        | 18 September 15:00 CR11 |
+IRIS/VESUVIO/TOSCA/OSIRIS  |         |  |
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        | Freddie, John, James  | 16 September 11:00 CR11 | [Link](2019_09_16-EMMA-MUONFE-RIKENFE)
+EMMA/MUONFE/RIKENFE        |   |  | 
 **Support groups**         |                       |                      |
-Cryogenics/SELAB/SOFTMAT | Tom, Dom     | 18 September 15:00 R3 2.10                      | [Link](2019_09_18-support-groups) |
+Cryogenics/SELAB/SOFTMAT |      |                       |  
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
