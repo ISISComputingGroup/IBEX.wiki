@@ -100,6 +100,7 @@ A |[EMU](EMU-Instrument-Details) | Server 6.0.1, client 6.0.0, python 6.0.0 |  |
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
 | V6.0.2  | 14-02-2020 | - | [v6.0.2](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_6.0.2) | - | [Release Notes v6.0.2](Release-Notes-v6.0.2) |
+| V6.0.1  | 14-02-2020 | [v6.0.1](https://github.com/ISISComputingGroup/EPICS/tree/Release_6.0.1) | - | - | [Release Notes v6.0.1](Release-Notes-v6.0.1) |
 | V6.0.0  | 28-01-2020 | [v6.0.0](https://github.com/ISISComputingGroup/EPICS/tree/Release_6.0.0) | [v6.0.0](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_6.0.0) | [v6.0.0](https://github.com/ISISComputingGroup/genie_python/tree/Release_6.0.0) | [Release Notes v6.0.0](Release-Notes-v6.0.0) |
 | V5.5.0  | 09-08-2019 | [v5.5.0](https://github.com/ISISComputingGroup/EPICS/tree/Release_5.5.0) | [v5.5.0](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_5.5.0) | [v5.5.0](https://github.com/ISISComputingGroup/genie_python/tree/Release_5.5.0) | [Release Notes v5.5.0](Release-Notes-v5.5.0) | 
 | V5.4.0  | 10-05-2019 | [v5.4.0](https://github.com/ISISComputingGroup/EPICS/tree/v5.4.0) | [v5.4.0](https://github.com/ISISComputingGroup/ibex_gui/tree/v5.4.0) | [v5.4.0](https://github.com/ISISComputingGroup/genie_python/tree/v5.4.0) | [Release Notes v5.4.0](Release-Notes-v5.4.0) | 
