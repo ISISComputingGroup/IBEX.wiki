@@ -1,0 +1,1 @@
+This was a patch release built on top of Release 6.0.0, adding support for extra devices on EMU.
