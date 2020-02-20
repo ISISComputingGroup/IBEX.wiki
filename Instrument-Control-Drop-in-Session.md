@@ -27,7 +27,7 @@ This host should book the room and invite Instrument Scientists and Support Tech
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-dd/02/2020 | HH:MM PM | Location | Tom |
+25/02/2020 | 15:00 - 16:00 | R3 G.06 | Tom |
 dd/03/2020 | HH:MM PM | Location | Freddie |
 dd/04/2020 | HH:MM PM | Location | John |
 dd/05/2020 | HH:MM PM | Location | David |
