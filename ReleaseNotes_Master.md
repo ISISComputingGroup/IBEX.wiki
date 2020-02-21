@@ -54,6 +54,7 @@ Changes merged into master but not in an official release yet.
 | [#4892](https://github.com/ISISComputingGroup/IBEX/issues/4892) | Minor | Convert ConfigChecker to Python 3 |
 | [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 | [#4887](https://github.com/ISISComputingGroup/IBEX/issues/4887) | Minor | Convert ScriptServer to Python 3 |
+| [#4891](https://github.com/ISISComputingGroup/IBEX/issues/4891) | Minor | Convert GUI build scripts to Python 3 |
 
 Change Types: 
 
