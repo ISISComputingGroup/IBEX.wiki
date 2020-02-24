@@ -10,7 +10,6 @@ Duration of shutdown periods is in days.
 
 Cycle    | Start | Finish | Duration | Instruments to be migrated
 -------- | --------- | -------- | ------------- | ---------------------------------------
-Shutdown | 21-Dec-19 | 10-Feb-20 | 51 | EMU, SURF |
 2019/04 | 11-Feb-20 | 27-Mar-20 |    | |
 Shutdown | 28-Mar-20 | 27-Apr-20 | 30 | POLREF, MuSR |
 2020/01 | 28-Apr-20 | 05-Jun-20 |    | |
