@@ -12,7 +12,7 @@ LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |                      |
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |                      |
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |                      | 
+EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00       | 
 **Support groups**         |                       |                      |
 Cryogenics/SELAB/SOFTMAT   |  David, Alexandru     |                      |  
 
