@@ -7,4 +7,4 @@ Changes:
 - Add support for CAEN v895
 - Zero field controller: don't report overloaded when in manual
 
-IBEX GUI and genie python are the same as 6.0.0
+IBEX GUI and genie python are the same as [6.0.0](https://github.com/ISISComputingGroup/IBEX/wiki/Release-Notes-v6.0.0)
