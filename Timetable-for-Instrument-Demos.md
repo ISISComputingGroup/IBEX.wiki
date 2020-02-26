@@ -8,7 +8,7 @@ GEM/POLARIS/SANDALS/INES   |     Tom, Chris MS     |                      |
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |                      | 
 **Large Scale Structures** |                       |                      |
-LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |                      |  
+LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |  03/03 - 14:00 G06   |  
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |                      |
 **Other**                  |                       |                      |
