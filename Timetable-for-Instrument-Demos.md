@@ -3,7 +3,7 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          |     John, James       |                      | 
+ENGIN-X/IMAT/HRPD          |     John, James       |  02/03 - 15:30 CR11  | 
 GEM/POLARIS/SANDALS/INES   |     Tom, Chris MS     |                      | 
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |                      | 
@@ -12,7 +12,7 @@ LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |                      |
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |                      |
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00       | 
+EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | 
 **Support groups**         |                       |                      |
 Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |  David, Alexandru     |                      |  
 
