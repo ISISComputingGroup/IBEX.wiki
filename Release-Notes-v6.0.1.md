@@ -6,3 +6,5 @@ Changes:
 - Put KEPCO in remote mode automatically when setting values
 - Add support for CAEN v895
 - Zero field controller: don't report overloaded when in manual
+
+IBEX GUI is the same as 6.0.0
