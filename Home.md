@@ -43,35 +43,35 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | |
-A | [EMMA](EMMA-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
-A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | |
-A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
-A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
-A | [IMAT](IMAT-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | |
-A | [IRIS](IRIS-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | | 
-A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)|
-A | [LARMOR](LARMOR-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [Disable linter for](https://github.com/ISISComputingGroup/IBEX/issues/5213) |
-A | [LOQ](LOQ-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | |
-A | [MUONFE](MUON-Front-End-Instrument-Details)     | [6.0.0](Release-Notes-v6.0.0) | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164)|
-A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4661](https://github.com/ISISComputingGroup/IBEX/issues/4661) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#4918 DLS hotfix](https://github.com/ISISComputingGroup/IBEX/issues/4918) <br/> [#5156 smc setpoints](https://github.com/ISISComputingGroup/IBEX/issues/5165) |
-A | [POLARIS](POLARIS-Instrument-Details)           | [6.0.0](Release-Notes-v6.0.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
+A | [ALF](ALF-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
+A | [EMMA](EMMA-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
+A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [IMAT](IMAT-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [IRIS](IRIS-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  | 
+A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [LARMOR](LARMOR-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [Disable linter for](https://github.com/ISISComputingGroup/IBEX/issues/5213) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [LOQ](LOQ-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [6.0.0](Release-Notes-v6.0.0) | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [5.5.0](Release-Notes-v5.5.0)  | [#4661](https://github.com/ISISComputingGroup/IBEX/issues/4661) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#4918 DLS hotfix](https://github.com/ISISComputingGroup/IBEX/issues/4918) <br/> [#5156 smc setpoints](https://github.com/ISISComputingGroup/IBEX/issues/5165) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [POLARIS](POLARIS-Instrument-Details)           | [6.0.0](Release-Notes-v6.0.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
 A | SELAB | [5.4.0](Release-Notes-v5.4.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912)|
 A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
-A | [MERLIN](MERLIN-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | |
-A | [SANDALS](SANDALS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5203](https://github.com/ISISComputingGroup/IBEX/issues/5203) |
-A | [MAPS](MAPS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) |
-A | [CRISP](Crisp-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | |
-A | [OSIRIS](Osiris-Instrument-Details)           | [6.0.0](Release-Notes-v6.0.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [INES](Ines-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A | [TOSCA](TOSCA-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | |
-A | [MARI](MARI-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) |  |
-A |[LET](LET-Instrument-Details) | [6.0.0](Release-Notes-v6.0.0) | |
-A |[NIMROD](NIMROD-Instrument-Details) | [6.0.0](Release-Notes-v6.0.0) | [#4701](https://github.com/ISISComputingGroup/IBEX/issues/4701) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) |
-A |[EMU](EMU-Instrument-Details) | Server 6.0.1, client 6.0.0, python 6.0.0 |  |
+A | [MERLIN](MERLIN-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [SANDALS](SANDALS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5203](https://github.com/ISISComputingGroup/IBEX/issues/5203) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [MAPS](MAPS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [CRISP](Crisp-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
+A | [OSIRIS](Osiris-Instrument-Details)           | [6.0.0](Release-Notes-v6.0.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [INES](Ines-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A | [TOSCA](TOSCA-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [MARI](MARI-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A |[LET](LET-Instrument-Details) | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A |[NIMROD](NIMROD-Instrument-Details) | [6.0.0](Release-Notes-v6.0.0) | [#4701](https://github.com/ISISComputingGroup/IBEX/issues/4701) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
+A |[EMU](EMU-Instrument-Details) | Server 6.0.1, client 6.0.0, python 6.0.0 | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 **TEST** |||
 . | DEMO                     | [6.0.0](Release-Notes-v6.0.0) | |
