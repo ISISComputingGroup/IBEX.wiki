@@ -4,7 +4,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
 ENGIN-X/IMAT/HRPD          |     John, James       |  02/03 - 15:30 CR11  | 
-GEM/POLARIS/SANDALS/INES   |     Tom, Chris MS     |                      | 
+GEM/POLARIS/SANDALS/INES/NIMROD   |     Tom, Chris MS     |                      | 
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |                      | 
 **Large Scale Structures** |                       |                      |
