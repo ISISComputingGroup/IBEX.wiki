@@ -10,7 +10,7 @@ MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |                      |
 **Large Scale Structures** |                       |                      |
 LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |  03/03 - 14:00 G06   |  
 **Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 - 14:00|                    |
+IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 CR11   |                    |
 **Other**                  |                       |                      |
 EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | 
 **Support groups**         |                       |                      |
