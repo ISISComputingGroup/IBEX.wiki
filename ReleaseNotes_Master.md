@@ -17,8 +17,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
-| [#4831](https://github.com/ISISComputingGroup/IBEX/issues/4831) | Minor | Added startup checks to Cryogenic ltd. SMS series cryomagnet PSU IOC. |
-| [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
+| [#4831](https://github.com/ISISComputingGroup/IBEX/issues/4831) | Minor | SMS series PSU | Added startup checks to Cryogenic ltd. SMS series cryomagnet PSU IOC. |
 
 ### Reflectometry server
 
@@ -44,6 +43,7 @@ Changes merged into master but not in an official release yet.
 | [#5166](https://github.com/ISISComputingGroup/IBEX/issues/5166) | Minor | Script Generator: add link to user manual page
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
+| [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
 
 # genie_python
 
