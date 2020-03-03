@@ -17,12 +17,13 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
+| [#4831](https://github.com/ISISComputingGroup/IBEX/issues/4831) | Minor | Added startup checks to Cryogenic ltd. SMS series cryomagnet PSU IOC. |
+| [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
 
 ### Reflectometry server
 
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
-
 
 #  IBEX Client
 
