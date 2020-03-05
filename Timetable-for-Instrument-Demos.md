@@ -10,7 +10,7 @@ MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |  12/03 - 11:00 CR11  |
 **Large Scale Structures** |                       |                      |
 LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |  03/03 - 14:00 G06   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-03-03-CRISP,-LARMOR,-ZOOM) | 
 **Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 CR11   |                    |
+IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 CR11   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/05-03-2020-IRIS-OSIRIS-TOSCA-VESUVIO) |
 **Other**                  |                       |                      |
 EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | 
 **Support groups**         |                       |                      |
