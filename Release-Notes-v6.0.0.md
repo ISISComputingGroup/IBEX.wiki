@@ -32,7 +32,7 @@
 | ------ | ------|
 | [#4056](https://github.com/ISISComputingGroup/IBEX/issues/4056) | MKS PR4000B gas panel |
 | [#4115](https://github.com/ISISComputingGroup/IBEX/issues/4115) | Oerlikon centre-one pressure gauge |
-| [#4011](https://github.com/ISISComputingGroup/IBEX/issues/4115) | Edwards turbo instrument controller |
+| [#4011](https://github.com/ISISComputingGroup/IBEX/issues/4011) | Edwards turbo instrument controller |
 | [#4680](https://github.com/ISISComputingGroup/IBEX/issues/4680) | TPG361 Single Gauge Pump |
 | [#3876](https://github.com/ISISComputingGroup/IBEX/issues/3876) | ICE Dilution fridge |
 | [#4838](https://github.com/ISISComputingGroup/IBEX/issues/4838) | Muon zero field system: NI-DAQ magnetometer |
