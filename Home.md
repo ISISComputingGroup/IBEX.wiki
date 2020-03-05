@@ -87,10 +87,11 @@ A |[EMU](EMU-Instrument-Details) | Server 6.0.1, client 6.0.0, python 6.0.0 | [#
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
 . | [SURF](SURF-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
+**Part Running (Just small parts)** |||
+. | IMAT-UCB | [6.0.0](Release-Notes-v6.0.0) running pixelman |  |  
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
-
 
 [Return to Contents](#tocContents)
 
