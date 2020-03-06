@@ -1,3 +1,7 @@
+## General
+- Does not like set-points being in alarm at init (invalid), confuses users and would rather turn this off
+- Add wiki release notes link to the appointment booking
+
 ## Documentation
 - Documentation for Alarm colour importance [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/2763)
 
@@ -14,10 +18,10 @@
 - BOY Console confusing for users as they are not aware it is not a python session [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/5302)
 - Sometimes the console crashes with graphs
 
-## General
-- Does not like set-points being in alarm at init (invalid), confuses users and would rather turn this off
+## Device
 - DFK: OPI toggle set points are alarm sensitive: [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/5300)
 - DFK: Reset Command Autosaved on the Danfysik might be causing issues
-- Add wiki release notes link to the appointment booking
 - Reported that OCEM (NGPSU) can be switching into local mode remotely but require local device control to turn back into remote mode
 - GECS: Currently requires manual switching for polarity changes, but this often causes driver errors. PSU's are being replaced soon so decided it's not really worth development time
+
+
