@@ -1,9 +1,9 @@
-- POLARIS - units not updating in dashboard on Eurotherm (Jamie Nutter)
-- IBEX GUI looks terrible on 4k screens (Chris Lawson). Most PCs are 1080p still but it might suddenly change, we should be prepared.
+- POLARIS - units not updating in dashboard on Eurotherm (Electronics)
+- IBEX GUI looks terrible on 4k screens (Cryogenics). Most PCs are 1080p still but it might suddenly change, we should be prepared.
 - mobile data web dashboard view - does not show all instruments (http://wap.isis.rl.ac.uk/Dashboards/inst.htm). Also, for some instruments like LOQ or HRPD the links still point to their SECI dashboards, which no longer work. 
 - show MOXA port on OPI, the port that IBEX expects the device to be in. 
-- motion group want to be able to display the galil engineering page next to the motor positions
-- do we support level cards on Mercury ITCs?
-- they would like to have an OPI that lets them monitor devices they care about across all instruments. Chris Lawson wants for example to be able to track all fridges without having to switch between instruments
-- they want to be able to see what PV a block points to.
-- Richard Hale and Andy Church want IBEX installed on their office PCs.
+- motion group want to be able to display the galil engineering OPI next to the motor table to ease commissioning
+- support groups would like to have an OPI that lets them monitor devices they care about across all instruments. Cryogenics want for example to be able to track all fridges without having to switch between instruments. Axes across all instruments would useful for the Electronics group.
+- PV search facility so that Cryogenics can make their own OPIs. For example, search for all PVs of a Triton.
+- PSU group and SOFTMAT want IBEX installed on their office PCs.
+- make native EPICS driver for Mercury so that we can support all channels. SOFTMAT uses the Mercury differently than Cryogenics, and he needs channels higher than four.
