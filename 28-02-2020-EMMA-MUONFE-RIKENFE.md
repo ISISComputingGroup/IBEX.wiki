@@ -6,7 +6,7 @@
 - Documentation for Alarm colour importance [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/2763)
 
 ## Banner
-- Button to switch on/off all magnets for the FE systems would be useful
+- Button to switch on/off all magnets for the FE systems would be useful [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/3151)
 - Turn off RB for Allivs(?)/RIKEN
 
 ## Script Server
