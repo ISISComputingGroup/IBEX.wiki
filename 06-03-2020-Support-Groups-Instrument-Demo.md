@@ -1,6 +1,6 @@
 - POLARIS - units not updating in dashboard on Eurotherm (Jamie Nutter)
 - IBEX GUI looks terrible on 4k screens (Chris Lawson). Most PCs are 1080p still but it might suddenly change, we should be prepared.
-- mobile data web dashboard view - does not show all instruments.
+- mobile data web dashboard view - does not show all instruments (http://wap.isis.rl.ac.uk/Dashboards/inst.htm). Also, for some instruments like LOQ or HRPD the links still point to their SECI dashboards, which no longer work. 
 - IOC Macro - show MOXA port on OPI, the port that IBEX expects the device to be in.
 - motin group want to be able to display the galil engineering page next to the motor positions
 - do we support level cards on Mercury ITCs?
