@@ -14,7 +14,7 @@ IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 CR11   | [Lin
 **Other**                  |                       |                      |
 EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | 
 **Support groups**         |                       |                      |
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |  David, Alexandru     |  04/03/2020 13:00 CR11                    |  https://github.com/ISISComputingGroup/IBEX/wiki/06-03-2020-Support-Groups-Instrument-Demo |
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |  David, Alexandru     |  04/03/2020 13:00 CR11                    |  [Link](https://github.com/ISISComputingGroup/IBEX/wiki/06-03-2020-Support-Groups-Instrument-Demo) |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
