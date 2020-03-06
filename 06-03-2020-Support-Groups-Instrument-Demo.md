@@ -2,7 +2,7 @@
 - IBEX GUI looks terrible on 4k screens (Chris Lawson). Most PCs are 1080p still but it might suddenly change, we should be prepared.
 - mobile data web dashboard view - does not show all instruments (http://wap.isis.rl.ac.uk/Dashboards/inst.htm). Also, for some instruments like LOQ or HRPD the links still point to their SECI dashboards, which no longer work. 
 - show MOXA port on OPI, the port that IBEX expects the device to be in. 
-- motin group want to be able to display the galil engineering page next to the motor positions
+- motion group want to be able to display the galil engineering page next to the motor positions
 - do we support level cards on Mercury ITCs?
 - they would like to have an OPI that lets them monitor devices they care about across all instruments. Chris Lawson wants for example to be able to track all fridges without having to switch between instruments
 - they want to be able to see what PV a block points to.
