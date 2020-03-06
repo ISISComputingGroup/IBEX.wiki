@@ -12,7 +12,7 @@ LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |  03/03 - 14:00 G06   | [Lin
 **Molecular Spectroscopy** |                       |                      |
 IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 CR11   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/05-03-2020-IRIS-OSIRIS-TOSCA-VESUVIO) |
 **Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | 
+EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/28-02-2020-EMMA-MUONFE-RIKENFE)
 **Support groups**         |                       |                      |
 Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |  David, Alexandru     |  04/03/2020 13:00 CR11                    |  [Link](https://github.com/ISISComputingGroup/IBEX/wiki/06-03-2020-Support-Groups-Instrument-Demo) |
 
