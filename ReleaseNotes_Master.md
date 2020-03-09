@@ -34,7 +34,6 @@ Changes merged into master but not in an official release yet.
 | [#5136](https://github.com/ISISComputingGroup/IBEX/issues/5136) | Patch | Remove a memory leak that happened every time the configuration dialogue was opened. |
 | [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
 
-
 ### Other
 
 | Ticket | Type  | Change |
@@ -44,6 +43,7 @@ Changes merged into master but not in an official release yet.
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
+| [#5118](https://github.com/ISISComputingGroup/IBEX/issues/5118) | Minor | Script Generator: Allow scripts to be saved with given name|
 
 # genie_python
 
