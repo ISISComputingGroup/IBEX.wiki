@@ -29,7 +29,7 @@ Date | Time | Location | Host |
 ------------- | ------------------ | ------------- | ------------- |
 25/02/2020 | 15:00 - 16:00 | R3 G.06 | Tom |
 dd/03/2020 | HH:MM PM | Location | Freddie |
-dd/04/2020 | HH:MM PM | Location | John |
+dd/04/2020 | 13:30 PM | R3 G.06 | John |
 dd/05/2020 | HH:MM PM | Location | David |
 dd/06/2020 | HH:MM PM | Location | Dom |
 dd/07/2020 | HH:MM PM | Location | Thomas |
