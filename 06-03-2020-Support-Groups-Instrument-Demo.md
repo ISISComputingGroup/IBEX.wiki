@@ -1,4 +1,4 @@
-- POLARIS - units not updating in dashboard on Eurotherm (Electronics)
+- POLARIS - units not updating in dashboard on Eurotherm (Electronics) ([4019](https://github.com/ISISComputingGroup/IBEX/issues/4019))
 - IBEX GUI looks terrible on 4k screens (Cryogenics). Most PCs are 1080p still but it might suddenly change, we should be prepared.
 - mobile data web dashboard view - does not show all instruments (http://wap.isis.rl.ac.uk/Dashboards/inst.htm). Also, for some instruments like LOQ or HRPD the links still point to their SECI dashboards, which no longer work. 
 - show MOXA port on OPI, the port that IBEX expects the device to be in. 
