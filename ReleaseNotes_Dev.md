@@ -6,7 +6,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#4871](https://github.com/ISISComputingGroup/IBEX/issues/4871) | Minor | Modify MEZFLIPR ioc to talk to new-style software (for LET) |
 | [#3243](https://github.com/ISISComputingGroup/IBEX/issues/3243) | Minor | Web Dashboard: flag an error if instrument time and webserver time are different |
 | [#3404](https://github.com/ISISComputingGroup/IBEX/issues/3404) | Minor | Added IOC to display Status of the Kicker PSU |
 | [#4303](https://github.com/ISISComputingGroup/IBEX/issues/4303) | Minor | Added support for CRISP coarse jaws |
