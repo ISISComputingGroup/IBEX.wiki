@@ -22,6 +22,6 @@
 - DFK: OPI toggle set points are alarm sensitive: [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/5300)
 - DFK: Reset Command Autosaved on the Danfysik might be causing issues
 - Reported that OCEM (NGPSU) can be switching into local mode remotely but require local device control to turn back into remote mode
-- GECS: Currently requires manual switching for polarity changes, but this often causes driver errors. PSU's are being replaced soon so decided it's not really worth development time
+- GECS: Currently requires manual switching for polarity changes, but this often causes driver errors. PSUs are being replaced soon so decided it's not really worth development time
 
 
