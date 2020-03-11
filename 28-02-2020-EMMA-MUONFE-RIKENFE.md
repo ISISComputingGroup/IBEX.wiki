@@ -7,7 +7,7 @@
 
 ## Banner
 - Button to switch on/off all magnets for the FE systems would be useful [Ticket](https://github.com/ISISComputingGroup/IBEX/issues/3151)
-- Turn off RB for Allivs(?)/RIKEN
+- Turn off RB for ARGUS/RIKEN
 
 ## Script Server
 - The green highlighting and play button on the perspective button while running is great. Can we also get a red highlight if there is an error?
