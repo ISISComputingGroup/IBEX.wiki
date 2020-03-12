@@ -19,6 +19,8 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | Minor | Adds LSI correlator IOC|
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table|
 | [#4948](https://github.com/ISISComputingGroup/IBEX/issues/4948) | Minor | Bring IOC for DMA4500M up to ISIS standards and add tests |
+| [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Reflectometry: Implement global error handler and better feedback |
+
 
 Change Types: 
 
