@@ -6,7 +6,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 ENGIN-X/IMAT/HRPD          |     John, James       |  02/03 - 15:30 CR11  | 
 GEM/POLARIS/SANDALS/INES/NIMROD |Tom, Chris MS     |  10/03 - 14:30 G06   |
 **Excitations**            |                       |                      |
-MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |  12/03 - 11:00 CR11  | 
+MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |  12/03 - 11:00 CR11  | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/Excitations-demo-(MAPS,-MERLIN,-MARI,-LET,-ALF)-12.03.2020)
 **Large Scale Structures** |                       |                      |
 LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |  03/03 - 14:00 G06   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-03-03-CRISP,-LARMOR,-ZOOM) | 
 **Molecular Spectroscopy** |                       |                      |
