@@ -1,3 +1,5 @@
+Present: DL (MARI), TG (MARI) and AD (MERLIN)
+
 - They like the run control option for devices becoming disconnected, suggested that this could be on by default
 
 - They liked the idea of being able to configure which perspectives they see on an instrument (e.g. remove Alarms view or IOC log)
