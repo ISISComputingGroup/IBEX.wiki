@@ -5,6 +5,11 @@
 - Linting:
     - They were really happy that scripts are getting linted!
     - The linting is too slow
+    - MERLIN liked the linting but wanted additional logical checks to stop e.g.:
+    ```python
+    cset(temp=50)
+    wait_for(temp=51)
+    ```
 
 - Script server:
     - MARI used the script server last year, but found that they couldn't import inst. This should be fixed now
@@ -15,6 +20,7 @@
 
 - MARI makes some use of the genie simulation mode, and have also written their own simulator for block names.
     - We might be able to make the block name checker more widely available. This currently lives on NDXMARI.
+    - MARI have started looking at the simulation mode as a way to estimate script time
 
 - Script generator:
     - They didn't like the generated script containing all of the information required to define the script
