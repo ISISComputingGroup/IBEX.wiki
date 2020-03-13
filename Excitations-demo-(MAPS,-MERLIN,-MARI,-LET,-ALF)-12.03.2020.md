@@ -34,4 +34,4 @@ Present: DL (MARI), TG (MARI) and AD (MERLIN)
     - Checked in on the Beckhoff progress
     - Re-requested the PyDev buttons in the scripting perspective to be personalised (Updated [#5084](https://github.com/ISISComputingGroup/IBEX/issues/5084))
 
-- NDXDEMO was sluggish thoughout the whole demo which made things difficult.
+- NDXDEMO was sluggish throughout the whole demo which made things difficult.
