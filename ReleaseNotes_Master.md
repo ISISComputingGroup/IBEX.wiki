@@ -4,6 +4,8 @@ Changes merged into master but not in an official release yet.
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
+| EMU | [#5222](https://github.com/ISISComputingGroup/IBEX/issues/5222) | Minor | Refactor script generator definitions |
+| EMU | [#5133](https://github.com/ISISComputingGroup/IBEX/issues/5133) | Minor | Add booster heater scripts |
 
 # Devices
 
@@ -41,7 +43,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script Generator shows help string 
+| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script Generator shows help string
 | [#5166](https://github.com/ISISComputingGroup/IBEX/issues/5166) | Minor | Script Generator: add link to user manual page
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
