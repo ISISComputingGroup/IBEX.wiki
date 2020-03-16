@@ -21,6 +21,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4948](https://github.com/ISISComputingGroup/IBEX/issues/4948) | Minor | Bring IOC for DMA4500M up to ISIS standards and add tests |
 | [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Reflectometry: Implement global error handler and better feedback |
 | [#5209](https://github.com/ISISComputingGroup/IBEX/issues/5209) | Minor | Script Checker: improve support for Python assignments |
+| [#5214](https://github.com/ISISComputingGroup/IBEX/issues/5214) | Minor | Script Checker: make shared instrument scripts lintable |
 
 
 Change Types: 
