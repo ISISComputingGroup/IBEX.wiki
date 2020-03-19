@@ -27,6 +27,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
 | [#4331](https://github.com/ISISComputingGroup/IBEX/issues/4331) | Minor | Expose beamline constants as PVs |
+| [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Reflectometry: Implement global error handler and better feedback |
 
 #  IBEX Client
 
