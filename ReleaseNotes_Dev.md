@@ -24,7 +24,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5142](https://github.com/ISISComputingGroup/IBEX/issues/5142) | Minor | Genie Python: add "immediate" option to END and PAUSE commands |
 | [#5207](https://github.com/ISISComputingGroup/IBEX/issues/5207) | Patch | Run Control: rename SUSPEND_ON_INVALID PV to SOI |
 | [#5312](https://github.com/ISISComputingGroup/IBEX/issues/5312) | Minor | Script Generator: add "Clear All" button |
-
+| [#4287](https://github.com/ISISComputingGroup/IBEX/issues/4287) | Minor | Added error checking and recovery on rotating sample changer |
 
 Change Types: 
 
