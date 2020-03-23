@@ -40,17 +40,22 @@ Changes merged into master but not in an official release yet.
 | [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
 | [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
 
+### Script Generator
+| Ticket | Type  | Change |
+| ------ | ----  | ------------- |
+| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Show help string as defined in the script definition.
+| [#5166](https://github.com/ISISComputingGroup/IBEX/issues/5166) | Minor | Add link to user manual page.
+| [#5118](https://github.com/ISISComputingGroup/IBEX/issues/5118) | Minor | Allow scripts to be saved with given name |
+| [#5107](https://github.com/ISISComputingGroup/IBEX/issues/5107) | Minor | Allow saving of parameters file, parameters files are also saved alongside any generated script |
+| [#5312](https://github.com/ISISComputingGroup/IBEX/issues/5312) | Minor | Add "Clear All" button |
+
 ### Other
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#5114](https://github.com/ISISComputingGroup/IBEX/issues/5114) | Minor | Script Generator shows help string
-| [#5166](https://github.com/ISISComputingGroup/IBEX/issues/5166) | Minor | Script Generator: add link to user manual page
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
-| [#5118](https://github.com/ISISComputingGroup/IBEX/issues/5118) | Minor | Script Generator: Allow scripts to be saved with given name |
-| [#5107](https://github.com/ISISComputingGroup/IBEX/issues/5107) | Minor | Script Generator: Allow saving of parameters file |
 
 # genie_python
 
