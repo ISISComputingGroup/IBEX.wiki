@@ -49,7 +49,8 @@ Changes merged into master but not in an official release yet.
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
-| [#5118](https://github.com/ISISComputingGroup/IBEX/issues/5118) | Minor | Script Generator: Allow scripts to be saved with given name|
+| [#5118](https://github.com/ISISComputingGroup/IBEX/issues/5118) | Minor | Script Generator: Allow scripts to be saved with given name |
+| [#5107](https://github.com/ISISComputingGroup/IBEX/issues/5107) | Minor | Script Generator: Allow saving of parameters file |
 
 # genie_python
 
