@@ -40,6 +40,7 @@ Changes merged into master but not in an official release yet.
 | [#5136](https://github.com/ISISComputingGroup/IBEX/issues/5136) | Patch | Remove a memory leak that happened every time the configuration dialogue was opened. |
 | [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
 | [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
+| [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
 
 ### Script Generator
 | Ticket | Type  | Change |
