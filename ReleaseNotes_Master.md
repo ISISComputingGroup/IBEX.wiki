@@ -51,6 +51,7 @@ Changes merged into master but not in an official release yet.
 | [#5118](https://github.com/ISISComputingGroup/IBEX/issues/5118) | Minor | Allow scripts to be saved with given name |
 | [#5107](https://github.com/ISISComputingGroup/IBEX/issues/5107) | Minor | Allow saving of parameters file, parameters files are also saved alongside any generated script |
 | [#5312](https://github.com/ISISComputingGroup/IBEX/issues/5312) | Minor | Add "Clear All" button |
+| [#4907](https://github.com/ISISComputingGroup/IBEX/issues/4907) | Minor | Provide default values for new actions in the table |
 
 ### Other
 
