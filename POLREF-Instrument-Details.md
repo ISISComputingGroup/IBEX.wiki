@@ -1,4 +1,5 @@
 This page collects information that will be useful for the implementation of the IBEX control system on POLREF.
+
 ## Background & Timeline ##
 POLREF is a general purpose polarised neutron reflectometer, on TS2. The [POLREF](https://www.isis.stfc.ac.uk/Pages/polref.aspx) web page describes the background to the instrument.
 
@@ -12,7 +13,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-choppers)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | Be careful of homing routines | 
 Huber|  | Sample Stack | Ethernet |  |  | [see Huber note](#note-huber)
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS] | [see McLennan note](#note-mclennan)
 Newport | SMC100 | Motion Controller | RS-232 | [EPICS] | [see Newport note](#note-newport)
