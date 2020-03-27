@@ -1,10 +1,12 @@
+> [Home](Wiki) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
+
 ## Timetable
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          |     John, James       |  02/03 - 15:30 CR11  | 
-GEM/POLARIS/SANDALS/INES/NIMROD |Tom, Chris MS     |  10/03 - 14:30 G06   |
+ENGIN-X/IMAT/HRPD          |     John, James       |  02/03 - 15:30 CR11  | [Link](Crystallography-demo-ENGINX-IMAT-HRPD-02-03-2020)
+GEM/POLARIS/SANDALS/INES/NIMROD |Tom, Chris MS     |  10/03 - 14:30 G06   | [Link](Crystallography-demo-GEM-POLARIS-SANDALS-INES-NIMROD-10-03-2020)
 **Excitations**            |                       |                      |
 MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |  12/03 - 11:00 CR11  | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/Excitations-demo-(MAPS,-MERLIN,-MARI,-LET,-ALF)-12.03.2020)
 **Large Scale Structures** |                       |                      |
