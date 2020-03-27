@@ -1,3 +1,5 @@
+Note: EMMA was not present
+
 ## General
 - Does not like set-points being in alarm at init (invalid), confuses users and would rather turn this off
 - Add wiki release notes link to the appointment booking
