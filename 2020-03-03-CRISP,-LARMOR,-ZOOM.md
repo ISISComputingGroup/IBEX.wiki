@@ -2,7 +2,7 @@
 
 - High concern among reflectometry scientists about SURF losing positions on switching to IBEX. We believe this is resolved (it was a result of accidentally deploying a new Galil driver), however it would be good to communicate / demo that the switching works properly. Plan is to use April to demo reflectometry in IBEX to the scientists on one of the beamlines.
 
-- There was a question about whether our homing routines cover all needs for reflectometers.
+- There was a question about whether our homing routines cover all needs for reflectometers FA and JH subsequently clarified with scientist.
 
 - ZOOM reports `json_bourne` being unstable. Believe this is fixed with [#5280](https://github.com/ISISComputingGroup/IBEX/issues/5280)
 
