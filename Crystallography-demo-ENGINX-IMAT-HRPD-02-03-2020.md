@@ -7,6 +7,6 @@
 - ENGINX report motor positions seem to update slower than last cycle
 - IMAT want to try turning down polling rate to see if it increases the speed on the GUI (#5308)
 - IMAT try using import instead of load script, but still want to know if there are problems. (#5352)
-- Does switch to script server work?
+- You currently can't view remote script servers [#1995](https://github.com/ISISComputingGroup/IBEX/issues/1995)
 - After release in message should put link to release notes (#5353)
-- They are getting the 50kN stress rig at end oftheyear but this has already been tried.
+- IMAT are getting the 50kN stress rig at end of the year but this has already been tried. - KB has this under control
