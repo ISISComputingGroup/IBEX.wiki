@@ -1,7 +1,7 @@
 - POLARIS - units not updating in dashboard on Eurotherm (Electronics) ([4019](https://github.com/ISISComputingGroup/IBEX/issues/4019))
 - IBEX GUI looks terrible on 4k screens (Cryogenics). Most PCs are 1080p still but it might suddenly change, we should be prepared.
 - mobile data web dashboard view - does not show all instruments (http://wap.isis.rl.ac.uk/Dashboards/inst.htm). Also, for some instruments like LOQ or HRPD the links still point to their SECI dashboards, which no longer work. 
-- show MOXA port on OPI, the port that IBEX expects the device to be in. 
+- show MOXA port on OPI, the port that IBEX expects the device to be in. (this should only be visible to support people, don't confuse users)
 - motion group want to be able to display the galil engineering OPI next to the motor table to ease commissioning
 - support groups would like to have an OPI that lets them monitor devices they care about across all instruments. Cryogenics want for example to be able to track all fridges without having to switch between instruments. Axes across all instruments would useful for the Electronics group.
 - PV search facility so that Cryogenics can make their own OPIs. For example, search for all PVs of a Triton.
