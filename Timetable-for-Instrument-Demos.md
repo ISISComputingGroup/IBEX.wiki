@@ -33,7 +33,7 @@ There should be two people on each team, if possible we should try and have this
 > 
 Dear all,
 
-We would like to schedule a quick meeting to demonstrate the new features of IBEX to you and to gather some feedback. These features are outlined in the release notes as specified here. *ADD LINK*
+We would like to schedule a quick meeting to demonstrate the new features of IBEX to you and to gather some feedback. These features are outlined in the release notes as specified here. **ADD LINK**
 
 In particular, this is an opportunity:
 -    For us to demonstrate the latest changes in IBEX
