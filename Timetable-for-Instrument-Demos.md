@@ -9,7 +9,7 @@ ENGIN-X/IMAT/HRPD          |                       |                      ||
 GEM/POLARIS/SANDALS/INES/NIMROD |                  |                      || 
 **Excitations**            |                       |                      ||
 MAPS/MERLIN/ALF/MARI/LET   |                       |                      || 
-**Reflectometry**          |                       |                      ||
+**SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   |                       |                      ||
 **Reflectometry**          |                       |                      ||
 CRISP/SURF                 |                       |                      ||
