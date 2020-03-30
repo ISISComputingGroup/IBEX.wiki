@@ -22,6 +22,7 @@ Changes merged into master but not in an official release yet.
 | ------ | --- |------| ------------- |
 | [#4831](https://github.com/ISISComputingGroup/IBEX/issues/4831) | Minor | SMS series PSU | Added startup checks to Cryogenic ltd. SMS series cryomagnet PSU IOC. |
 | [#4871](https://github.com/ISISComputingGroup/IBEX/issues/4871) | Minor | Mezei Flipper | Modify MEZFLIPR ioc to talk to new-style software (for LET) |
+| [#4488](https://github.com/ISISComputingGroup/IBEX/issues/4488) | Minor | Attocube ANC350 | Removed unused IOC for Attocube ANC350 |
 
 ### Reflectometry server
 
