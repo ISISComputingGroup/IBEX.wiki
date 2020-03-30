@@ -34,7 +34,7 @@ EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | [Lin
 **Support groups**         |                       |                      |
 Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |  David, Alexandru     |  04/03/2020 13:00 CR11                    |  [Link](https://github.com/ISISComputingGroup/IBEX/wiki/06-03-2020-Support-Groups-Instrument-Demo) |
 
-## Decmember 2018
+## December 2018
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
