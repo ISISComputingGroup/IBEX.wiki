@@ -1,4 +1,4 @@
-> [Home](Wiki) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
+> [Home](wiki) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
 
 ## Timetable
 
