@@ -25,7 +25,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5190](https://github.com/ISISComputingGroup/IBEX/issues/5190) | Minor | Zero Field Controller: change STABILITY PV to AT_SETPOINT
 | [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Current line highlighting: auto-scroll
 | [#4488](https://github.com/ISISComputingGroup/IBEX/issues/4488) | Minor | Remove Attocube IOC
-
+| [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc
 
 Change Types: 
 
