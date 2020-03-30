@@ -4,19 +4,21 @@
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
-**Crystallography**        |                       |                      |
-ENGIN-X/IMAT/HRPD          |     John, James       |  02/03 - 15:30 CR11  | [Link](Crystallography-demo-ENGINX-IMAT-HRPD-02-03-2020)
-GEM/POLARIS/SANDALS/INES/NIMROD |Tom, Chris MS     |  10/03 - 14:30 G06   | [Link](Crystallography-demo-GEM-POLARIS-SANDALS-INES-NIMROD-10-03-2020)
-**Excitations**            |                       |                      |
-MAPS/MERLIN/ALF/MARI/LET   |   Dominic, Alistair   |  12/03 - 11:00 CR11  | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/Excitations-demo-(MAPS,-MERLIN,-MARI,-LET,-ALF)-12.03.2020)
-**Large Scale Structures** |                       |                      |
-LARMOR/ZOOM/LOQ/(SANS2D)   |  Thomas, Chris C      |  03/03 - 14:00 G06   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-03-03-CRISP,-LARMOR,-ZOOM) | 
-**Molecular Spectroscopy** |                       |                      |
-IRIS/VESUVIO/TOSCA/OSIRIS  |   Freddie, Bishal     |  05/03- 13:00 CR11   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/05-03-2020-IRIS-OSIRIS-TOSCA-VESUVIO) |
-**Other**                  |                       |                      |
-EMMA/MUONFE/RIKENFE        |  Kathryn, Aaron       |  28/02 - 15:00 G06   | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/28-02-2020-EMMA-MUONFE-RIKENFE)
-**Support groups**         |                       |                      |
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |  David, Alexandru     |  04/03/2020 13:00 CR11                    |  [Link](https://github.com/ISISComputingGroup/IBEX/wiki/06-03-2020-Support-Groups-Instrument-Demo) |
+**Crystallography**        |                       |                      ||
+ENGIN-X/IMAT/HRPD          |                       |                      || 
+GEM/POLARIS/SANDALS/INES/NIMROD |                  |                      || 
+**Excitations**            |                       |                      ||
+MAPS/MERLIN/ALF/MARI/LET   |                       |                      || 
+**Reflectometry**          |                       |                      ||
+LARMOR/ZOOM/LOQ/(SANS2D)   |                       |                      ||
+**Reflectometry**          |                       |                      ||
+CRISP/SURF                 |                       |                      ||
+**Molecular Spectroscopy** |                       |                      ||
+IRIS/VESUVIO/TOSCA/OSIRIS  |                       |                      ||
+**Other**                  |                       |                      ||
+EMMA/MUONFE/RIKENFE        |                       |                      || 
+**Support groups**         |                       |                      ||
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |      |        ||
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
