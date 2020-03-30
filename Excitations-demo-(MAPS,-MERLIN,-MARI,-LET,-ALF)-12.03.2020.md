@@ -12,7 +12,6 @@ Present: DL (MARI), TG (MARI) and AD (MERLIN)
     cset(temp=50)
     wait_for(temp=51)
     ``` 
-    (Meeting has been organised to see if there is anything we can do in the mean time)
 
 - Script server:
     - MARI used the script server last year, but found that they couldn't import inst. This should be fixed now
