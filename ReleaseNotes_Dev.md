@@ -23,7 +23,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4732](https://github.com/ISISComputingGroup/IBEX/issues/4732) | Minor | GEM Jaws OPI aspect ratio fix plus limit of travel indicators
 | [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Nicos current script window auto-scrolls to highlighted line
 | [#5190](https://github.com/ISISComputingGroup/IBEX/issues/5190) | Minor | Zero Field Controller: change STABILITY PV to AT_SETPOINT
-| [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Current line highlighting: autoscroll
+| [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Current line highlighting: auto-scroll
 
 
 Change Types: 
