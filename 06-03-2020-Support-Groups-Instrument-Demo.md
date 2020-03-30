@@ -4,6 +4,6 @@
 - show MOXA port on OPI, the port that IBEX expects the device to be in. (this should only be visible to support people, don't confuse users) [5367](https://github.com/ISISComputingGroup/IBEX/issues/5367)
 - motion group want to be able to display the galil engineering OPI next to the motor table to ease commissioning
 - support groups would like to have an OPI that lets them monitor devices they care about across all instruments. Cryogenics want for example to be able to track all fridges without having to switch between instruments. Axes across all instruments would useful for the Electronics group.
-- PV search facility so that Cryogenics can make their own OPIs. For example, search for all PVs of a Triton.
+- PV search facility so that Cryogenics can make their own OPIs. For example, search for all PVs of a Triton. [5369](https://github.com/ISISComputingGroup/IBEX/issues/5369)
 - PSU group and SOFTMAT want IBEX installed on their office PCs.
 - make native EPICS driver for Mercury so that we can support all channels. SOFTMAT uses the Mercury differently than Cryogenics, and he needs channels higher than four. [#1392](https://github.com/ISISComputingGroup/IBEX/issues/1392)
