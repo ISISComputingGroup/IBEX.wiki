@@ -42,7 +42,6 @@ Changes merged into master but not in an official release yet.
 | [#5155](https://github.com/ISISComputingGroup/IBEX/issues/5155) | Patch | Edit Configuration dialog: the default synoptic config is now automatically selected |
 | [#5136](https://github.com/ISISComputingGroup/IBEX/issues/5136) | Patch | Remove a memory leak that happened every time the configuration dialogue was opened. |
 | [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
-| [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
 | [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
 
 ### Script Generator
@@ -63,6 +62,7 @@ Changes merged into master but not in an official release yet.
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table |
+| [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
 
 # genie_python
 
