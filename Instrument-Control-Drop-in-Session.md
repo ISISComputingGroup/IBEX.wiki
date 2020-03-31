@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 09/01/2020
-- Time: 13:00
-- Place: R80, CR17
-- Host: Alistair
+- Date: 15/04/2020
+- Time: 14:00
+- Place: Zoom VC
+- Host: Freddie
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -27,19 +27,17 @@ This host should book the room and invite Instrument Scientists and Support Tech
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-25/02/2020 | 15:00 - 16:00 | R3 G.06 | Tom |
-dd/03/2020 | HH:MM PM | Location | Freddie |
-16/04/2020 | 15:00 - 16:00 | R3 G.06 | John |
-dd/05/2020 | HH:MM PM | Location | David |
-dd/06/2020 | HH:MM PM | Location | Dom |
-dd/07/2020 | HH:MM PM | Location | Thomas |
-dd/08/2020 | HH:MM PM | Location | James |
-dd/09/2020 | HH:MM PM | Location | Aaron |
-dd/10/2020 | HH:MM PM | Location | Chris (C) |
-dd/11/2020 | HH:MM PM | Location | Bishal |
-dd/12/2020 | HH:MM PM | Location | Kathryn |
-dd/01/2021 | HH:MM PM | Location | Chris (M-S) |
-dd/02/2021 | HH:MM PM | Location | Dom |
+dd/05/2020 | HH:MM PM | Location | John |
+dd/06/2020 | HH:MM PM | Location | David |
+dd/07/2020 | HH:MM PM | Location | Dom |
+dd/08/2020 | HH:MM PM | Location | Thomas |
+dd/09/2020 | HH:MM PM | Location | James |
+dd/10/2020 | HH:MM PM | Location | Aaron |
+dd/11/2020 | HH:MM PM | Location | Chris (C) |
+dd/12/2020 | HH:MM PM | Location | Bishal |
+dd/01/2021 | HH:MM PM | Location | Kathryn |
+dd/02/2021 | HH:MM PM | Location | Chris (M-S) |
+dd/03/2021 | HH:MM PM | Location | Dom |
 
 ## Process for Host
 
