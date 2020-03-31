@@ -30,7 +30,8 @@ Changes merged into master but not in an official release yet.
 | ------ | --- | ------------- |
 | [#4331](https://github.com/ISISComputingGroup/IBEX/issues/4331) | Minor | Expose beamline constants as PVs |
 | [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Reflectometry: Implement global error handler and better feedback |
-| [#3535](https://github.com/ISISComputingGroup/IBEX/issues/3535) | Minor | Reflectometry: Log all moves |
+| [#3535](https://github.com/ISISComputingGroup/IBEX/issues/3535) | Minor | Reflectometry: Improved logging (log all moves) and minor bug fixes|
+| [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
 
 #  IBEX Client
 
@@ -80,6 +81,7 @@ Changes merged into master but not in an official release yet.
 | [#5254](https://github.com/ISISComputingGroup/IBEX/issues/5254) | Minor | Fixed issue causing instruments to be running using the python on the share. |
 | [#5344](https://github.com/ISISComputingGroup/IBEX/issues/5344) | Patch | Jenkins build status reported on MS Teams |
 | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164) | Minor | Added check for MUONFE hotfix to install script |
+| [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc
 
 Change Types: 
 
