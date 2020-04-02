@@ -33,6 +33,8 @@ Changes merged into master but not in an official release yet.
 | [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Reflectometry: Implement global error handler and better feedback |
 | [#3535](https://github.com/ISISComputingGroup/IBEX/issues/3535) | Minor | Reflectometry: Improved logging (log all moves) and minor bug fixes|
 | [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
+| [#4309](https://github.com/ISISComputingGroup/IBEX/issues/4309) | Minor | Reflectometry: Allow multiple out of beam positions per component
+
 
 #  IBEX Client
 
