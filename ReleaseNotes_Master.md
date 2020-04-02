@@ -24,7 +24,7 @@ Changes merged into master but not in an official release yet.
 | [#4871](https://github.com/ISISComputingGroup/IBEX/issues/4871) | Minor | Mezei Flipper | Modify MEZFLIPR ioc to talk to new-style software (for LET) |
 | [#4488](https://github.com/ISISComputingGroup/IBEX/issues/4488) | Minor | Attocube ANC350 | Removed unused IOC for Attocube ANC350 |
 | [#5190](https://github.com/ISISComputingGroup/IBEX/issues/5190) | Minor | Zero Field Controller | Change STABILITY PV to AT_SETPOINT and modified logic to give N/A when in manual mode
-
+| [#4925](https://github.com/ISISComputingGroup/IBEX/issues/4925) | Minor | SM300 | Add missing return and param update in driver, minor improvements |
 ### Reflectometry server
 
 | Ticket | Type | Change |
