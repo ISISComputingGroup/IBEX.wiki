@@ -24,7 +24,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Current line highlighting: auto-scroll
 | [#4958](https://github.com/ISISComputingGroup/IBEX/issues/4958) | Minor | Allow values of less than 1E-4 to be entered for block deadbands and allows scientific notation to be used.
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files
-| [#4309](https://github.com/ISISComputingGroup/IBEX/issues/4309) | Minor | Reflectometry: Allow multiple out of beam positions per component
 
 Change Types: 
 
