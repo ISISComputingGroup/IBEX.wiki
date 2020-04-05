@@ -73,7 +73,7 @@ LabVIEW client can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\I
 
 ##### Note: CAEN #####
 1. The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
-1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\CAEN\V895 16-Channel Discriminator
+1. Documentation (\\\isis\shares\ISIS_Experiment_Controls\CAEN\V895 16-Channel Discriminator
 
 ##### Note: Danfysik #####
 Need to check which model of Danfysik is used on EMU.
@@ -105,15 +105,15 @@ Need to check which model of Danfysik is used on EMU.
 
 ##### Note: Chell #####
 1. Experiments requiring pressure transducer. [Chell CCD100](http://www.chell.co.uk/product_details/flow-products/chell-ccd100)
-1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\CCD100)
+1. Documentation (\\\isis\shares\ISIS_Experiment_Controls\CCD100)
 
 ##### Note: Stanford RS #####
 1. [Stanford DG645 Digital Delay Generator](http://www.thinksrs.com/products/dg645.html)
 1. See also `C:\LabVIEW Modules\Drivers\Stanford DG645`
-1. Documentation (\\\isis\shares\ISIS_Experimental_Controls\Stanford_DG645_Digital_Delay_Generator)
+1. Documentation (\\\isis\shares\ISIS_Experiment_Controls\Stanford_DG645_Digital_Delay_Generator)
 
 ##### Note: Aeroflex/IFR #####
-Aeroflex has been through a complicated series of sales in recent years.  The Aeroflex manuals (\\\isis\shares\ISIS_Experimental_Controls\AeroflexIFR 2023A) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
+Aeroflex has been through a complicated series of sales in recent years.  The Aeroflex manuals (\\\isis\shares\ISIS_Experiment_Controls\AeroflexIFR 2023A) are probably a good place to start, along with any existing VIs.  See also [IFR 2023A](https://www.atecorp.com/products/ifr/2023a).
 
 There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`.  However, there is a driver for an Aeroflex 2030 in `C:\LabVIEW Modules\Drivers\Aeroflex 2030`.
 

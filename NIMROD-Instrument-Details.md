@@ -66,7 +66,7 @@ The [MKS PDR2000A](https://www.mksinst.com/f/pdr2000a-2-channel-digital-power-su
 The [MKS PR4000B](https://www.mksinst.com/f/pr4000b-digital-power-supply) Digital Power Supply and Display module is available with either one or two channels.  The single-channel version controls one pressure transducer or one mass flow controller.  The two-channel version supports up to two pressure transducers or two mass flow controllers, or one of each.
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS%20Instruments) for a variety of MKS devices (although there is a driver for a PR4000B pressure transducer, there does not appear to be one for a PDR2000). 
-The manual for the MKS PR4000B is here: `\\isis\shares\ISIS_Experimental_Controls\MKS_PR4000B_Controller`.<br>
+The manual for the MKS PR4000B is here: `\\isis\shares\ISIS_Experiment_Controls\MKS_PR4000B_Controller`.<br>
 The SECI VI for the MKS PDR2000 is here: `C:\LabVIEW Modules\Drivers\MKS PDR2000 Pressure Gauge`.  
   
 **Note:** Please refer to ticket [#3962](https://github.com/ISISComputingGroup/IBEX/issues/3692) when implementing support for the PDR2000 on NIMROD.

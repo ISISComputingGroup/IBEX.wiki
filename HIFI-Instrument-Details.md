@@ -89,7 +89,7 @@ See also `C:\LabVIEW Modules\Drivers\Caen`.
 1. [PT2025 NMR Precision Teslameter](https://www.metrolab.com/products/pt2025/)
    * The PT2025 is now obsolete. Replaced by model PT2026.
    * See `C:\LabVIEW Modules\Instruments\HIFI\Metrolab PT2025 NMR` for SECI VI
-   * See `\\isis\shares\ISIS_Experimental_Controls\Metrolab PT2025 Teslameter` for the technical manual.
+   * See `\\isis\shares\ISIS_Experiment_Controls\Metrolab PT2025 Teslameter` for the technical manual.
 
 
 ## HIFI SECI Configs ##

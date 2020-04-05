@@ -137,7 +137,7 @@ The Thar Pressure Cell normally just integrates with the Eurotherm controller.
 ##### Note: Rheometer #####
 1. This device is controlled by proprietary software (on a dedicated PC).  Manufacturer is reluctant to allow it to be integrated with ISIS software (i.e. SECI or IBEX).
 2. We have in the past used a Eurotherm controller to send a trigger pulse to initiate actions by the proprietary software.
-3. Manuals describing the use of the Anton-Paar Physica MCR-501 Rheometer are located here: `\\isis\shares\ISIS_Experimental_Controls\AntonPaar_Physica_MCR501`.
+3. Manuals describing the use of the Anton-Paar Physica MCR-501 Rheometer are located here: `\\isis\shares\ISIS_Experiment_Controls\AntonPaar_Physica_MCR501`.
 
 <a name="noteFurnace"></a>
 ##### Note: Furnaces #####
