@@ -46,6 +46,7 @@ Changes merged into master but not in an official release yet.
 | [#5136](https://github.com/ISISComputingGroup/IBEX/issues/5136) | Patch | Remove a memory leak that happened every time the configuration dialogue was opened. |
 | [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
 | [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
+| [#4958](https://github.com/ISISComputingGroup/IBEX/issues/4958) | Minor | Fixed a bug where blocks with Deadbands less than 1e-4 or of the form Xe-X can not be saved
 
 ### Script Generator
 | Ticket | Type  | Change |
