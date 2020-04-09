@@ -85,7 +85,8 @@ Changes merged into master but not in an official release yet.
 | [#5254](https://github.com/ISISComputingGroup/IBEX/issues/5254) | Minor | Fixed issue causing instruments to be running using the python on the share. |
 | [#5344](https://github.com/ISISComputingGroup/IBEX/issues/5344) | Patch | Jenkins build status reported on MS Teams |
 | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164) | Minor | Added check for MUONFE hotfix to install script |
-| [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc
+| [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc |
+| [#5176](https://github.com/ISISComputingGroup/IBEX/issues/5176) | Minor | Fixes for instrument deploy script |
 
 Change Types: 
 
