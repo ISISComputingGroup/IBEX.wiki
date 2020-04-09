@@ -26,6 +26,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever.
 | [#5266](https://github.com/ISISComputingGroup/IBEX/issues/5266) | Minor | Automatically reconnects the DAQmx if it gets disconnected
+| [#5268](https://github.com/ISISComputingGroup/IBEX/issues/5268) | Minor | Allow disabling Danfysik PSU auto on/off GUI elements and PV
 
 Change Types: 
 
