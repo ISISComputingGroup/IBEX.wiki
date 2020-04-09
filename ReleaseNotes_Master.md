@@ -87,6 +87,7 @@ Changes merged into master but not in an official release yet.
 | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164) | Minor | Added check for MUONFE hotfix to install script |
 | [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc |
 | [#5176](https://github.com/ISISComputingGroup/IBEX/issues/5176) | Minor | Fixes for instrument deploy script |
+| [#5339](https://github.com/ISISComputingGroup/IBEX/issues/5339) | Minor | Make offsite backup for development files |
 
 Change Types: 
 
