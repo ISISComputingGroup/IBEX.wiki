@@ -27,6 +27,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever.
 | [#5268](https://github.com/ISISComputingGroup/IBEX/issues/5268) | Minor | Allow disabling Danfysik PSU auto on/off settings
 | [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) | Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
+| [#5314](https://github.com/ISISComputingGroup/IBEX/issues/5314) | Minor | Indicate on RIKEN front-end when there is a connection problem with the DAQmx
 
 Change Types: 
 
