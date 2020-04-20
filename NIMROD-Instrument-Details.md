@@ -23,6 +23,7 @@ Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-bath)
 Oerlikon | Centre One | Pressure Gauge | RS-232 | EPICS | [see Oerlikon note](#note-oerlikon)
 MKS | PDR2000 | Pressure Transducer | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS note](#note-mks)
 MKS | [PR4000B](https://www.mksinst.com/f/pr4000b-digital-power-supply) | Digital Pressure Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#MKS) | [see MKS note](#note-mks)
+ISIS | [TiZr Cell](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Specific-Device-IOC) | Eurotherms | RS-232 | | 
 
 ##### Note: DAE #####
 Main Detector banks + fixed monitors.
