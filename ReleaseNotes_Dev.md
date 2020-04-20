@@ -26,7 +26,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever.
 | [#5268](https://github.com/ISISComputingGroup/IBEX/issues/5268) | Minor | Allow disabling Danfysik PSU auto on/off settings
-| [#5387](https://github.com/ISISComputingGroup/IBEX/issues/5387) | Patch | Reflectometry: fix bug preventing CTRL-C from killing a script when using the reflectometry perspective.
 | [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) | Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
 
 Change Types: 
