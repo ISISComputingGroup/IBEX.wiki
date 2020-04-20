@@ -78,6 +78,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#5142](https://github.com/ISISComputingGroup/IBEX/issues/5142) | Minor | Add "immediate" option to END and PAUSE commands |
+| [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) |Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
 
 # Other
 
