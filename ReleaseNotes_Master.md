@@ -72,6 +72,8 @@ Changes merged into master but not in an official release yet.
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table |
 | [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
+| [#5063](https://github.com/ISISComputingGroup/IBEX/issues/5063) | Minor | Advanced table of motors can now be shown, includes more information about the motors. |
+
 
 # genie_python
 
