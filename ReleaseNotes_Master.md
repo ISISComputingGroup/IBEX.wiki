@@ -21,12 +21,14 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
 | [#4831](https://github.com/ISISComputingGroup/IBEX/issues/4831) | Minor | SMS series PSU | Added startup checks to Cryogenic ltd. SMS series cryomagnet PSU IOC. |
+| [#5057](https://github.com/ISISComputingGroup/IBEX/issues/5057) | Minor | Added a simple queued state machine to IOC for SMS series PSU |
 | [#4871](https://github.com/ISISComputingGroup/IBEX/issues/4871) | Minor | Mezei Flipper | Modify MEZFLIPR ioc to talk to new-style software (for LET) |
 | [#4488](https://github.com/ISISComputingGroup/IBEX/issues/4488) | Minor | Attocube ANC350 | Removed unused IOC for Attocube ANC350 |
 | [#5190](https://github.com/ISISComputingGroup/IBEX/issues/5190) | Minor | Zero Field Controller | Change STABILITY PV to AT_SETPOINT and modified logic to give N/A when in manual mode
 | [#4925](https://github.com/ISISComputingGroup/IBEX/issues/4925) | Minor | SM300 | Add missing return and param update in driver, minor improvements |
 | [#5266](https://github.com/ISISComputingGroup/IBEX/issues/5266) | Minor | DaqMX (NI DAQ) |  Automatically reconnects the DAQmx if there is a transient communications fault. |
 | [#5382](https://github.com/ISISComputingGroup/IBEX/issues/5382) | Minor | Keithley 2700 | Fix device stop processing after 1 day |
+| [#4287](https://github.com/ISISComputingGroup/IBEX/issues/4287) | Minor | Added error checking and recovery on rotating sample changer |
 
 
 ### Reflectometry server
