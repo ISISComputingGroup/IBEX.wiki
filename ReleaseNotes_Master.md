@@ -29,7 +29,7 @@ Changes merged into master but not in an official release yet.
 | [#5266](https://github.com/ISISComputingGroup/IBEX/issues/5266) | Minor | DaqMX (NI DAQ) |  Automatically reconnects the DAQmx if there is a transient communications fault. |
 | [#5382](https://github.com/ISISComputingGroup/IBEX/issues/5382) | Minor | Keithley 2700 | Fix device stop processing after 1 day |
 | [#4287](https://github.com/ISISComputingGroup/IBEX/issues/4287) | Minor | Rotating Sample Changer | Added error checking and recovery on rotating sample changer |
-
+| [#5332](https://github.com/ISISComputingGroup/IBEX/issues/5332) | Minor | FINS PLC | Added ability to specify PLC node |
 
 ### Reflectometry server
 
