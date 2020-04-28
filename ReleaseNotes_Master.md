@@ -76,7 +76,7 @@ Changes merged into master but not in an official release yet.
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table |
 | [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
 | [#5063](https://github.com/ISISComputingGroup/IBEX/issues/5063) | Minor | Advanced table of motors can now be shown, includes more information about the motors. |
-
+| [#4732](https://github.com/ISISComputingGroup/IBEX/issues/4732) | Minor | GEM Jaws OPI aspect ratio fix plus limit of travel indicators
 
 # genie_python
 
