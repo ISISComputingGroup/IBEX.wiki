@@ -25,6 +25,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) | Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
 | [#5314](https://github.com/ISISComputingGroup/IBEX/issues/5314) | Minor | Indicate on RIKEN front-end when there is a connection problem with the DAQmx
 | [#4555](https://github.com/ISISComputingGroup/IBEX/issues/4555) | Minor | Added support for SANS2D FINS vacuum PLC
+| [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added warning if running genie_python in incorrect python version
 
 Change Types: 
 
