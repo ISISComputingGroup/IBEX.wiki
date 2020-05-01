@@ -42,7 +42,7 @@ Changes merged into master but not in an official release yet.
 | [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
 | [#4309](https://github.com/ISISComputingGroup/IBEX/issues/4309) | Minor | Reflectometry: Allow multiple out of beam positions per component
 | [#5387](https://github.com/ISISComputingGroup/IBEX/issues/5387) | Patch | Reflectometry: fix bug preventing CTRL-C from killing a script when using the reflectometry perspective.
-
+| [#4967](https://github.com/ISISComputingGroup/IBEX/issues/4967) | Patch | Reflectometry: Improved the overall look and consistency of the reflectometry OPI.
 
 #  IBEX Client
 
