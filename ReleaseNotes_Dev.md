@@ -26,7 +26,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5314](https://github.com/ISISComputingGroup/IBEX/issues/5314) | Minor | Indicate on RIKEN front-end when there is a connection problem with the DAQmx
 | [#4555](https://github.com/ISISComputingGroup/IBEX/issues/4555) | Minor | Added support for SANS2D FINS vacuum PLC
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added CRISP FLIPPER IOC, Emulator, tests, and OPI
-| [#5381](https://github.com/ISISComputingGroup/IBEX/issues/5381) | Minor | Fixed lua scripting bug occuring in IOCs for Beckhoff and oercone
+| [#5381](https://github.com/ISISComputingGroup/IBEX/issues/5381) | Minor | Fixed lua scripting bug occurring in IOCs for Beckhoff and oercone
 
 Change Types: 
 
