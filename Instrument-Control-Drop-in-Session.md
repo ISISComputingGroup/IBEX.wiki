@@ -49,7 +49,7 @@ dd/03/2021 | HH:MM PM | Location | Dom |
 1. *On the day*
    * Send a reminder email
 
-### Draught email/meeting invitation
+### Draft email/meeting invitation
 > 
 Hello all,
 
