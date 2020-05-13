@@ -31,7 +31,7 @@ Changes merged into master but not in an official release yet.
 | [#4287](https://github.com/ISISComputingGroup/IBEX/issues/4287) | Minor | Rotating Sample Changer | Added error checking and recovery on rotating sample changer |
 | [#5332](https://github.com/ISISComputingGroup/IBEX/issues/5332) | Minor | FINS PLC | Added ability to specify PLC node |
 | [#4999](https://github.com/ISISComputingGroup/IBEX/issues/4999) | Minor | LSI Correlator | Added ability to save to vendor format. |
-| [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Danfsyk | Investigate startup after crash sending wrong setpoints (due to autoonoff which is now correct). As part of the ticket added more logging to IOC db. |
+| [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Danfysik | Investigate startup after crash sending wrong setpoints (due to auto-on-off which is now correct). As part of the ticket added more logging to IOC db. |
 
 ### Reflectometry server
 
