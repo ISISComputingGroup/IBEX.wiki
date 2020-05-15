@@ -19,11 +19,18 @@ At present (June 2018), there are limited details about the hardware on the RIKE
 
 | Manufacturer | Model | Type | Connection | Driver | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Danfysik | XXXX | PSU | RS232 | DFKPS | We have IOCs for Danfysik PSUs already.  Check if they are suitable.  Will eventually be replaced. |
-| GEC | XXXX | PSU | RS232 | ??? | We currently treat these as if they are Danfysik devices. Will eventually be replaced. |
+| Danfysik | XXXX | PSU | RS232 | DFKPS | [see PSUs note](#note-psus) |
+| GEC | XXXX | PSU | RS232 | ??? | [see PSUs note](#note-psus) |
 | Schneider | ???? | PLC | RS232 | ModbusRTU | PLC is, or is similar to, a [Schneider Electric Quantum PLC](https://www.schneider-electric.co.uk/en/product-range-download/538-modicon-quantum). |
 | | | Kicker | ??? | | Currently not functional.  No immediate plans to make it so. |
 | | | Separator | ??? | | Separator PSUs are due to be replaced (no timescale yet) |
 | Pfeiffer | TPG300 | Vacuum Monitor | RS232 | TPG300 | There are ~7 of these.  Assumed to have RS232 cards. |
 | Pfeiffer | TCP350 | Turbo Pump | TCP/IP | TCP350 | |
 | National Instruments| DAQmx| Data Acquisition | TCP/IP | | Used to communicate with PLC & PSUs |
+
+##### Note: PSUs #####
+1. The RIKEN PSUs are physically a mixture of Danfysik, GEC, and Japanese power supplies. However, they are all fitted with Danfysik control boards.  So as far as IBEX is concerned they are all Danfysik devices.
+1. The Danfysik control talk a slightly different protocol than the other Danfysiks (as used on Muon-FE, EMU, LOQ and other instruments).  For this reason, they require their own IOC.  All of the power supplies on RFE are controlled by a single IOC. 
+1. We have no record of the actual Danfysik model number to which these boards correspond (it is quite possible that they don't correspond to any standard Danfysik).  The best we information we have is the documents in the `RIKEN_power_supplies` sub-folder in the Experiment Controls Group's Manuals share.
+
+
