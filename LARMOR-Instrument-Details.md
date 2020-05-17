@@ -39,7 +39,7 @@ OMRON |  | PLC | TCP/FINS | #217 |[see OMRON PLC note](#noteOMRON)
 [Scientific Magnetics](http://www.scientificmagnetics.co.uk/) |  | 3 Axis Super conducting magnet & VTI | RS232 |  |[see Scientific Magnetics note](#noteSciMag)
 [Lakeshore](http://www.lakeshore.com/Pages/Home.aspx) | All models at ISIS |  | TBC |  |[see Lakeshore note](#noteLakeshore)
  | Syringe Pumps|  | RS232 |  |[see Syringe Pumps note](#noteSyringePumps)
-[Hitachi](http://www.hitachi-hightech.com/global/about/corporate/group/hhs/) | L-7100 | HPLC Pump | RS232 |  |[see Hitachi note](#noteHitachi)
+~[Hitachi](http://www.hitachi-hightech.com/global/about/corporate/group/hhs/)~ | ~L-7100~ | ~HPLC Pump~ | ~RS232~ |  |[see Hitachi note](#noteHitachi)
 [Knauer](http://www.knauer.net/) | K6 | Electric valve drive | RS232 |  |[see Knauer note](#noteKnauer)
 [Linkam](http://www.linkam.co.uk/) |  |  | RS232 |  |[see Linkam note](#noteLinkam)
 [Keithley](http://www.keithley.co.uk/) | All models in use at ISIS |  | RS232, USB |  |[see Keithley note](#noteKeithley)
@@ -156,7 +156,9 @@ Model: all models at ISIS<br>
 
 <a name="noteHitachi"></a>
 ##### Note: Hitachi #####
-Model: L-7100, HPLC pump<br>
+Hitachi L-7100 HPLC pump (no longer supported at ISIS).  ~Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs) (may be obsolete).  Check existing SECI VI for logic and manual: both VI and manual are located here: `C:\LabVIEW Modules\Drivers\Hitachi L-7100`.~
+   * Update (27-06-2019): Hitachi pumps are no longer used.  No longer any need to support them.  See [#3780](https://github.com/ISISComputingGroup/IBEX/issues/3780).
+
 
 <a name="noteMcLennan"></a>
 ##### Note: McLennan #####
