@@ -26,7 +26,7 @@ ISIS | Furnace | Furnace |   |  | [see ISIS Furnaces note](#noteISISFurnaces)
 ISIS | SANDALS Sample Changer | Sample Changer | RS-232 | | [see SANDALS Sample Changer note](#noteSampleChanger)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
-Haake | ??? | Water Bath | RS-232 | | [see Water Bath note](#noteWaterBath)
+~Haake~ | ~???~ | ~Water Bath~ | ~RS-232~ | | [see Water Bath note](#noteWaterBath)
 Chell | CCD100 | Pressure Transducer | RS-232 | | [see Chell note](#noteChell)
 Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
 
