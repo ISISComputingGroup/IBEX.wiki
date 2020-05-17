@@ -19,7 +19,7 @@ Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http:
 Aeroflex/IFR | 2030 | Signal Generator | RS-232 | | [see Aeroflex note](#note-aeroflex)
 Julabo | FP-50 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
 Julabo | FP-52 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
-Haake | N6 | Water Bath | RS-232 | | [see Water Bath note](#note-water-baths)
+~Haake~ | ~N6~ | ~Water Bath~ | ~RS-232~ | | [see Water Bath note](#note-water-baths)
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
 ICE |  | Oxford ICE Cube | ??? | | [see Oxford ICE Cube note](#note-oxford-ice-cube)
 [CAEN](http://www.caen.it/csite/HomePage.jsp) | V895 | Discriminator | ??? | |[see CAEN note](#note-caen)
@@ -55,9 +55,10 @@ There appears to be no driver for the Aeroflex 2023A in `C:\LabVIEW Modules\`. H
 1. Julabo Water Bath
    * no information on specific Julabo Water Baths - maybe HIFI uses water baths from the pool?
    * consult the [Julabo commands](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/backend_system/IOCs/julabo_commands.xlsx) spreadsheet for specific details of which set of commands are used individual water baths.
-1. Haake Water Bath (apparently the following Haake water bath: WB9)
-   * no information on specific Haake Water Baths - maybe HIFI uses a Haake water bath from the pool?
-   * Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual (see `C:\LabVIEW Modules\Drivers\Haake N6`).
+1. Haake Water Bath is now obselete (replaced by Julabo, according to instrument scientist)
+   * ~Haake Water Bath (apparently the following Haake water bath: WB9)~
+   * ~no information on specific Haake Water Baths - maybe HIFI uses a Haake water bath from the pool?~
+   * ~Haake N6 Water Bath.  Haake has now been taken over by [ThermoFisher](https://www.thermofisher.com/uk/en/home/life-science/lab-equipment/water-baths-circulators-chillers.html).  N6 model may be obsolete.  Check existing SECI VI for logic and manual (see `C:\LabVIEW Modules\Drivers\Haake N6`).~
 1. See also [Water Baths](https://www.isis.stfc.ac.uk/Pages/Water-Baths.aspx) list
 
 ##### Note: Neocera #####
