@@ -53,7 +53,7 @@ Oxford Instruments | 7.5T Magnet | Super conducting magnet | RS232 |  | [see 7.5
 [Scientific Magnetics](http://www.scientificmagnetics.co.uk/) |  | 3 Axis Super conducting magnet & VTI | RS232 |  |[see Scientific Magnetics note](#noteSciMag)
 [Lakeshore](http://www.lakeshore.com/Pages/Home.aspx) | All models at ISIS |  | TBC |  |[see Lakeshore note](#noteLakeshore)
  | Syringe Pumps|  | RS232 |  |[see Syringe Pumps note](#noteSyringePumps)
-[Hitachi](http://www.hitachi-hightech.com/global/about/corporate/group/hhs/) | L-7100 | HPLC Pump | RS232 |  |[see Hitachi note](#noteHitachi)
+~[Hitachi](http://www.hitachi-hightech.com/global/about/corporate/group/hhs/)~ | ~L-7100~ | ~HPLC Pump~ | ~RS232~ |  |[see Hitachi note](#noteHitachi)
 [TS-Haake](http://www.thermoscientific.com/en/products/baths.html) |  | Water Bath | RS232 |  |[see Thermo Scientific (Haake) note](#noteHaake)
 [Huber](http://www.xhuber.de/en/home/) |  | Sample Stack | RS232 |  |[see Huber note](#noteHuber)
 Thar |  | Pressure Cell | TBC |  |[see Thar note](#noteThar)
@@ -295,9 +295,8 @@ As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Inst
 
 <a name="noteHitachi"></a>
 ##### Note: Hitachi #####
-Model: L-7100, HPLC pump<br>
-Location: TBC<br>
-As used on: [LARMOR](https://github.com/ISISComputingGroup/IBEX/wiki/LARMOR-Instrument-Details)<br>
+Hitachi L-7100 HPLC pump (no longer supported at ISIS).  ~Can't find L-7100 on [Hitachi web-site](http://www.hitachi-hightech.com/global/about/corporate/group/hhs) (may be obsolete).  Check existing SECI VI for logic and manual: both VI and manual are located here: `C:\LabVIEW Modules\Drivers\Hitachi L-7100`.~
+   * Update (27-06-2019): Hitachi pumps are no longer used.  No longer any need to support them.  See [#3780](https://github.com/ISISComputingGroup/IBEX/issues/3780).
 
 <a name="noteHaake"></a>
 ##### Note: Thermo Scientific (Haake) #####
