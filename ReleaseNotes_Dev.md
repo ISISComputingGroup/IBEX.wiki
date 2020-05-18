@@ -27,7 +27,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4555](https://github.com/ISISComputingGroup/IBEX/issues/4555) | Minor | Added support for SANS2D FINS vacuum PLC
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added CRISP FLIPPER IOC, Emulator, tests, and OPI
 | [#5381](https://github.com/ISISComputingGroup/IBEX/issues/5381) | Minor | Fixed lua scripting bug occurring in IOCs for Beckhoff and oercone
-| [#5431](https://github.com/ISISComputingGroup/IBEX/issues/5431) | Minor | genie_python: cset has been tidied up internally and no longer queries blockserver for blocknames, meaning there is less to go wrong and potentially giving a speed increase
 
 Change Types: 
 
