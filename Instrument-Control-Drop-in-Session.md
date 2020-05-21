@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 19/05/2020
+- Date: 16/06/2020
 - Time: 11:00
 - Place: Zoom VC
-- Host: John Holt
+- Host: David
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -27,8 +27,8 @@ This host should book the room and invite Instrument Scientists and Support Tech
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-19/05/2020 | 11:00 PM | Zoom see invite | John |
-dd/06/2020 | HH:MM PM | Location | David |
+19/05/2020 | 11:00 AM | Zoom see invite | John |
+16/06/2020 | 11:00 AM | Zoom VC  | David |
 dd/07/2020 | HH:MM PM | Location | Dom |
 dd/08/2020 | HH:MM PM | Location | Thomas |
 dd/09/2020 | HH:MM PM | Location | James |
