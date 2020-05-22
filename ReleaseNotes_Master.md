@@ -6,7 +6,7 @@ Changes merged into master but not in an official release yet.
 | --------- | ------ | ------| ------------- |
 | EMU | [#5222](https://github.com/ISISComputingGroup/IBEX/issues/5222) | Minor | Refactor script generator definitions |
 | EMU | [#5133](https://github.com/ISISComputingGroup/IBEX/issues/5133) | Minor | Add booster heater scripts |
-
+| SANS2D | [#4555](https://github.com/ISISComputingGroup/IBEX/issues/4555) | Minor | Added support for SANS2D FINS vacuum PLC |
 # Devices
 
 ### Newly supported devices
