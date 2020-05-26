@@ -33,6 +33,7 @@ Changes merged into master but not in an official release yet.
 | [#4999](https://github.com/ISISComputingGroup/IBEX/issues/4999) | Minor | LSI Correlator | Added ability to save to vendor format. |
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Danfysik | Investigate startup after crash sending wrong setpoints (due to auto-on-off which is now correct). As part of the ticket added more logging to IOC db. |
 | [#5381](https://github.com/ISISComputingGroup/IBEX/issues/5381) | Minor | Beckhoff & Oercone | Fixed lua scripting bug occurring in IOCs for Beckhoff and oercone
+| [#5268](https://github.com/ISISComputingGroup/IBEX/issues/5268) | Minor | Danfysik PSU | Allow disabling Danfysik PSU auto on/off settings
 
 ### Reflectometry server
 
