@@ -21,7 +21,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Current line highlighting: auto-scroll
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever.
-| [#5268](https://github.com/ISISComputingGroup/IBEX/issues/5268) | Minor | Allow disabling Danfysik PSU auto on/off settings
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added CRISP FLIPPER IOC, Emulator, tests, and OPI
 
 Change Types: 
