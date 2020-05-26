@@ -90,7 +90,8 @@ Changes merged into master but not in an official release yet.
 | [#5142](https://github.com/ISISComputingGroup/IBEX/issues/5142) | Minor | Add "immediate" option to END and PAUSE commands |
 | [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) | Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added warning if running genie_python in incorrect python version
-| [#5431](https://github.com/ISISComputingGroup/IBEX/issues/5431) | Minor | genie_python: cset has been tidied up internally and no longer queries blockserver for blocknames, meaning there is less to go wrong and potentially giving a speed increase
+| [#5431](https://github.com/ISISComputingGroup/IBEX/issues/5431) | Minor | cset has been tidied up internally and no longer queries blockserver for blocknames, meaning there is less to go wrong and potentially giving a speed increase
+| [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Minor | Added the `b` namespace that contains blocknames for autocomplete. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Block-names-helper) for how to use.
 
 # Other
 
