@@ -32,6 +32,7 @@ Changes merged into master but not in an official release yet.
 | [#5332](https://github.com/ISISComputingGroup/IBEX/issues/5332) | Minor | FINS PLC | Added ability to specify PLC node |
 | [#4999](https://github.com/ISISComputingGroup/IBEX/issues/4999) | Minor | LSI Correlator | Added ability to save to vendor format. |
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Danfysik | Investigate startup after crash sending wrong setpoints (due to auto-on-off which is now correct). As part of the ticket added more logging to IOC db. |
+| [#5381](https://github.com/ISISComputingGroup/IBEX/issues/5381) | Minor | Beckhoff & Oercone | Fixed lua scripting bug occurring in IOCs for Beckhoff and oercone
 
 ### Reflectometry server
 
@@ -82,6 +83,7 @@ Changes merged into master but not in an official release yet.
 | [#4732](https://github.com/ISISComputingGroup/IBEX/issues/4732) | Minor | GEM Jaws OPI aspect ratio fix plus limit of travel indicators
 | [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution.
 | [#5314](https://github.com/ISISComputingGroup/IBEX/issues/5314) | Minor | Indicate on RIKEN front-end when there is a connection problem with the DAQmx.
+| [#5084](https://github.com/ISISComputingGroup/IBEX/issues/5084) | Minor | Scripting perspective now gives a confirmation dialog if you are opening multiple scripting windows.
 
 # genie_python
 
