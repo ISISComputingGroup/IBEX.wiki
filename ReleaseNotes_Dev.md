@@ -1,5 +1,9 @@
 These changes in software but still on a branch. Once they have been reviewed and merged these tickets will be put on the [Release Notes Master page](ReleaseNotes_Master)
 
+## Highlights
+1. `b.` + autocomplete
+1. New import mechanism
+
 ## Update Information
 
 ## Summary of all changes
