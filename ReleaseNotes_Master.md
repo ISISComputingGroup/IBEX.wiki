@@ -5,7 +5,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type | Description |
 | ------ | ---- | ----------- |
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Enhancement | genie_python now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block. It will also autocomplete in the scripting window. |
-
+| [#5262](https://github.com/ISISComputingGroup/IBEX/issues/5262) | Breaking Change | A new inport mechanism in inst. We no longer try to do the equivalent of `import * from *` because this has caused issued with more complicated script. Instead function need to be imported manually. This means that if you want a new function to be in inst you need to update __inst__. Some instruments now only have a single inst.py file instead of a module. |
 
 # Instrument Specific Changes
 
