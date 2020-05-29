@@ -1,5 +1,12 @@
 Changes merged into master but not in an official release yet.
 
+# Highlights and Breaking Changes
+
+| Ticket | Type | Description |
+| ------ | ---- | ----------- |
+| [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Enhancement | genie_python now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block. It will also autocomplete in the scripting window. |
+
+
 # Instrument Specific Changes
 
 | Instrument| Ticket | Type  | Change |
