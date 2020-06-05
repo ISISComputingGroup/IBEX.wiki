@@ -7,6 +7,7 @@ Changes merged into master but not in an official release yet.
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Enhancement | genie_python now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block. It will also autocomplete in the scripting window. |
 | [#4936](https://github.com/ISISComputingGroup/IBEX/issues/4936) | Enhancement| Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid|
 | [#5262](https://github.com/ISISComputingGroup/IBEX/issues/5262) | Breaking Change | A new import mechanism in inst. We no longer try to do the equivalent of `import * from *` because this has caused issued with more complicated script. Instead function need to be imported manually. This means that if you want a new function to be in inst you need to update __inst__. Some instruments now only have a single inst.py file instead of a module. |
+| [#5451](https://github.com/ISISComputingGroup/IBEX/issues/5451) | Breaking Change | Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. e.g. `g.load_script("my_script.py", None, False, True)` will be broken. `g.load_script("my_script.py")` and `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
 
 # Instrument Specific Changes
 
