@@ -23,8 +23,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added CRISP FLIPPER IOC, Emulator, tests, and OPI |
 | [#5348](https://github.com/ISISComputingGroup/IBEX/issues/5348) | Minor | Script generator: Can now overwrite as well as append parameters from a data file |
 | [#4136](https://github.com/ISISComputingGroup/IBEX/issues/4136) | Minor | Removed the block cache. This required a number of changes to how cget/cshow work which should have resulted in a speed up |
-| [#5451](https://github.com/ISISComputingGroup/IBEX/issues/5451) | Major | Remove the dummy argument from `g.load_script`. | This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. e.g. `g.load_script("my_script.py", None, False, True)` will be broken. `g.load_script("my_script.py")` and `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
-
+| [#5457](https://github.com/ISISComputingGroup/IBEX/issues/5457) | Major | Remove some little used functions from genie_python | `set_title`, `set_script_dir`, `set_number_soft_periods`, `set_sample_par`, `set_beamline_par`, `set_period` removed in favour of `change_title`, `change_script_dir`, `change_number_soft_periods`, `change_sample_par`, `change_beamline_par`, `change_period` respectively. Removed `check_lowlimit_against_highlimit`, `get_absolute_path`, `is_absolute` and `get_instrument_py_name`. `get_instrument` and `set_messages_verbosity` moved into `g.adv.`. `send_tcpip` has been moved into the shared InstrumentScripts repository.
 
 Change Types: 
 
