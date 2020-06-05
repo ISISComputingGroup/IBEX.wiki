@@ -21,7 +21,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files |
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
 | [#5348](https://github.com/ISISComputingGroup/IBEX/issues/5348) | Minor | Script generator: Can now overwrite as well as append parameters from a data file |
-| [#5457](https://github.com/ISISComputingGroup/IBEX/issues/5457) | Major | Remove some little used functions from genie_python | `set_title`, `set_script_dir`, `set_number_soft_periods`, `set_sample_par`, `set_beamline_par`, `set_period` removed in favour of `change_title`, `change_script_dir`, `change_number_soft_periods`, `change_sample_par`, `change_beamline_par`, `change_period` respectively. Removed `check_lowlimit_against_highlimit`, `get_absolute_path`, `is_absolute` and `get_instrument_py_name`. `get_instrument` and `set_messages_verbosity` moved into `g.adv.`. `send_tcpip` has been moved into the shared InstrumentScripts repository.
 
 Change Types: 
 
