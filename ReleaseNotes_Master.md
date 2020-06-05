@@ -24,6 +24,7 @@ Changes merged into master but not in an official release yet.
 | ------ | ------|
 | [#5103](https://github.com/ISISComputingGroup/IBEX/issues/5103) | Lakeshore 372 |
 | [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | LSI correlator IOC|
+| [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | CRISP Flipper |
 
 ### Modified devices
 
@@ -121,6 +122,7 @@ Changes merged into master but not in an official release yet.
 | [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc |
 | [#5176](https://github.com/ISISComputingGroup/IBEX/issues/5176) | Minor | Fixes for instrument deploy script |
 | [#5339](https://github.com/ISISComputingGroup/IBEX/issues/5339) | Minor | Make off site backup for development files |
+| [#4136](https://github.com/ISISComputingGroup/IBEX/issues/4136) | Minor | Removed the block cache. This required a number of changes to how cget/cshow work which should have resulted in a speed up |
 
 Change Types: 
 
