@@ -96,6 +96,7 @@ Changes merged into master but not in an official release yet.
 | [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution.
 | [#5314](https://github.com/ISISComputingGroup/IBEX/issues/5314) | Minor | Indicate on RIKEN front-end when there is a connection problem with the DAQmx.
 | [#5084](https://github.com/ISISComputingGroup/IBEX/issues/5084) | Minor | Scripting perspective now gives a confirmation dialog if you are opening multiple scripting windows.
+| [#5391](https://github.com/ISISComputingGroup/IBEX/issues/5391) | Patch | Fixed autocomplete for script names in `g.load_script` in the scripting perspective
 
 # genie_python
 
