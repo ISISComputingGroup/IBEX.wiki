@@ -81,6 +81,7 @@ Changes merged into master but not in an official release yet.
 | [#4907](https://github.com/ISISComputingGroup/IBEX/issues/4907) | Minor | Provide default values for new actions in the table |
 | [#5090](https://github.com/ISISComputingGroup/IBEX/issues/5090) | Minor | Added tests for the script generator GUI |
 | [#5121](https://github.com/ISISComputingGroup/IBEX/issues/5121) | Minor | Can now use TAB to move around the script generator table |
+| [#5425](https://github.com/ISISComputingGroup/IBEX/issues/5425) | Minor | Script generator: Can now select where generated scripts are saved |
 
 ### Other
 
