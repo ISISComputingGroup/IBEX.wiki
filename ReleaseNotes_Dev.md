@@ -21,7 +21,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files |
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
 | [#5348](https://github.com/ISISComputingGroup/IBEX/issues/5348) | Minor | Script generator: Can now overwrite as well as append parameters from a data file |
-| [#5425](https://github.com/ISISComputingGroup/IBEX/issues/5425) | Minor | Script generator: Can now select where generated scripts are saved |
 
 Change Types: 
 
