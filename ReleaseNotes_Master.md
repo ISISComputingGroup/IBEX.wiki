@@ -88,16 +88,15 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
-| [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table |
 | [#4291](https://github.com/ISISComputingGroup/IBEX/issues/4291) | Minor | Created Reflectometry Front Panel Perspective |
 | [#5063](https://github.com/ISISComputingGroup/IBEX/issues/5063) | Minor | Advanced table of motors can now be shown, includes more information about the motors. |
 | [#4732](https://github.com/ISISComputingGroup/IBEX/issues/4732) | Minor | GEM Jaws OPI aspect ratio fix plus limit of travel indicators
-| [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution.
 | [#5314](https://github.com/ISISComputingGroup/IBEX/issues/5314) | Minor | Indicate on RIKEN front-end when there is a connection problem with the DAQmx.
 | [#5084](https://github.com/ISISComputingGroup/IBEX/issues/5084) | Minor | Scripting perspective now gives a confirmation dialog if you are opening multiple scripting windows.
 | [#5391](https://github.com/ISISComputingGroup/IBEX/issues/5391) | Patch | Fixed autocomplete for script names in `g.load_script` in the scripting perspective
+| [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Nicos current script window auto-scrolls to highlighted line |
 
 # genie_python
 
@@ -127,6 +126,8 @@ Changes merged into master but not in an official release yet.
 | [#5176](https://github.com/ISISComputingGroup/IBEX/issues/5176) | Minor | Fixes for instrument deploy script |
 | [#5339](https://github.com/ISISComputingGroup/IBEX/issues/5339) | Minor | Make off site backup for development files |
 | [#4136](https://github.com/ISISComputingGroup/IBEX/issues/4136) | Minor | Removed the block cache. This required a number of changes to how cget/cshow work which should have resulted in a speed up |
+| [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
+| [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution.
 
 Change Types: 
 
