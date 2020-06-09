@@ -19,7 +19,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Nicos current script window auto-scrolls to highlighted line |
 | [#5146](https://github.com/ISISComputingGroup/IBEX/issues/5146) | Minor | Current line highlighting: auto-scroll |
 | [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files |
-| [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
 | [#5348](https://github.com/ISISComputingGroup/IBEX/issues/5348) | Minor | Script generator: Can now overwrite as well as append parameters from a data file |
 | [#4559](https://github.com/ISISComputingGroup/IBEX/issues/4559) | Minor | Added gauge controls to SANS2D Vacuum screen |
 
