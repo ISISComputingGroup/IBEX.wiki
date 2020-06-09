@@ -110,6 +110,7 @@ Changes merged into master but not in an official release yet.
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Minor | Added the `b` namespace that contains blocknames for autocomplete. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Block-names-helper) for how to use.
 | [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) | Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
 | [#5141](https://github.com/ISISComputingGroup/IBEX/issues/5141) | Minor | Add the ability to prevent a run from beginning by setting begin_precmd with a function that returns a string explaining why not to begin the run. See documentation [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks)
+| [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
 
 # Other
 
