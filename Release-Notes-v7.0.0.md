@@ -106,7 +106,6 @@
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | Minor | Added warning if running genie_python in incorrect python version
 | [#5431](https://github.com/ISISComputingGroup/IBEX/issues/5431) | Minor | cset has been tidied up internally and no longer queries blockserver for blocknames, meaning there is less to go wrong and potentially giving a speed increase
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Minor | Added the `b` namespace that contains blocknames for autocomplete. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Block-names-helper) for how to use.
-| [#5210](https://github.com/ISISComputingGroup/IBEX/issues/5210) | Patch | Improve the performance of the linter when repeatedly calling `g.load_script()`
 | [#5141](https://github.com/ISISComputingGroup/IBEX/issues/5141) | Minor | Add the ability to prevent a run from beginning by setting begin_precmd with a function that returns a string explaining why not to begin the run. See documentation [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks)
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
 | [#4892](https://github.com/ISISComputingGroup/IBEX/issues/4892) | Minor | Convert ConfigChecker to Python 3 |
