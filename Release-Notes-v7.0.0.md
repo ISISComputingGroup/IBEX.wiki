@@ -2,9 +2,9 @@
 
 | Ticket | Type | Description |
 | ------ | ---- | ----------- |
+| [#5175](https://github.com/ISISComputingGroup/IBEX/issues/5175) | Breaking change | **`genie_python` now uses Python 3**. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3) for further details. |
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Enhancement | genie_python now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block. It will also autocomplete in the scripting window. |
 | [#4936](https://github.com/ISISComputingGroup/IBEX/issues/4936) | Enhancement| Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid|
-| [#5175](https://github.com/ISISComputingGroup/IBEX/issues/5175) | Breaking change | **`genie_python` now uses Python 3**. |
 | [#5262](https://github.com/ISISComputingGroup/IBEX/issues/5262) | Breaking Change | A new import mechanism for the `inst` module. We no longer try to do the equivalent of `import * from *`, instead functions need to be imported explicitly into the inst module. This means that if you want a new function to be available in `inst.` you will need to update `inst\__init__.py`. Instruments with very simple scripts now only have a single inst.py file instead of a module. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3#changes-with-instrument-scripts-due-to-python-3) for further details. |
 | [#5451](https://github.com/ISISComputingGroup/IBEX/issues/5451) | Breaking Change | Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. e.g. `g.load_script("my_script.py", None, False, True)` will be broken. `g.load_script("my_script.py")` and `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
 | [#5457](https://github.com/ISISComputingGroup/IBEX/issues/5457) | Breaking Change | Remove some little used functions from genie_python: `set_title`, `set_script_dir`, `set_number_soft_periods`, `set_sample_par`, `set_beamline_par`, `set_period` removed in favour of `change_title`, `change_script_dir`, `change_number_soft_periods`, `change_sample_par`, `change_beamline_par`, `change_period` respectively. Removed `check_lowlimit_against_highlimit`, `get_absolute_path`, `is_absolute` and `get_instrument_py_name`. `get_instrument` and `set_messages_verbosity` moved into `g.adv.`. `send_tcpip` has been moved into the shared InstrumentScripts repository.
@@ -104,6 +104,12 @@
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Minor | Added the `b` namespace that contains blocknames for autocomplete. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Block-names-helper) for how to use.
 | [#5141](https://github.com/ISISComputingGroup/IBEX/issues/5141) | Minor | Add the ability to prevent a run from beginning by setting begin_precmd with a function that returns a string explaining why not to begin the run. See documentation [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks)
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
+
+
+# Other
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
 | [#4892](https://github.com/ISISComputingGroup/IBEX/issues/4892) | Minor | Convert ConfigChecker to Python 3 |
 | [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 | [#4887](https://github.com/ISISComputingGroup/IBEX/issues/4887) | Minor | Convert ScriptServer to Python 3 |
@@ -117,3 +123,6 @@
 | [#4136](https://github.com/ISISComputingGroup/IBEX/issues/4136) | Minor | Removed the block cache. This required a number of changes to how cget/cshow work which should have resulted in a speed up |
 | [#5127](https://github.com/ISISComputingGroup/IBEX/issues/5127) | Minor | Wiki Checker: add test for special characters in file names |
 | [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution.
+
+
+
