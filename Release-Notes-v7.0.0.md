@@ -1,13 +1,66 @@
 # Highlights and Breaking Changes
 
-| Ticket | Type | Description |
-| ------ | ---- | ----------- |
-| [#5175](https://github.com/ISISComputingGroup/IBEX/issues/5175) | Breaking change | **`genie_python` now uses Python 3**. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3) for further details. |
-| [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Enhancement | genie_python now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block. It will also autocomplete in the scripting window. |
-| [#4936](https://github.com/ISISComputingGroup/IBEX/issues/4936) | Enhancement| Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid|
-| [#5262](https://github.com/ISISComputingGroup/IBEX/issues/5262) | Breaking Change | A new import mechanism for the `inst` module. We no longer try to do the equivalent of `import * from *`, instead functions need to be imported explicitly into the inst module. This means that if you want a new function to be available in `inst.` you will need to update `inst\__init__.py`. Instruments with very simple scripts now only have a single inst.py file instead of a module. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3#changes-with-instrument-scripts-due-to-python-3) for further details. |
-| [#5451](https://github.com/ISISComputingGroup/IBEX/issues/5451) | Breaking Change | Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. e.g. `g.load_script("my_script.py", None, False, True)` will be broken. `g.load_script("my_script.py")` and `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
-| [#5457](https://github.com/ISISComputingGroup/IBEX/issues/5457) | Breaking Change | Remove some little used functions from genie_python: `set_title`, `set_script_dir`, `set_number_soft_periods`, `set_sample_par`, `set_beamline_par`, `set_period` removed in favour of `change_title`, `change_script_dir`, `change_number_soft_periods`, `change_sample_par`, `change_beamline_par`, `change_period` respectively. Removed `check_lowlimit_against_highlimit`, `get_absolute_path`, `is_absolute` and `get_instrument_py_name`. `get_instrument` and `set_messages_verbosity` moved into `g.adv.`. `send_tcpip` has been moved into the shared InstrumentScripts repository.
+### `genie_python` now uses Python 3
+
+[Ticket #5175](https://github.com/ISISComputingGroup/IBEX/issues/5175) 
+
+`genie_python` will now run under Python 3.8 as opposed to 2.7. There are differences between python 2 and 3 which may mean that some scripts which worked under python 2 will no longer work under python 3. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3) for further details.
+
+### `genie_python` now has a `b.` module containing the block names in the current configuration.
+
+[Ticket #5401](https://github.com/ISISComputingGroup/IBEX/issues/5401)
+
+`genie_python` now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block - for example in a call to `g.cset`. It will also autocomplete in the scripting window.
+
+### Alarms on blocks are now recorded in nexus files
+
+[Ticket #4936](https://github.com/ISISComputingGroup/IBEX/issues/4936)
+
+Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid
+
+[Ticket #5262](https://github.com/ISISComputingGroup/IBEX/issues/5262)
+
+### The import mechanism for the `inst` module has changed
+
+[Ticket #5262](https://github.com/ISISComputingGroup/IBEX/issues/5262)
+
+A new import mechanism for the `inst` module. We no longer try to do the equivalent of `import * from *`, instead functions need to be imported explicitly into the inst module. 
+
+This means that if you want a new function to be available in `inst.` you will need to update `inst\__init__.py`. 
+
+Instruments with very simple scripts now only have a single inst.py file instead of a module. 
+
+See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3#changes-with-instrument-scripts-due-to-python-3) for further details.
+
+### Removal of the `dummy` argument from `g.load_script`
+
+[Ticket #5451](https://github.com/ISISComputingGroup/IBEX/issues/5451)
+
+Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. e.g. `g.load_script("my_script.py", None, False, True)` will be broken. `g.load_script("my_script.py")` and `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
+
+### Removal of deprecated `genie_python` functions
+
+[Ticket #5457](https://github.com/ISISComputingGroup/IBEX/issues/5457)
+
+The following functions have been removed from genie_python in favour of their `change_` equivalents: 
+- `set_title` (use `change_title` instead)
+- `set_script_dir` (use `change_script_dir` instead)
+- `set_number_soft_periods` (use `change_number_soft_periods` instead)
+- `set_sample_par` (use `change_sample_par` instead)
+- `set_beamline_par` (use `change_beamline_par` instead)
+- `set_period` (use `change_period` instead)
+
+The following functions have been removed entirely:
+- `check_lowlimit_against_highlimit`
+- `get_absolute_path`
+- `is_absolute` 
+- `get_instrument_py_name`. 
+
+The following functions have been moved into `g.adv`:
+- `get_instrument` (use `g.adv.get_instrument` instead) 
+- `set_messages_verbosity` (use `g.adv.set_messages_verbosity` instead) 
+
+`send_tcpip` has been moved into the shared InstrumentScripts repository.
 
 # Instrument Specific Changes
 
