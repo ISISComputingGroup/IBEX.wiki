@@ -66,11 +66,6 @@
 | [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
 | [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
 | [#4958](https://github.com/ISISComputingGroup/IBEX/issues/4958) | Minor | Fixed a bug where blocks with Deadbands less than `1e-4` or of the form `Xe-X` can not be saved
-| [#5155](https://github.com/ISISComputingGroup/IBEX/issues/5155) | Patch | Edit Configuration dialog: the default synoptic config is now automatically selected |
-| [#5136](https://github.com/ISISComputingGroup/IBEX/issues/5136) | Patch | Remove a memory leak that happened every time the configuration dialogue was opened. |
-| [#4648](https://github.com/ISISComputingGroup/IBEX/issues/4648) | Patch | Improved the speed of searching for PVs to connect blocks to |
-| [#5030](https://github.com/ISISComputingGroup/IBEX/issues/5030) | Minor | Loading config after saving it from `Edit configuration` window
-| [#4958](https://github.com/ISISComputingGroup/IBEX/issues/4958) | Minor | Fixed a bug where blocks with Deadbands less than `1e-4` or of the form `Xe-X` can not be saved
 | [#5116](https://github.com/ISISComputingGroup/IBEX/issues/5116) | Minor | DAE spectra plots display counts/nanosecond for Muons and counts/microsecond for neutrons
 | [#5104](https://github.com/ISISComputingGroup/IBEX/issues/5104) | Minor | Voltage limits can now be set via the zero field controller for the Kepco PSUs it is using. |
 | [#4951](https://github.com/ISISComputingGroup/IBEX/issues/4951) | Minor | Fixes GUI bug that tick or untick multiple checkboxes when clicking on one after you sort the table |
