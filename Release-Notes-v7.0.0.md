@@ -18,8 +18,6 @@
 
 Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid
 
-[Ticket #5262](https://github.com/ISISComputingGroup/IBEX/issues/5262)
-
 ### The import mechanism for the `inst` module has changed
 
 [Ticket #5262](https://github.com/ISISComputingGroup/IBEX/issues/5262)
@@ -36,7 +34,11 @@ See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3#
 
 [Ticket #5451](https://github.com/ISISComputingGroup/IBEX/issues/5451)
 
-Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. e.g. `g.load_script("my_script.py", None, False, True)` will be broken. `g.load_script("my_script.py")` and `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
+Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. 
+
+Examples: 
+- `g.load_script("my_script.py", None, False, True)` will be broken. 
+- `g.load_script("my_script.py")` or `g.load_script("my_script.py", check_script=False, warnings_as_error=True)` will both be fine.
 
 ### Removal of deprecated `genie_python` functions
 
