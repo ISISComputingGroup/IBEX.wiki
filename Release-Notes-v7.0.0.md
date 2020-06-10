@@ -16,7 +16,9 @@
 | EMU | [#5133](https://github.com/ISISComputingGroup/IBEX/issues/5133) | Minor | Add booster heater scripts |
 | SANS2D | [#4555](https://github.com/ISISComputingGroup/IBEX/issues/4555) | Minor | Added support for SANS2D FINS vacuum PLC |
 
-# Newly supported devices
+# Devices
+
+### Newly supported devices
 
 | Ticket | Device |
 | ------ | ------|
