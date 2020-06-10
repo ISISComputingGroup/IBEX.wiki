@@ -122,10 +122,11 @@
 | [#4136](https://github.com/ISISComputingGroup/IBEX/issues/4136) | Minor | Removed the block cache. This required a number of changes to how cget/cshow work which should have resulted in a speed up |
 | [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution. |
 | [#5207](https://github.com/ISISComputingGroup/IBEX/issues/5207) | Patch | Run Control: rename SUSPEND_ON_INVALID PV to SOI |
+| [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files |
 
 # Internal changes
 
-Note: these changes are to tools or workflows used by developers. Users of IBEX will not be impacted by the following changes.
+Note: these changes are to tools or workflows used by developers only.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
@@ -137,4 +138,3 @@ Note: these changes are to tools or workflows used by developers. Users of IBEX 
 | [#4891](https://github.com/ISISComputingGroup/IBEX/issues/4891) | Minor | Convert GUI build scripts to Python 3 |
 | [#5344](https://github.com/ISISComputingGroup/IBEX/issues/5344) | Patch | Jenkins build status reported on MS Teams |
 | [#5173](https://github.com/ISISComputingGroup/IBEX/issues/5173) | Minor | Support latest Visual Studio version |
-| [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files |
