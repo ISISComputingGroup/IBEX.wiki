@@ -6,7 +6,7 @@
 
 `genie_python` will now run under Python 3.8 as opposed to 2.7. There are differences between python 2 and 3 which may mean that some scripts which worked under python 2 will no longer work under python 3. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3) for further details.
 
-### `genie_python` now has a `b.` module containing the block names in the current configuration.
+### `genie_python` now has a `b.` module containing block names.
 
 [Ticket #5401](https://github.com/ISISComputingGroup/IBEX/issues/5401)
 
