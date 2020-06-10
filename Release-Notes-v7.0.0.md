@@ -2,27 +2,19 @@
 
 ### `genie_python` now uses Python 3
 
-[Ticket #5175](https://github.com/ISISComputingGroup/IBEX/issues/5175) 
-
-`genie_python` will now run under Python 3.8 as opposed to 2.7. There are differences between python 2 and 3 which may mean that some scripts which worked under python 2 will no longer work under python 3. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3) for further details.
+[Ticket #5175](https://github.com/ISISComputingGroup/IBEX/issues/5175): `genie_python` will now run under Python 3.8 as opposed to 2.7. There are differences between python 2 and 3 which may mean that some scripts which worked under python 2 will no longer work under python 3. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3) for further details.
 
 ### `genie_python` now has a `b.` module containing block names.
 
-[Ticket #5401](https://github.com/ISISComputingGroup/IBEX/issues/5401)
-
-`genie_python` now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block - for example in a call to `g.cset`. It will also autocomplete in the scripting window.
+[Ticket #5401](https://github.com/ISISComputingGroup/IBEX/issues/5401): `genie_python` now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block - for example in a call to `g.cset`. It will also autocomplete in the scripting window.
 
 ### Alarms on blocks are now recorded in nexus files
 
-[Ticket #4936](https://github.com/ISISComputingGroup/IBEX/issues/4936)
-
-Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid
+[Ticket #4936](https://github.com/ISISComputingGroup/IBEX/issues/4936): Alarm status of blocks is now put into the Nexus file and can be filtered by Mantid
 
 ### The import mechanism for the `inst` module has changed
 
-[Ticket #5262](https://github.com/ISISComputingGroup/IBEX/issues/5262)
-
-A new import mechanism for the `inst` module. We no longer try to do the equivalent of `import * from *`, instead functions need to be imported explicitly into the inst module. 
+[Ticket #5262](https://github.com/ISISComputingGroup/IBEX/issues/5262): A new import mechanism for the `inst` module. We no longer try to do the equivalent of `import * from *`, instead functions need to be imported explicitly into the inst module. 
 
 This means that if you want a new function to be available in `inst.` you will need to update `inst\__init__.py`. 
 
@@ -32,9 +24,7 @@ See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Python-3#
 
 ### Removal of the `dummy` argument from `g.load_script`
 
-[Ticket #5451](https://github.com/ISISComputingGroup/IBEX/issues/5451)
-
-Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. 
+[Ticket #5451](https://github.com/ISISComputingGroup/IBEX/issues/5451): Remove the dummy argument from `g.load_script`. This will cause an error message if an old GUI runs with a new `genie_python`. It will break any user scripts where you have called `load_script` with more than one argument in a positional way. 
 
 Examples: 
 - `g.load_script("my_script.py", None, False, True)` will be broken. 
@@ -42,9 +32,7 @@ Examples:
 
 ### Removal of deprecated `genie_python` functions
 
-[Ticket #5457](https://github.com/ISISComputingGroup/IBEX/issues/5457)
-
-The following functions have been removed from genie_python in favour of their `change_` equivalents: 
+[Ticket #5457](https://github.com/ISISComputingGroup/IBEX/issues/5457): The following functions have been removed from genie_python in favour of their `change_` equivalents: 
 - `set_title` (use `change_title` instead)
 - `set_script_dir` (use `change_script_dir` instead)
 - `set_number_soft_periods` (use `change_number_soft_periods` instead)
