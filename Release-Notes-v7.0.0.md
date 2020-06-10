@@ -16,6 +16,7 @@
 | EMU | [#5222](https://github.com/ISISComputingGroup/IBEX/issues/5222) | Minor | Refactor script generator definitions |
 | EMU | [#5133](https://github.com/ISISComputingGroup/IBEX/issues/5133) | Minor | Add booster heater scripts |
 | SANS2D | [#4555](https://github.com/ISISComputingGroup/IBEX/issues/4555) | Minor | Added support for SANS2D FINS vacuum PLC |
+| CRISP | [#4303](https://github.com/ISISComputingGroup/IBEX/issues/4303) | Minor | Added support for CRISP coarse jaws | |
 
 # Devices
 
@@ -45,6 +46,7 @@
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Danfysik | Investigate startup after crash sending wrong setpoints (due to auto-on-off which is now correct). As part of the ticket added more logging to IOC db. |
 | [#5381](https://github.com/ISISComputingGroup/IBEX/issues/5381) | Minor | Beckhoff & Oercone | Fixed lua scripting bug occurring in IOCs for Beckhoff and oercone
 | [#5268](https://github.com/ISISComputingGroup/IBEX/issues/5268) | Minor | Danfysik PSU | Allow disabling Danfysik PSU auto on/off settings
+| [#4948](https://github.com/ISISComputingGroup/IBEX/issues/4948) | Minor | DMA4500M | Bring IOC up to ISIS standards and add tests |
 
 ### Reflectometry server
 
@@ -104,18 +106,22 @@
 | [#5401](https://github.com/ISISComputingGroup/IBEX/issues/5401) | Minor | Added the `b` namespace that contains blocknames for autocomplete. See [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Block-names-helper) for how to use.
 | [#5141](https://github.com/ISISComputingGroup/IBEX/issues/5141) | Minor | Add the ability to prevent a run from beginning by setting begin_precmd with a function that returns a string explaining why not to begin the run. See documentation [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks)
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | Genie python now warns you if you're using cset to wait and you could be waiting for ever. |
+| [#5214](https://github.com/ISISComputingGroup/IBEX/issues/5214) | Minor | Script Checker: make shared instrument scripts lintable |
+| [#5209](https://github.com/ISISComputingGroup/IBEX/issues/5209) | Minor | Script Checker: improve support for Python assignments |
 
 
 # Other
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#4934](https://github.com/ISISComputingGroup/IBEX/issues/4934) | Minor | IBEX can now save load config with characters longer than 60 characters |
 | [#4887](https://github.com/ISISComputingGroup/IBEX/issues/4887) | Minor | Convert ScriptServer to Python 3 |
 | [#5254](https://github.com/ISISComputingGroup/IBEX/issues/5254) | Minor | Fixed issue causing instruments to be running using the python on the share. |
 | [#5164](https://github.com/ISISComputingGroup/IBEX/issues/5164) | Minor | Added check for MUONFE hotfix to install script |
 | [#5334](https://github.com/ISISComputingGroup/IBEX/issues/5334) | Minor | Cap the maximum number of threads used by genie_python while waiting for a caput in the channel wrapper used in pycaspy IOCs e.g. the blockserver, reflectometry ioc |
 | [#4136](https://github.com/ISISComputingGroup/IBEX/issues/4136) | Minor | Removed the block cache. This required a number of changes to how cget/cshow work which should have resulted in a speed up |
-| [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution.
+| [#5331](https://github.com/ISISComputingGroup/IBEX/issues/5331) | Minor | Disable quick edit in windows in IBEX startup. Should mean that during startup the user can no longer accidentally click in a window which would pauses its execution. |
+| [#5207](https://github.com/ISISComputingGroup/IBEX/issues/5207) | Patch | Run Control: rename SUSPEND_ON_INVALID PV to SOI |
 
 # Internal changes
 
@@ -130,3 +136,5 @@ Note: these changes are to tools or workflows used by developers. Users of IBEX 
 | [#4036](https://github.com/ISISComputingGroup/IBEX/issues/4036) | Minor | Move web dashboard machine to latest Windows version |
 | [#4891](https://github.com/ISISComputingGroup/IBEX/issues/4891) | Minor | Convert GUI build scripts to Python 3 |
 | [#5344](https://github.com/ISISComputingGroup/IBEX/issues/5344) | Patch | Jenkins build status reported on MS Teams |
+| [#5173](https://github.com/ISISComputingGroup/IBEX/issues/5173) | Minor | Support latest Visual Studio version |
+| [#5275](https://github.com/ISISComputingGroup/IBEX/issues/5275) | Minor | Upgrade script: automatically rename updated PVs in synoptic config files |
