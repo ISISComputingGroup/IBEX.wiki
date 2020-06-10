@@ -21,7 +21,7 @@
 | Ticket | Device |
 | ------ | ------|
 | [#5103](https://github.com/ISISComputingGroup/IBEX/issues/5103) | Lakeshore 372 |
-| [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | LSI correlator IOC|
+| [#4918](https://github.com/ISISComputingGroup/IBEX/issues/4918) | LSI correlator |
 | [#5378](https://github.com/ISISComputingGroup/IBEX/issues/5378) | CRISP Flipper |
 
 ### Modified devices
@@ -36,7 +36,7 @@
 | [#4925](https://github.com/ISISComputingGroup/IBEX/issues/4925) | Minor | SM300 | Add missing return and param update in driver, minor improvements |
 | [#5266](https://github.com/ISISComputingGroup/IBEX/issues/5266) | Minor | DaqMX (NI DAQ) |  Automatically reconnects the DAQmx if there is a transient communications fault. |
 | [#5382](https://github.com/ISISComputingGroup/IBEX/issues/5382) | Minor | Keithley 2700 | Fix device stop processing after 1 day |
-| [#4287](https://github.com/ISISComputingGroup/IBEX/issues/4287) | Minor | Rotating Sample Changer | Added error checking and recovery on rotating sample changer |
+| [#4287](https://github.com/ISISComputingGroup/IBEX/issues/4287) | Minor | Rotating Sample Changer (POLARIS, GEM, HRPD) | Added error checking and recovery on rotating sample changer |
 | [#5332](https://github.com/ISISComputingGroup/IBEX/issues/5332) | Minor | FINS PLC | Added ability to specify PLC node |
 | [#4999](https://github.com/ISISComputingGroup/IBEX/issues/4999) | Minor | LSI Correlator | Added ability to save to vendor format. |
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Danfysik | Investigate startup after crash sending wrong setpoints (due to auto-on-off which is now correct). As part of the ticket added more logging to IOC db. |
