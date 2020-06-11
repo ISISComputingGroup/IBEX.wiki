@@ -182,4 +182,4 @@ Note: these changes are to tools or workflows used by developers only.
 | [#5344](https://github.com/ISISComputingGroup/IBEX/issues/5344) | Patch | Jenkins build status reported on MS Teams |
 | [#5173](https://github.com/ISISComputingGroup/IBEX/issues/5173) | Minor | Support latest Visual Studio version |
 | [#5286](https://github.com/ISISComputingGroup/IBEX/issues/5286) | Minor | Fix KYNCTM3K IOC tests |
-| [#5109](https://github.com/ISISComputingGroup/IBEX/issues/5109) | Minor | Added ability to run individualy system tests locally |
+| [#5109](https://github.com/ISISComputingGroup/IBEX/issues/5109) | Minor | Added ability to run individually system tests locally |
