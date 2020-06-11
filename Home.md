@@ -75,7 +75,7 @@ A |[EMU](EMU-Instrument-Details) | Server 6.0.1, client 6.0.0, python 6.0.0 | [#
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 **TEST** |||
 . | DEMO                     | [6.0.0](Release-Notes-v6.0.0) | |
-. | SCIDEMO                  | [6.0.0](Release-Notes-v6.0.0) | |
+. | SCIDEMO                  | [7.0.0](Release-Notes-v7.0.0) | |
 . | NDXTEST1                 | [5.4.0](Release-Notes-v5.4.0) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
