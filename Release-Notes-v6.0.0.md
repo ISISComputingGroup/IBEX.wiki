@@ -143,7 +143,6 @@
 | [#4913](https://github.com/ISISComputingGroup/IBEX/issues/4913) | Minor | Refactored how to add hooks in for begin, end etc. See [docs](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Pre-and-Post-Command-Hooks) for details. |
 | [#4630](https://github.com/ISISComputingGroup/IBEX/issues/4630) | Minor | Genie python Script Checker Uses pylint to lint a script upon loading
 | [#5102](https://github.com/ISISComputingGroup/IBEX/issues/5102) | Minor | Add `quiet` argument to `end()` command
-| [#4992](https://github.com/ISISComputingGroup/IBEX/issues/4992) | Minor | Genie Python console now shows exceptions if it can not change the number of periods or the period number. Also added system tests for change_period and change_num_soft_periods. |
 
 # Other
 
