@@ -38,6 +38,7 @@ Changes merged into master but not in an official release yet.
 ### Script Generator
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#4172](https://github.com/ISISComputingGroup/IBEX/issues/4172) | Minor | Added functionality for specifying the estimated time for a script (see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Writing-Script-Definitions) for how to use. |
 
 ### Other
 
