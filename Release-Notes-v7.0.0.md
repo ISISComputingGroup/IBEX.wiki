@@ -96,12 +96,12 @@ The following functions have been moved into `g.adv`:
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
 | [#4331](https://github.com/ISISComputingGroup/IBEX/issues/4331) | Minor | Expose beamline constants as PVs |
-| [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Reflectometry: Implement global error handler and better feedback |
-| [#3535](https://github.com/ISISComputingGroup/IBEX/issues/3535) | Minor | Reflectometry: Improved logging (log all moves) and minor bug fixes|
+| [#3555](https://github.com/ISISComputingGroup/IBEX/issues/3555) | Minor | Implement global error handler and better feedback |
+| [#3535](https://github.com/ISISComputingGroup/IBEX/issues/3535) | Minor | Improved logging (log all moves) and minor bug fixes|
 | [#3897](https://github.com/ISISComputingGroup/IBEX/issues/3897) | Minor | Autosave and restore incoming beam paths in disable mode |
-| [#4309](https://github.com/ISISComputingGroup/IBEX/issues/4309) | Minor | Reflectometry: Allow multiple out of beam positions per component
-| [#5387](https://github.com/ISISComputingGroup/IBEX/issues/5387) | Patch | Reflectometry: fix bug preventing CTRL-C from killing a script when using the reflectometry perspective.
-| [#4967](https://github.com/ISISComputingGroup/IBEX/issues/4967) | Patch | Reflectometry: Improved the overall look and consistency of the reflectometry OPI.
+| [#4309](https://github.com/ISISComputingGroup/IBEX/issues/4309) | Minor | Allow multiple out of beam positions per component dependent on the incoming beam
+| [#5387](https://github.com/ISISComputingGroup/IBEX/issues/5387) | Patch | fix bug preventing CTRL-C from killing a script when using the reflectometry perspective.
+| [#4967](https://github.com/ISISComputingGroup/IBEX/issues/4967) | Patch | Improved the overall look and consistency of the reflectometry OPI.
 
 #  IBEX Client
 
