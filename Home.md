@@ -64,7 +64,7 @@ A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
 A | [SANDALS](SANDALS-Instrument-Details)             | [6.0.2](Release-Notes-v6.0.2) | [#5203](https://github.com/ISISComputingGroup/IBEX/issues/5203) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
 A | [MAPS](MAPS-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
-A | [CRISP](Crisp-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
+A | [CRISP](Crisp-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
 A | [OSIRIS](Osiris-Instrument-Details)           | [6.0.0](Release-Notes-v6.0.0) |  [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
 A | [INES](Ines-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
 A | [TOSCA](TOSCA-Instrument-Details)               | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
