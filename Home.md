@@ -43,7 +43,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
+A | [ALF](ALF-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | |
 A | [EMMA](EMMA-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
