@@ -45,11 +45,11 @@ IBEX is all about controlling instruments.  In this section we document informat
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | |
 A | [EMMA](EMMA-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
-A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265) |
-A | [GEM](GEM-Instrument-Details)                   | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
-A | [HRPD](HRPD-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5163](https://github.com/ISISComputingGroup/IBEX/issues/5163) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)   |
-A | [IMAT](IMAT-Instrument-Details)                 | [6.0.2](Release-Notes-v6.0.2) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.0.0](Release-Notes-v7.0.0) | |
+A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.0.0](Release-Notes-v7.0.0) | |
+A | [GEM](GEM-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | |
+A | [HRPD](HRPD-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
+A | [IMAT](IMAT-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [6.0.0](Release-Notes-v6.0.0) | [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  | 
 A | IRIS_SETUP | [5.5.0](Release-Notes-v5.5.0) | [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393)  <br/> [#4912](https://github.com/ISISComputingGroup/IBEX/issues/4912) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
 A | [LARMOR](LARMOR-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) | [Disable linter for](https://github.com/ISISComputingGroup/IBEX/issues/5213) <br/>  [#5265](https://github.com/ISISComputingGroup/IBEX/issues/5265)  |
