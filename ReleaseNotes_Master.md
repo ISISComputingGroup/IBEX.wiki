@@ -50,11 +50,18 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#5087](https://github.com/ISISComputingGroup/IBEX/issues/5087) | Minor | Remove the genie_python SECI API |
 
 # Other
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+
+# Internal changes
+
+| Ticket | Type  | Change |
+| ------ | ------| ------------- |
+| [#4878](https://github.com/ISISComputingGroup/IBEX/issues/4878) | Patch | Run DBUnitChecker under python 3 |
 
 
 Change Types: 
