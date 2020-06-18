@@ -40,6 +40,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
 | [#4172](https://github.com/ISISComputingGroup/IBEX/issues/4172) | Minor | Added functionality for specifying the estimated time for a script (see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Writing-Script-Definitions) for how to use. |
+| [#5348](https://github.com/ISISComputingGroup/IBEX/issues/5348) | Minor | Can now overwrite as well as append parameters from a data file |
 
 ### Other
 
