@@ -23,6 +23,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
+| [#5326](https://github.com/ISISComputingGroup/IBEX/issues/5326) | Minor | Mezei spin flipper | Tidied up the way it communicates with the device |
 
 ### Reflectometry server
 
