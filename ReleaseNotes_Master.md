@@ -61,6 +61,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 |[#4590](https://github.com/ISISComputingGroup/IBEX/issues/4590) | Minor | Adds post-begin and pre-end run commands for SANS2D auto-shutter. |
+| [#5201](https://github.com/ISISComputingGroup/IBEX/issues/5201) | Minor | Added alert on motor details screen if motor and encoder steps go out of sync |
 
 # Internal changes
 
