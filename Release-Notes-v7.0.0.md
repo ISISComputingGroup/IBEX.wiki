@@ -2,7 +2,7 @@
 
 ### IBEX User Forum
 
-Why not joing the IBEX Users Forum: [Teams](https://teams.microsoft.com/l/team/19%3a926e5e961a364c15ba0d56e97e188e2f%40thread.skype/conversations?groupId=b20b0859-14eb-4fa7-b221-c96ac1027927&tenantId=3f66361c-a87e-4158-8f61-99e82db3cac8)
+The IBEX user forum is for IBEX users to discuss hints and tips about how to use the system. You can join it on [Teams](https://teams.microsoft.com/l/team/19%3a926e5e961a364c15ba0d56e97e188e2f%40thread.skype/conversations?groupId=b20b0859-14eb-4fa7-b221-c96ac1027927&tenantId=3f66361c-a87e-4158-8f61-99e82db3cac8).
 
 ### `genie_python` now uses Python 3
 
