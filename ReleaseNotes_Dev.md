@@ -12,6 +12,8 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | genie_python: Added an easy way to switch on/off simulation mode, see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Simulating-Scripts) |
 | [#1392](https://github.com/ISISComputingGroup/IBEX/issues/1392) | Minor | Mercury ITC: has been converted to a native EPICS driver. This improves the error reporting from the device as well as adding some missing options. The COM port and card locations for the mercury now need to be specified in the configuration (there is a new "system" tab to show which cards are currently present if you are unsure). |
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Added tests to confirm that Danfysik retains settings after IOC restart |
+| [#5503](https://github.com/ISISComputingGroup/IBEX/issues/5503) | Patch | Add linux version of the ibex client |
+| [#4594](https://github.com/ISISComputingGroup/IBEX/issues/4594) | Patch | Superlogics: allow disabling channels (for SANS2D detector temperatures) |
 
 Change Types: 
 
