@@ -45,7 +45,7 @@ See multi-detector and single-detector below.
 INTER has a Mk3 chopper.<br>
 
 ##### Note: Jaws #####
-Provide information about INTER jaws.
+Provide information about INTER jaws. (After reflectometry meeting these seem to be micro jaws which they borrow from another instrument this is not a galil controlled but have not yet got any extra information)
 
 <a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
