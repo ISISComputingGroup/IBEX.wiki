@@ -29,7 +29,7 @@ Date | Time | Location | Host |
 ------------- | ------------------ | ------------- | ------------- |
 19/05/2020 | 11:00 AM | Zoom see invite | John |
 16/06/2020 | 11:00 AM | Zoom VC  | David |
-dd/07/2020 | HH:MM PM | Location | Dom |
+20/07/2020 | 11:00 AM | Zoom VC  | Dom |
 dd/08/2020 | HH:MM PM | Location | Thomas |
 dd/09/2020 | HH:MM PM | Location | James |
 dd/10/2020 | HH:MM PM | Location | Aaron |
