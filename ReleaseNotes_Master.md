@@ -11,6 +11,7 @@ Changes merged into master but not in an official release yet.
 | --------- | ------ | ------| ------------- |
 | SANS2D | [#4559](https://github.com/ISISComputingGroup/IBEX/issues/4559) | Minor | Added gauge controls to SANS2D Vacuum screen |
 | SANS2D | [#4592](https://github.com/ISISComputingGroup/IBEX/issues/4592) | Minor | Added support for scraper aperture |
+| SANS2D | [#4568](https://github.com/ISISComputingGroup/IBEX/issues/4568) | Minor | Added OPI for control of aperture and guides |
 
 # Devices
 
