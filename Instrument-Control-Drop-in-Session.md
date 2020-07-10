@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 16/06/2020
+- Date: 20/07/2020
 - Time: 11:00
 - Place: Zoom VC
-- Host: David
+- Host: Dom
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
