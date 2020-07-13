@@ -26,6 +26,7 @@ Changes merged into master but not in an official release yet.
 | ------ | --- |------| ------------- |
 | [#5326](https://github.com/ISISComputingGroup/IBEX/issues/5326) | Minor | Mezei spin flipper | Tidied up the way it communicates with the device |
 | [#5519](https://github.com/ISISComputingGroup/IBEX/issues/5519) | Patch | Galil motion controllers | Reduce polling rate for axes which are not moving, to reduce CPU load. |
+| [#5395](https://github.com/ISISComputingGroup/IBEX/issues/5395) | Patch | Jasco 4180 | Fixed issue where sending multiple setpoints in quick succession may not get through to the device |
 
 ### Reflectometry server
 
