@@ -15,10 +15,10 @@ LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn |                      ||
 CRISP/SURF                 | Thomas + Chris C                      |                      ||
 **Molecular Spectroscopy** |                       |                      ||
 IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      |                      ||
-**Other**                  |                       |                      ||
-EMMA/MUONFE/RIKENFE        | Alex + Dom |                      || 
+**Muons**                  |                       |                      ||
+MUONFE/RIKENFE/EMU        | Alex + Dom |                      || 
 **Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   | John + David |        ||
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | John + David |        ||
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
