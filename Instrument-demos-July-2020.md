@@ -60,11 +60,11 @@ The following functions have been moved into `g.adv`:
 
 Improve the performance of the linter when repeatedly calling `g.load_script()` (https://github.com/ISISComputingGroup/IBEX/issues/5210)
 
-# Scripting window warns when opening multiple consoles
+### Scripting window warns when opening multiple consoles
 
 The scripting perspective now gives a confirmation dialog if you are opening multiple scripting windows. (https://github.com/ISISComputingGroup/IBEX/issues/5084)
 
-# Client performance
+### Client performance
 
 - Fix a memory leak which occurred while editing configurations, which resulted in the client slowing down over time (https://github.com/ISISComputingGroup/IBEX/issues/5136)
 - Improved the speed of searching for PVs to connect blocks to (https://github.com/ISISComputingGroup/IBEX/issues/4648)
