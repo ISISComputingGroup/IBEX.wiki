@@ -5,20 +5,20 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      ||
-ENGIN-X/IMAT/HRPD          |                       |                      || 
-GEM/POLARIS/SANDALS/INES/NIMROD |                  |                      || 
+ENGIN-X/IMAT/HRPD          | James + David                      |                      || 
+GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Chris M-S                 |                      || 
 **Excitations**            |                       |                      ||
-MAPS/MERLIN/ALF/MARI/LET   |                       |                      || 
+MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |                      || 
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/LOQ/(SANS2D)   |                       |                      ||
+LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn |                      ||
 **Reflectometry**          |                       |                      ||
-CRISP/SURF                 |                       |                      ||
+CRISP/SURF                 | Thomas + Chris C                      |                      ||
 **Molecular Spectroscopy** |                       |                      ||
-IRIS/VESUVIO/TOSCA/OSIRIS  |                       |                      ||
+IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      |                      ||
 **Other**                  |                       |                      ||
-EMMA/MUONFE/RIKENFE        |                       |                      || 
+EMMA/MUONFE/RIKENFE        | Alex + Dom |                      || 
 **Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   |      |        ||
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control   | John + David |        ||
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
