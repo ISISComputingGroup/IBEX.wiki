@@ -12,7 +12,7 @@ MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |             
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn |                      ||
 **Reflectometry**          |                       |                      ||
-CRISP/SURF                 | Thomas + Chris C                      |                      ||
+CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      |                      ||
 **Molecular Spectroscopy** |                       |                      ||
 IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      |                      ||
 **Muons**                  |                       |                      ||
