@@ -14,7 +14,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Added tests to confirm that Danfysik retains settings after IOC restart |
 | [#4594](https://github.com/ISISComputingGroup/IBEX/issues/4594) | Patch | Superlogics: allow disabling channels (for SANS2D detector temperatures) |
 | [#3928](https://github.com/ISISComputingGroup/IBEX/issues/3928) | Minor | The ICP is now automatically updated when the general IBEX system is updated |
-| [#5491](https://github.com/ISISComputingGroup/IBEX/issues/5491) | Minor | Add genie python commands to set alerts on block ranges |
 | [#5452](https://github.com/ISISComputingGroup/IBEX/issues/5452) | Minor | Add Macros to Reflectometry IOC |
 
 Change Types: 
