@@ -4,6 +4,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Description |
 | ------ | ---- | ----------- |
+| [#5491](https://github.com/ISISComputingGroup/IBEX/issues/5491) | Minor | Add genie python commands to set email or SMS alerts when blocks go in/out of ranges, see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Alerts-on-Blocks) on how to use |
 
 # Instrument Specific Changes
 
