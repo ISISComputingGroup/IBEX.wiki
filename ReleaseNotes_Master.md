@@ -76,7 +76,7 @@ what | version | where | last updated/checked
 | `git` | 2.19.1-64 | system | -
 | `MySQL` | 8.0.19 | system (`C:\Instrument\Apps\MySQL`) | 2020-01
 | `MySQL connector/j` | 8.0.17 | server (`EPICS\ISIS\IocLogServer\master`) | 2019-09
-| `Java (OpenJDK) JRE` | 1.8 update 222 | system (`C:\Program Files\AdoptOpenJDK`) | 2019-09
+| `Java (OpenJDK) JRE` | 1.8 update 242 | system (`C:\Program Files\AdoptOpenJDK`) | 2020-02
 | `ActiveMQ` | 5.15.9 | server (`EPICS\ISIS\ActiveMQ\master`) | 2019-09
 | `joda-time` | 2.10.3 | server (`EPICS\ISIS\IocLogServer\master`) | 2019-09
 | `seq` epics support module | 2.1.21 | EPICS | out of date there is at least 2.2.5 | - 
