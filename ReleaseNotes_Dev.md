@@ -15,6 +15,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4594](https://github.com/ISISComputingGroup/IBEX/issues/4594) | Patch | Superlogics: allow disabling channels (for SANS2D detector temperatures) |
 | [#3928](https://github.com/ISISComputingGroup/IBEX/issues/3928) | Minor | The ICP is now automatically updated when the general IBEX system is updated |
 | [#5452](https://github.com/ISISComputingGroup/IBEX/issues/5452) | Minor | Add Macros to Reflectometry IOC |
+| [#5537](https://github.com/ISISComputingGroup/IBEX/issues/5537) | Minor | Datastreaming: Update BlockServerToKafka to push updated forwarder configuration |
 
 Change Types: 
 
