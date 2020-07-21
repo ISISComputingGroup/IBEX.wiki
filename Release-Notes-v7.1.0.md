@@ -13,6 +13,7 @@ Note that this is a small release made for cycle 2020/02. Changes from [7.0.0](h
 | SANS2D | [#4559](https://github.com/ISISComputingGroup/IBEX/issues/4559) | Minor | Added gauge controls to Vacuum screen |
 | SANS2D | [#4592](https://github.com/ISISComputingGroup/IBEX/issues/4592) | Minor | Added support for scraper aperture |
 | SANS2D | [#4568](https://github.com/ISISComputingGroup/IBEX/issues/4568) | Minor | Added OPI for control of aperture and guides |
+| SANS2D | [#4568](https://github.com/ISISComputingGroup/IBEX/issues/4577) | Minor | Added OPI for control of vacuum tank |
 | SANS2D | [#4590](https://github.com/ISISComputingGroup/IBEX/issues/4590) | Minor | Adds post-begin and pre-end run commands for SANS2D auto-shutter. |
 
 # Devices
