@@ -26,6 +26,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
+| [#5452](https://github.com/ISISComputingGroup/IBEX/issues/5452) | Minor | Add Macros to Reflectometry IOC |
 
 #  IBEX Client
 
