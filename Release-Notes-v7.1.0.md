@@ -65,6 +65,7 @@ Note that this is a small release made for cycle 2020/02. Changes from [7.0.0](h
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#5087](https://github.com/ISISComputingGroup/IBEX/issues/5087) | Minor | Remove the genie_python SECI API |
+| [#5555](https://github.com/ISISComputingGroup/IBEX/issues/5555) | Minor | The recommended way to send SMS messages from a script has changed to be in line with the general alert system, see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Alerts-on-Blocks#sending-alerts-from-scripts) |
 
 # Other
 
@@ -78,7 +79,6 @@ Note that this is a small release made for cycle 2020/02. Changes from [7.0.0](h
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#4878](https://github.com/ISISComputingGroup/IBEX/issues/4878) | Patch | Run DBUnitChecker under python 3 |
-
 
 Change Types: 
 
