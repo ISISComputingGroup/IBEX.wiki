@@ -29,6 +29,7 @@ Note that this is a small release made for cycle 2020/02. Changes from [7.0.0](h
 | [#5326](https://github.com/ISISComputingGroup/IBEX/issues/5326) | Minor | Mezei spin flipper | Tidied up the way it communicates with the device |
 | [#5519](https://github.com/ISISComputingGroup/IBEX/issues/5519) | Patch | Galil motion controllers | Reduce polling rate for axes which are not moving, to reduce CPU load. |
 | [#5395](https://github.com/ISISComputingGroup/IBEX/issues/5395) | Patch | Jasco 4180 | Fixed issue where sending multiple setpoints in quick succession may not get through to the device |
+| [#4594](https://github.com/ISISComputingGroup/IBEX/issues/4594) | Patch | Superlogics: allow disabling channels (for SANS2D detector temperatures) |
 
 ### Reflectometry server
 
