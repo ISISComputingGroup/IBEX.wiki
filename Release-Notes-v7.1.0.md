@@ -179,7 +179,7 @@ ldap3==2.7
 lewis==1.2.2
 lxml==4.5.2
 MarkupSafe==1.1.1
-matplotlib==3.3.0
+matplotlib==3.2.2
 mccabe==0.6.1
 mock==4.0.2
 mysql-connector-python==8.0.21
