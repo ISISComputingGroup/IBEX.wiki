@@ -55,7 +55,7 @@ A | IRIS_SETUP | [7.0.0](Release-Notes-v7.0.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550)|
 A | [LOQ](LOQ-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.0.0](Release-Notes-v7.0.0) | |
-A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0)  | |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0)  | |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
 A | [POLARIS](POLARIS-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
