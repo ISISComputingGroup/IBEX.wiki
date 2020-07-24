@@ -70,7 +70,7 @@ A | [INES](Ines-Instrument-Details)               | [7.0.0](Release-Notes-v7.0.0
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
 A | [MARI](MARI-Instrument-Details)               | [7.0.0](Release-Notes-v7.0.0) | |
 A |[LET](LET-Instrument-Details) | [7.0.0](Release-Notes-v7.0.0) | |
-A |[NIMROD](NIMROD-Instrument-Details) | [7.0.0](Release-Notes-v7.0.0) | |
+A |[NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A |[EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 **TEST** |||
