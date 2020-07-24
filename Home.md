@@ -57,14 +57,14 @@ A | [LOQ](LOQ-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.0.0](Release-Notes-v7.0.0) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0)  | |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0.0) | |
 A | [POLARIS](POLARIS-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
 A | SELAB | [7.0.0](Release-Notes-v7.0.0) | |
 A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
 A | [SANDALS](SANDALS-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
 A | [MAPS](MAPS-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
-A | [CRISP](Crisp-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
+A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | Reflectometry Perspective unhidden in client |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
 A | [INES](Ines-Instrument-Details)               | [7.0.0](Release-Notes-v7.0.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
@@ -85,8 +85,8 @@ A |[EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 . | [POLREF](POLREF-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (maybe JSCO4180_01) |  |
 . | [INTER](INTER-Instrument-Details)             | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
-. | [SURF](SURF-Instrument-Details)            | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
-. | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
+. | [SURF](SURF-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
+. | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE | Reflectometry Perspective unhidden in client |
 **Part Running (Just small parts)** |||
 . | IMAT-UCB | [6.0.0](Release-Notes-v6.0.0) running pixelman |  |  
 **Not Running** |||
