@@ -9,6 +9,7 @@ Changes merged into master but not in an official release yet.
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
+| SANS2D | [#4585](https://github.com/ISISComputingGroup/IBEX/issues/4585) | Patch | Baffle position controls |
 
 # Devices
 
