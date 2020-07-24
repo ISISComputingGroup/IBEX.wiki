@@ -58,11 +58,11 @@ A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.0.0](Release-Notes-v7.0
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0)  | |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0.0) | |
-A | [POLARIS](POLARIS-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
+A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | |
 A | SELAB | [7.0.0](Release-Notes-v7.0.0) | |
 A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
-A | [SANDALS](SANDALS-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
+A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
 A | [MAPS](MAPS-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
 A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | Reflectometry Perspective unhidden in client |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
