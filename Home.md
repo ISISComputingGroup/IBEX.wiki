@@ -53,7 +53,7 @@ A | [IMAT](IMAT-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0
 A | [IRIS](IRIS-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | | 
 A | IRIS_SETUP | [7.1.0](Release-Notes-v7.1.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550)|
-A | [LOQ](LOQ-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
+A | [LOQ](LOQ-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.0.0](Release-Notes-v7.0.0) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0)  | |
@@ -61,15 +61,15 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0
 A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | |
 A | SELAB | [7.0.0](Release-Notes-v7.0.0) | |
 A | SOFTMAT | [6.0.0](Release-Notes-v6.0.0) | |
-A | [MERLIN](MERLIN-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
+A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
 A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
-A | [MAPS](MAPS-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | |
+A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
 A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | Reflectometry Perspective unhidden in client |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
 A | [INES](Ines-Instrument-Details)               | [7.0.0](Release-Notes-v7.0.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
-A | [MARI](MARI-Instrument-Details)               | [7.0.0](Release-Notes-v7.0.0) | |
-A |[LET](LET-Instrument-Details) | [7.0.0](Release-Notes-v7.0.0) | |
+A | [MARI](MARI-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
+A |[LET](LET-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A |[NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A |[EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
