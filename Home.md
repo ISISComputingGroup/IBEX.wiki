@@ -65,7 +65,7 @@ A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](Release-Notes-v7.1
 A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
 A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
 A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | Reflectometry Perspective unhidden in client |
-A | [OSIRIS](Osiris-Instrument-Details)           | [7.0.0](Release-Notes-v7.0.0) | |
+A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | |
 A | [INES](Ines-Instrument-Details)               | [7.0.0](Release-Notes-v7.0.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
 A | [MARI](MARI-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
