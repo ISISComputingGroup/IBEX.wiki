@@ -50,7 +50,7 @@ A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.0.0](Release-Notes-v7.0
 A | [GEM](GEM-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | |
 A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | |
 A | [IMAT](IMAT-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
-A | [IRIS](IRIS-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | | 
+A | [IRIS](IRIS-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | | 
 A | IRIS_SETUP | [7.1.0](Release-Notes-v7.1.0) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [7.0.0](Release-Notes-v7.0.0) | [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550)|
 A | [LOQ](LOQ-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
