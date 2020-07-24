@@ -47,7 +47,7 @@ A | [ALF](ALF-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1
 A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) | |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.1.0](Release-Notes-v7.1.0) | |
-A | [GEM](GEM-Instrument-Details)                   | [7.0.0](Release-Notes-v7.0.0) | |
+A | [GEM](GEM-Instrument-Details)                   | [7.1.0](Release-Notes-v7.0.0) | |
 A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | |
 A | [IMAT](IMAT-Instrument-Details)                 | [7.0.0](Release-Notes-v7.0.0) | |
 A | [IRIS](IRIS-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | | 
