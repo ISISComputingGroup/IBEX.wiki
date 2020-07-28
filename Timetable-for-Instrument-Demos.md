@@ -10,7 +10,7 @@ GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Chris M-S                 |             
 **Excitations**            |                       |                      ||
 MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |                      || 
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 27/07/20, 11:00 ||
+LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 30/07/20, 11:00 ||
 **Reflectometry**          |                       |                      ||
 CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      |                      ||
 **Molecular Spectroscopy** |                       |                      ||
