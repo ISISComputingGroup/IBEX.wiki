@@ -14,7 +14,7 @@ LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 30/07/20, 11:00 ||
 **Reflectometry**          |                       |                      ||
 CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      |                      ||
 **Molecular Spectroscopy** |                       |                      ||
-IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      |                      ||
+IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      | Monday 10th August 13:00 ||
 **Muons**                  |                       |                      ||
 MUONFE/RIKENFE/EMU        | Alex + Dom |                      || 
 **Support groups**         |                       |                      ||
