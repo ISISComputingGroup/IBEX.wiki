@@ -5,7 +5,7 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      ||
-ENGIN-X/IMAT/HRPD          | James + David                      |                      || 
+ENGIN-X/IMAT/HRPD          | James + David                      |    Thursday 30th July 11:00            || 
 GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Chris M-S                 |                      || 
 **Excitations**            |                       |                      ||
 MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |                      || 
