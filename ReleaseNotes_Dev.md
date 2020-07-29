@@ -15,6 +15,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5537](https://github.com/ISISComputingGroup/IBEX/issues/5537) | Minor | Datastreaming: Update BlockServerToKafka to push updated forwarder configuration |
 | [#5453](https://github.com/ISISComputingGroup/IBEX/issues/5453) | Minor | Reflectometry: Add select engineering correction based on mode |
 | [#4583](https://github.com/ISISComputingGroup/IBEX/issues/4583) | Minor | SANS2D: Rear detector beam stops |
+| [#4584](https://github.com/ISISComputingGroup/IBEX/issues/4584) | Minor | SANS2D: Rear detector strip beam stop |
 
 Change Types: 
 
