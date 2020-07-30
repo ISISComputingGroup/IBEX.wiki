@@ -6,7 +6,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      ||
 ENGIN-X/IMAT/HRPD          | James + David                      |    Thursday 30th July 11:00            |[Link](2020-07-30-ENGIN-X-IMAT-HRPD-Demo)| 
-GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Chris M-S                 |  Monday 3rd August 13:00        || 
+GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Alex                 |  Monday 3rd August 13:00        || 
 **Excitations**            |                       |                      ||
 MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |  Tuesday 4th August 11:00 || 
 **SANS**                   |                       |                      ||
@@ -16,7 +16,7 @@ CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                
 **Molecular Spectroscopy** |                       |                      ||
 IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      | Monday 10th August 13:00 ||
 **Muons**                  |                       |                      ||
-MUONFE/RIKENFE/EMU        | Alex + Dom |                      || 
+MUONFE/RIKENFE/EMU        | Chris M-S + Dom |      Monday 10th August 13:00         || 
 **Support groups**         |                       |                      ||
 Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | John + David |        ||
 
