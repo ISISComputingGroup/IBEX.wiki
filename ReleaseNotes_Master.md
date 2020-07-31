@@ -56,6 +56,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| https://github.com/ISISComputingGroup/IBEX/issues/5333 | Helium recovery | Add FINS template specifically for Helium recovery |
 
 # Internal changes
 
