@@ -10,7 +10,7 @@ The IBEX user forum is for IBEX users to discuss hints and tips about how to use
 
 ### `genie_python` now has a `b.` module containing block names.
 
-[Ticket #5401](https://github.com/ISISComputingGroup/IBEX/issues/5401): `genie_python` now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block - for example in a call to `g.cset`. It will also autocomplete in the scripting window. See post on forum: https://teams.microsoft.com/l/message/19:7a45f6d4e99d4a31b441e46a82fb33c1@thread.skype/1592484373224?tenantId=3f66361c-a87e-4158-8f61-99e82db3cac8&groupId=b20b0859-14eb-4fa7-b221-c96ac1027927&parentMessageId=1592484373224&teamName=IBEX%20Users&channelName=Scripting&createdTime=1592484373224
+[Ticket #5401](https://github.com/ISISComputingGroup/IBEX/issues/5401): `genie_python` now has a shortcut to block names `b.<blockname>`. This can be used wherever you would have used the name of a block - for example in a call to `g.cset`. It will also autocomplete in the scripting window. See post on forum [here](https://teams.microsoft.com/l/message/19:7a45f6d4e99d4a31b441e46a82fb33c1@thread.skype/1592484373224?tenantId=3f66361c-a87e-4158-8f61-99e82db3cac8&groupId=b20b0859-14eb-4fa7-b221-c96ac1027927&parentMessageId=1592484373224&teamName=IBEX%20Users&channelName=Scripting&createdTime=1592484373224)
 
 ### Alarms on blocks are now recorded in nexus files
 
