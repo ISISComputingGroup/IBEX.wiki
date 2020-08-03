@@ -72,7 +72,7 @@ Note that this is a small release made for cycle 2020/02. Changes from [7.0.0](h
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#5201](https://github.com/ISISComputingGroup/IBEX/issues/5201) | Minor | Added alert on motor details screen if motor and encoder steps go out of sync |
-| [#5298](https://github.com/ISISComputingGroup/IBEX/issues/5298) | Minor | Stream live vies into Kafka to test ESS datastreaming software |
+| [#5298](https://github.com/ISISComputingGroup/IBEX/issues/5298) | Minor | Stream live view into Kafka to test ESS datastreaming software |
 
 # Internal changes
 
