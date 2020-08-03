@@ -6,7 +6,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      ||
 ENGIN-X/IMAT/HRPD          | James + David                      |    Thursday 30th July 11:00            |[Link](2020-07-30-ENGIN-X-IMAT-HRPD-Demo)| 
-GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Alex                 |  Monday 3rd August 13:00        || 
+GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Alex                 |  Monday 3rd August 13:00        | [Link](2020-08-03-GEM-POLARIS-SANDALS-INES-NIMROD-Demo) | 
 **Excitations**            |                       |                      ||
 MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |  Tuesday 4th August 11:00 || 
 **SANS**                   |                       |                      ||
