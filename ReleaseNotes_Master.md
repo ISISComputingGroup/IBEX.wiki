@@ -47,6 +47,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+|[#5509](https://github.com/ISISComputingGroup/IBEX/issues/5509) | Patch | Build and deploy client RPM |
 
 # genie_python
 
