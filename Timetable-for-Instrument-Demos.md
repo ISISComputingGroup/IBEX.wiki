@@ -18,7 +18,7 @@ IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      | Monday 10th 
 **Muons**                  |                       |                      ||
 MUONFE/RIKENFE/EMU        | Chris M-S + Dom |      Monday 10th August 13:00         || 
 **Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | James + David |        ||
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | James + David |    Thursday 6th of July 10:30    ||
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
