@@ -1,5 +1,11 @@
 - They requested a feature to show a total number of the console currently open in scripting perspective.
 
+- Ross prefered to not have a button for creating a new console at all, whereas the other Scientists preferred to have it.
+
 - +1 on Script generator being able to send generated script directly to script server
  
 - Remote working: Scientists to be updated about remote working options available
+
+- They seemed to very pleased with new genie python feature which allows setting email/SMS alert when blocks go in/out of range
+
+- Some of the Scientists were confused with the new import mechanism. We have directed them to IBEX user manual where it explains the new import mechanism and what and why the changes are done
