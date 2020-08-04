@@ -2,6 +2,7 @@ Present: JK, DK (ExptCtrls) ; SK, TL (ENGINX) ; WK, GB (IMAT) ; AG (HRPD)
 
 ### Introduction
 * JK talked through Release Notes for versions 7.0 and 7.1 and relevant tickets highlighted
+   * In particular highlighting the importance of converting script to Python 3
 * JK demonstrated Script Generator from first principles for those present who hadn't seen it
 
 ### Discussion
