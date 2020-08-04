@@ -23,7 +23,7 @@ Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | James + David
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
 
-Instrument scientist details can be found [here](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx) and support groups [here]().
+Instrument scientist details can be found [here](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx) and support groups [here](https://stfc365.sharepoint.com/:w:/r/sites/IBEX/_layouts/15/Doc.aspx?sourcedoc=%7B1EC5059B-C1CB-46E2-A420-C96707E4C2B4%7D&file=Support%20Contacts.docx&action=default&mobileredirect=true).
   
 Sprint demos will:
 
