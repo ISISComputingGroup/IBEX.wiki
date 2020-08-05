@@ -8,7 +8,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feed
 ENGIN-X/IMAT/HRPD          | James + David                      |    Thursday 30th July 11:00            |[Link](2020-07-30-ENGIN-X-IMAT-HRPD-Demo)| 
 GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Alex                 |  Monday 3rd August 13:00        | [Link](2020-08-03-GEM-POLARIS-SANDALS-INES-NIMROD-Demo) | 
 **Excitations**            |                       |                      ||
-MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |  Tuesday 4th August 11:00 || 
+MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |  Tuesday 4th August 11:00 | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-08-04-MAPS-MERLIN-ALF-MARI-LET)| 
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 30th July, 11:00 | [Link](2020-07-30-LARMOR-ZOOM-LOQ-SANS2D)|
 **Reflectometry**          |                       |                      ||
