@@ -1,6 +1,6 @@
 - They requested a feature to show a total number of the console currently open in scripting perspective.
 
-- Ross prefered to not have a button for creating a new console at all, whereas the other Scientists preferred to have it.
+- Ross preferred to not have a button for creating a new console at all, whereas the other Scientists preferred to have it.
 
 - +1 on Script generator being able to send generated script directly to script server
  
