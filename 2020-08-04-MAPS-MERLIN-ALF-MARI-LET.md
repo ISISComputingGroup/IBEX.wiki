@@ -1,3 +1,5 @@
+- The change to python 3 was highlighted to the instrument scientists, and that python 2.7 scripts no longer work. If they struggle with this they were told to get in touch with us.
+
 - They requested a feature to show a total number of the console currently open in scripting perspective.
 
 - Ross preferred to not have a button for creating a new console at all, whereas the other Scientists preferred to have it.
