@@ -12,7 +12,7 @@ MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |  Tuesday 4th
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 30th July, 11:00 | [Link](2020-07-30-LARMOR-ZOOM-LOQ-SANS2D)|
 **Reflectometry**          |                       |                      ||
-CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      | Thursday 6th August 11:00||
+CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      | Thursday 6th August 11:00| [Link](2020-08-06-CRISP-SURF-POLREF-INTER)|
 **Molecular Spectroscopy** |                       |                      ||
 IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      | Monday 10th August 13:00 ||
 **Muons**                  |                       |                      ||
