@@ -31,6 +31,7 @@ Changes merged into master but not in an official release yet.
 | ------ | --- | ------------- |
 | [#5452](https://github.com/ISISComputingGroup/IBEX/issues/5452) | Minor | Add Macros to Reflectometry IOC |
 | [#5453](https://github.com/ISISComputingGroup/IBEX/issues/5453) | Minor | Add select engineering correction based on mode |
+| [#5455](https://github.com/ISISComputingGroup/IBEX/issues/5455) | Minor | In/out beam parameters can now be set on multiple axes not just position. E.g. Can set an out of beam position on the trans axis. |
 
 #  IBEX Client
 
