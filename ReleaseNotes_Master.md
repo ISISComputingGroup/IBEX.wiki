@@ -13,7 +13,7 @@ Changes merged into master but not in an official release yet.
 | SANS2D | [#4583](https://github.com/ISISComputingGroup/IBEX/issues/4583) | Minor | Rear detector beam stops |
 | SANS2D | [#4579](https://github.com/ISISComputingGroup/IBEX/issues/4579) | Minor | Added stop button for motion in vacuum tank |
 | SANS2D | [#4584](https://github.com/ISISComputingGroup/IBEX/issues/4584) | Minor | Rear detector strip beam stop |
-| SANS2D | [#4584](https://github.com/ISISComputingGroup/IBEX/issues/4582) | Minor | Front detector strip beam stop |
+| SANS2D | [#4582](https://github.com/ISISComputingGroup/IBEX/issues/4582) | Minor | Front detector strip beam stop |
 
 # Devices
 
