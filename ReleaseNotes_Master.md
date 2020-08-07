@@ -27,6 +27,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
 | https://github.com/ISISComputingGroup/IBEX/issues/5590 | Config change reset | CAENV895 | Reset values on config change |
+| https://github.com/ISISComputingGroup/IBEX/issues/5497 | Minor | MercuryITC | Test new IOC against hardware |
 
 ### Reflectometry server
 
