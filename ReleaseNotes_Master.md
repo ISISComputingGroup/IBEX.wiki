@@ -45,6 +45,7 @@ Changes merged into master but not in an official release yet.
 ### Script Generator
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#5026](https://github.com/ISISComputingGroup/IBEX/issues/5026) | Minor | Script definition saving and bundling |
 
 ### Other
 
