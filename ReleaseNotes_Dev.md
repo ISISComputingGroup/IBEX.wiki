@@ -13,7 +13,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Added tests to confirm that Danfysik retains settings after IOC restart |
 | [#3928](https://github.com/ISISComputingGroup/IBEX/issues/3928) | Minor | The ICP is now automatically updated when the general IBEX system is updated |
 | [#5537](https://github.com/ISISComputingGroup/IBEX/issues/5537) | Minor | Datastreaming: Update BlockServerToKafka to push updated forwarder configuration |
-| [#4584](https://github.com/ISISComputingGroup/IBEX/issues/4584) | Minor | SANS2D: Rear detector strip beam stop |
 | [#5527](https://github.com/ISISComputingGroup/IBEX/issues/5527) | Minor | Set IP addresses in the galil crates |
 
 Change Types: 
