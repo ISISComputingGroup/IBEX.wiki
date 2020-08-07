@@ -1,4 +1,4 @@
-Present: JK, DK (ExptCtrls) ; RH (Electrical Support) ; AC (Soft Matter Support) ; Cl (Cryogenics) ; NW (Motion Control) ; JN (Sample Environment Electronics)
+Present: JK, DK (Experiment Controls) ; RH (Electrical Support) ; AC (Soft Matter Support) ; CL (Cryogenics) ; NW (Motion Control) ; JN (Sample Environment Electronics)
 
 ### Introduction
 * JK talked through Release Notes for versions 7.0 and 7.1 and relevant tickets highlighted.
