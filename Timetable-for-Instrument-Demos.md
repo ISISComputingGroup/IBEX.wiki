@@ -15,8 +15,8 @@ LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 30th July, 11:00 | [Link](2
 CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      | Thursday 6th August 11:00| [Link](2020-08-06-CRISP-SURF-POLREF-INTER)|
 **Molecular Spectroscopy** |                       |                      ||
 IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      | Monday 10th August 13:00 | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-08-10-IRIS-OSIRIS-VESUVIO-TOSCA) |
-**Muons**                  |                       |                      | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/10-08-2020-MUONS) |
-MUONFE/RIKENFE/EMU        | Chris M-S + Dom |      Monday 10th August 13:00         || 
+**Muons**                  |                       |                      | |
+MUONFE/RIKENFE/EMU        | Chris M-S + Dom |      Monday 10th August 13:00         | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/10-08-2020-MUONS) | 
 **Support groups**         |                       |                      ||
 Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | James + David |    Thursday 6th of July 10:30    | [Link](2020-08-06-Support-Groups)|
 
