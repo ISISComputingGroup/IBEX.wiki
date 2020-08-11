@@ -1,4 +1,4 @@
-Add functionality for SANS2D, INTER and POLARIS
+Mostly adding functionality for SANS2D, INTER and POLARIS
 
 # Highlights and Breaking Changes
 
