@@ -1,4 +1,4 @@
-Small patch on release [7.1.0]
+Add functionality for SANS2D, INTER and POLARIS
 
 # Highlights and Breaking Changes
 
