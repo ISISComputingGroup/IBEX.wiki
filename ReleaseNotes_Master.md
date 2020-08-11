@@ -9,12 +9,6 @@ Changes merged into master but not in an official release yet.
 
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
-| SANS2D  | [#4585](https://github.com/ISISComputingGroup/IBEX/issues/4585) | Patch | Baffle position controls |
-| SANS2D  | [#4583](https://github.com/ISISComputingGroup/IBEX/issues/4583) | Minor | Rear detector beam stops |
-| SANS2D  | [#4579](https://github.com/ISISComputingGroup/IBEX/issues/4579) | Minor | Added stop button for motion in vacuum tank |
-| SANS2D  | [#4584](https://github.com/ISISComputingGroup/IBEX/issues/4584) | Minor | Rear detector strip beam stop |
-| SANS2D  | [#4582](https://github.com/ISISComputingGroup/IBEX/issues/4582) | Minor | Front detector strip beam stop |
-| POLARIS | [#5610](https://github.com/ISISComputingGroup/IBEX/issues/5610) | Minor | Fix VNC and clean up disc space |
 
 # Devices
 
@@ -27,16 +21,11 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
-| [#5590](https://github.com/ISISComputingGroup/IBEX/issues/5590) | Config change reset | CAENV895 | Reset values on config change |
-| [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) | Minor | MercuryITC | Test new IOC against hardware |
 
 ### Reflectometry server
 
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
-| [#5452](https://github.com/ISISComputingGroup/IBEX/issues/5452) | Minor | Add Macros to Reflectometry IOC |
-| [#5453](https://github.com/ISISComputingGroup/IBEX/issues/5453) | Minor | Add select engineering correction based on mode |
-| [#5455](https://github.com/ISISComputingGroup/IBEX/issues/5455) | Minor | In/out beam parameters can now be set on multiple axes not just position. E.g. Can set an out of beam position on the trans axis. |
 
 #  IBEX Client
 
@@ -44,18 +33,15 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#5503](https://github.com/ISISComputingGroup/IBEX/issues/5503) | Patch | Add linux version of the ibex client |
 
 ### Script Generator
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-| [#5026](https://github.com/ISISComputingGroup/IBEX/issues/5026) | Minor | Script definition saving and bundling |
 
 ### Other
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
-|[#5509](https://github.com/ISISComputingGroup/IBEX/issues/5509) | Patch | Build and deploy client RPM |
 
 # genie_python
 
@@ -66,14 +52,11 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| https://github.com/ISISComputingGroup/IBEX/issues/5333 | Helium recovery | Add FINS template specifically for Helium recovery |
-| https://github.com/ISISComputingGroup/IBEX/issues/5575 | Alerts | Set password and url on instruments |
 
 # Internal changes
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| https://github.com/ISISComputingGroup/IBEX/issues/5573 | Install script | Blocks are now recorded on deploy |
 
 
 Change Types: 
