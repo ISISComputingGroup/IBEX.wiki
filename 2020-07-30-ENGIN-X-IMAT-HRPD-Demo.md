@@ -12,4 +12,4 @@ Present: JK, DK (ExptCtrls) ; SK, TL (ENGINX) ; WK, GB (IMAT) ; AG (HRPD)
 * WK interested in ability to set alarm/alert when motor steps and encoder counts out of sync.  Enquired whether or not an automatic "stop all" (c.f. button in banner) could be implemented in case of a physical clash of axes -> The PV could be monitored via a block and an alert added for time being.
 * SK mentioned a new device to be used on ENGINX.  Consists of an actuator (effectively just an electromagnet) to manipulate a shape-memory alloy -> unsure of details as yet and device not delivered, but SK will let group know in good time.
 * WK very happy with performance improvement of script linter.
-* AG mentioned upcoming tests with sample-changer on POLARIS after spotting work done on it.
+* AG mentioned upcoming tests with sample-changer on POLARIS after spotting work done on it. [Ticket 5342](https://github.com/ISISComputingGroup/IBEX/issues/5342)
