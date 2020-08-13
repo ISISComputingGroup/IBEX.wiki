@@ -14,6 +14,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#3928](https://github.com/ISISComputingGroup/IBEX/issues/3928) | Minor | The ICP is now automatically updated when the general IBEX system is updated |
 | [#5537](https://github.com/ISISComputingGroup/IBEX/issues/5537) | Minor | Datastreaming: Update BlockServerToKafka to push updated forwarder configuration |
 | [#5527](https://github.com/ISISComputingGroup/IBEX/issues/5527) | Minor | Set IP addresses in the galil crates |
+| [#4792](https://github.com/ISISComputingGroup/IBEX/issues/4792) | Minor | Print error details when ICP run fails with g.begin() |
 
 Change Types: 
 
