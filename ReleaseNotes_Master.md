@@ -27,6 +27,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Change |
 | ------ | --- | ------------- |
+| [#5477](https://github.com/ISISComputingGroup/IBEX/issues/5477) | Minor | Update OPI to display more parameters because of the number on POLREF |
 
 #  IBEX Client
 
