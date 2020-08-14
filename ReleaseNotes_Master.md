@@ -4,6 +4,8 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Description |
 | ------ | ---- | ----------- |
+| [#4792](https://github.com/ISISComputingGroup/IBEX/issues/4792) | Minor | Print error details when ICP run fails with g.begin(); but does not continue to next line of script. This has caused lost time before because users have assumed that it is setting up and left it. Fix the problem in the error and begin the run and the script will continue. |
+
 
 # Instrument Specific Changes
 
