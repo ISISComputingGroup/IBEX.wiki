@@ -22,6 +22,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type | Device | Change |
 | ------ | --- |------| ------------- |
+| [#5609](https://github.com/ISISComputingGroup/IBEX/issues/5609) | Minor | Caen V895 | Fix an issue with sending saved threshold values on IOC start |
 
 ### Reflectometry server
 
