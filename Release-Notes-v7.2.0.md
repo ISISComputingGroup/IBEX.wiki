@@ -66,14 +66,14 @@ Mostly adding functionality for SANS2D, INTER and POLARIS
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| https://github.com/ISISComputingGroup/IBEX/issues/5333 | Helium recovery | Add FINS template specifically for Helium recovery |
-| https://github.com/ISISComputingGroup/IBEX/issues/5575 | Alerts | Set password and url on instruments |
+| [#5333](https://github.com/ISISComputingGroup/IBEX/issues/5333) | Helium recovery | Add FINS template specifically for Helium recovery |
+| [#5575](https://github.com/ISISComputingGroup/IBEX/issues/5575) | Alerts | Set password and url on instruments |
 
 # Internal changes
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
-| https://github.com/ISISComputingGroup/IBEX/issues/5573 | Install script | Blocks are now recorded on deploy |
+| [#5573](https://github.com/ISISComputingGroup/IBEX/issues/5573) | Install script | Blocks are now recorded on deploy |
 
 
 Change Types: 
