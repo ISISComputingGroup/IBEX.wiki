@@ -69,10 +69,11 @@ A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0
 A | [INES](Ines-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
 A | [MARI](MARI-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
-A |[LET](LET-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A |[NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
-A |[EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [LET](LET-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
+A | [EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 . | [INTER](INTER-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  |
+. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  |
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 **TEST** |||
 . | DEMO                     | [6.0.0](Release-Notes-v6.0.0) | |
@@ -83,7 +84,6 @@ A |[EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [4.0.0](Release-Notes-v4.0.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
 1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
-. | [POLREF](POLREF-Instrument-Details)             | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ISISDAE, SECI2IBEX (maybe JSCO4180_01) |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
 . | [SURF](SURF-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
 . | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE | Reflectometry Perspective unhidden in client |
