@@ -72,8 +72,8 @@ A | [MARI](MARI-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0
 A | [LET](LET-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A | [EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-. | [INTER](INTER-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  |
-. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497)  |
+. | [INTER](INTER-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) | <br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462) |
+. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497)<br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462)  |
 . | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 **TEST** |||
 . | DEMO                     | [6.0.0](Release-Notes-v6.0.0) | |
