@@ -12,6 +12,7 @@ Changes merged into master but not in an official release yet.
 | Instrument| Ticket | Type  | Change |
 | --------- | ------ | ------| ------------- |
 | NIMROD | [#5622](https://github.com/ISISComputingGroup/IBEX/issues/5622) | Patch | Fix can't see data files |
+| POLREF | [#5465](https://github.com/ISISComputingGroup/IBEX/issues/5465) | Patch | Install IBEX on POLREF |
 
 # Devices
 
