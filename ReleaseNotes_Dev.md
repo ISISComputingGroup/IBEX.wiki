@@ -18,7 +18,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5062](https://github.com/ISISComputingGroup/IBEX/issues/5062) | Minor | Hide load config warning message when no protected config |
 | [#5620](https://github.com/ISISComputingGroup/IBEX/issues/5620) | Minor | Added block units to genie python cget |
 | [#4711](https://github.com/ISISComputingGroup/IBEX/issues/4711) | Minor | Improved separator stability value clarity (stable/unstable vs 1/0), removed EGU field |
-| [#1178](https://github.com/ISISComputingGroup/IBEX/issues/1178) | Minor | Added description column to config/component dialog lists |
+| [#4800](https://github.com/ISISComputingGroup/IBEX/issues/1178) | Minor | Added description column to config/component dialog lists |
 
 
 Change Types: 
