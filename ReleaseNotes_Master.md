@@ -48,6 +48,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ----  | ------------- |
+| [#5591](https://github.com/ISISComputingGroup/IBEX/issues/5591) | Patch | Update python scripting path so it only using python3. |
 
 # genie_python
 
