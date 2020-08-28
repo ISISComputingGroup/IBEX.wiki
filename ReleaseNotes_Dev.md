@@ -19,7 +19,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5620](https://github.com/ISISComputingGroup/IBEX/issues/5620) | Minor | Added block units to genie python cget |
 | [#4711](https://github.com/ISISComputingGroup/IBEX/issues/4711) | Minor | Improved separator stability value clarity (stable/unstable vs 1/0), removed EGU field |
 | [#4800](https://github.com/ISISComputingGroup/IBEX/issues/4800) | Minor | Added description column to config/component dialog lists |
-
+| [#5626](https://github.com/ISISComputingGroup/IBEX/issues/5626) | Minor | Motion inhibit based on CAENs being powered
 
 Change Types: 
 
