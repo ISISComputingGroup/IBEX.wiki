@@ -21,6 +21,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4800](https://github.com/ISISComputingGroup/IBEX/issues/4800) | Minor | Added description column to config/component dialog lists |
 | [#5626](https://github.com/ISISComputingGroup/IBEX/issues/5626) | Minor | Motion inhibit based on CAENs being powered |
 | [#5655](https://github.com/ISISComputingGroup/IBEX/issues/5655) | Minor | Reflectometer shows theta values correctly when there is no detector in the beam; On init with one component out of the beam and one in; on changing status; on monitoring nan as the value |
+| [#4479](https://github.com/ISISComputingGroup/IBEX/issues/4479) | Minor | Improved the Journal Viewer page control by replacing the spinner with more intuitive navigation elements|
 
 Change Types: 
 
