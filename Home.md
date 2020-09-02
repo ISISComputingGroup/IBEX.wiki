@@ -50,8 +50,8 @@ A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1
 A | [EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) | |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.1.0](Release-Notes-v7.1.0) | |
-A | [GEM](GEM-Instrument-Details)                   | [7.1.0](Release-Notes-v7.0.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | |
+A | [GEM](GEM-Instrument-Details)                   | [7.1.0](Release-Notes-v7.0.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
+A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
 A | [IMAT](IMAT-Instrument-Details)                 | [7.2.0](Release-Notes-v7.2.0) | |
 A | [INES](Ines-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
 . | [INTER](INTER-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) | <br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462) |
@@ -66,7 +66,7 @@ A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](Release-Notes-v7.1
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.1.0](Release-Notes-v7.1.0) | |
 A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | |
+A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
 . | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497)<br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462)  |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
