@@ -32,8 +32,8 @@ Date | Time | Location | Host |
 20/07/2020 | 11:00 AM | Zoom VC  | Dom |
 18/08/2020 | 14:00 PM | Zoom VC| Thomas |
 dd/09/2020 | HH:MM PM | Location | James |
-dd/10/2020 | HH:MM PM | Location | Aaron |
-dd/11/2020 | HH:MM PM | Location | Chris (C) |
+dd/10/2020 | HH:MM PM | Location | Chris (C) |
+dd/11/2020 | HH:MM PM | Location | Aaron |
 dd/12/2020 | HH:MM PM | Location | Bishal |
 dd/01/2021 | HH:MM PM | Location | Kathryn |
 dd/02/2021 | HH:MM PM | Location | Chris (M-S) |
