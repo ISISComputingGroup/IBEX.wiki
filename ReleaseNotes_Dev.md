@@ -22,7 +22,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5626](https://github.com/ISISComputingGroup/IBEX/issues/5626) | Minor | Motion inhibit based on CAENs being powered |
 | [#5655](https://github.com/ISISComputingGroup/IBEX/issues/5655) | Minor | Reflectometer shows theta values correctly when there is no detector in the beam; On init with one component out of the beam and one in; on changing status; on monitoring nan as the value |
 | [#4479](https://github.com/ISISComputingGroup/IBEX/issues/4479) | Minor | Improved the Journal Viewer page control by replacing the spinner with more intuitive navigation elements|
-
+| [#5625](https://github.com/ISISComputingGroup/IBEX/issues/5625) | Minor | Motor disconnected Scraper Aperture fixed, Pillar OPI in Vaccum Tank unit changed from mm to degree, Vacuum status on Scraper Aperture removed, All the apertures and guides fits into the OPI without scrolling, minor typos fixed SANS2D Opi
 Change Types: 
 
 * Major - Backward compatible breaking change
