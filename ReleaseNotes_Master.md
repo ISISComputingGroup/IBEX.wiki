@@ -13,6 +13,7 @@ Changes merged into master but not in an official release yet.
 | --------- | ------ | ------| ------------- |
 | NIMROD | [#5622](https://github.com/ISISComputingGroup/IBEX/issues/5622) | Patch | Fix can't see data files |
 | POLREF | [#5465](https://github.com/ISISComputingGroup/IBEX/issues/5465) | Patch | Install IBEX on POLREF |
+| SANS2D | [#5602](https://github.com/ISISComputingGroup/IBEX/issues/5602) | Minor | Migrate galil homing routines from SECI |
 
 # Devices
 
