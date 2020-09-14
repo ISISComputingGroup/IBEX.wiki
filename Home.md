@@ -100,6 +100,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0
 
 | Version | Date (Created)       |IBEX Server | IBEX GUI  | Genie Python |Release Notes | 
 | ------- | ----------           | -----      | ------------  | -------- | -------- |
+| V7.2.1  | 14-09-2020 | [v7.2.1](https://github.com/ISISComputingGroup/EPICS/tree/Release_7.2.1) | [v7.2.1](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_7.2.1) | [v7.2.1](https://github.com/ISISComputingGroup/genie_python/tree/Release_7.2.1) | [Release Notes v7.2.1](Release-Notes-v7.2.1) |
 | V7.2.0  | 12-08-2020 | [v7.2.0](https://github.com/ISISComputingGroup/EPICS/tree/Release_7.2.0) | [v7.2.0](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_7.2.0) | [v7.2.0](https://github.com/ISISComputingGroup/genie_python/tree/Release_7.2.0) | [Release Notes v7.2.0](Release-Notes-v7.2.0) |
 | V7.1.0  | 18-07-2020 | [v7.1.0](https://github.com/ISISComputingGroup/EPICS/tree/Release_7.1.0) | [v7.1.0](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_7.1.0) | [v7.1.0](https://github.com/ISISComputingGroup/genie_python/tree/Release_7.1.0) | [Release Notes v7.1.0](Release-Notes-v7.1.0) |
 | V7.0.0  | 11-06-2020 | [v7.0.0](https://github.com/ISISComputingGroup/EPICS/tree/Release_7.0.0) | [v7.0.0](https://github.com/ISISComputingGroup/ibex_gui/tree/Release_7.0.0) | [v7.0.0](https://github.com/ISISComputingGroup/genie_python/tree/Release_7.0.0) | [Release Notes v7.0.0](Release-Notes-v7.0.0) |
