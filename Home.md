@@ -82,7 +82,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
-1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.0](Release-Notes-v7.2.0)  | Comment out with REM BLOCKCACHE, ARINST and ARBLOCK proc server lines 153, 223 244 and in `iocstartup\procserv.bat` (I stopped programs in procserves) [2586](https://github.com/ISISComputingGroup/IBEX/issues/2586), Has a hotfix for [2603](https://github.com/ISISComputingGroup/IBEX/issues/2603)|
+1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ |
 1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
 . | [SURF](SURF-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
