@@ -15,6 +15,7 @@ Changes merged into master but not in an official release yet.
 | POLREF | [#5465](https://github.com/ISISComputingGroup/IBEX/issues/5465) | Patch | Install IBEX on POLREF |
 | SANS2D | [#5602](https://github.com/ISISComputingGroup/IBEX/issues/5602) | Minor | Migrate galil homing routines from SECI |
 | SANS2D | [#4587](https://github.com/ISISComputingGroup/IBEX/issues/4587) | Minor | Collision avoidance for components in the vacuum tank has been added. Motors will be stopped if any component is too close and getting closer. There is an override. |
+| MARI | [#5741](https://github.com/ISISComputingGroup/IBEX/issues/5741) | Patch | Fix sample changer positions, 2 and 4 swapped. Custom homing routine script created. Ticket [#5729](https://github.com/ISISComputingGroup/IBEX/issues/5729) will make a permanent fix. |
 
 # Devices
 
