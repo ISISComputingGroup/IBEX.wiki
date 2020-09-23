@@ -38,6 +38,7 @@ Changes merged into master but not in an official release yet.
 | ------ | --- | ------------- |
 | [#5477](https://github.com/ISISComputingGroup/IBEX/issues/5477) | Minor | Update OPI to display more parameters because of the number on POLREF |
 | [#5541](https://github.com/ISISComputingGroup/IBEX/issues/5541) | Minor | Limit bench slide position based on min/max bench angle |
+| [#5742](https://github.com/ISISComputingGroup/IBEX/issues/5742) | Minor | On parameter change just see if update is needed to parameter PVs thus speeding up the IOC. |
 
 #  IBEX Client
 
