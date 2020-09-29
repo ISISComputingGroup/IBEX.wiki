@@ -25,7 +25,6 @@ ISIS | PEARL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Tr
 ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#notePTController)
 ISIS | ??? | Cold Valve| | | [see Cold Valve note](#noteColdValve)
 
-
 <a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + one working fixed monitor upstream of sample position.
@@ -57,7 +56,8 @@ PEARL has two ISIS Mk3 choppers.
 
 <a name="notePace"></a>
 ##### Note: Pace #####
-1. [Pace 5000 Pneumatic Modular Pressure Controller](https://www.industrial.ai/measurement-sensing/druck-pressure-measurement/test-and-calibration/pressure-controllers-pace/pace5000)
+PACE appear to have been taken over by [Baker Hughes Digital Solutions](https://www.bakerhughesds.com/) - specifically, Baker Hughes [Druck](https://www.bakerhughesds.com/measurement-sensing/druck-pressure-measurement) subsidiary.  <br>
+1. [Pace 5000 Pneumatic Modular Pressure Controller](https://www.bakerhughesds.com/measurement-sensing/pressure-measurement-and-calibration/test-and-calibration/pressure-controllers-pace)
 1. Documentation: `\\isis\shares\ISIS_Experiment_Controls\PACE5000 Pressure Controller`
 1. VI for Pace 5000 is located here: `C:\LabVIEW Modules\Drivers\PACE 5000`
 
