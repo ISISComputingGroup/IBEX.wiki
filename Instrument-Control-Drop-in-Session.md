@@ -31,7 +31,7 @@ Date | Time | Location | Host |
 16/06/2020 | 11:00 AM | Zoom VC  | David |
 20/07/2020 | 11:00 AM | Zoom VC  | Dom |
 18/08/2020 | 14:00 PM | Zoom VC| Thomas |
-dd/09/2020 | HH:MM PM | Location | James |
+22/09/2020 | 14:00 PM | Zoom VC | James |
 dd/10/2020 | HH:MM PM | Location | Chris (C) |
 dd/11/2020 | HH:MM PM | Location | Aaron |
 dd/12/2020 | HH:MM PM | Location | Bishal |
