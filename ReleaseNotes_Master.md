@@ -66,6 +66,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
+| [#5674](https://github.com/ISISComputingGroup/IBEX/issues/5674) | Minor | Raise an error when attempting to set a PV which has `DISP` set, as these sets will not work and previously failed silently. |
 
 # Other
 
