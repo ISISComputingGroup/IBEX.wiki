@@ -6,7 +6,7 @@ Changes merged into master but not in an official release yet.
 | ------ | ---- | ----------- |
 | [#4792](https://github.com/ISISComputingGroup/IBEX/issues/4792) | Minor | Print error details when ICP run fails with g.begin(); but does not continue to next line of script. This has caused lost time before because users have assumed that it is setting up and left it. Fix the problem in the error and begin the run and the script will continue. |
 | [#5717](https://github.com/ISISComputingGroup/IBEX/issues/5717) | Patch | An issue causing IOCs to hang on all instruments every 49.7 days, requiring an IBEX restart to recover, has been fixed. |
-
+| [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | genie_python: Added an easy way to switch on/off simulation mode so that you can easily test scripts, see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Simulating-Scripts) |
 
 # Instrument Specific Changes
 
@@ -67,6 +67,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Type  | Change |
 | ------ | ------| ------------- |
 | [#5674](https://github.com/ISISComputingGroup/IBEX/issues/5674) | Minor | Raise an error when attempting to set a PV which has `DISP` set, as these sets will not work and previously failed silently. |
+| [#5776](https://github.com/ISISComputingGroup/IBEX/issues/5776) | Minor | Added ability to set initial values of blocks when entering simulation mode. |
 
 # Other
 
