@@ -68,6 +68,7 @@ Changes merged into master but not in an official release yet.
 | ------ | ------| ------------- |
 | [#5674](https://github.com/ISISComputingGroup/IBEX/issues/5674) | Minor | Raise an error when attempting to set a PV which has `DISP` set, as these sets will not work and previously failed silently. |
 | [#5776](https://github.com/ISISComputingGroup/IBEX/issues/5776) | Minor | Added ability to set initial values of blocks when entering simulation mode. |
+| [#3012](https://github.com/ISISComputingGroup/IBEX/issues/3012) | Minor | Abort command now tells you how to recover. |
 
 # Other
 
