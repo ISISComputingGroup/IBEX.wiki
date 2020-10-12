@@ -32,7 +32,7 @@ Date | Time | Location | Host |
 20/07/2020 | 11:00 AM | Zoom VC  | Dom |
 18/08/2020 | 14:00 PM | Zoom VC| Thomas |
 22/09/2020 | 14:00 PM | Zoom VC | James |
-dd/10/2020 | HH:MM PM | Location | Chris (C) |
+29/10/2020 | 14:00 PM | Zoom VC | Chris (C) |
 dd/11/2020 | HH:MM PM | Location | Aaron |
 dd/12/2020 | HH:MM PM | Location | Bishal |
 dd/01/2021 | HH:MM PM | Location | Kathryn |
