@@ -33,11 +33,11 @@ Date | Time | Location | Host |
 18/08/2020 | 14:00 PM | Zoom VC| Thomas |
 22/09/2020 | 14:00 PM | Zoom VC | James |
 29/10/2020 | 14:00 PM | Zoom VC | Chris (C) |
-dd/11/2020 | HH:MM PM | Location | Aaron |
-dd/12/2020 | HH:MM PM | Location | Bishal |
-dd/01/2021 | HH:MM PM | Location | Kathryn |
-dd/02/2021 | HH:MM PM | Location | Chris (M-S) |
-dd/03/2021 | HH:MM PM | Location | Dom |
+dd/11/2020 | HH:MM PM | Location | Bishal |
+dd/12/2020 | HH:MM PM | Location | Kathryn |
+dd/01/2021 | HH:MM PM | Location | Chris (M-S) |
+dd/02/2021 | HH:MM PM | Location | Dom |
+dd/03/2021 | HH:MM PM | Location | Aaron |
 
 ## Process for Host
 
