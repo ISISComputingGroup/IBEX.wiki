@@ -23,9 +23,8 @@ Changes merged into master but not in an official release yet.
 
 ### Newly supported devices
 
-| Ticket | Device | Change
-| ------ | ------ |
-| 5782   | ITC502 | Add set point for heater voltage maximum
+| Ticket | Device 
+| ------ | ------ 
 
 ### Modified devices
 
@@ -34,6 +33,7 @@ Changes merged into master but not in an official release yet.
 | [#5609](https://github.com/ISISComputingGroup/IBEX/issues/5609) | Minor | Caen V895 | Fix an issue with sending saved threshold values on IOC start |
 | [#4711](https://github.com/ISISComputingGroup/IBEX/issues/4711) | Minor | Separator | Separator stability reads with text labels instead of int |
 | [#5752](https://github.com/ISISComputingGroup/IBEX/issues/5752) | Minor | DAQmx | Now reconnects if network is lost whilst in monster mode |
+| [#5782](https://github.com/ISISComputingGroup/IBEX/issues/5782) | Minor | ITC502 | Add set point for heater voltage maximum |
 
 ### Reflectometry server
 
