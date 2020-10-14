@@ -23,8 +23,9 @@ Changes merged into master but not in an official release yet.
 
 ### Newly supported devices
 
-| Ticket | Device |
-| ------ | ------|
+| Ticket | Device | Change
+| ------ | ------ |
+| 5782   | ITC502 | Add set point for heater voltage maximum
 
 ### Modified devices
 
