@@ -34,6 +34,7 @@ Changes merged into master but not in an official release yet.
 | [#4711](https://github.com/ISISComputingGroup/IBEX/issues/4711) | Minor | Separator | Separator stability reads with text labels instead of int |
 | [#5752](https://github.com/ISISComputingGroup/IBEX/issues/5752) | Minor | DAQmx | Now reconnects if network is lost whilst in monster mode |
 | [#5782](https://github.com/ISISComputingGroup/IBEX/issues/5782) | Minor | ITC502 | Add set point for heater voltage maximum |
+| [#5624](https://github.com/ISISComputingGroup/IBEX/issues/5624) | Minor | CAENv895 | Initialisation done through vme config load from a defaults file. Race condition in autosave has been removed by using config menu explicitly. |
 
 ### Reflectometry server
 
