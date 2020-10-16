@@ -26,6 +26,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#4573](https://github.com/ISISComputingGroup/IBEX/issues/4573) | Major | Added the ability to set motion set points for >2 dimensions and so implemented preset positions for the SANS2D waveguides and apertures. Required major re-write of motion set points in general. | Requires changes to anywhere motionSetPoints are currently used, see [wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Motion-Set-points#upgrading-from-720)
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | Add ability to reset and resend setpoints to kepco on start of IOC |
 | [#4915](https://github.com/ISISComputingGroup/IBEX/issues/4915) | Minor | New CAENv895 IOC |
+| [#5410](https://github.com/ISISComputingGroup/IBEX/issues/5410) | Minor | Allow users to define python functions against user button PVs and hence run a script from an OPI. | Highlight, this has been requested multiple times.
 
 
 Change Types: 
