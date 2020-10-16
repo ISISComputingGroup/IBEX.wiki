@@ -27,7 +27,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | Add ability to reset and resend setpoints to kepco on start of IOC |
 | [#4915](https://github.com/ISISComputingGroup/IBEX/issues/4915) | Minor | New CAENv895 IOC |
 | [#5410](https://github.com/ISISComputingGroup/IBEX/issues/5410) | Minor | Allow users to define python functions against user button PVs and hence run a script from an OPI. | Highlight, this has been requested multiple times.
-
+| [#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546) | Minor | Added support for the little blue cryostat | Macros on POLREF will need to be updated `FULL_` has become `SPC_`.
 
 Change Types: 
 
