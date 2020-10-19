@@ -90,7 +90,10 @@ Document information about PEARL Pressure Transducer (MMP 200 or 210) device in 
 
 <a name="noteColdValve"></a>
 ##### Note: Cold Valve #####
+1. The PEARL ColdValve is a motor driven needle valve that controls the flow of liquid nitrogen through their press.  The motor is driven by a standard Mclennan drive crate.
 1. VI for the ISIS Cold Valve is located here: `C:\LabVIEW Modules\Drivers\ISIS Cold Valve`
+1. They current model will (at some point in the future) be replaced by a new one which the Cryogenics team are making. Both the old and new models will use the same controller.
+1. For the avoidance of doubt, the PEARL ColdValve is _**entirely unrelated**_ to the IRIS CryoValve.
 
 ## PEARL Notes ##
 PEARL has the following specialist panels:
