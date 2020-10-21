@@ -62,7 +62,7 @@ A | [LET](LET-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](http
 A | [LOQ](LOQ-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
 A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [MARI](MARI-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
-A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | |
+A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.1.0](Release-Notes-v7.1.0) | |
 A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
