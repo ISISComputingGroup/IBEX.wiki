@@ -37,6 +37,7 @@ Changes merged into master but not in an official release yet.
 | [#5752](https://github.com/ISISComputingGroup/IBEX/issues/5752) | Minor | DAQmx | Now reconnects if network is lost whilst in monster mode |
 | [#5782](https://github.com/ISISComputingGroup/IBEX/issues/5782) | Minor | ITC502 | Add set point for heater voltage maximum |
 | [#5624](https://github.com/ISISComputingGroup/IBEX/issues/5624) | Minor | CAENv895 | Initialisation done through vme config load from a defaults file. Race condition in autosave has been removed by using config menu explicitly. |
+| [#5720](https://github.com/ISISComputingGroup/IBEX/issues/5720) | Minor | SampleChanger | Modified the sample changer to allow selecting which sample changer you have and then building up a set of positions for it. This is in preparation for harmonising the sample changer across SANS instruments. |
 
 ### Reflectometry server
 
