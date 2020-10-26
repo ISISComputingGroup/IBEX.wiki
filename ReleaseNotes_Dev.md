@@ -27,6 +27,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | Add ability to reset and resend setpoints to kepco on start of IOC |
 | [#4915](https://github.com/ISISComputingGroup/IBEX/issues/4915) | Minor | New CAENv895 IOC |
 | [#5661](https://github.com/ISISComputingGroup/IBEX/issues/5661) | Minor | Added ability to ramp the current in a KEPCO  | Note that when deploying for the HTS magnet you should set the MAX_CURRENT macro to 217A 
+| [#5846](https://github.com/ISISComputingGroup/IBEX/issues/5846) | Patch | Fix MetcutyiTC build on linux |
 
 Change Types: 
 
