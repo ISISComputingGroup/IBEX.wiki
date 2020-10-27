@@ -45,7 +45,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 ----- | ------------------ | ---------------------------------------------- | -------------
 A | [ALF](ALF-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | |
 A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | Reflectometry Perspective unhidden in client |
-. | [DETMON](DETMON-Instrument-Details)             | 5.5.0 | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
+. | [DETMON](DETMON-Instrument-Details)             | [7.2.1](Release-Notes-v7.2.1) | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
 A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | |
 A | [EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) remove `zfmagfld` spurious alarm](https://github.com/ISISComputingGroup/EPICS-zfmagfld/pull/4) [#5756 fix eurotherm comms](https://github.com/ISISComputingGroup/IBEX/issues/5756) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) | |
