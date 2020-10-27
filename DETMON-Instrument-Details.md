@@ -72,3 +72,7 @@ Power Down Mode | PDwn | Any Variation | Integer
       * `35 x 8 x 23` = `6440` blocks
    * clearly `6440` blocks is an over-estimate, but it illustrates the scale of the problem
 * Currently to tick over log files at midnight a cron job is used to end and begin a run
+
+## Known issues
+
+- The number of blocks is so high that they often timeout when getting them from the blockserver. We do not at the moment care too much as long as they are written correctly to the nexus file and Davide seems quite happy with that.
