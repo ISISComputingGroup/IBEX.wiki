@@ -8,6 +8,7 @@ Changes merged into master but not in an official release yet.
 | [#5717](https://github.com/ISISComputingGroup/IBEX/issues/5717) | Patch | An issue causing IOCs to hang on all instruments every 49.7 days, requiring an IBEX restart to recover, has been fixed. |
 | [#5380](https://github.com/ISISComputingGroup/IBEX/issues/5380) | Minor | genie_python: Added an easy way to switch on/off simulation mode so that you can easily test scripts, see [here](https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Simulating-Scripts) |
 | [#5410](https://github.com/ISISComputingGroup/IBEX/issues/5410) | Minor | Allow users to define arbitrary python functions against user PVs and hence run a script from an OPI or the banner. |
+| [#4573](https://github.com/ISISComputingGroup/IBEX/issues/4573) | Major | Added the ability to set motion set points for >2 dimensions and so implemented preset positions for the SANS2D waveguides and apertures. Required major re-write of motion set points in general. | Requires changes to anywhere motionSetPoints are currently used, see [wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Motion-Set-points#upgrading-from-720)
 
 # Instrument Specific Changes
 
