@@ -67,7 +67,7 @@ A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.1.0](Release-Notes-v7.1
 A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
-. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) |  [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497)<br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462)  |
+. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20<br/>[#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546)  |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | SELAB | [7.1.0](Release-Notes-v7.1.0) | |
@@ -85,8 +85,8 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ |
 1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
-. | [SURF](SURF-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running ISISDAE, SECI2IBEX (JASCO imminent) |  |
-. | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE | Reflectometry Perspective unhidden in client |
+. | [SURF](SURF-Instrument-Details)            | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20 |
+. | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
 **Part Running (Just small parts)** |||
 . | IMAT-UCB | [6.0.0](Release-Notes-v6.0.0) running pixelman |  |  
 **Not Running** |||
