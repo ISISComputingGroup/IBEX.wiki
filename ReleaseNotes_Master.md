@@ -41,6 +41,7 @@ Changes merged into master but not in an official release yet.
 | [#5624](https://github.com/ISISComputingGroup/IBEX/issues/5624) | Minor | CAENv895 | Initialisation done through vme config load from a defaults file. Race condition in autosave has been removed by using config menu explicitly. |
 | [#5720](https://github.com/ISISComputingGroup/IBEX/issues/5720) | Minor | SampleChanger | Modified the sample changer to allow selecting which sample changer you have and then building up a set of positions for it. This is in preparation for harmonising the sample changer across SANS instruments. |
 | [#5336](https://github.com/ISISComputingGroup/IBEX/issues/5336) | Minor | LSI Correlator | Added macros and tests for the LSI correlator. |
+| [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | KEPCO | Ability to set device into remote mode through reset and reapplying setpoints. By default does on startup if firmware < 2.0 (configurable to prevent or always do regardless of firmware). Button on OPI. |
 
 ### Reflectometry server
 
