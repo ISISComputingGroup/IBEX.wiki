@@ -43,6 +43,8 @@ Changes merged into master but not in an official release yet.
 | [#5336](https://github.com/ISISComputingGroup/IBEX/issues/5336) | Minor | LSI Correlator | Added macros and tests for the LSI correlator. |
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | KEPCO | Ability to set device into remote mode through reset and reapplying setpoints. By default does on startup if firmware < 2.0 (configurable to prevent or always do regardless of firmware). Button on OPI. |
 | [#5661](https://github.com/ISISComputingGroup/IBEX/issues/5661) | Minor | KEPCO | Added ramping capability in KEPCO IOC |
+| [#5259](https://github.com/ISISComputingGroup/IBEX/issues/5259) | Minor | CRYOSMS | Ramps field using steps from the config file |
+
 ### Reflectometry server
 
 | Ticket | Type | Change |
@@ -50,7 +52,6 @@ Changes merged into master but not in an official release yet.
 | [#5477](https://github.com/ISISComputingGroup/IBEX/issues/5477) | Minor | Update OPI to display more parameters because of the number on POLREF |
 | [#5541](https://github.com/ISISComputingGroup/IBEX/issues/5541) | Minor | Limit bench slide position based on min/max bench angle |
 | [#5742](https://github.com/ISISComputingGroup/IBEX/issues/5742) | Minor | On parameter change just see if update is needed to parameter PVs thus speeding up the IOC. |
-| [#5655](https://github.com/ISISComputingGroup/IBEX/issues/5655) | Minor | Reflectometer shows theta values correctly when there is no detector in the beam; On init with one component out of the beam and one in; on changing status; on monitoring nan as the value |
 
 #  IBEX Client
 
