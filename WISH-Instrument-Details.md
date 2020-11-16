@@ -109,6 +109,7 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 ## WISH Notes ##
 WISH has the following specialist panels/systems:
 1. Rotating CCR (PM600)
+   * See `C:\LabVIEW Modules\Rotating CCR\Rotating CCR - Front Panel.vi`
 1. GEM Beamline Jaws (PM341)
    * check existing VI on WISH (GEM has been upgraded since original system was written)
    * PM341 is a McLennan model
@@ -118,10 +119,14 @@ WISH has the following specialist panels/systems:
    * check existing VI on WISH (GEM has been upgraded since original system was written)
    * See also [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) and [#2808](https://github.com/ISISComputingGroup/IBEX/issues/2808)
 1. MAPS CCR (PM600)
+   * See `C:\LabVIEW Modules\Instruments\MAPS\MAPS CCR\MAPS CCR - Front Panel.vi`
 1. PEARL Pressure Transducer
+   * See `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Transducer\PEARL Pressure Transducer.vi`
 1. PEARL Pressure Cell Controller
+   * See `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Cell Controller\PEARL Pressure Cell Controller - Front Panel.vi`
 1. POLARIS Sample Changer
    * See [#2173](https://github.com/ISISComputingGroup/IBEX/issues/2173)
+   * See also `C:\LabVIEW Modules\Instruments\POLARIS\POLARIS Sample Changer\POLARIS SC - Front Panel.vi`
 1. WISH Jaws
 1. WISH Lakeshore 370
 1. WISH Oscillating Radial Collimator (Galil)
