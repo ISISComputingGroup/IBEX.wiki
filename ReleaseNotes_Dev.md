@@ -30,7 +30,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5662](https://github.com/ISISComputingGroup/IBEX/issues/5662) | Minor | Added ability to set field on a KEPCO and it to use a look up table for the current to set. Required for the HTS |
 | [#5852](https://github.com/ISISComputingGroup/IBEX/issues/5852) | Minor | Journal parser sends to MS Teams as well as slack |
 | [#5836](https://github.com/ISISComputingGroup/IBEX/issues/5836) | Minor | Commission SANS2D guides/apertures into IBEX |
-| [#5627](https://github.com/ISISComputingGroup/IBEX/issues/5627) | Minor | Restrict instrument list per scientific group |
+| [#5627](https://github.com/ISISComputingGroup/IBEX/issues/5627) | Minor | Restrict instrument list per scientific group | [How to make instrument available from the GUI](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Making-an-Instrument-Available-from-the-GUI#restricting-the-gui-to-switching-to-a-reduced-set-of-instruments)
 Change Types: 
 
 * Major - Backward compatible breaking change
