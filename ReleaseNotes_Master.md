@@ -22,6 +22,7 @@ Changes merged into master but not in an official release yet.
 | MARI | [#5741](https://github.com/ISISComputingGroup/IBEX/issues/5741) | Patch | Fix sample changer positions, 2 and 4 swapped. Custom homing routine script created. Ticket [#5729](https://github.com/ISISComputingGroup/IBEX/issues/5729) will make a permanent fix. |
 | SANS2D | [#5968](https://github.com/ISISComputingGroup/IBEX/issues/5698) | Minor | Migrate instrument scripts |
 | SANS2D | [#5735](https://github.com/ISISComputingGroup/IBEX/issues/5735) | Minor | Decelerate faster for collision avoidance |
+| NIMROD | [#5494](https://github.com/ISISComputingGroup/IBEX/issues/5494) | Minor | Add ability to limit temperature of TiZr cell based on pressure |
 
 # Devices
 
