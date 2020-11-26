@@ -28,9 +28,9 @@ Changes merged into master but not in an official release yet.
 
 ### Newly supported devices
 
-| Ticket | Device 
-| ------ | ------ 
-| [#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546) | Minor | Added support for the little blue cryostat | Macros on POLREF will need to be updated `FULL_` has become `SPC_`. |
+| Ticket | Device | Notes|
+| ------ | ------ | -----|
+| [#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546) | Little blue cryostat | Macros on POLREF will need to be updated `FULL_` has become `SPC_`. |
 
 ### Modified devices
 
