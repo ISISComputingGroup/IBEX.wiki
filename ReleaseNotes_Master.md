@@ -46,6 +46,7 @@ Changes merged into master but not in an official release yet.
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | KEPCO | Ability to set device into remote mode through reset and reapplying setpoints. Whether this happens depends on configuration can be don't, if firmware <2 and always; default is don't, request us to do this if wanted. Also a button on the OPI. |
 | [#5661](https://github.com/ISISComputingGroup/IBEX/issues/5661) | Minor | KEPCO | Added ramping capability in KEPCO IOC |
 | [#5259](https://github.com/ISISComputingGroup/IBEX/issues/5259) | Minor | CRYOSMS | Ramps field using steps from the config file |
+| [#5662](https://github.com/ISISComputingGroup/IBEX/issues/5662) | Minor | KEPCO | Add ability to use calibration files with KEPCO for magnetic fields |
 
 ### Reflectometry server
 
