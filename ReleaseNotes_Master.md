@@ -10,6 +10,7 @@ Changes merged into master but not in an official release yet.
 | [#5410](https://github.com/ISISComputingGroup/IBEX/issues/5410) | Minor | Allow users to define arbitrary python functions against user PVs and hence run a script from an OPI or the banner. |
 | [#4573](https://github.com/ISISComputingGroup/IBEX/issues/4573) | Major | Added the ability to set motion set points for >2 dimensions and so implemented preset positions for the SANS2D waveguides and apertures. Required major re-write of motion set points in general. | Requires changes to anywhere motionSetPoints are currently used, see [wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Motion-Set-points#upgrading-from-720)
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | On the KEPCO an ability to set device into remote mode through reset and reapplying setpoints. Whether this happens depends on configuration can be don't, if firmware <2 and always; default is don't, request us to do this if wanted. Also a button on the OPI. |
+| [#5296](https://github.com/ISISComputingGroup/IBEX/issues/5296) | Minor | On a Danfysik the polarity is set by using a negative set point not by setting the polarity except for the Riken power supply chains. |
 
 # Instrument Specific Changes
 
