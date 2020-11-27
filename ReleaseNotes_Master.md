@@ -30,7 +30,7 @@ Changes merged into master but not in an official release yet.
 
 | Ticket | Device | Notes|
 | ------ | ------ | -----|
-| [#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546) | Little blue cryostat | Macros on POLREF will need to be updated `FULL_` has become `SPC_`. |
+| [#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546) | Little blue cryostat | Mercury now supports the little blue cryostat in flow mode. The pressure is controlled by temperature and temperature set point. |
 
 ### Modified devices
 
