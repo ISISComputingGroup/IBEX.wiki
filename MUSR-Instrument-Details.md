@@ -114,8 +114,8 @@ MUSR has the following specialist panels:
 1. MUSR Steering
 
 MUSR has the following motion control items:
-1. ~sample changer (2-axis)~ not needed (probably accidentally copied from another instrument)
-1. ~transmission monitor~ not needed (probably accidentally copied from another instrument)
+1. ~sample changer (2-axis)~ not needed (configuration item probably accidentally copied from another instrument)
+1. ~transmission monitor~ not needed (configuration item probably accidentally copied from another instrument)
 
 MUSR also has the following system:
 1. MUON Script Generator (muongui.exe)
