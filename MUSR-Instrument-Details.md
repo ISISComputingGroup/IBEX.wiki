@@ -110,12 +110,12 @@ MUSR has the following specialist panels:
    * See [see Danfysik note](#noteDanfysik).  Check functionality against existing MUSR VI.
 1. MUON Magnets - MUON Rotation Control
 1. MUON Magnets - [Zero Field Controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
-1. MUON TRMC2
+1. ~MUON TRMC2~ (TRMC2 is obsolete, no longer used)
 1. MUSR Steering
 
 MUSR has the following motion control items:
-1. sample changer (2-axis)
-1. transmission monitor
+1. ~sample changer (2-axis)~ not needed (probably accidentally copied from another instrument)
+1. ~transmission monitor~ not needed (probably accidentally copied from another instrument)
 
 MUSR also has the following system:
 1. MUON Script Generator (muongui.exe)
