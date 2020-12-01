@@ -43,13 +43,21 @@ dd/03/2021 | HH:MM PM | Location | Aaron |
 
 1. *1 Month before*
    * Create a room booking for the given time
-   * Send a calendar invitation to all instrument scientists (see below for draft message)
+   * Send a calendar invitation to all instrument scientists (see below for draft message), make sure you use the header: `Experiment Controls Drop-In Session`
 1. *2 weeks before*
    * Send a reminder email
 1. *On the day*
    * Send a reminder email
 
 ### Draft email/meeting invitation
+
+**Header: `Experiment Controls Drop-In Session`**
+
+Body:
+
+***
+
+
 > 
 Hello all,
 
