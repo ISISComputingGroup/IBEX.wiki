@@ -10,19 +10,19 @@ The equipment listed below is used on SXD. Please add new information (e.g. new 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-N/A | N/A | N/A | N/A |  | [see Chopper note](#noteChopper)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+N/A | N/A | N/A | N/A |  | [see Chopper note](#note-chopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-[LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#noteLinMot) |
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#noteKeithley)
-Kammrath and Weiss | DDS 32 | Tensile Rig | RS-232 | | [see Kammrath and Weiss note](#noteKammrathWeiss)
-Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-ISIS | ??? | Helium Gauge |  |  |[see Helium Gauge note](#noteHeliumGauge)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
+[LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#note-linmot) |
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
+Kammrath and Weiss | DDS 32 | Tensile Rig | RS-232 | | [see Kammrath and Weiss note](##note-kammrath-and-weiss)
+Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
+ISIS | ??? | Helium Gauge |  |  |[see Helium Gauge note](#note-helium-gauge)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
