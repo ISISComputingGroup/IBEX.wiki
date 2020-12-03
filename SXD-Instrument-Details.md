@@ -10,7 +10,7 @@ The equipment listed below is used on SXD. Please add new information (e.g. new 
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | DAE 2 / 3 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 N/A | N/A | N/A | N/A |  | [see Chopper note](#note-chopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
@@ -26,7 +26,7 @@ Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-
 ISIS | ??? | Helium Gauge |  |  |[see Helium Gauge note](#note-helium-gauge)
 
 ##### Note: DAE #####
-See multi-detector and single-detector below.
+Now using DAE-3.  See multi-detector and single-detector below.
 
 ##### Note: Chopper #####
 SXD does not use a chopper.
