@@ -31,15 +31,15 @@ See multi-detector and single-detector below.
 ##### Note: Chopper #####
 SXD does not use a chopper.
 
-##### Note: Mirror #####
-The mirror on SXD is located upstream from the jaws. Its purpose is to direct laser light from an external laser to the sample position. The reason for the mirror is that we cannot have the laser in the vacuum of the flight path, but we can have a mirror. Most of the time it is parked on the side away from the direct beam.  The mirror is positioned using LinMot motors.
-
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
 ##### Note: LinMot #####
 SXD uses LinMot P0x-23 motors to move its jaws, controlled by LinMot drives.  SXD also uses LinMot motors to move the Mirror.<br>
 [LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
+
+##### Note: Mirror #####
+The mirror on SXD is located upstream from the jaws. Its purpose is to direct laser light from an external laser to the sample position. The reason for the mirror is that we cannot have the laser in the vacuum of the flight path, but we can have a mirror. Most of the time it is parked on the side away from the direct beam.  The mirror is positioned using LinMot motors.
 
 ##### Note: Jaws #####
 Provide information about SXD jaws.
