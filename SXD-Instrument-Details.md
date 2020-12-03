@@ -11,6 +11,7 @@ The equipment listed below is used on SXD. Please add new information (e.g. new 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
+N/A | N/A | N/A | N/A |  | [see Chopper note](#noteChopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
 [LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#noteLinMot) |
@@ -23,32 +24,28 @@ Kammrath and Weiss | DDS 32 | Tensile Rig | RS-232 | | [see Kammrath and Weiss n
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
 ISIS | ??? | Helium Gauge |  |  |[see Helium Gauge note](#noteHeliumGauge)
 
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteMcLennan"></a>
+##### Note: Chopper #####
+SXD does not use a chopper.
+
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
-<a name="noteLinMot"></a>
 ##### Note: LinMot #####
 SXD uses LinMot P0x-23 motors to move its jaws, controlled by LinMot drives.<br>
 [LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about SXD jaws.
 
-<a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
-<a name="noteEurotherm"></a>
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SXD/SXD_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="noteKeithley"></a>
 ##### Note: Keithley #####
 1. [Keithley 2400 Series Source Meter](https://uk.tek.com/keithley-source-measure-units/keithley-smu-2400-series-sourcemeter).<br>
 See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826), [#2695](https://github.com/ISISComputingGroup/IBEX/issues/2695), [#2801](https://github.com/ISISComputingGroup/IBEX/issues/2801) and [#3176](https://github.com/ISISComputingGroup/IBEX/issues/3176).
@@ -58,7 +55,6 @@ See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826)
 1. [Kammrath and Weiss](https://www.kammrath-weiss.com/en/products/materials/tensile-compression.html).<br>
    * See also ticket [#2681](https://github.com/ISISComputingGroup/IBEX/issues/2681)
 
-<a name="noteNeocera"></a>
 ##### Note: Neocera #####
 Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 
