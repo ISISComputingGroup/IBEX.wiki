@@ -82,7 +82,7 @@ SXD has the following specialist panels/systems:
    * See `C:\LabVIEW Modules\Instruments\SXD\SXD Centre Stick`
 1. SXD Compact Focussing Device (PM600)
    * See `C:\LabVIEW Modules\Instruments\SXD\SXD Compact Focusing Device`
-   * Note from the instrument scientist: The compact focussing device refers to a motorised mount that is permanently installed on SXD.  This focussing device is a compact supermirror guide, called a trumpet, with a length of 390mm and a rectangular cross section going from 15*15mm at the entrance down to 5*5mm at the exit. It was only used for testing and never since. The mount has x, y translation and horizontal and vertical angular adjustment. There was also translation along the beam but this was removed since it caused the entire setup to droop.
+   * Note from the instrument scientist: The compact focussing device (CFD) refers to a motorised mount that is permanently installed on SXD.  The CFD is a compact supermirror guide, called a trumpet, with a length of 390mm and a rectangular cross section going from 15*15mm at the entrance down to 5*5mm at the exit. It was only used for testing and never since. The mount has x, y translation and horizontal and vertical angular adjustment. There was also translation along the beam but this was removed since it caused the entire setup to droop.
 1. SXD Furnace (PM600)
    * This implies that a Furnace is in use - check that it can be controlled via a Eurotherm.
    * See `C:\LabVIEW Modules\Instruments\SXD\SXD Furnace`
@@ -91,10 +91,12 @@ SXD has the following specialist panels/systems:
    * These two items imply that CCRs are in use - check that they can be controlled via a Eurotherm.
    * See `C:\LabVIEW Modules\Instruments\SXD\SXD CCR` and `C:\LabVIEW Modules\Instruments\SXD\SXD PE CCR`
 1. Parma Sample Changer (PM600)
-    * Is the the SXD Foil Changer?  See `C:\LabVIEW Modules\Instruments\SXD\SXD Foil Changer`
     * What about `C:\LabVIEW Modules\Parma Sample Changer` and `C:\LabVIEW Modules\Parma Sample Changer (Axis 2)`?
 1. SXD Keithley Source (Keithley 2410)
    * See `C:\LabVIEW Modules\Instruments\SXD\SXD Keithley Source`
+1. SXD Foil Changer
+   * See `C:\LabVIEW Modules\Instruments\SXD\SXD Foil Changer`
+   * The instrument scientists don't know what this is.  Assumed obsolete.  
 
 SXD has the following devices under motion control:
 1. goniometer
