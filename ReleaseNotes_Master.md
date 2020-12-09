@@ -49,6 +49,7 @@ Changes merged into master but not in an official release yet.
 | [#5661](https://github.com/ISISComputingGroup/IBEX/issues/5661) | Minor | KEPCO | Added ramping capability in KEPCO IOC |
 | [#5259](https://github.com/ISISComputingGroup/IBEX/issues/5259) | Minor | CRYOSMS | Ramps field using steps from the config file |
 | [#5662](https://github.com/ISISComputingGroup/IBEX/issues/5662) | Minor | KEPCO | Add ability to use calibration files with KEPCO for magnetic fields |
+| [#5662](https://github.com/ISISComputingGroup/IBEX/issues/5662) | Minor | KEPCO | Added ability to set field on a KEPCO and it to use a look up table for the current to set. Required for the HTS |
 
 ### Reflectometry server
 
