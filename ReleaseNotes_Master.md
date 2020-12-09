@@ -32,6 +32,7 @@ Changes merged into master but not in an official release yet.
 | Ticket | Device | Notes|
 | ------ | ------ | -----|
 | [#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546) | Little blue cryostat | Mercury now supports the little blue cryostat in flow mode. The pressure is controlled by temperature and temperature set point. |
+| [#5688](https://github.com/ISISComputingGroup/IBEX/issues/5688) | Newport XPS | Motor controller for use on Larmor |
 
 ### Modified devices
 
