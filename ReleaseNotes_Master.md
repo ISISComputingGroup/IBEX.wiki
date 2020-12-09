@@ -107,6 +107,7 @@ Changes merged into master but not in an official release yet.
 | [#5522](https://github.com/ISISComputingGroup/IBEX/issues/5522) | Minor | check opi_info.xml as part of build |
 | [#3209](https://github.com/ISISComputingGroup/IBEX/issues/3209) | Minor | Stop rcptt_ test synoptics from being committed to git |
 | [#5412](https://github.com/ISISComputingGroup/IBEX/issues/5412) | Minor | Added tests to confirm that Danfysik retains settings after IOC restart |
+| [#5591](https://github.com/ISISComputingGroup/IBEX/issues/5591) | Minor | Update python scripting path so it only using python3 |
 
 Change Types: 
 
