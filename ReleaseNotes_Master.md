@@ -49,6 +49,7 @@ Changes merged into master but not in an official release yet.
 | [#5661](https://github.com/ISISComputingGroup/IBEX/issues/5661) | Minor | KEPCO | Added ramping capability in KEPCO IOC |
 | [#5259](https://github.com/ISISComputingGroup/IBEX/issues/5259) | Minor | CRYOSMS | Ramps field using steps from the config file |
 | [#5662](https://github.com/ISISComputingGroup/IBEX/issues/5662) | Minor | KEPCO | Add ability to use calibration files with KEPCO for magnetic fields |
+| [#5839](https://github.com/ISISComputingGroup/IBEX/issues/5839) | Minor | ILM200 | Correct alarms on RATE:ASSERT, LEVEL and VERSION |
 
 
 ### Reflectometry server
