@@ -21,7 +21,6 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5744](https://github.com/ISISComputingGroup/IBEX/issues/5744) | Minor | When calculating current position the motors are moving flag is set to true. This means that `waitfor_move` waiting until the value returned is correct and so will now work in scans no matter how long the calculation takes.  |
 | [#3185](https://github.com/ISISComputingGroup/IBEX/issues/3185) | Minor | Add ability to reset and resend setpoints to kepco on start of IOC |
 | [#4915](https://github.com/ISISComputingGroup/IBEX/issues/4915) | Minor | New CAENv895 IOC |
-| [#5661](https://github.com/ISISComputingGroup/IBEX/issues/5661) | Minor | Added ability to ramp the current in a KEPCO  | Note that when deploying for the HTS magnet you should set the MAX_CURRENT macro to 217A 
 | [#5846](https://github.com/ISISComputingGroup/IBEX/issues/5846) | Patch | Fix MetcutyiTC build on linux |
 | [#5852](https://github.com/ISISComputingGroup/IBEX/issues/5852) | Minor | Journal parser sends to MS Teams as well as slack |
 | [#5836](https://github.com/ISISComputingGroup/IBEX/issues/5836) | Minor | Commission SANS2D guides/apertures into IBEX |
