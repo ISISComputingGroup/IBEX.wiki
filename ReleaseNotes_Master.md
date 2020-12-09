@@ -80,6 +80,7 @@ Changes merged into master but not in an official release yet.
 | [#5625](https://github.com/ISISComputingGroup/IBEX/issues/5625) | Minor | Motor disconnected Scraper Aperture fixed, Pillar OPI in Vacuum Tank unit changed from mm to degree, Vacuum status on Scraper Aperture removed, All the apertures and guides fits into the OPI without scrolling, minor typos fixed SANS2D Opi
 | [#4479](https://github.com/ISISComputingGroup/IBEX/issues/4479) | Minor | Improved the Journal Viewer page control by replacing the spinner with more intuitive navigation elements|
 | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) | Minor | Made gateway more intelligently filter incoming PV requests |
+| [#5062](https://github.com/ISISComputingGroup/IBEX/issues/5062) | Minor | Hide load config warning message when no protected config |
 
 # genie_python
 
