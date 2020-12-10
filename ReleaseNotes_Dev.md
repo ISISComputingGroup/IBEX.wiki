@@ -27,6 +27,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5627](https://github.com/ISISComputingGroup/IBEX/issues/5627) | Minor | Restrict instrument list per scientific group | [How to make instrument available from the GUI](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Making-an-Instrument-Available-from-the-GUI#restricting-the-gui-to-switching-to-a-reduced-set-of-instruments) |
 | [#5781](https://github.com/ISISComputingGroup/IBEX/issues/5781) | Minor | Add option to reapply mode inits on move all in refl server |
 | [#4987](https://github.com/ISISComputingGroup/IBEX/issues/4987) | Minor | Add component/setup for HRPD in situ dsc experiment |
+| [#5544](https://github.com/ISISComputingGroup/IBEX/issues/5544) | Minor | Add new CAEN IOC that can monitor additional parameters |
 
 Change Types: 
 
