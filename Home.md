@@ -43,10 +43,10 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | |
-A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | Reflectometry Perspective unhidden in client |
+A | [ALF](ALF-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
+A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) |[#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924)  Reflectometry Perspective unhidden in client |
 . | [DETMON](DETMON-Instrument-Details)             | [7.2.1](Release-Notes-v7.2.1) | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
-A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | |
+A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
 A | [EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) remove `zfmagfld` spurious alarm](https://github.com/ISISComputingGroup/EPICS-zfmagfld/pull/4) [#5756 fix eurotherm comms](https://github.com/ISISComputingGroup/IBEX/issues/5756) [kepco send remote mode](https://github.com/ISISComputingGroup/IBEX/issues/5851) [#5838 set asyn trace masks on danfysik for debugging](https://github.com/ISISComputingGroup/IBEX/issues/5838#issuecomment-732243113) |
 A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) | |
 A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.1.0](Release-Notes-v7.1.0) | |
@@ -85,7 +85,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0
 1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ |
 1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
-. | [SURF](SURF-Instrument-Details)            | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20 |
+. | [SURF](SURF-Instrument-Details)            | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20 [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
 . | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
 **Part Running (Just small parts)** |||
 . | IMAT-UCB | [6.0.0](Release-Notes-v6.0.0) running pixelman |  |  
