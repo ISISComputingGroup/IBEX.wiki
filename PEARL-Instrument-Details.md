@@ -17,6 +17,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 ??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 [Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#note-pfeiffer)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+LakeShore | 336| Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
 Oxford Instruments | ITC503 | Cryogenic System |   |  | [see Oxford Instruments note](#note-oxford-instruments)
 Sorensen | High-PT | PSU |  |  | [see Sorensen note](#note-sorensen)
 Pace | 5000 | Pressure Controller | RS-232 |  | [see Pace note](#note-pace)
@@ -50,12 +51,19 @@ PEARL has two ISIS Mk3 choppers.
 ##### Note: Eurotherm #####
 Three Eurotherms in use on PEARL.  Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
 
+##### Note: LakeShore #####
+1. [Model 336](http://www.lakeshore.com/products/cryogenic-temperature-controllers/model-336/Pages/Overview.aspx):
+
+There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
+Documentation on the Lakeshore 336 IOC setup can be found [here](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Lakeshore336).
+
 ##### Note: Sorensen #####
 Sorensen appear to have been taken over by [AMETEK](http://www.programmablepower.com/brands/sorensen.htm).<br>
 1. VI for Sorensen PSU is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT PSU Controller`
 
 ##### Note: Oxford Instruments #####
 1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
+1. No longer used on PEARL.
 
 ##### Note: Pace #####
 PACE appear to have been taken over by [Baker Hughes Digital Solutions](https://www.bakerhughesds.com/) - specifically, Baker Hughes [Druck](https://www.bakerhughesds.com/measurement-sensing/druck-pressure-measurement) subsidiary.  <br>
@@ -66,6 +74,7 @@ PACE appear to have been taken over by [Baker Hughes Digital Solutions](https://
 ##### Note: PEARL Pressure Transducer #####
 Document information about PEARL Pressure Transducer (MMP 200 or 210) device in use on PEARL here.
 1. VI for PEARL Pressure Transducer is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Transducer`
+1. MMP 200 device may no longer used on PEARL.
 
 ##### Note: Pressure Cell Controller #####
 1. VI for PEARL Pressure Cell Controller is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Cell Controller`
@@ -84,7 +93,10 @@ Document information about PEARL Pressure Transducer (MMP 200 or 210) device in 
 PEARL has the following specialist panels:
 1. PEARL Alignment
    * see `C:\LabVIEW Modules\Instruments\PEARL\PEARL Alignment`
-1. PEARL Beam Dimensions
+1. PEARL Jaws & Beam Dimensions
+   * PEARL Beam dimensions.vi
+   * PEARL Jaws1 Driver.vi
+   * PEARL Jaws2 Driver.vi
 
 Compare with similar systems on GEM and POLARIS.
 
@@ -93,6 +105,7 @@ PEARL has the following devices under motion control:
    * see `C:\LabVIEW Modules\Instruments\PEARL\PEARL Jaws\Screens`
 1. Rotation stage
 1. XYZ stage
+1. Diamond Anvil Cell: uses XYZ stage, rotation stage.  All driven by Galil.
 
 Compare with similar systems on GEM and POLARIS.
 
