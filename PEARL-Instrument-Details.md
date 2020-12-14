@@ -19,7 +19,7 @@ GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Control
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
 Oxford Instruments | ITC503 | Cryogenic System |   |  | [see Oxford Instruments note](#note-oxford-instruments)
 Sorensen | High-PT | PSU |  |  | [see Sorensen note](#note-sorensen)
-Pace | 5000 | Pressure Controller | RS-232 | #1827 | [see Pace note](#note-pace)
+Pace | 5000 | Pressure Controller | RS-232 |  | [see Pace note](#note-pace)
 ISIS | PEARL | Pressure Cell Controller |  |  | [see Pressure Cell Controller note](#note-pressure-cell-controller)
 ISIS | PEARL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#note-pearl-pressure-transducer)
 ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#note-pearl-temperature-controller)
