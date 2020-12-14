@@ -10,85 +10,70 @@ The equipment listed below is used on PEARL. Please add new information (e.g. ne
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#noteMk3Chopper) |
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#noteGalil) | 
-[LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#noteLinMot) |
-??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#notePfeiffer)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-Oxford Instruments | ITC503 | Cryogenic System |   |  | [see Oxford Instruments note](#noteOxfordInstruments)
-Sorensen | High-PT | PSU |  |  | [see Sorensen note](#noteSorensen)
-Pace | 5000 | Pressure Controller | RS-232 | #1827 | [see Pace note](#notePace)
-ISIS | PEARL | Pressure Cell Controller |  |  | [see Pressure Cell Controller note](#notePCController)
-ISIS | PEARL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#notePressTrans)
-ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#notePTController)
-ISIS | ??? | Cold Valve| | | [see Cold Valve note](#noteColdValve)
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
+ISIS | Mk3 Chopper | Chopper | Ethernet/.NET | #169 | [see Mk3 Chopper note](#note-mk3-chopper) |
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | [see Galil note](#note-galil) | 
+[LINMOT](http://www.linmot.com/) | [P0x-23](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf) | Linear Motors and Motion Controller | RS-232 | [#2098](https://github.com/ISISComputingGroup/IBEX/issues/2098) | [see LinMot note](#note-linmot) |
+??? | ??? | 1 x 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+[Pfeiffer](http://www.pfeiffer-vacuum.com/products/measurement/container.action) | TPG300 | ISIS Vacuum System | RS232 | #216 |[see Pfeiffer note](#note-pfeiffer)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+Oxford Instruments | ITC503 | Cryogenic System |   |  | [see Oxford Instruments note](#note-oxford-instruments)
+Sorensen | High-PT | PSU |  |  | [see Sorensen note](#note-sorensen)
+Pace | 5000 | Pressure Controller | RS-232 | #1827 | [see Pace note](#note-pace)
+ISIS | PEARL | Pressure Cell Controller |  |  | [see Pressure Cell Controller note](#note-pressure-cell-controller)
+ISIS | PEARL | MMP 200 or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#note-pearl-pressure-transducer)
+ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#note-pearl-temperature-controller)
+ISIS | ??? | Cold Valve| | | [see Cold Valve note](#note-cold-valve)
 
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 Main Detector banks + one working fixed monitor upstream of sample position.
 
-<a name="noteGalil"></a>
 ##### Note: Galil #####
 PEARL uses Galil controllers.
 
-<a name="noteLinMot"></a>
 ##### Note: LinMot #####
 PEARL uses LinMot P0x-23 motors, controlled by LinMot drives.<br>
 [LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 1. Jaws are driven by LinMot P0x-23 motors. 
 1. PEARL has custom screens for controlling the jaws
    * See `C:\LabVIEW Modules\Instruments\PEARL\PEARL Jaws\Screens`
 
-<a name="noteMk3Chopper"></a>
 ##### Note: ISIS Mk3 Choppers #####
 PEARL has two ISIS Mk3 choppers.
 
-<a name="notePfeiffer"></a>
 ##### Note: Pfeiffer #####
-
 1. [Model TPG 26x](https://www.pfeiffer-vacuum.com/en/products/measurement/activeline/controllers/?detailPdoId=5724), used on the furnace vacuum system 
 2. [Model TPG 300](https://www.pfeiffer-vacuum.com/en/products/measurement/modulline/controllers/?detailPdoId=3407), used on the tank/guide vacuum system 
 
-<a name="notePace"></a>
+##### Note: Eurotherm #####
+Three Eurotherms in use on PEARL.  Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
+
+##### Note: Sorensen #####
+Sorensen appear to have been taken over by [AMETEK](http://www.programmablepower.com/brands/sorensen.htm).<br>
+1. VI for Sorensen PSU is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT PSU Controller`
+
+##### Note: Oxford Instruments #####
+1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
+
 ##### Note: Pace #####
 PACE appear to have been taken over by [Baker Hughes Digital Solutions](https://www.bakerhughesds.com/) - specifically, Baker Hughes [Druck](https://www.bakerhughesds.com/measurement-sensing/druck-pressure-measurement) subsidiary.  <br>
 1. [Pace 5000 Pneumatic Modular Pressure Controller](https://www.bakerhughesds.com/measurement-sensing/pressure-measurement-and-calibration/test-and-calibration/pressure-controllers-pace)
 1. Documentation: `\\isis\shares\ISIS_Experiment_Controls\PACE5000 Pressure Controller`
 1. VI for Pace 5000 is located here: `C:\LabVIEW Modules\Drivers\PACE 5000`
 
-<a name="noteEurotherm"></a>
-##### Note: Eurotherm #####
-Three Eurotherms in use on PEARL.  Used to control temperature of all top-loading CCR/ He-cryostats and furnaces.
-
-<a name="noteSorensen"></a>
-##### Note: Sorensen #####
-Sorensen appear to have been taken over by [AMETEK](http://www.programmablepower.com/brands/sorensen.htm).<br>
-1. VI for Sorensen PSU is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL High-PT PSU Controller`
-
-<a name="noteOxfordInstruments"></a>
-##### Note: Oxford Instruments #####
-1. Support for OI ITC503 created as part of [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
-
-<a name="notePressTrans"></a>
 ##### Note: PEARL Pressure Transducer #####
 Document information about PEARL Pressure Transducer (MMP 200 or 210) device in use on PEARL here.
 1. VI for PEARL Pressure Transducer is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Transducer`
 
-<a name="notePCController"></a>
 ##### Note: Pressure Cell Controller #####
 1. VI for PEARL Pressure Cell Controller is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Cell Controller`
 
-<a name="notePTController"></a>
 ##### Note: PEARL Temperature Controller #####
 1. Based on a [NI cDAQ 9181](http://www.ni.com/en-gb/support/model.cdaq-9181.html) device.
 1. VI for PEARL Temperature Controller is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Temperature`
 
-<a name="noteColdValve"></a>
 ##### Note: Cold Valve #####
 1. The PEARL ColdValve is a motor driven needle valve that controls the flow of liquid nitrogen through their press.  The motor is driven by a standard Mclennan drive crate.
 1. VI for the ISIS Cold Valve is located here: `C:\LabVIEW Modules\Drivers\ISIS Cold Valve`
