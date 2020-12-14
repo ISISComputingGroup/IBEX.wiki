@@ -28,6 +28,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5781](https://github.com/ISISComputingGroup/IBEX/issues/5781) | Minor | Add option to reapply mode inits on move all in refl server |
 | [#4987](https://github.com/ISISComputingGroup/IBEX/issues/4987) | Minor | Add component/setup for HRPD in situ dsc experiment |
 | [#5544](https://github.com/ISISComputingGroup/IBEX/issues/5544) | Minor | Add new CAEN IOC that can monitor additional parameters |
+| [#5847](https://github.com/ISISComputingGroup/IBEX/issues/5847) | Minor | MCR News on Microsoft Teams |
 
 Change Types: 
 
