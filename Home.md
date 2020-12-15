@@ -70,7 +70,7 @@ A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1
 . | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20<br/>[#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546)  |
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
 A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | SELAB | [7.1.0](Release-Notes-v7.1.0) | |
+A | SELAB | [7.1.0](Release-Notes-v7.1.0) [#5986](https://github.com/ISISComputingGroup/ibex_gui/tree/Ticket5986_rot_sample_changer_hotfix) | |
 A | SOFTMAT | [7.1.0](Release-Notes-v7.1.0) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
