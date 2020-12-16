@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 16/12/2020
-- Time: 13:30
+- Date: TBC
+- Time: TBC
 - Place: Zoom VC
-- Host: Kathryn
+- Host: Chris (M-S)
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
