@@ -10,48 +10,42 @@ The equipment listed below is used on WISH. Please add new information (e.g. new
 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
-ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#noteDAE)
-ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#noteDiskChopper) |
+ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dAE)
+ISIS | MK3 | Disk Chopper | Ethernet | EPICS | [see Disk Chopper note](#note-disk-chopper) |
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#noteMcLennan)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#noteJaws)
-ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#noteVacuum)
-Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#noteVacuum)
-Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#noteEurotherm)
-LakeShore | 340 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#noteLakeshore )
-LakeShore | 350 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
-LakeShore | 370 | Resistance Bridge | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#noteLakeshore )
-Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#noteNeocera)
-Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Oxford Instruments | Teslatron |  | RS-232 | | [see Oxford Instruments note](#noteOxfordInstruments)
-Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#noteThurlby)
-[Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#noteStanfordRS)
-Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#noteTektronix)
-Keithley | 6517B | Electrometer | RS-232 | | [see Keithley note](#noteKeithley)
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
+Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
+Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
+LakeShore | 340 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
+LakeShore | 350 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#note-lakeshore )
+LakeShore | 370 | Resistance Bridge | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore)| [see LakeShore note](#note-lakeshore )
+Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
+Oxford Instruments | Triton | Dilution Fridge | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Mercury | Temperature Controller | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments |  | Cryogenic Equipment | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Oxford Instruments | Teslatron |  | RS-232 | | [see Oxford Instruments note](#note-oxford-instruments)
+Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
+[Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#note-stanfordrs)
+Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#note-tektronix)
+Keithley | 6517B | Electrometer | RS-232 | | [see Keithley note](#note-keithley)
 
-<a name="noteDAE"></a>
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-<a name="noteDiskChopper"></a>
-##### Note: MAPS Disk Chopper #####
+##### Note: WISH Disk Chopper #####
 Disk Chopper is an ISIS MK3 chopper.
 
-<a name="noteMcLennan"></a>
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
-<a name="noteLinMot"></a>
 ##### Note: LinMot #####
 [LinMot User Manual](http://www.linmot.com/fileadmin//user_upload/Downloads/software-firmware/servo-drives/linmot-talk-1-3-x/UserManual_1r3_e_recent.pdf)
 
-<a name="noteJaws"></a>
 ##### Note: Jaws #####
 Provide information about WISH jaws.
 
-<a name="noteVacuum"></a>
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
@@ -59,23 +53,18 @@ TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/I
 ##### Note: Eurotherm #####
 [Eurotherms](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/WISH/HIFI_Eurotherms.jpg) are used to control temperature Orange Cryostat, CCR and Furnace devices.
 
-<a name="noteLakeshore"></a>
 ##### Note: LakeShore #####
-
 1. [Model 340](http://www.lakeshore.com/products/Cryogenic-Temperature-Controllers/Model-340/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 336 and 350 models.
 1. [Model 350](http://www.lakeshore.com/products/Cryogenic-Temperature-Monitors/Model-350/Pages/Overview.aspx):
 1. [Model 370](https://www.lakeshore.com/products/AC-Resistance-Bridges/Model-370/Pages/Overview.aspx): this model is now obsolete, having been replaced by the 372 model.
 
 There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) for a variety of Lakeshore temperature controllers.
 
-<a name="noteNeocera"></a>
 ##### Note: Neocera #####
 1. [Neocera LTC-21 Manual](http://www.submm.caltech.edu/~sharc/technical/LTC-21%20manual.pdf)
 1. See also [#1828](https://github.com/ISISComputingGroup/IBEX/issues/1828)
 
-<a name="noteOxfordInstruments"></a>
 ##### Note: Oxford Instruments #####
-
 1. Dilution fridge: [models](https://www.isis.stfc.ac.uk/Pages/Dilution-Refrigerators.aspx) to be determined.
    * Triton LabVIEW Driver : C:\LabVIEW Modules\Drivers\Triton
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
@@ -101,10 +90,9 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
 
 ##### Note: Keithley #####
 1. [Keithley 6500 Series Electrometers](https://uk.tek.com/keithley-low-level-sensitive-and-specialty-instruments/keithley-high-resistance-low-current-electrom).
-   * [Keithley 6517B DataSheet]https://uk.tek.com/datasheet/high-resistance-low-current-electrometers-series-6500-6430/model-6517b-electrometer-high-r)
+   * [Keithley 6517B DataSheet](https://uk.tek.com/datasheet/high-resistance-low-current-electrometers-series-6500-6430/model-6517b-electrometer-high-r)
    * See also [Keithley 6517B Reference Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FKeithley&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence)
 1. There are existing [EPICS drivers](https://epics.anl.gov/modules/manufacturer.php#Keithley) for Keithley devices.
-
 
 ## WISH Notes ##
 WISH has the following specialist panels/systems:
@@ -113,11 +101,14 @@ WISH has the following specialist panels/systems:
 1. GEM Beamline Jaws (PM341)
    * check existing VI on WISH (GEM has been upgraded since original system was written)
    * PM341 is a McLennan model
+   * Instrument scientist is not sure why GEM VIs are installed on WISH (they may not actually be used).
 1. GEM Jaws (Linmot)
    * check existing VI on WISH (GEM has been upgraded since original system was written)
+   * Instrument scientist is not sure why GEM VIs are installed on WISH (they may not actually be used).
 1. GEM ORC
    * check existing VI on WISH (GEM has been upgraded since original system was written)
    * See also [#2409](https://github.com/ISISComputingGroup/IBEX/issues/2409) and [#2808](https://github.com/ISISComputingGroup/IBEX/issues/2808)
+   * WISH does have an ORC.  Need to check if it the same as the GEM ORC.
 1. MAPS CCR (PM600)
    * See `C:\LabVIEW Modules\Instruments\MAPS\MAPS CCR\MAPS CCR - Front Panel.vi`
 1. PEARL Pressure Transducer
