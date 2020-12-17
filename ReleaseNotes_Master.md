@@ -50,6 +50,7 @@ Changes merged into master but not in an official release yet.
 | [#5259](https://github.com/ISISComputingGroup/IBEX/issues/5259) | Minor | CRYOSMS | Ramps field using steps from the config file |
 | [#5662](https://github.com/ISISComputingGroup/IBEX/issues/5662) | Minor | KEPCO | Add ability to use calibration files with KEPCO for magnetic fields |
 | [#5839](https://github.com/ISISComputingGroup/IBEX/issues/5839) | Minor | ILM200 | Correct alarms on RATE:ASSERT, LEVEL and VERSION |
+| [#5840](https://github.com/ISISComputingGroup/IBEX/issues/5840) | Minor | ILM200 | Up reply and other timeouts to reduce zero readings and flickering alarms |
 
 
 ### Reflectometry server
