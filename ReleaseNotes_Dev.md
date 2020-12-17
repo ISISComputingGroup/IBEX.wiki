@@ -30,7 +30,10 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5544](https://github.com/ISISComputingGroup/IBEX/issues/5544) | Minor | Add new CAEN IOC that can monitor additional parameters |
 | [#5847](https://github.com/ISISComputingGroup/IBEX/issues/5847) | Minor | MCR News on Microsoft Teams |
 | [#5896](https://github.com/ISISComputingGroup/IBEX/issues/5896) | Minor | Added long axis support for reflectometry on INTER |
-
+| [#5098](https://github.com/ISISComputingGroup/IBEX/issues/5098) | Minor | Metrolab PT2025 Teslameter IOC & OPI |
+| [#5863](https://github.com/ISISComputingGroup/IBEX/issues/5863) | Patch | change_users() not updates users in GUI |
+| [#5664](https://github.com/ISISComputingGroup/IBEX/issues/5664) | Minor | Create Details Tab for HTS magnet OPI |
+| [#5584](https://github.com/ISISComputingGroup/IBEX/issues/5584) | Major | Dependency Update |
 Change Types: 
 
 * Major - Backward compatible breaking change
