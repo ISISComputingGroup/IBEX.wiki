@@ -102,6 +102,7 @@ Changes merged into master but not in an official release yet.
 | [#5785](https://github.com/ISISComputingGroup/IBEX/issues/5785) | Minor | Allow users to ctrl-c out of scans loop |
 | [#3989](https://github.com/ISISComputingGroup/IBEX/issues/3989) | Minor | Tidy up motion setpoint pvs |
 | [#4689](https://github.com/ISISComputingGroup/IBEX/issues/4689) | Minor | Motion setpoints copy units from underlying motor |
+| [#5995](https://github.com/ISISComputingGroup/IBEX/issues/5995) | Minor | Allow user to open device screens with no blockserver running |
 
 # Internal changes
 
