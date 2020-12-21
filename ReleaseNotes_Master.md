@@ -71,6 +71,7 @@ Changes merged into master but not in an official release yet.
 | ------ | ----  | ------------- |
 | [#4800](https://github.com/ISISComputingGroup/IBEX/issues/4800) | Minor | Added description column to config/component dialog lists |
 | [#5841](https://github.com/ISISComputingGroup/IBEX/issues/5841) | Patch | Matplotlib plots will automatically periodically reload to avoid an issue with the display freezing. |
+| [#4334](https://github.com/ISISComputingGroup/IBEX/issues/4334) | Minor | Removal of config description length limiter |
 
 ### Script Generator
 | Ticket | Type  | Change |
