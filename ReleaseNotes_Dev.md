@@ -35,6 +35,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5664](https://github.com/ISISComputingGroup/IBEX/issues/5664) | Minor | Create Details Tab for HTS magnet OPI |
 | [#5584](https://github.com/ISISComputingGroup/IBEX/issues/5584) | Major | Dependency Update |
 | [#4334](https://github.com/ISISComputingGroup/IBEX/issues/4334) | Minor | Removed limit on the length of configuration/component descriptions. |
+| [#4019](https://github.com/ISISComputingGroup/IBEX/issues/4019) | Minor | GUI: Block units now update correctly |
 
 Change Types: 
 
