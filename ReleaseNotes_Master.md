@@ -76,7 +76,8 @@ Changes merged into master but not in an official release yet.
 ### Script Generator
 | Ticket | Type  | Change |
 | ------ | ---- | ----------- |
-|[#5968](https://github.com/ISISComputingGroup/IBEX/issues/5968)| Minor  | Inherit from previous line |
+|[#5968](https://github.com/ISISComputingGroup/IBEX/issues/5968)| Minor  | New lines can now inherit default values from the previous line |
+|[#5998](https://github.com/ISISComputingGroup/IBEX/issues/5998)| Minor  | Lines now have line numbers |
 
 ### Other
 
