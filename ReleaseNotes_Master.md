@@ -122,6 +122,7 @@ Changes merged into master but not in an official release yet.
 | [#5906](https://github.com/ISISComputingGroup/IBEX/issues/5906) | Minor | Use tempfile instead of specific filename when running an admin command |
 | [#4886](https://github.com/ISISComputingGroup/IBEX/issues/4886) | Minor | Journal parser used for migration from SECI now uses python3 |
 | [#5978](https://github.com/ISISComputingGroup/IBEX/issues/5978) | Minor | Use importlib instead of imp |
+| [#4880](https://github.com/ISISComputingGroup/IBEX/issues/4880) | Minor | Convert ArchiverAccess to python 3 |
 
 Change Types: 
 
