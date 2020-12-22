@@ -75,6 +75,7 @@ Changes merged into master but not in an official release yet.
 
 ### Script Generator
 | Ticket | Type  | Change |
+| ------ | ---- | ----------- |
 |[#5968](https://github.com/ISISComputingGroup/IBEX/issues/5968)| Minor  | Inherit from previous line |
 
 ### Other
