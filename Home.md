@@ -43,52 +43,52 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Currently Running  | Notes / hotfixes
 ----- | ------------------ | ---------------------------------------------- | -------------
-A | [ALF](ALF-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
-A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) |[#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924)  Reflectometry Perspective unhidden in client |
-. | [DETMON](DETMON-Instrument-Details)             | [7.2.1](Release-Notes-v7.2.1) | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
-A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
-A | [EMU](EMU-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) remove `zfmagfld` spurious alarm](https://github.com/ISISComputingGroup/EPICS-zfmagfld/pull/4) [#5756 fix eurotherm comms](https://github.com/ISISComputingGroup/IBEX/issues/5756) [kepco send remote mode](https://github.com/ISISComputingGroup/IBEX/issues/5851) [#5838 set asyn trace masks on danfysik for debugging](https://github.com/ISISComputingGroup/IBEX/issues/5838#issuecomment-732243113) |
-A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.1.0](Release-Notes-v7.1.0) | |
-A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.1.0](Release-Notes-v7.1.0) | |
-A | [GEM](GEM-Instrument-Details)                   | [7.1.0](Release-Notes-v7.0.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
-A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
-A | [IMAT](IMAT-Instrument-Details)                 | [7.2.0](Release-Notes-v7.2.0) | |
-A | [INES](Ines-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
-. | [INTER](INTER-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) | <br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462) |
-A | [IRIS](IRIS-Instrument-Details)                 | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) | 
-A | IRIS_SETUP | [7.1.0](Release-Notes-v7.1.0) | |
-A | [LARMOR](LARMOR-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550)<br/>[#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497)|
-A | [LET](LET-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [LOQ](LOQ-Instrument-Details)                   | [7.1.0](Release-Notes-v7.1.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
-A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [MARI](MARI-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
-A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.1.0](Release-Notes-v7.1.0) | |
-A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) | |
-A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
-. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20<br/>[#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546)  |
-A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
-A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | SELAB | [7.1.0](Release-Notes-v7.1.0) [#5986](https://github.com/ISISComputingGroup/ibex_gui/tree/Ticket5986_rot_sample_changer_hotfix) | |
-A | SOFTMAT | [7.1.0](Release-Notes-v7.1.0) | |
-A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](Release-Notes-v7.1.0) | |
-A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](Release-Notes-v7.1.0)  | |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](Release-Notes-v7.0.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [ALF](ALF-Instrument-Details)                   | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
+A | [CRISP](Crisp-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) |[#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924)  Reflectometry Perspective unhidden in client |
+. | [DETMON](DETMON-Instrument-Details)             | [7.2.1](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.1) | IBEX is installed, need to complete [#4178](https://github.com/ISISComputingGroup/IBEX/issues/4178) <br/> [#4393](https://github.com/ISISComputingGroup/IBEX/issues/4393) <br/> [#4182](https://github.com/ISISComputingGroup/IBEX/issues/4182) |
+A | [EMMA](EMMA-Instrument-Details)                 | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
+A | [EMU](EMU-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) remove `zfmagfld` spurious alarm](https://github.com/ISISComputingGroup/EPICS-zfmagfld/pull/4) [#5756 fix eurotherm comms](https://github.com/ISISComputingGroup/IBEX/issues/5756) [kepco send remote mode](https://github.com/ISISComputingGroup/IBEX/issues/5851) [#5838 set asyn trace masks on danfysik for debugging](https://github.com/ISISComputingGroup/IBEX/issues/5838#issuecomment-732243113) |
+A | [ENGINX](ENGIN-X-Instrument-Details)            | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [ENGINX_SETUP](ENGIN-X-Instrument-Details)      | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [GEM](GEM-Instrument-Details)                   | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.0.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
+A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
+A | [IMAT](IMAT-Instrument-Details)                 | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0) | |
+A | [INES](Ines-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+. | [INTER](INTER-Instrument-Details)             | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0) | <br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462) |
+A | [IRIS](IRIS-Instrument-Details)                 | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) | 
+A | IRIS_SETUP | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [LARMOR](LARMOR-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550)<br/>[#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497)|
+A | [LET](LET-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [LOQ](LOQ-Instrument-Details)                   | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
+A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [MARI](MARI-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
+. | [POLREF](POLREF-Instrument-Details)             | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20<br/>[#5546](https://github.com/ISISComputingGroup/IBEX/issues/5546)  |
+A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0)  | |
+A | [SANDALS](SANDALS-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | SELAB | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) [#5986](https://github.com/ISISComputingGroup/ibex_gui/tree/Ticket5986_rot_sample_changer_hotfix) | |
+A | SOFTMAT | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0)  | |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.0.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 **TEST** |||
-. | DEMO                     | [6.0.0](Release-Notes-v6.0.0) | |
-. | SCIDEMO                  | [7.0.0](Release-Notes-v7.0.0) | |
-. | NDXTEST1                 | [5.4.0](Release-Notes-v5.4.0) | config not pushed to git |
+. | DEMO                     | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0) | |
+. | SCIDEMO                  | [7.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.0.0) | |
+. | NDXTEST1                 | [5.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.4.0) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
-1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ |
-1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
-. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
-. | [SURF](SURF-Instrument-Details)            | [7.2.0](Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20 [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
-. | [SXD](SXD-Instrument-Details) | [5.6.0](Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
+1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ |
+1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
+. | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
+. | [SURF](SURF-Instrument-Details)            | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20 [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
+. | [SXD](SXD-Instrument-Details) | [5.6.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
 **Part Running (Just small parts)** |||
-. | IMAT-UCB | [6.0.0](Release-Notes-v6.0.0) running pixelman |  |  
+. | IMAT-UCB | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0) running pixelman |  |  
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | None |
 . | WISH                        | *not currently running IBEX* | None |
