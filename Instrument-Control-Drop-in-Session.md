@@ -1,7 +1,7 @@
 ## Next Session
 
-- Date: TBC
-- Time: TBC
+- Date: 19/1/21
+- Time: 14:00
 - Place: Zoom VC
 - Host: Chris (M-S)
 
@@ -35,7 +35,7 @@ Date | Time | Location | Host |
 29/10/2020 | 14:00 PM | Zoom VC | Chris (C) |
 27/11/2020 | 14:00 PM | Zoom VC | Bishal |
 16/12/2020 | 13:30 PM | Zoom VC | Kathryn |
-dd/01/2021 | HH:MM PM | Location | Chris (M-S) |
+19/01/2021 | 14:00 PM | Zoom VC | Chris (M-S) |
 dd/02/2021 | HH:MM PM | Location | Dom |
 dd/03/2021 | HH:MM PM | Location | Aaron |
 
