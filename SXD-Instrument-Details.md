@@ -24,6 +24,7 @@ Keithley | 2410 | Source Meter | RS-232 | | [see Keithley note](#note-keithley)
 Kammrath and Weiss | DDS 32 | Tensile Rig | RS-232 | | [see Kammrath and Weiss note](#note-kammrath-and-weiss)
 Neocera | LTC-21 | Temperature Controller | RS-232 | | [see Neocera note](#note-neocera)
 ISIS | ??? | Helium Gauge |  |  |[see Helium Gauge note](#note-helium-gauge)
+B&WTek | i-Raman Plus | Raman Spectrometer| | | [see mini-Raman Spectrometer note](#noteRamanSpect)
 
 ##### Note: DAE #####
 Now using DAE-3.  See multi-detector and single-detector below.
@@ -71,6 +72,10 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu
 <a name="noteHeliumGauge"></a>
 ##### Note: Helium Gauge #####
 1. ISIS Helium Gauge  - check existing VI.
+
+<a name="noteRamanSpect"></a>
+##### Note: mini-Raman Spectrometer #####
+1. [B&W Tek i-Raman Plus](http://bwtek.com/products/i-raman-plus/) A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
 
 ## SXD Notes ##
 SXD has the following specialist panels/systems:
