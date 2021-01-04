@@ -36,6 +36,7 @@ These changes in software but still on a branch. Once they have been reviewed an
 | [#5584](https://github.com/ISISComputingGroup/IBEX/issues/5584) | Major | Dependency Update |
 | [#4334](https://github.com/ISISComputingGroup/IBEX/issues/4334) | Minor | Removed limit on the length of configuration/component descriptions. |
 | [#4019](https://github.com/ISISComputingGroup/IBEX/issues/4019) | Minor | GUI: Block units now update correctly | Probably worth highlighting, been requested a number of times (see ticket) |
+| [#5966](https://github.com/ISISComputingGroup/IBEX/issues/5966) | Minor | Change labels of script generator adding action buttons and add insert action button |
 
 Change Types: 
 
