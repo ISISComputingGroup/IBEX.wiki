@@ -102,7 +102,7 @@ See [magnets at ISIS](http://www.isis.stfc.ac.uk/sample-environment/high-magneti
 
 <a name="noteRamanSpect"></a>
 ##### Note: mini-Raman Spectrometer #####
-1. [B&W Tek i-Raman Plus](http://bwtek.com/products/i-raman-plus/) A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
+1. [B&W Tek i-Raman Plus](http://bwtek.com/products/i-raman-plus/) A Raman Spectrometer is something that HRPD would like to use at a future date (TBD).  See also SXD.
 
 ## HRPD SECI Configs ##
 HRPD has numerous heritage SECI configurations only two of which are now used routinely.
