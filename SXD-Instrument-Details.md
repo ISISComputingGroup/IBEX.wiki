@@ -75,7 +75,7 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu
 
 <a name="noteRamanSpect"></a>
 ##### Note: mini-Raman Spectrometer #####
-1. [B&W Tek i-Raman Plus](http://bwtek.com/products/i-raman-plus/) A Raman Spectrometer is something that HRPD would like to use at a future date (TBD). 
+1. [B&W Tek i-Raman Plus](http://bwtek.com/products/i-raman-plus/) SXD & HRPD wish to share a Raman Spectrometer (and centre-stick). 
 
 ## SXD Notes ##
 SXD has the following specialist panels/systems:
