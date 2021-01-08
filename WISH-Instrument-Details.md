@@ -70,7 +70,9 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
    * Triton Documentation : C:\LabVIEW Modules\Drivers\Triton\Documentation
    * See also [#2915](https://github.com/ISISComputingGroup/IBEX/issues/2915)
 1. Blue Cryostat: [models](https://www.isis.stfc.ac.uk/Pages/Oxford-Variox-Cryostats.aspx) to be determined.
-1. Teslatron.
+1. 7.5T [Cryomagnet](https://www.isis.stfc.ac.uk/Pages/75T-Magnet.aspx) (aka the Teslatron)
+   * See [#2593](https://github.com/ISISComputingGroup/IBEX/issues/2593)
+   * Can also be 9T (see LET) or 14T magnets.
 
 ##### Note: Thurlby #####
 [Thurlby Thandar Instruments](https://www.aimtti.com/)
