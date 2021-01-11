@@ -33,7 +33,7 @@ LakeShore | 332 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.g
 Lakeshore | 372 | Temperature Controller |   |  | [see Lakeshore note](#note-lakeshore )
 LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
 Cryomagnetics | LM500| Liquid Cryogen Level Monitor | RS-232 | | [see Cryomagnetics note](#note-cryomagnetics)
-Leiden Cryogenics| GHS-2T-1T-700 | Refrigerator | | | [see Leiden Cryogenics note](#note-leiden-cryogenics)
+Leiden Cryogenics| GHS-2T-1T-700 | Dilution Fridge| | | [see Leiden Cryogenics note](#note-leiden-cryogenics)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
@@ -102,6 +102,8 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu
 1. ARGUS appears to have a Leiden Dilution Fridge.
    1. Manufacturer: [Leiden Cryogenics](https://leiden-cryogenics.com/)
    1. Manufacturer VI: `C:\LabVIEW Modules\Instruments\ARGUS\ARGUS - LEIDEN Dilution Fridge`
+      * The VI appears to date from 2004.
+      * This model of dilution fridge (the GHS-2T-1T-700) is probably obsolete.  It is no longer listed on the web-site.
 
 
 ## ARGUS SECI Configs ##
