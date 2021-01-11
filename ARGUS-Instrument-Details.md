@@ -33,7 +33,7 @@ LakeShore | 332 | Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.g
 Lakeshore | 372 | Temperature Controller |   |  | [see Lakeshore note](#note-lakeshore )
 LakeShore | 460 | Gaussmeter | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Lakeshore) | [see LakeShore note](#note-lakeshore )
 Cryomagnetics | LM500| Liquid Cryogen Level Monitor | RS-232 | | [see Cryomagnetics note](#note-cryomagnetics)
-
+Leiden Cryogenics| GHS-2T-1T-700 | Refrigerator | | | [see Leiden Cryogenics note](#note-leiden-cryogenics)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
@@ -95,11 +95,13 @@ Low temperature experiments?[Neocera LTC-21 Manual](http://www.submm.caltech.edu
 1. [Model 460](https://www.lakeshore.com/products/Gaussmeters/Model-460-3-Channel-Gaussmeter/Pages/Overview.aspx) gaussmeter.  Model 460 has now been superseded by [Model F71](https://www.lakeshore.com/products/Gaussmeters/F71-F41-teslameters/Pages/Overview.aspx).
 1. There are [EPICS drivers](https://epics-controls.org/resources-and-support/modules/hardware-support/) for a variety of Lakeshore devices.
 
-
-
 ##### Note: Cryomagnetics #####
 1. LM500 model appears to have been superseded by [Model LM-510 Liquid Cryogen Monitor](https://www.cryomagnetics.com/products/model-lm-510-liquid-cryogen-monitor/).  [Spec sheet for the LM500](http://www.cryomagnetics.com/manuals/LM-500c.pdf) is still available. See also spec sheets and manual on [ICPDiscussions](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FCryogenics&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence).
 
+##### Note: Leiden Cryogenics #####
+1. ARGUS appears to have a Leiden Dilution Fridge.
+   1. Manufacturer: [Leiden Cryogenics](https://leiden-cryogenics.com/)
+   1. Manufacturer VI: `C:\LabVIEW Modules\Instruments\ARGUS\ARGUS - LEIDEN Dilution Fridge`
 
 
 ## ARGUS SECI Configs ##
