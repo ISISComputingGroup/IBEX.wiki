@@ -73,7 +73,7 @@ LabVIEW client can be found at : `C:\LabVIEW Modules\Drivers\ICEOxford\ICECube\I
 
 ##### Note: CAEN #####
 1. The [CAEN V895](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=49) is a 16-channel Leading Edge Discriminator.
-1. Documentation (\\\isis\shares\ISIS_Experiment_Controls\CAEN\V895 16-Channel Discriminator
+1. Documentation (\\isis\shares\ISIS_Experiment_Controls\Manuals\CAEN\V895 16-Channel Discriminator
 
 ##### Note: Danfysik #####
 Need to check which model of Danfysik is used on EMU.
