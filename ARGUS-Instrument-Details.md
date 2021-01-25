@@ -129,11 +129,11 @@ ARGUS has the following panels, which make reference to (probably obsolete or no
 1. WISH Oscillating Radial Collimator
 
 ##### Note: Choppers #####
-ARGUS has a Mk3 chopper.<br>
+ARGUS has a Mk3 chopper. (well, actually, it doesn't) <br>
 
 ##### Note: Jaws #####
-Provide information about ARGUS jaws.
+Provide information about ARGUS jaws (nope, it doesn't have jaws either).
 
 ##### Note: McLennan #####
 Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
-
+   * muon instruments don't use motors in their sample environment
