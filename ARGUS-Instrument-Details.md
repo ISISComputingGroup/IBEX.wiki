@@ -11,10 +11,6 @@ The equipment listed below is used on ARGUS. Please add new information (e.g. ne
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
-ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-chopper)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Eurotherm | Temperature Controller | All models at ISIS | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Eurotherm) | [see Eurotherm  note](#note-eurotherm)
@@ -37,16 +33,6 @@ Leiden Cryogenics| GHS-2T-1T-700 | Dilution Fridge| | | [see Leiden Cryogenics n
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
-
-##### Note: Choppers #####
-ARGUS has a Mk3 chopper.<br>
-
-##### Note: Jaws #####
-Provide information about ARGUS jaws.
-
-##### Note: McLennan #####
-Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
-
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
@@ -126,8 +112,28 @@ ARGUS has the following specialist panels:
 1. ARGUS Leiden Dilution Fridge
 1. ARGUS Danfysik
 1. ARGUS [Zero field controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
+
+## Obsolete ARGUS Equipment & SECI Configs ##
+The equipment listed below is referenced in SECI config files on ARGUS. It is highly likely that the config files are no longer relevant (they are old, dating from 2011 or 2012), therefore, the references are to devices that are obsolete or simply not used on ARGUS.
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-chopper)
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+
+ARGUS has the following panels, which make reference to (probably obsolete or no longer used) devices:
 1. PEARL pressure transducer
 1. WISH Jaws
 1. WISH Oscillating Radial Collimator
 
+##### Note: Choppers #####
+ARGUS has a Mk3 chopper.<br>
+
+##### Note: Jaws #####
+Provide information about ARGUS jaws.
+
+##### Note: McLennan #####
+Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
 
