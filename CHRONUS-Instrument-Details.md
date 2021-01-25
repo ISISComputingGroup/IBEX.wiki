@@ -1,6 +1,6 @@
 This page collects information that will be useful for the implementation of the IBEX control system on CHRONUS.
 ## Background & Timeline ##
-CHRONUS is an instrument on the Japanese-owned RIKEN-RAL Muon Facility at ISIS, on TS1. The [CHRONUS](https://www.isis.stfc.ac.uk/Pages/CHRONUS.aspx) web page describes the background to the instrument.
+CHRONUS is an instrument on the RIKEN-RAL Muon Facility at ISIS, on TS1. The [CHRONUS](https://www.isis.stfc.ac.uk/Pages/CHRONUS.aspx) web page describes the background to the instrument.
 
 ## Control System ##
 CHRONUS will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
@@ -11,9 +11,6 @@ The equipment listed below is used on CHRONUS. Please add new information (e.g. 
 Manufacturer | Model | Type | Connection | Driver | Notes |
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
 ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
-GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
-McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
-??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
 ISIS | ??? | ISIS Vacuum System |  |  |[see Vacuum System note](#note-vacuum-system)
 Pfeiffer | TPG300 | Vacuum Gauge | RS-232 | EPICS | [see Vacuum System note](#note-vacuum-system)
 Kepco | BIT 4886 | I/F card | GPIB, RS-232 | | [see Kepco note](#note-kepco)
@@ -76,3 +73,12 @@ CHRONUS has the following specialist panels:
 1. ARGUS [zero field controller](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
 1. CHRONUS Danfysik
 1. MUON [Zero field controller (magnetselected.vi)](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Zero-field-controller)
+
+## Obsolete CHRONUS Equipment & SECI Configs ##
+The equipment listed below is referenced in SECI config files on CHRONUS . It is highly likely that the config files are no longer relevant (they are old, dating from 2011 or 2012), therefore, the references are to devices that are obsolete or simply not used on CHRONUS .
+
+Manufacturer | Model | Type | Connection | Driver | Notes |
+------------ | ------------- | ------------- | ------------- | ------------- | -------------------------------------------
+GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
+McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
+??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
