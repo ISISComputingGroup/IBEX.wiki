@@ -24,12 +24,6 @@ Cryomagnetics | LM500| Liquid Cryogen Level Monitor | RS-232 | | [see Cryomagnet
 ##### Note: DAE #####
 See multi-detector and single-detector below.
 
-##### Note: McLennan #####
-Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
-
-##### Note: Jaws #####
-Provide information about CHRONUS jaws.
-
 ##### Note: Vacuum System #####
 TPG300 support is implemented via [#216](https://github.com/ISISComputingGroup/IBEX/issues/216) and [#2063](https://github.com/ISISComputingGroup/IBEX/issues/2063)
 
@@ -82,3 +76,9 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 McLennan | PM600 | Motion Controller | RS-232 | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#McLennan%20Servo%20Supplies) | [see McLennan note](#note-mclennan)
 ??? |  | 4-blade jaws |  |  | [see Jaws note](#note-jaws)
+
+##### Note: McLennan #####
+Support for McLennan devices is well established (see [#1099](https://github.com/ISISComputingGroup/IBEX/issues/1099) and [#1100](https://github.com/ISISComputingGroup/IBEX/issues/1100) and subsequent tickets.
+
+##### Note: Jaws #####
+Provide information about CHRONUS jaws.
