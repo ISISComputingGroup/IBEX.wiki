@@ -64,6 +64,7 @@ A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](https://github.com/ISI
 A | [MARI](MARI-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [MUONFE](MUON-Front-End-Instrument-Details)     | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
+A |[MUSR](MUSR-Instrument-Details) | [7.3.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.3.0) | https://github.com/ISISComputingGroup/ibex_gui/pull/1247 |
 A | [NIMROD](NIMROD-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | |
 A | [OSIRIS](Osiris-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [POLARIS](POLARIS-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
@@ -82,8 +83,7 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](https://github.com
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](HIFI_CRYOMAG-Instrument-Details) | *not currently running IBEX* but using EPICS for lvDCOM | None |
-1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ |
-1 |[MUSR](MUSR-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0) (mini-inst) running HVCAEN_01 |  |
+1 |[SANS2D](SANS2D-Instrument-Details) | *running mini-inst not currently running IBEX* but using EPICS for the CAEN IOC using release [7.2.1](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.1)  | https://github.com/ISISComputingGroup/EPICS-galil/pull/43/ 
 . | [OFFSPEC](OFFSPEC-Instrument-Details)            | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0) (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01 | [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720) |
 . | [SURF](SURF-Instrument-Details)            | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0) | Reflectometry Perspective unhidden in client<br/>Latest refl module & OPI folder as of 02/11/20 [#5924](https://github.com/ISISComputingGroup/IBEX/issues/5924) |
 . | [SXD](SXD-Instrument-Details) | [5.6.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.6.0) (mini-inst) running ATTOCUBE |  |
