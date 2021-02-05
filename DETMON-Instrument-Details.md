@@ -73,6 +73,10 @@ Power Down Mode | PDwn | Any Variation | Integer
    * clearly `6440` blocks is an over-estimate, but it illustrates the scale of the problem
 * Currently to tick over log files at midnight a cron job is used to end and begin a run
 
+## Configuration set up
+
+DETMON has a lot of blocks to set up and the CAEN crates create have a dynamic amount of boards and channels set up. This set up is scripted with scripts from the NDADETMON config area (in `Python/inst`). The script `record_channels.py` searches for the connected boards and channels for the crates (see the script help option for arguments to pass). The output is a JSON file containing information on the crate name, boards and channels. Using this JSON file you can then create the relevant blocks.xml, groups.xml, block_config.xml and gwblock.pvlist files. Once produced put them in the config area alongside the meta.xml and other configuration-specific files. In the meta.xml ensure that the configuresBlockGWAndArchiver tag is set to true and the blockserver will handle the use of the files you have created. 
+
 ## Notes
 
 - DETMON runs the block gateway and block archiver with customised gwblock.pvlist and block_config.xml files to tackle handling the high number of blocks that we require on IBEX. See ticket https://github.com/ISISComputingGroup/IBEX/issues/5069.
