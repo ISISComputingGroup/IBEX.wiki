@@ -60,7 +60,7 @@ Agilent has spun-off its electronic measurement business, which now trades as [K
 1. [53220A counter](http://www.keysight.com/en/pd-1893411-pn-53220A/350-mhz-universal-frequency-counter-timer-12-digits-s-100-ps?nid=-33609.959903.00&cc=GB&lc=eng).
 
 ##### Note: Tektronix #####
-[4000 series digital multimeters](https://uk.tek.com/datasheet/dmm4050-4040-digital-multimeter)
+[DMM4050 and DMM4040 digital multimeters](https://uk.tek.com/datasheet/dmm4050-4040-digital-multimeter)
 
 ##### Note: Stanford RS #####
 
