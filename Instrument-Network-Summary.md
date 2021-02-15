@@ -1,7 +1,7 @@
 ## Instrument Network Summary
 
 This page summarises which instrument networks have been switched to be private networks.  Private networks are required for the Galil motor controllers to run ethernet communication protocols.
-Other instrument network details can be added, as required.  
+Other instrument network details can be added, as required. The IP addresses and machine names of instruments and MOXAs can be found on the Computing Sharepoint site.
 
 Instrument | Network | Notes
 ---------- | ------- | -----------------------------------------------
