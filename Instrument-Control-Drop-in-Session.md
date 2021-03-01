@@ -27,17 +27,18 @@ This host should book the room and invite Instrument Scientists and Support Tech
 
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
-19/05/2020 | 11:00 AM | Zoom see invite | John |
-16/06/2020 | 11:00 AM | Zoom VC  | David |
-20/07/2020 | 11:00 AM | Zoom VC  | Dom |
-18/08/2020 | 14:00 PM | Zoom VC| Thomas |
-22/09/2020 | 14:00 PM | Zoom VC | James |
-29/10/2020 | 14:00 PM | Zoom VC | Chris (C) |
-27/11/2020 | 14:00 PM | Zoom VC | Bishal |
-16/12/2020 | 13:30 PM | Zoom VC | Kathryn |
-19/01/2021 | 14:00 PM | Zoom VC | Chris (M-S) |
-dd/02/2021 | HH:MM PM | Location | Dom |
-dd/03/2021 | HH:MM PM | Location | Aaron |
+dd/03/2021 | HH:MM PM | Location | JH |
+dd/04/2021 | HH:MM PM | Location | DK |
+dd/05/2021 | HH:MM PM | Location | DO |
+dd/06/2021 | HH:MM PM | Location | TL |
+dd/07/2021 | HH:MM PM | Location | JK |
+dd/08/2021 | HH:MM PM | Location | CC |
+dd/09/2021 | HH:MM PM | Location | AL |
+dd/10/2021 | HH:MM PM | Location | BR |
+dd/11/2021 | HH:MM PM | Location | KB |
+dd/12/2021 | HH:MM PM | Location | FA |
+
+
 
 ## Process for Host
 
