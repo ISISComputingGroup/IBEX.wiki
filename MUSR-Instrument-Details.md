@@ -131,3 +131,5 @@ EMU_place_holder2.conf                 | -                                      
 ## MUSR Genie Scripts ##
 Similarly, Document information about MUSR SECI Genie scripts here.
 
+## MUSR configs from EMU 
+Configurations have been removed that were migrated from SECI + EMU as they are being phased out or have not been in use. Commit `63303d94400cd0270b3c07357a08cbdf5945d8e8` should still contain the configurations before removal. 
