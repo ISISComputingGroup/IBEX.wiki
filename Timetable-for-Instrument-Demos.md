@@ -5,20 +5,20 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography**        |                       |                      ||
-ENGIN-X/IMAT/HRPD          | James + David                      |    Thursday 30th July 11:00            |[Link](2020-07-30-ENGIN-X-IMAT-HRPD-Demo)| 
-GEM/POLARIS/SANDALS/INES/NIMROD | Dom + Alex                 |  Monday 3rd August 13:00        | [Link](2020-08-03-GEM-POLARIS-SANDALS-INES-NIMROD-Demo) | 
+ENGIN-X/IMAT/HRPD          | |    || 
+GEM/POLARIS/SANDALS/INES/NIMROD |  |     |  | 
 **Excitations**            |                       |                      ||
-MAPS/MERLIN/ALF/MARI/LET   | Bish + Alistair                      |  Tuesday 4th August 11:00 | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-08-04-MAPS-MERLIN-ALF-MARI-LET)| 
+MAPS/MERLIN/ALF/MARI/LET   |  |   | | 
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/LOQ/(SANS2D)   | Thomas + Kathryn | Thu. 30th July, 11:00 | [Link](2020-07-30-LARMOR-ZOOM-LOQ-SANS2D)|
+LARMOR/ZOOM/LOQ/(SANS2D)   |  |  | |
 **Reflectometry**          |                       |                      ||
-CRISP/SURF/(POLREF?)/(INTER?)                 | Thomas + Chris C                      | Thursday 6th August 11:00| [Link](2020-08-06-CRISP-SURF-POLREF-INTER)|
+CRISP/SURF/(POLREF?)/(INTER?)                 |  | | |
 **Molecular Spectroscopy** |                       |                      ||
-IRIS/VESUVIO/TOSCA/OSIRIS  | Tom W + Freddie                      | Monday 10th August 13:00 | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/2020-08-10-IRIS-OSIRIS-VESUVIO-TOSCA) |
+IRIS/VESUVIO/TOSCA/OSIRIS  |  | |  |
 **Muons**                  |                       |                      | |
-MUONFE/RIKENFE/EMU        | Chris M-S + Dom |      Monday 10th August 13:00         | [Link](https://github.com/ISISComputingGroup/IBEX/wiki/10-08-2020-MUONS) | 
+MUONFE/RIKENFE/EMU        |  |       |  | 
 **Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | James + David |    Thursday 6th of July 10:30    | [Link](2020-08-06-Support-Groups)|
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   |  |        | |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
