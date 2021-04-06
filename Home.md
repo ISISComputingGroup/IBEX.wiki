@@ -60,7 +60,7 @@ A | [IRIS](IRIS-Instrument-Details)                 | [7.1.0](https://github.com
 A | IRIS_SETUP | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | Will likely need [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550) hotfixing again|
 A | [LET](LET-Instrument-Details) | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A | [LOQ](LOQ-Instrument-Details)                   | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | [#3949](https://github.com/ISISComputingGroup/EPICS-ioc/pull/480)  |
+A | [LOQ](LOQ-Instrument-Details)                   | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
 A | [MAPS](MAPS-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
 A | [MARI](MARI-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [MERLIN](MERLIN-Instrument-Details)             | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
