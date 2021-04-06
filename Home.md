@@ -76,7 +76,7 @@ A | SELAB | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/relea
 A | SOFTMAT | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md)  | |
-A | [ZOOM](ZOOM-Instrument-Details)                 | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.0.0.md) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
+A | [ZOOM](ZOOM-Instrument-Details)                 | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) |  |
 **TEST** |||
 . | DEMO                     | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0.md) | |
 . | SCIDEMO                  | [7.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.0.0.md) | |
