@@ -78,8 +78,8 @@ A | [TOSCA](TOSCA-Instrument-Details)               | [7.1.0](https://github.com
 A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md)  | |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) |  |
 **TEST** |||
-. | DEMO                     | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0.md) | |
-. | SCIDEMO                  | [7.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.0.0.md) | |
+. | DEMO                     | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
+. | SCIDEMO                  | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
 . | NDXTEST1                 | [5.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.4.0.md) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
