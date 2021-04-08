@@ -55,7 +55,7 @@ A | [HRPD](HRPD-Instrument-Details)                 | [7.1.0](https://github.com
 A | HRPD_SETUP                 | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | [#5342](https://github.com/ISISComputingGroup/IBEX/issues/5342) |
 A | [IMAT](IMAT-Instrument-Details)                 | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0.md) | |
 A | [INES](Ines-Instrument-Details)               | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
-. | [INTER](INTER-Instrument-Details)             | [7.2.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.2.0.md) | <br/>[#5462](https://github.com/ISISComputingGroup/IBEX/issues/5462) |
+. | [INTER](INTER-Instrument-Details)             | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | Reflectometry Perspective unhidden in client |
 A | [IRIS](IRIS-Instrument-Details)                 | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) | 
 A | IRIS_SETUP | [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [LARMOR](LARMOR-Instrument-Details)             | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | Will likely need [#5550](https://github.com/ISISComputingGroup/IBEX/issues/5550) hotfixing again|
