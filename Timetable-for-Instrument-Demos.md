@@ -9,7 +9,7 @@ IMAT/NIMROD/LET/IRIS/OSIRIS| |    ||
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   |  |  | |
 **Reflectometry**          |                       |                      ||
-CRISP/SURF/(POLREF?)/(INTER?)                 |  | | |
+CRISP/SURF/POLREF/INTER                 |  | | |
 **Muons**                  |                       |                      | |
 MUONFE/RIKENFE/EMU/MUSR        |  |       |  | 
 **Support groups**         |                       |                      ||
