@@ -44,7 +44,7 @@ dd/12/2021 | HH:MM PM | Location | FA |
 
 1. *1 Month before*
    * Create a room booking for the given time
-   * Send a calendar invitation to `ISIS Instrument Scientists + Others` outlook address (see below for draft message), make sure you use the subject: `Experiment Controls Drop-In Session`. Also on the `response options` for the meeting (which only appears after you have added attendees), deselect the `request responses` and `allow new time proposals` options so we don't get flooded with meeting replies. Don't expand the `ISIS Instrument Scientists + Others` item in the attendees list, but click on the icon at the side and change them from `required` to `optional` attendees.
+   * Send a calendar invitation to `ISIS Instrument Scientists + Others` outlook address (see below for draft message).  Do this by creating a meeting in the `ISIS Experiment Controls` calendar, rather than trying to send an invitation from your account on behalf of it.  Make sure you use the subject: `Experiment Controls Drop-In Session`. Also on the `response options` for the meeting (which only appears after you have added attendees), deselect the `request responses` and `allow new time proposals` options so we don't get flooded with meeting replies. Don't expand the `ISIS Instrument Scientists + Others` item in the attendees list (under `Scheduling Assistant` in main ribbon) , but click on the icon at the side and change them from `required` to `optional` attendees.
 1. *2 weeks before*
    * Send a reminder email
 1. *On the day*
