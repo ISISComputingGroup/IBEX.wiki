@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 8/3/2021
+- Date: 22/4/2021
 - Time: 14:00
 - Place: Zoom VC
-- Host: Jack
+- Host: David
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -28,7 +28,7 @@ This host should book the room and invite Instrument Scientists and Support Tech
 Date | Time | Location | Host | 
 ------------- | ------------------ | ------------- | ------------- |
 08/03/2021 | 14:00 PM | Location | JH |
-dd/04/2021 | HH:MM PM | Location | DK |
+22/04/2021 | 14:00    | Zoom     | DK |
 dd/05/2021 | HH:MM PM | Location | DO |
 dd/06/2021 | HH:MM PM | Location | TL |
 dd/07/2021 | HH:MM PM | Location | JK |
