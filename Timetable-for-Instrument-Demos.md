@@ -1,5 +1,20 @@
 > [Wiki](Home) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
 
+## April 2021 Timetable
+
+Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
+-------------------------- | --------------------- | ---------------------|--------------
+**Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
+IMAT/NIMROD/LET/IRIS/OSIRIS| |    || 
+**SANS**                   |                       |                      ||
+LARMOR/ZOOM/LOQ/(SANS2D)   |  |  | |
+**Reflectometry**          |                       |                      ||
+CRISP/SURF/(POLREF?)/(INTER?)                 |  | | |
+**Muons**                  |                       |                      | |
+MUONFE/RIKENFE/EMU/MUSR        |  |       |  | 
+**Support groups**         |                       |                      ||
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   |  |        | |
+
 ## Timetable
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
@@ -31,7 +46,7 @@ Sprint demos will:
 - Get feedback on these changes 
 - Encourage instrument scientists to share experiences with IBEX, positive and negative, with the IBEX team
 
-There should be two people on each team, if possible we should try and have this as one Tessella and one ISIS person. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
+There should be two people on each team. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
 ### Draught email/meeting invitation
 > 
