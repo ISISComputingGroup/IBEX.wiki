@@ -5,15 +5,15 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/IRIS/OSIRIS| |    || 
+IMAT/NIMROD/LET/IRIS/OSIRIS| |  Kathryn + ? || 
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/LOQ/(SANS2D)   |  |  | |
+LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam |  | |
 **Reflectometry**          |                       |                      ||
-CRISP/SURF/POLREF/INTER                 |  | | |
+CRISP/SURF/POLREF/INTER     | Thomas + ? | | |
 **Muons**                  |                       |                      | |
-MUONFE/RIKENFE/EMU/MUSR        |  |       |  | 
+MUONFE/RIKENFE/EMU/MUSR    | James + Jack |       |  | 
 **Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   |  |        | |
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | Dom + David |        | |
 
 ## Timetable
 
