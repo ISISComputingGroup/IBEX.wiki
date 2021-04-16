@@ -5,7 +5,7 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/IRIS/OSIRIS|  |   || 
+IMAT/NIMROD/LET/IRIS/OSIRIS| David, Kathryn, Chris, Freddie | Wed 21st 16:30 - 17:00 || 
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam | Mon 19th 15:00-15:30 | |
 **Reflectometry**          |                       |                      ||
