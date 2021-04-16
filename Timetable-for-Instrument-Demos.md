@@ -5,7 +5,7 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/IRIS/OSIRIS| Kathryn + ? |   || 
+IMAT/NIMROD/LET/IRIS/OSIRIS|  |   || 
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam |  | |
 **Reflectometry**          |                       |                      ||
