@@ -9,7 +9,7 @@ IMAT/NIMROD/LET/IRIS/OSIRIS| David, Kathryn, Chris, Freddie | Wed 21st 16:30 - 1
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam | Mon 19th 15:00-15:30 | |
 **Reflectometry**          |                       |                      ||
-CRISP/SURF/POLREF/INTER     | Thomas + ? | Fri 23/4 11:00 - 12:00 | |
+CRISP/SURF/POLREF/INTER     | Thomas + ? | Friday 23/4 11:00 - 12:00 | |
 **Muons**                  |                       |                      | |
 MUONFE/RIKENFE/EMU/MUSR    | James + Jack |       |  | 
 **Support groups**         |                       |                      ||
