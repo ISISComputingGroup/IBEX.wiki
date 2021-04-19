@@ -11,7 +11,7 @@ LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam | Mon 19th 15:00-15:30 | |
 **Reflectometry**          |                       |                      ||
 CRISP/SURF/POLREF/INTER     | Thomas + ? | Friday 23/4 11:00 - 12:00 | |
 **Muons**                  |                       |                      | |
-MUONFE/RIKENFE/EMU/MUSR    | James + Jack |       |  | 
+MUONFE/RIKENFE/EMU/MUSR    | James + Jack | Wed 21st 11:00-12:00      |  | 
 **Support groups**         |                       |                      ||
 Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | Dom + David | Wed 21st 15:00-15:30 | |
 
