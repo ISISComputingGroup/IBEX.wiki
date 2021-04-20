@@ -5,15 +5,15 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/IRIS/OSIRIS| David, Kathryn, Chris, Freddie | Wed 21st 16:30 - 17:00 || 
+IMAT/NIMROD/LET/IRIS/OSIRIS| David, Kathryn, Chris, Freddie | Wed 21st 16:30 - 17:00 | [here](https://github.com/ISISComputingGroup/IBEX/wiki/Instrument-Demo-Feedback-April-2021#crystallography-excitations-and-molecular-spectroscopy) | 
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam | Mon 19th 15:00-15:30 | |
+LARMOR/ZOOM/LOQ/(SANS2D)   | Dom + Sam | Mon 19th 15:00-15:30 | [here](https://github.com/ISISComputingGroup/IBEX/wiki/Instrument-Demo-Feedback-April-2021#sans) |
 **Reflectometry**          |                       |                      ||
-CRISP/SURF/POLREF/INTER     | Thomas + ? | Friday 23/4 11:00 - 12:00 | |
+CRISP/SURF/POLREF/INTER     | Thomas + ? | Friday 23/4 11:00 - 12:00 | [here](https://github.com/ISISComputingGroup/IBEX/wiki/Instrument-Demo-Feedback-April-2021#reflectometry) |
 **Muons**                  |                       |                      | |
-MUONFE/RIKENFE/EMU/MUSR    | James + Jack | Tue 20th 9:00-10:00      |  | 
+MUONFE/RIKENFE/EMU/MUSR    | James + Jack | Tue 20th 9:00-10:00      | [here](https://github.com/ISISComputingGroup/IBEX/wiki/Instrument-Demo-Feedback-April-2021#muons) | 
 **Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | Dom + David | Wed 21st 15:00-15:30 | |
+Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   | Dom + David | Wed 21st 15:00-15:30 | [here](https://github.com/ISISComputingGroup/IBEX/wiki/Instrument-Demo-Feedback-April-2021#support-groups) |
 
 ## Timetable
 
