@@ -16,6 +16,7 @@ Release notes for 7.4.0, 7.3.0, 7.2.1 and 7.2.0 were shown, with a number of fea
 
 Further discussion
 * There were various discussions on how arrays are handled by IBEX. [ticket](https://github.com/ISISComputingGroup/IBEX/issues/6429) has been created to nail down requirements for this
+* DAV asked if the HTS magnet will be ready for ZOOM. Assured him that testing on POLREF was going well and that the IOC should work for both instruments
 * SANS group are interested in the script generator
 
 ## Reflectometry
