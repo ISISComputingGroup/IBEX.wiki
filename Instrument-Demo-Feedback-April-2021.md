@@ -23,4 +23,17 @@ Further discussion
 
 ## Muons
 
+Present: EMU (AH, KY, SC) and Exp control (JH, JK) 
+* Background plot fixes were demoed
+* Danfysik slew rate was Demo'ed - a ticket with several requested changes came out out of this, such as OPI changes (#6416)
+* Went through release notes from 7.2.0 to 7.4.0 - they had a look beforehand and weren't happy they couldn't easily find what things would affect their instrument. A ticket for discussing this has been created (#6419)
+* Script generator was also demoed:
+ * they would like to be able estimate based on count rate but there is a ticket for this already (#6382) 
+ * either everything should be called "line" or "action" but the column name should match up with the buttons (#6434)
+
+Further discussion
+* EMU were not happy about us removing the ICE fridge IOC from their instrument
+* the ICE fridge device screen remained so #6418 and #6417 were created to delete it from any other instruments and also to include device screens in the configchecker tests
+* EMU were uncertain about the zero field system changes as they were not detailed in the release notes - we said to them that the same defaults were used so functionality would not change
+
 ## Support Groups
