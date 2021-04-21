@@ -1,6 +1,10 @@
 Following release [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md). Demos were only given to those instruments that had the release.
 
 ## Crystallography, Excitations, and Molecular Spectroscopy
+Present: IMAT (WK, AF, GB) and Exp Controls (FA, DK, CMS)
+
+Demoed new features of interest, right click block add from OPI was of great interest
+CMS will follow up on TopCat data archiving issue and zip files as these don't always get ingested
 
 ## SANS
 
