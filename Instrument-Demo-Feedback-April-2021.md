@@ -56,4 +56,4 @@ JN:
 * Pressure & Furnace section have ordered ~30 Chell CCD100 devices with "serial over USB-C" connectors.  JN wiring them, but suggested we contact CG for further information. [ticket](https://github.com/ISISComputingGroup/IBEX/issues/6440)
 * Asked about our work on FMR system.  Wondered whether we'd written drivers for specific items of equipment.  DK explained that GS's LabVIEW control program had been wrapped with EPICS IOC (with future migrations in mind) so control computer can communicate with it across network.
 * LARMOR and POLREF bumpstrip readback via Galil DIO not working at present.  Asked that we remove functionality from IBEX until fixed. [ticket](https://github.com/ISISComputingGroup/IBEX/issues/6436)
-* Requested access to RIKENFE machine to enable testing of magnet PSU interlocks.
+* JN requested access to RIKENFE machine to enable testing of magnet PSU interlocks - subsequently chased and confirmed that RIKENFE is available
