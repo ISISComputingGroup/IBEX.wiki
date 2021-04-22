@@ -3,8 +3,11 @@ Following release [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master
 ## Crystallography, Excitations, and Molecular Spectroscopy
 Present: IMAT (WK, AF, GB) and Exp Controls (FA, DK, CMS)
 
-* Highlighted and demoed new features of interest, right click block add from OPI was of great interest
-* CMS will follow up on TopCat data archiving issue and zip files as these don't always get ingested
+* Highlighted and demoed new features of interest, right click block add from OPI was of great interest, along with server status indicator.
+* WK asked whether or not the previous Windows7 camera PC could be kept as a backup machine.  CMS will check status and add to extended support list if not already present.
+* WK asked about hiding blocks in groups.  FA mentioned Muon group use this feature frequently and explained procedure.
+* WK asked if a detector "live view" could be used to show the output from the camera.  FA suggested that this is possible.
+* CMS will follow up on TopCat data archiving issue and zip files as these don't always get ingested (GB reported large number of files missing)
 
 ## SANS
 
