@@ -28,6 +28,48 @@ Further discussion
 
 ## Reflectometry
 
+Present: INTER (BW, MS) SURF (MC), CRISP/POLREF (CK), Exp Control (TL, JH)
+
+Demoed various new features in reflectometry in 7.4.0
+- no questions when demoing 
+
+Mentioned general ibex client fixes
+- boy console
+- server status indicator
+
+- genie python throwing exceptions (PR 310 on GP) does not change default behaviour
+
+Script generator - not using yet? 
+
+- log plotter no longer averaging 
+- adding block for pv in opis 
+- slit scan feature from SECI 
+
+Feedback 
+nothing to report 
+
+Went through SNAG list 
+
+SM scan (#98)- some testing next week so would be ideal if its ready for next week but if necessary we can do it in the later half of the cycle -may/june time? after second maintenance day 
+- would be less time to fix it if not working if we do it for the second week 
+#97&96 - for the long shutdown possibly 
+#95 - slit gaps and centres autosaving - you can lose the slit centre if it crashes - not critical for this cycle for polref
+- needs investigation as it occasionally happens and will lose the alignment of the slits when on limits 
+- could use autosave for this which sounds right to the scientists
+#93 - not done yet for AFG3021B, doesn't need to be done for cycle as they are using SECI for most of the cycle
+#91 - waiting on scientist (first thing next week they are going to set the motors) 
+#90 - VI testing for HTS magnet - need serial number
+#89 done 
+#88 long shutdown job 
+#87 cant reproduce yet 
+#86 done 
+#85 done 
+#84 in progress 
+#83 not sure, we got somewhere with it but cant remember - try and reproduce after cycle
+
+Becky asked whether we had executed the script to set minimum motor speed?
+- will have a look on INTER to see 
+
 ## Muons
 
 Present: EMU (AH, KY, SC) and Exp control (JH, JK) 
