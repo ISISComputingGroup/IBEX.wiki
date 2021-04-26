@@ -86,7 +86,7 @@ Further discussion
 * EMU were uncertain about the zero field system changes as they were not detailed in the release notes - we said to them that the same defaults were used so functionality would not change
 
 ## Support Groups
-Present: Soft Mat (AC), Ops (JN, SP), PSUs (AB), Motion (SCooper, SCox),  ExptCtrls (DO, DK)
+Present: Soft Mat (AC), Ops (JN, SP), PSUs (AB), Motion (SCOOPER, SCOX),  ExptCtrls (DO, DK)
 
 Release notes for 7.4.0, 7.3.0 and 7.2.0 were shown, highlighting features relevant to those present.  Log plotting bug-fix, server status, "adding block from OPI" demonstrated.  No questions relating to IBEX were asked.
 
@@ -99,6 +99,6 @@ JN:
 * SMC100 will be used on POLREF this cycle.
 * MERLIN's sample-changer will be used on LET this cycle. See [ticket](https://github.com/ISISComputingGroup/IBEX/issues/6439)
 * Pressure & Furnace section have ordered ~30 Chell CCD100 devices with "serial over USB-C" connectors.  JN wiring them, but suggested we contact CG for further information. [ticket](https://github.com/ISISComputingGroup/IBEX/issues/6440)
-* Asked about our work on FMR system.  Wondered whether we'd written drivers for specific items of equipment.  DK explained that GS's LabVIEW control program had been wrapped with EPICS IOC (with future migrations in mind) so control computer can communicate with it across network.
+* Asked about our work on FMR system.  Wondered whether we'd written drivers for specific items of equipment.  DK explained that GS'S LabVIEW control program had been wrapped with EPICS IOC (with future migrations in mind) so control computer can communicate with it across network.
 * LARMOR and POLREF bumpstrip readback via Galil DIO not working at present.  Asked that we remove functionality from IBEX until fixed. [ticket](https://github.com/ISISComputingGroup/IBEX/issues/6436)
 * JN requested access to RIKENFE machine to enable testing of magnet PSU interlocks - subsequently chased and confirmed that RIKENFE is available
