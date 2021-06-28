@@ -3,7 +3,8 @@ This page collects information that will be useful for the implementation of the
 INTER is a high-intensity chemical interfaces reflectometer instrument at ISIS, on TS2. The [INTER](https://www.isis.stfc.ac.uk/Pages/inter.aspx) web page describes the background to the instrument.
 
 ## Control System ##
-INTER will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
+
+As of 23/06/2021 INTER is running IBEX.
 
 ## INTER Equipment ##
 The equipment listed below is used on INTER. Please add new information (e.g. new items of equipment, new notes, information about drivers, etc. to this table).
