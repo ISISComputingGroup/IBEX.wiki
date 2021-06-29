@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 22/4/2021
+- Date: 09/7/2021
 - Time: 14:00
 - Place: Zoom VC
-- Host: David
+- Host: Dom
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -29,14 +29,14 @@ Date | Time | Location | Host |
 ------------- | ------------------ | ------------- | ------------- |
 08/03/2021 | 14:00 PM | Location | JH |
 22/04/2021 | 14:00    | Zoom     | DK |
-dd/05/2021 | HH:MM PM | Location | DO |
-dd/06/2021 | HH:MM PM | Location | TL |
-dd/07/2021 | HH:MM PM | Location | JK |
-dd/08/2021 | HH:MM PM | Location | CC |
-dd/09/2021 | HH:MM PM | Location | AL |
-dd/10/2021 | HH:MM PM | Location | BR |
-dd/11/2021 | HH:MM PM | Location | KB |
-dd/12/2021 | HH:MM PM | Location | FA |
+09/07/2021 | 14:00 PM | Zoom     | DO |
+dd/08/2021 | HH:MM PM | Location | TL |
+dd/09/2021 | HH:MM PM | Location | JK |
+dd/10/2021 | HH:MM PM | Location | CC |
+dd/11/2021 | HH:MM PM | Location | AL |
+dd/12/2021 | HH:MM PM | Location | BR |
+dd/13/2021 | HH:MM PM | Location | KB |
+dd/14/2021 | HH:MM PM | Location | FA |
 
 
 
