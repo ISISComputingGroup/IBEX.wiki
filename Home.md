@@ -91,8 +91,8 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.4.0](https://github.com
 **Part Running (Just small parts)** |||
 . | IMAT-UCB | [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0) running pixelman |  |  
 **Not Running** |||
-. | [CHIPIR](CHIPIR-Instrument-Details)             | *not currently running IBEX* | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
-. | WISH                        | *not currently running IBEX* | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
+. | [CHIPIR](CHIPIR-Instrument-Details) | *not currently running IBEX* | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
+. | [WISH](WISH-Instrument-Details) | *not currently running IBEX* | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 
 [Return to Contents](#tocContents)
 
