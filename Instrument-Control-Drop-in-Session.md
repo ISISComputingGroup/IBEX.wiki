@@ -32,7 +32,7 @@ Date | Time | Location | Host |
 09/07/2021 | 14:00 PM | Zoom     | DO |
 dd/08/2021 | HH:MM PM | Location | TL |
 dd/09/2021 | HH:MM PM | Location | JK |
-dd/10/2021 | HH:MM PM | Location | CC |
+dd/10/2021 | HH:MM PM | Location | LC |
 dd/11/2021 | HH:MM PM | Location | AL |
 dd/12/2021 | HH:MM PM | Location | BR |
 dd/01/2022 | HH:MM PM | Location | KB |
@@ -45,7 +45,7 @@ dd/07/2022 | HH:MM PM | Location | TL |
 dd/08/2022 | HH:MM PM | Location | JA |
 dd/09/2022 | HH:MM PM | Location | DO |
 dd/10/2022 | HH:MM PM | Location | JK |
-dd/11/2022 | HH:MM PM | Location | CC |
+dd/11/2022 | HH:MM PM | Location | LC |
 dd/12/2022 | HH:MM PM | Location | AL |
 
 
