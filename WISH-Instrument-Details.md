@@ -30,7 +30,7 @@ Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 [Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#note-stanfordrs)
 Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#note-tektronix)
 Keithley | 6517B | Electrometer | RS-232 | | [see Keithley note](#note-keithley)
-Razorbill | RP10 | Strain Cell | RS-232 | |
+Razorbill | RP100 | Power Supply | RS-232 | |  [see Razorbill note](#note-razorbill)
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
@@ -93,6 +93,10 @@ There are [EPICS drivers](http://www.aps.anl.gov/epics/modules/manufacturer.php#
    * [Keithley 6517B DataSheet](https://uk.tek.com/datasheet/high-resistance-low-current-electrometers-series-6500-6430/model-6517b-electrometer-high-r)
    * See also [Keithley 6517B Reference Manual](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/Forms/AllItems.aspx?RootFolder=%2Fisis%2Fcomputing%2FICPdiscussions%2FKeithley&FolderCTID=0x01200027AD8F05966A2748B3B04C98BB5B442B&View={F2C33C51-70E6-4343-B937-2C59A2568306}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence)
 1. There are existing [EPICS drivers](https://epics-controls.org/resources-and-support/modules/hardware-support/) for similar Keithley devices (but not for model 6517B).
+
+##### Note: Razorbill #####
+1. This is a small power supply controlling the WISH strain cell. 
+   * [RP100 Manual](https://razorbillinstruments.com/wp-content/uploads/2018/10/RP100-Manual-v6.1-1.pdf)
 
 ## WISH Notes ##
 WISH has the following specialist panels/systems:
