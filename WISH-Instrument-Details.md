@@ -30,6 +30,7 @@ Thurlby | EX355P | PSU | ??? | | [see Thurlby note](#note-thurlby)
 [Stanford RS](http://www.thinksrs.com/) | SR850 | Amplifier |  |  | [see Stanford RS note](#note-stanfordrs)
 Tektronix | AFG 3021B | Function Generator | Ethernet | #237 |[see Tektronix note](#note-tektronix)
 Keithley | 6517B | Electrometer | RS-232 | | [see Keithley note](#note-keithley)
+Razorbill | RP10 | Strain Cell | RS-232 | |
 
 ##### Note: DAE #####
 See multi-detector and single-detector below.
@@ -125,15 +126,26 @@ WISH has the following specialist panels/systems:
 WISH has the following devices under motion control:
 1. jaws
 1. XYZ stage
+   * This is also referred to as/is controlling the "Alignment Flange"
+
+
+WISH also tends to borrow things from other instruments. Commonly used equipment:
+
+1. PEARL pressure controller
+1. Mercury-controlled Heliox cryostat insert
+1. Blue Cryostat (ITC controlled) 
+1. IRIS Baratron Gas cell 
 
 
 ## WISH SECI Configs ##
 Document information about WISH SECI configs here.
 
+Note: Most of WISH configs revolve around the WISH base config. This has been created as a component in IBEX and subsequent components for each thing that is added to the WISH base config should be added as components (i.e. the Teslatron, Strain Cell, Rotation stages etc.) 
+
 Configuration Name                     | Sub-Configurations                                 | Last Accessed | Required |
 ---------------------------------------|----------------------------------------------------|---------------|----------|
-WISH_place_holder1.conf                | -                                                  | dd/mm/yyyy    | -        |
-WISH_place_holder2.conf                | -                                                  | dd/mm/yyyy    | -        |
+WISH_base.conf                | WISH_base.comp                                                 | 01/07/2021    | -        |
+WISH_base + Oxford Cryostat.conf                | WISH_base.comp,     Oxford - teslatron.comp                                              | ""    | -        |
 
 ## WISH Genie Scripts ##
 Similarly, Document information about WISH SECI Genie scripts here.
