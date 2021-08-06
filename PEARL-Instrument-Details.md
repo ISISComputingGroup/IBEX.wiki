@@ -2,6 +2,18 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 PEARL is a powder diffraction instrument on TS1 at ISIS, dedicated to high-pressure studies.  The [PEARL](https://www.isis.stfc.ac.uk/Pages/pearl.aspx) web page describes the background to the instrument.
 
+### PEARL networking 
+
+PEARL has a slightly complicated networking situation, where they have some patch panels that propagate through to next to their sample prep/setup cabin. 
+
+To summarise: 
+
+Ports `SC0-SC10` are patched through to the top patch panel in the setup cabin. `SC6-9` are actually on the outside wall of the setup cabin, near where their vacuum tanks live. `W269-272` should patch from the setup cabin to the patch panel at the back of the main cabin. 
+
+Galils, choppers etc are fed through `DS31-DS35` which lives in the little server room down the stairs.
+
+The confusing bit - there are ports that live outside the setup cabin, on the left side, which is actually the top of the blockhouse. These ports route through to the large rack-mounted patch panel which lives in the main cabin, on top of some Eurotherm racks. For example, port 3, commonly used for the `PACE 5000` pressure controller, routes to port 3 on the patch panel. This is then fed to the Moxa which is sat above the patch panel. Each of the ports on the large patch panel have a code that looks like `9MC4180` which means nothing to us - we only care about the patch panel number which is underneath. 
+
 ## Control System ##
 PEARL will migrate from the SECI control system to the IBEX control system.
 
