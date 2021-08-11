@@ -79,7 +79,7 @@ A | [VESUVIO](VESUVIO-Instrument-Details)           | [7.1.0](https://github.com
 A | [ZOOM](ZOOM-Instrument-Details)                 | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [in position fix](https://github.com/ISISComputingGroup/EPICS-motionSetPoints/pull/20)<br/>[6423](https://github.com/ISISComputingGroup/IBEX/issues/6423)<br/>[6392](https://github.com/ISISComputingGroup/IBEX/issues/6392)<br/>[6409](https://github.com/ISISComputingGroup/IBEX/issues/6409)<br/>[6414](https://github.com/ISISComputingGroup/IBEX/issues/6414)<br/>[CAEN channel names fix](https://github.com/ISISComputingGroup/IBEX/issues/6403)<br/>[#6286](https://github.com/ISISComputingGroup/IBEX/issues/6286)<br/>[#6394](https://github.com/ISISComputingGroup/IBEX/issues/6394)<br/>[#6486](https://github.com/ISISComputingGroup/IBEX/issues/6486)|
 **TEST** |||
 . | DEMO                     | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
-. | SCIDEMO                  | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
+. | SCIDEMO                  | [8.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v8.0.0.md) | |
 . | NDXTEST1                 | [5.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.4.0.md) | config not pushed to git |
 . | NDXTEST2                 | Unknown | config not pushed to git |
 **Part Running (Mini-inst)** |||
