@@ -2,6 +2,8 @@ This page collects information that will be useful for the implementation of the
 ## Background & Timeline ##
 SANS2D is a Time-of-Flight Small-Angle Neutron Scattering instrument, on TS2. The [SANS2D](https://www.isis.stfc.ac.uk/Pages/SANS2D.aspx) web page describes the background to the instrument.  Information about the [construction of SANS2D](https://www.facilities.rl.ac.uk/isis/projects/ts2/ts2construction/Instruments/Forms/AllItems.aspx?Paged=TRUE&PagedPrev=TRUE&p_SortBehavior=0&p_FileLeafRef=SaP%20warrant%203%20%28sans2d%20e2-e3%20platform%29%2edoc&p_ID=1829&RootFolder=%2fisis%2fprojects%2fts2%2fts2construction%2fInstruments%2fSANS2D&PageFirstRow=181&&View={776499AB-B00F-4B98-9619-3125F112A0C8}), which is useful background for understanding the operation of the instrument, is also available.
 
+Images of SANS2D equipment can be found here [SANS2D equipment](https://github.com/ISISComputingGroup/IBEX/wiki/SANS2D-equipment-Images-GIF).
+
 The SANS2D instrument scientists have provided a description of the [instrument beamline](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/Beam_line_descriptors(Sarah%20and%20Najet).docx) and some [schematic drawings](http://www.facilities.rl.ac.uk/isis/computing/ICPdiscussions/SANS2D/Sans2d_drawing_for%20_IBEX(Sarah%20and%20Najet).pptx).
 
 ## Mini-IBEX on SANS2D ##
@@ -13,6 +15,7 @@ As such, it has some setup which is not automated, but is needed to function cor
 If NDXSANS2D is restarted, then, you will need to run start_inst (the version of IBEX is still currently that old, as the CAEN hasn't changed in that time). This should run the reduced version of the start_inst code, but it does kill SECI as well as everything else. After this SECI can be restarted.
 
 If the HVCAEN_01 IOC doesn't automatically start, then either use the console to connect and start the IOC, or use the reset comms button on the CAEN VI which will start the IOC via the console in the background.
+
 
 ## Control System ##
 SANS2D will migrate from the SECI control system to the IBEX control system in MMMMMMMM YYYY.
