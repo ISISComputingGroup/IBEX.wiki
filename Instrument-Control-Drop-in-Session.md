@@ -31,7 +31,7 @@ Date | Time | Location | Host |
 22/04/2021 | 14:00    | Zoom     | DK |
 09/07/2021 | 14:00    | Zoom     | DO |
 24/08/2021 | 14:00    | Location | TL |
-dd/09/2021 | HH:MM PM | Location | JK |
+23/09/2021 | 14:00    | Zoom     | JK |
 dd/10/2021 | HH:MM PM | Location | LC |
 dd/11/2021 | HH:MM PM | Location | AL |
 dd/12/2021 | HH:MM PM | Location | BR |
