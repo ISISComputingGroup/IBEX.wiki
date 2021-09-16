@@ -139,7 +139,7 @@ WISH also tends to borrow things from other instruments. Commonly used equipment
 1. Mercury-controlled Heliox cryostat insert
 1. Blue Cryostat (ITC controlled) 
 1. IRIS Baratron Gas cell 
-1. Automatic needle valve - see note on [ticket #6695](https://github.com/ISISComputingGroup/IBEX/issues/6695)
+1. Automatic needle valve - see note on [ticket #6695](https://github.com/ISISComputingGroup/IBEX/issues/6695) for investigation, [ticket #4240](https://github.com/ISISComputingGroup/IBEX/issues/4240) for IOC implementation and [ticket #6777](https://github.com/ISISComputingGroup/IBEX/issues/6777) for OPI. 
 
 ## WISH SECI Configs ##
 Document information about WISH SECI configs here.
