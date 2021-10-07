@@ -31,7 +31,7 @@ ISIS | DAE 2 | Detector Electronics | Ethernet | | [see DAE note](#note-dae)
 ISIS | Mk3 | Chopper | N/A |     | [see Chopper note](#note-chopper)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | [EPICS](http://www.aps.anl.gov/epics/modules/manufacturer.php#Galil%20Motion%20Control) | | 
 ISIS |  | Aperture | N/A |     | [see Aperture note](#note-aperture-plates)
-ISIS |  | Waveguide | N/A |     | [see Waveguide note](#note-waveguides)
+ISIS |  | Guide | N/A |     | [see Guide note](#note-Guides)
 ISIS |  | Gate Valve | N/A |     | [see Gate Valve note](#note-gate-valve)
 ISIS |  | Snout Valve | N/A |     | [see Snout Valve note](#note-snout-valve)
 Huber|  | Sample Stack | Ethernet |  | [see Huber note](#note-huber)
@@ -86,22 +86,22 @@ SANS2D has 5 moveable aperture plates:
 1. Plates **MUST NOT** be moved when the vacuum on (there is an inhibit signal from the vacuum PLC to prevent motion).
 1. There is a 6th aperture plate (between moveable plates 1 and 2), but its position is fixed.
 
-##### Note: Waveguides #####
-SANS2D has 5 moveable waveguides.  Each guide contains two channels - a collimation channel and a guide (super-mirror) channel:
-1. All waveguides are driven by Baldor drives.
+##### Note: Guides #####
+SANS2D has 5 moveable guides.  Each guide contains two channels - a collimation channel and a guide (super-mirror) channel:
+1. All guides are driven by Baldor drives.
    * the Baldor drives are slaved to Galil controllers (so they appear to IBEX as Galils)
-   * the waveguides are very heavy (> 3 tonnes) - that's why they need Baldor drives to move them.
-1. Waveguide positions are defined as motion set-points.
-1. Waveguides can also be driven to any position in their range (but this is not usual).  Plates are sometimes scanned, to check the motion set-points are still valid.
-1. Waveguides are homed by driving to a low limit switch, then driving up to a home switch.
-1. Waveguides **MUST NOT** be moved when the vacuum on (there is an inhibit signal from the vacuum PLC to prevent motion).
+   * the guides are very heavy (> 3 tonnes) - that's why they need Baldor drives to move them.
+1. guide positions are defined as motion set-points.
+1. guides can also be driven to any position in their range (but this is not usual).  Plates are sometimes scanned, to check the motion set-points are still valid.
+1. guides are homed by driving to a low limit switch, then driving up to a home switch.
+1. guides **MUST NOT** be moved when the vacuum on (there is an inhibit signal from the vacuum PLC to prevent motion).
 
 ##### Note: Gate Valve #####
-SANS2D has a gate valve.  Its purpose is to allow the scientists to isolate the apertures/waveguide section of SANS2D from the "snout" section.
+SANS2D has a gate valve.  Its purpose is to allow the scientists to isolate the apertures/guide section of SANS2D from the "snout" section.
 1. The gate valve can only be controlled manually.  There is no requirement for it to be controlled by IBEX.
 
 ##### Note: Snout Valve #####
-The snout valve (also known as the V8 valve) is used to vent the snout section of SANS2D (once it has been isolated from the apertures/waveguide section by the gate valve).
+The snout valve (also known as the V8 valve) is used to vent the snout section of SANS2D (once it has been isolated from the apertures/guide section by the gate valve).
 1. The snout valve can only be controlled manually.  However, it is monitored by the PLC; IBEX should display the monitored values to the user.
 
 ##### Note: Scraper Aperture #####
@@ -262,7 +262,7 @@ SANS2D has the following specialist panels/systems:
 1. LOQ Couette Cell
 1. LOQ T-Jump Cell
 1. SANS2D Tank
-1. SANS2D Waveguide
+1. SANS2D Guide
 1. SANS2D Vacuum System
 
 SANS2D has the following devices under motion control:
