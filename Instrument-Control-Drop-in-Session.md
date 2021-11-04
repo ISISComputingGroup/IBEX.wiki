@@ -1,7 +1,7 @@
 ## Next Session
 
 - Date: 29/11
-- Time: 11:00
+- Time: 11:00 AM
 - Place: Zoom
 - Host: Lilith
 
