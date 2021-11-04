@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: TBC
-- Time: TBC
-- Place: TBC
-- Host: James
+- Date: 29/11
+- Time: 11:00
+- Place: Zoom
+- Host: Lilith
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -32,21 +32,21 @@ Date | Time | Location | Host |
 09/07/2021 | 14:00    | Zoom     | DO |
 24/08/2021 | 14:00    | Location | TL |
 23/09/2021 | 14:00    | Zoom     | JK |
-dd/10/2021 | HH:MM PM | Location | LC |
-dd/11/2021 | HH:MM PM | Location | BR |
-dd/12/2021 | HH:MM PM | Location | FA |
-dd/01/2022 | HH:MM PM | Location | JH |
-dd/02/2022 | HH:MM PM | Location | SJ |
-dd/03/2022 | HH:MM PM | Location | CMS |
-dd/04/2022 | HH:MM PM | Location | JA |
-dd/05/2022 | HH:MM PM | Location | KB |
-dd/06/2022 | HH:MM PM | Location | AL |
-dd/07/2022 | HH:MM PM | Location | DK |
-dd/08/2022 | HH:MM PM | Location | TL |
-dd/09/2022 | HH:MM PM | Location | LC |
-dd/10/2022 | HH:MM PM | Location | BR |
-dd/11/2022 | HH:MM PM | Location | FA |
-dd/12/2022 | HH:MM PM | Location | JH |
+29/11/2021 | 11:00 AM | Zoom     | LC |
+dd/12/2021 | HH:MM PM | Location | BR |
+dd/01/2022 | HH:MM PM | Location | FA |
+dd/02/2022 | HH:MM PM | Location | JH |
+dd/03/2022 | HH:MM PM | Location | SJ |
+dd/04/2022 | HH:MM PM | Location | CMS |
+dd/05/2022 | HH:MM PM | Location | JA |
+dd/06/2022 | HH:MM PM | Location | KB |
+dd/07/2022 | HH:MM PM | Location | AL |
+dd/08/2022 | HH:MM PM | Location | DK |
+dd/09/2022 | HH:MM PM | Location | TL |
+dd/10/2022 | HH:MM PM | Location | LC |
+dd/11/2022 | HH:MM PM | Location | BR |
+dd/12/2022 | HH:MM PM | Location | FA |
+dd/01/2023 | HH:MM PM | Location | JH |
 
 
 
