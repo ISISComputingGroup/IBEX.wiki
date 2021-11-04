@@ -62,7 +62,7 @@ dd/12/2022 | HH:MM PM | Location | JH |
    * Send a reminder email
 1. *On the day*
    * Send a reminder email
-   * Tell the next host that they are up next
+   * Tell the next host that they are up next, and update the top of this page
 
 ### Draft email/meeting invitation
 
