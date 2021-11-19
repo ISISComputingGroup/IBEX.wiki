@@ -102,6 +102,10 @@ Document information about PEARL Pressure Transducer (MMP 200 or 210) device in 
 1. For the avoidance of doubt, the PEARL ColdValve is _**entirely unrelated**_ to the IRIS CryoValve.
 
 ## PEARL Notes ##
+Pressure Controller Repositories
+- [Support](https://github.com/ISISComputingGroup/EPICS_PearlPressure) 
+- [IOC](https://github.com/ISISComputingGroup/EPICS-ioc/tree/master/PEARLPC)
+
 PEARL has the following specialist panels:
 1. PEARL Alignment
    * see `C:\LabVIEW Modules\Instruments\PEARL\PEARL Alignment`
