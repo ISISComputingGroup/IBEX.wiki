@@ -12,7 +12,7 @@
 
 - Set points should be set to setpoint readback or readback on ioc startup. Said this was hard they said this was desired but not essential. 
 
-- Alarms perspective is fairly underused but is being looked at. Would be better if alarm entires were more informative of what was going on. What is PV for? Can we make the description better. Created [ticket 3812](https://github.com/ISISComputingGroup/IBEX/issues/3812)
+- Alarms perspective is fairly underused but is being looked at. Would be better if alarm entries were more informative of what was going on. What is PV for? Can we make the description better. Created [ticket 3812](https://github.com/ISISComputingGroup/IBEX/issues/3812)
 
 - Can the title in the dash board wrap onto multiple lines if needed [ticket 3813](https://github.com/ISISComputingGroup/IBEX/issues/3813)
 
