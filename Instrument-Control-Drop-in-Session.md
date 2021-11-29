@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 29/11
-- Time: 11:00 AM
-- Place: Zoom
-- Host: Lilith
+- Date: TBC
+- Time: TBC
+- Place: TBC
+- Host: Bish
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
