@@ -109,7 +109,7 @@ NIMROD will be getting a new gas panel system, which will use two MKS PR4000-B p
 #### Neutron Camera ####
 There is a plan to install a neutron camera on NIMROD.  The camera would be a Neutron Optics device.  It will be mounted on a simple axis to move it in/out of the beam.
 
-This has been installed on Galil 4 axis 5 (D) on NIMROD. 
+This has been installed on Galil 4 axis 5 (D) on NIMROD. Motion setpoints have been added under the name `CAMERA` for this, with positions for in/out of the beam. 
 
 #### Electrochemical Cell Positioner ####
 A device is being built to position an electrochemical cell in the beam.  This is a single linear axis with continuous positioning.  We need not concern ourselves with the cell itself as this will be controlled by the users.
