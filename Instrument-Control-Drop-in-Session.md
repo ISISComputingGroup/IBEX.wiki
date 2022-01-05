@@ -3,7 +3,7 @@
 - Date: TBC
 - Time: TBC
 - Place: TBC
-- Host: Bish
+- Host: Freddie
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
