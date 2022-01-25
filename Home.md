@@ -77,6 +77,7 @@ A | SELAB || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/rele
 A | SOFTMAT || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [#6394](https://github.com/ISISComputingGroup/IBEX/issues/6394) |
 A | [TOSCA](TOSCA-Instrument-Details)               || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md)  | |
+. | [WISH](WISH-Instrument-Details) || [10.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes-v10.0.0.md) | |
 A | [ZOOM](ZOOM-Instrument-Details)                 || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [in position fix](https://github.com/ISISComputingGroup/EPICS-motionSetPoints/pull/20)<br/>[6423](https://github.com/ISISComputingGroup/IBEX/issues/6423)<br/>[6392](https://github.com/ISISComputingGroup/IBEX/issues/6392)<br/>[6409](https://github.com/ISISComputingGroup/IBEX/issues/6409)<br/>[6414](https://github.com/ISISComputingGroup/IBEX/issues/6414)<br/>[CAEN channel names fix](https://github.com/ISISComputingGroup/IBEX/issues/6403)<br/>[#6286](https://github.com/ISISComputingGroup/IBEX/issues/6286)<br/>[#6394](https://github.com/ISISComputingGroup/IBEX/issues/6394)<br/>[#6486](https://github.com/ISISComputingGroup/IBEX/issues/6486)|
 **TEST** |||
 . | DEMO                     || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
@@ -91,7 +92,6 @@ A | [ZOOM](ZOOM-Instrument-Details)                 || [7.4.0](https://github.co
 . | IMAT-UCB || [6.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v6.0.0) running pixelman |  |  
 **Not Running** |||
 . | [CHIPIR](CHIPIR-Instrument-Details) || *not currently running IBEX* | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
-. | [WISH](WISH-Instrument-Details) || *not currently running IBEX* | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 
 [Return to Contents](#tocContents)
 
