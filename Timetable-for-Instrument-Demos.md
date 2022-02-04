@@ -5,11 +5,11 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link to Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/SANS2D  |  |  |  |
+LARMOR/ZOOM/SANS2D  | TBD | TBD |  |
 **Reflectometry**          |                       |                      ||
 POLREF/INTER     | Thomas + ? |  |  |
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/WISH |  |  |  | 
+IMAT/NIMROD/LET/WISH | TBD | TBD |  | 
 
 ## Timetable
 
