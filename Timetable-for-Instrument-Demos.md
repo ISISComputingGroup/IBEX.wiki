@@ -5,7 +5,7 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link to Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/SANS2D  | TBD | TBD |  |
+LARMOR/ZOOM/SANS2D  | Lilith, TBD | TBD |  |
 **Reflectometry**          |                       |                      ||
 POLREF/INTER     | Thomas + ? | TBD |  |
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
