@@ -7,7 +7,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/SANS2D  | TBD | TBD |  |
 **Reflectometry**          |                       |                      ||
-POLREF/INTER     | Thomas + ? |  |  |
+POLREF/INTER     | Thomas + ? | TBD |  |
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
 IMAT/NIMROD/LET/WISH | TBD | TBD |  | 
 
