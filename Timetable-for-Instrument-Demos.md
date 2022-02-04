@@ -1,6 +1,6 @@
 > [Wiki](Home) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
 
-## April 2021 Timetable
+## February 2022 Timetable
 
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link to Feedback
 -------------------------- | --------------------- | ---------------------|--------------
