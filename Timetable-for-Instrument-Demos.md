@@ -5,11 +5,11 @@
 Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link to Feedback
 -------------------------- | --------------------- | ---------------------|--------------
 **SANS**                   |                       |                      ||
-LARMOR/ZOOM/SANS2D  | Lilith, TBD | TBD |  |
+LARMOR/ZOOM/SANS2D  | Lilith + Jack H | TBD |  |
 **Reflectometry**          |                       |                      ||
-POLREF/INTER     | Thomas + ? | TBD |  |
+POLREF/INTER     | Thomas + Jack A | TBD |  |
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/WISH | TBD | TBD |  | 
+IMAT/NIMROD/LET/WISH | David + Sam | TBD |  | 
 
 ## Timetable
 
