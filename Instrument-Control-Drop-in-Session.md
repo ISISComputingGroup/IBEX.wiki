@@ -76,7 +76,7 @@ Body:
 > 
 Hello all,
 
-I would like to invite you to the next scheduled instrument control drop-in session. There will be a member of the team in the location on the date referenced below to listen to any questions, concerns or feedback relating to the IBEX and SECI control systems.
+I would like to invite you to the next scheduled experiment control drop-in session. There will be a member of the team in the location on the date referenced below to listen to any questions, concerns or feedback relating to the IBEX and SECI control systems.
 
 When: **_Insert date and time here_**
 
