@@ -1,8 +1,8 @@
 ## Next Session
 
-- Date: TBC
-- Time: TBC
-- Place: TBC
+- Date: 22/2/2022
+- Time: 11:00
+- Place: Zoom
 - Host: Freddie
 
 ## Principles ##
