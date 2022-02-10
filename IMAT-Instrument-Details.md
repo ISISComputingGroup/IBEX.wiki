@@ -36,7 +36,7 @@ UC(Berkeley) | Camera1 | Med. Res. CCD Imaging Camera | Specific to camera | | [
 ISIS | DAE 2 or 3? | Detector Electronics | Ethernet | |  [see DAE note](#noteDAE)
 Mantracourt | ADW15 | Load cell meter | RS232 or RS485 | |  [see Mantracourt note](#noteMantracourt)
 GALIL | [DMC2280](http://www.galilmc.com/products/dmc-22x0.php) | Motion Controller | Ethernet | EPICS | | 
-Newport | [M-ILS50PP](http://search.newport.com/?q=*&x2=sku&q2=M-ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
+Newport | [M-ILS50PP](https://web.archive.org/web/20130828020800/http://search.newport.com:80/?q=*&x2=sku&q2=ILS50PP) | Linear Stage, Stepper Motor | Ethernet | EPICS | [see Newport Motor note](#noteNewportMotor)
 
 <a name="noteSKFChoppers"></a>
 ##### Note: SKF Choppers #####
