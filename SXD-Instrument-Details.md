@@ -58,7 +58,7 @@ See also tickets [#1826](https://github.com/ISISComputingGroup/IBEX/issues/1826)
 <a name="note KammrathWeiss"></a>
 ##### Note: Kammrath and Weiss #####
 1. The Kammrath-Weiss tensile stress rig is controlled from a dedicated laptop running the manufacturer's software.  SECI communicates with the PC to send/read values to/from the manufacturer's software.
-1. [Kammrath and Weiss](https://www.kammrath-weiss.com/en/products/materials/tensile-compression.html).<br>
+1. [Kammrath and Weiss](https://www.kammrath-weiss.com/en/tensile-compression-modules/).<br>
    * See also ticket [#2681](https://github.com/ISISComputingGroup/IBEX/issues/2681)
 
 ##### Note: Neocera #####
