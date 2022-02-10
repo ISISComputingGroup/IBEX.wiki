@@ -130,7 +130,7 @@ The [Leica web-site](https://leica-geosystems.com/en-gb) no longer lists a TM510
 
 <a name="noteThermocoupleBox"></a>
 ##### Note: Thermocouple Box #####
-ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from [SuperLogics](http://www.superlogics.com).  The device sounds like it is one of these: [POE-8019](http://www.superlogics.com/data-acquisition/ethernet/POE-8019/86-5660.htm#). Need to consult with Matt North about continued support for this device.<br>
+ENGIN-X has a Thermocouple Box, which allows for the connection of up to 8 thermocouples.  This device is often used with the furnace.  Hardware is from [SuperLogics](http://www.superlogics.com).  The device sounds like it is one of these: [POE-8019](https://www.superlogics.com/data-acquisition-99/data-acq-sensor-specific/sensor-specific-rs485/8019r.html). Need to consult with Matt North about continued support for this device.<br>
 The command set for the Thermocouple Box is, apparently, quite simple.  It should not be too difficult to reproduce the capabilities of the existing LabVIEW VI in EPICS.
 
 <a name="noteTDKGenesys"></a>
