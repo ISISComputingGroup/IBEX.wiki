@@ -4,7 +4,7 @@
 
 ## Enhancements since the last release
 
-None all in [release v5.1.0](Release-Notes-v5.1.0)
+None all in [release v5.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.1.0.md)
 
 ### Specific questions
 * What do you think is the best thing about IBEX?
