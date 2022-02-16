@@ -77,7 +77,7 @@ A | SELAB || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/rele
 A | SOFTMAT || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [#6394](https://github.com/ISISComputingGroup/IBEX/issues/6394) |
 A | [TOSCA](TOSCA-Instrument-Details)               || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
 A | [VESUVIO](VESUVIO-Instrument-Details)           || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md)  | |
-. | [WISH](WISH-Instrument-Details) | SECI | [10.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes_v10.0.0.md) | |
+. | [WISH](WISH-Instrument-Details) | SECI | [10.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes_v10.0.0.md) | [rename ORC program in Galil code](https://github.com/ISISComputingGroup/IBEX/issues/7019) |
 A | [ZOOM](ZOOM-Instrument-Details)                 | [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md)| [10.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes_v10.0.0.md)  | |
 **TEST** |||
 . | DEMO                     || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | |
