@@ -72,7 +72,7 @@ A | [POLARIS](POLARIS-Instrument-Details)           || [7.1.0](https://github.co
 . | [POLREF](POLREF-Instrument-Details)             || [10.0.0]https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes_v10.0.0.md) | Reflectometry Perspective unhidden in client|
 A | [RIKENFE](RIKEN-Front-End-Instrument-Details)           || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md)  | |
 A | [SANDALS](SANDALS-Instrument-Details)             || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | [#5497](https://github.com/ISISComputingGroup/IBEX/issues/5497) |
-A |[SANS2D](SANS2D-Instrument-Details) || [10.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes_v10.0.0.md) | [TCIOC scan rate fix](https://github.com/ISISComputingGroup/EPICS-ioc/pull/672) |
+A |[SANS2D](SANS2D-Instrument-Details) || [10.0.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/ReleaseNotes_v10.0.0.md) | [TCIOC scan rate fix](https://github.com/ISISComputingGroup/EPICS-ioc/pull/672) [axes.cmd fix](https://github.com/ISISComputingGroup/IBEX/issues/6997) |
 A | SELAB || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [#6394](https://github.com/ISISComputingGroup/IBEX/issues/6394) |
 A | SOFTMAT || [7.4.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.4.0.md) | [#6394](https://github.com/ISISComputingGroup/IBEX/issues/6394) |
 A | [TOSCA](TOSCA-Instrument-Details)               || [7.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v7.1.0.md) | |
