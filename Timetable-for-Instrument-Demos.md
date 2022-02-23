@@ -9,7 +9,7 @@ LARMOR/ZOOM/SANS2D  | Lilith + Jack H | 16/02 14:30 |  |
 **Reflectometry**          |                       |                      ||
 POLREF/INTER     | Thomas + Jack A | TBD |  |
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/WISH | David + Sam | TBD |  | 
+IMAT/NIMROD/LET/WISH | David + Sam | 25/02 13:00|  | 
 
 ## Timetable
 
