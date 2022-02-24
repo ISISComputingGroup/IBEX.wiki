@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 22/2/2022
-- Time: 11:00
-- Place: Zoom
-- Host: Freddie
+- Date: ?/3/2022
+- Time: TBC
+- Place: TBC
+- Host: Jack H
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -34,7 +34,7 @@ Date | Time | Location | Host |
 23/09/2021 | 14:00    | Zoom     | JK |
 29/11/2021 | 11:00    | Zoom     | LC |
 04/01/2022 | 13:00    | Zoom     | BR |
-dd/02/2022 | HH:MM PM | Location | FA |
+22/02/2022 | 11:00    | Zoom     | FA |
 dd/03/2022 | HH:MM PM | Location | JH |
 dd/04/2022 | HH:MM PM | Location | SJ |
 dd/05/2022 | HH:MM PM | Location | CMS |
