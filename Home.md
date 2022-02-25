@@ -104,10 +104,6 @@ See [here](https://github.com/ISISComputingGroup/IBEX#all-releases).
 
 <a name="tocSprintDemos"></a>
 
-## Installed Software
-
-[currently IBEX specific installed software](installed-software)
-
 <a name="tocSpecificDevices"></a>
 ## Information about Specific Instrument Devices ##
 In this section we document information about specific devices attached to individual instruments.
