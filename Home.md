@@ -15,7 +15,6 @@ These pages are used to document information about the IBEX project (formerly kn
 1. [Information about Specific Instrument Devices](#tocSpecificDevices)
 1. [Short Description of IBEX (for inclusion in papers)](Short-Description-of-IBEX-(for-inclusion-in-papers))
 1. [Pending Tasks](Pending-Tasks)
-1. [General Dates](General-Dates)
 
 <a name="tocVision"></a>
 ## Project Vision ##
