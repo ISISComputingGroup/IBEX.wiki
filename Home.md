@@ -29,7 +29,7 @@ The [[Future Ideas|Future-Ideas]] page collects ideas, suggestions and discussio
 
 <a name="tocMigrationPlan"></a>
 ## Instrument Migration Plan ##
-The [[Instrument Migration Plan|Instrument-Migration-Plan]] page describes the current plan for migrating instruments from SECI to IBEX.<br>
+This is available on the internal ISIS Projects SharePoint site for the Instrument Control Project.<br>
 [Return to Contents](#tocContents)
 
 <a name="tocNetworkSummary"></a>
