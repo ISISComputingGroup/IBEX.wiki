@@ -18,7 +18,7 @@ These pages are used to document information about the IBEX project (formerly kn
 
 <a name="tocVision"></a>
 ## Project Vision ##
-The objective of the IBEX/ICP project is to create a new control system for the neutron & muon instruments at ISIS.  The new control system will employ a modern, layered and distributed architecture, enabling the development of loosely-coupled client and server applications.  Device control and business logic will reside in the server applications.  The new control system, called IBEX, will be based on EPICS and related technologies.  In due course, IBEX will replace SECI, the current instrument control system used at ISIS.<br>
+Please see readme.md<br>
 [Return to Contents](#tocContents)
 
 <a name="tocFutureIdeas"></a>
@@ -97,7 +97,8 @@ A | [ZOOM](ZOOM-Instrument-Details)                 | [7.4.0](https://github.com
 <a name="tocReleases"></a>
 ## Releases ##
 
-See [here](https://github.com/ISISComputingGroup/IBEX#all-releases).
+See [here](https://github.com/ISISComputingGroup/IBEX/blob/master/docs/all-releases.md).
+Which is also linked from readme.md
 
 [Return to Contents](#tocContents)
 
