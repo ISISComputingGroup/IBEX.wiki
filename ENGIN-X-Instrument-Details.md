@@ -33,7 +33,7 @@ Manufacturer | Model | Type | Connection | Driver | Notes |
 Leica | TM5100A | Theodolite | TBD | TBD | [see Theodolite note](#noteTheodolite)
 xxxx | xxxx | Function Generator | TBD | TBD | 
 xxxx | xxxx | Oscilloscope | TBD | TBD | 
-[TDK Lambda](http://www.us.tdk-lambda.com/hp/product_html/genesys1u.htm) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
+[TDK Lambda](https://www.emea.lambda.tdk.com/uk/products/genesys-1u) | Genesys | Power Supply | TBD | [#983](https://github.com/ISISComputingGroup/IBEX/issues/983)| [see TDK Lambda Genesys note](#noteTDKGenesys)
 Berkeley | MCP Detector | Neutron Camera | TBD | TBD | [see Berkeley MCP Detector note](#noteBerkeleyMCP) 
 Basler | Pilot | Camera | GigE | TBD | [see Basler Pilot Camera note](#noteBaslerCamera) 
 [Huber](https://www.xhuber.com/en/products/1-components/12-rotation/eulerian-cradles/)| [511](https://www.xhuber.com/en/products/1-components/12-rotation/eulerian-cradles/511/) | Eulerian Cradle| TBD| TBD | [see Huber note](#noteHuber)
