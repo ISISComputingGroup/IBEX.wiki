@@ -1,8 +1,8 @@
 ## Next Session
 
-- Date: ?/3/2022
-- Time: TBC
-- Place: TBC
+- Date: 28/3/2022
+- Time: 11:00
+- Place: Zoom + CR11
 - Host: Jack H
 
 ## Principles ##
@@ -35,7 +35,7 @@ Date | Time | Location | Host |
 29/11/2021 | 11:00    | Zoom     | LC |
 04/01/2022 | 13:00    | Zoom     | BR |
 22/02/2022 | 11:00    | Zoom     | FA |
-dd/03/2022 | HH:MM PM | Location | JH |
+18/03/2022 | 11:00    | Zoom + CR11 | JH |
 dd/04/2022 | HH:MM PM | Location | SJ |
 dd/05/2022 | HH:MM PM | Location | CMS |
 dd/06/2022 | HH:MM PM | Location | JA |
