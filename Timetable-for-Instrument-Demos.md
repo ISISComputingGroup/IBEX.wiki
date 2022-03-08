@@ -7,7 +7,7 @@ Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link
 **SANS**                   |                       |                      ||
 LARMOR/ZOOM/SANS2D  | Lilith + Jack H | 16/02 14:30 |  |
 **Reflectometry**          |                       |                      ||
-POLREF/INTER     | Thomas + Jack A | 07/03 16:00 |  |
+POLREF/INTER     | Thomas + Jack A | 07/03 16:00 | https://github.com/ISISComputingGroup/IBEX/discussions/7071 |
 **Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
 IMAT/NIMROD/LET/WISH | David + Sam | 25/02 13:00|  | 
 
