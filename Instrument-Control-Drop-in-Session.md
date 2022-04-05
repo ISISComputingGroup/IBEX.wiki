@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 28/3/2022
-- Time: 11:00
-- Place: Zoom + CR11
-- Host: Jack H
+- Date: 06/5/2022
+- Time: 14:00
+- Place: Zoom + CR17
+- Host: Sam J
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
@@ -36,7 +36,7 @@ Date | Time | Location | Host |
 04/01/2022 | 13:00    | Zoom     | BR |
 22/02/2022 | 11:00    | Zoom     | FA |
 28/03/2022 | 11:00    | Zoom + CR11 | JH |
-dd/04/2022 | HH:MM PM | Location | SJ |
+06/05/2022 | 14:00    | Zoom + CR17 | SJ |
 dd/05/2022 | HH:MM PM | Location | CMS |
 dd/06/2022 | HH:MM PM | Location | JA |
 dd/07/2022 | HH:MM PM | Location | KB |
