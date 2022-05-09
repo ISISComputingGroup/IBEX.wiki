@@ -1,9 +1,9 @@
 ## Next Session
 
-- Date: 06/5/2022
-- Time: 14:00
-- Place: Zoom + CR17
-- Host: Sam J
+- Date: 
+- Time: 
+- Place: 
+- Host: 
 
 ## Principles ##
 The idea behind a drop-in session is very simple:
