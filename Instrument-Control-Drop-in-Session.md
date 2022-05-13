@@ -37,7 +37,7 @@ Date | Time | Location | Host |
 22/02/2022 | 11:00    | Zoom     | FA |
 28/03/2022 | 11:00    | Zoom + CR11 | JH |
 06/05/2022 | 14:00    | Zoom + CR17 | SJ |
-dd/06/2022 | HH:MM PM | Location | CMS |
+07/06/2022 | 14:00    | Zoom + CR11 | CMS |
 dd/07/2022 | HH:MM PM | Location | JA |
 dd/08/2022 | HH:MM PM | Location | KB |
 dd/09/2022 | HH:MM PM | Location | DK |
