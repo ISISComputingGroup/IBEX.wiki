@@ -23,7 +23,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | `delft/coldasever.vi` | OFFSPEC-DELFT-MAIN | 18/05/2022 | **CREATE TICKET** |
 | eurotherm |  |  | EUROTHRM |
 | galil ToM |  |  | standard IBEX / GALIL |
-| Glassman LV power supply |  |  | **CREATE TICKET** |
+| Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | **CREATE TICKET** |
 | Hitatchi L7100 |  |  | *Obsolete* |
 | Mk3 Chopper |  |  | MK3CHOPR |
 | Jasco 4180 |  |  | JSCO4180 |
