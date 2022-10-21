@@ -20,7 +20,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | --- | --- | --- | --- |
 | `beam logger.vi` | | | standard IBEX |
 | `dae control.vi` | | | standard IBEX / ISISDAE |
-| `delft/coldasever.vi` | `OFFSPEC-DELFT-MAIN.conf` | 18/05/2022 | **CREATE TICKET** |
+| `delft/coldasever.vi` | `OFFSPEC-DELFT-MAIN.conf` | 18/05/2022 | https://github.com/ISISComputingGroup/IBEX/issues/7437 |
 | eurotherm |  |  | EUROTHRM |
 | galil ToM |  |  | standard IBEX / GALIL |
 | Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | *Now redundant according to scientist, not needed in IBEX, could use SDTEST if needed* |
