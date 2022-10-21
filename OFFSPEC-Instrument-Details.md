@@ -52,7 +52,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | ISIS sample environment (digital i/o) |  |  | CREATE TICKET |
 | Linkam |  |  | LINKAM95 |
 | Newport motor |  |  | NEWPORT |
-| OFFSPEC BH |  |  | Functionality covered in IBEX by a combination of KEPCO, KHLY2400, and scans library. CREATE TICKET to write equivalent scans script to existing VI |
+| OFFSPEC BH |  |  | Functionality covered in IBEX by a combination of KEPCO, KHLY2400, and scans library. https://github.com/ISISComputingGroup/IBEX/issues/7435 to write equivalent scans script to existing VI |
 | OFFSPEC DELFT RF |  |  |  |
 | OFFSPEC high level |  |  | REFL |
 | PI motion stage |  |  | PIMOT |
