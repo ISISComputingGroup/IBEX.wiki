@@ -49,7 +49,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | delft/eltromatdriver | all | - | CHECK |
 | delft/hfcontroldriver | DELFT, NIMA, "Single Config" | 2011/2012 | CHECK |
 | hydrocell |  |  | CHECK |
-| ISIS sample environment (digital i/o) |  |  | CREATE TICKET |
+| ISIS sample environment (digital i/o) |  |  | https://github.com/ISISComputingGroup/IBEX/issues/7436 |
 | Linkam |  |  | LINKAM95 |
 | Newport motor |  |  | NEWPORT |
 | OFFSPEC BH |  |  | Functionality covered in IBEX by a combination of KEPCO, KHLY2400, and scans library. https://github.com/ISISComputingGroup/IBEX/issues/7435 to write equivalent scans script to existing VI |
