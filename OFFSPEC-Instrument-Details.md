@@ -20,10 +20,10 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | --- | --- | --- | --- |
 | `beam logger.vi` | | | standard IBEX |
 | `dae control.vi` | | | standard IBEX / ISISDAE |
-| `delft/coldasever.vi` | OFFSPEC-DELFT-MAIN | 18/05/2022 | **CREATE TICKET** |
+| `delft/coldasever.vi` | `OFFSPEC-DELFT-MAIN.conf` | 18/05/2022 | **CREATE TICKET** |
 | eurotherm |  |  | EUROTHRM |
 | galil ToM |  |  | standard IBEX / GALIL |
-| Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | **CREATE TICKET** |
+| Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | *Now redundant according to scientist, not needed in IBEX, could use SDTEST if needed* |
 | Hitatchi L7100 |  |  | *Obsolete* |
 | Mk3 Chopper |  |  | MK3CHOPR |
 | Jasco 4180 |  |  | JSCO4180 |
@@ -40,7 +40,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | Tektronix AFG 3000 series |  |  | TEKAFG3XXX |
 | Thurlby EX355P |  |  | TTIEX355P |
 | Thurlby TGA1240 |  |  | None (hardware is obsolete; functionality to be replaced by Tektronix function generators - we should not need to convert this driver) |
-| Thurlby TSX 3510P | all | - | CREATE TICKET |
+| Thurlby TSX 3510P | all | - | https://github.com/ISISComputingGroup/IBEX/issues/7434 |
 | Aladdin-1000 syringe pump |  |  | ALDN1000 |
 | WPI 2XX syringe pump |  |  | SP2XX |
 | inter galil dio |  |  | Digital i/o already covered in GALIL ioc |
