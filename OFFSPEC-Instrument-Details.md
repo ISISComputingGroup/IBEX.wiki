@@ -24,7 +24,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | eurotherm |  |  | EUROTHRM |
 | galil ToM |  |  | standard IBEX / GALIL |
 | Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | *Now redundant according to scientist, not needed in IBEX, could use SDTEST if needed* |
-| Hitatchi L7100 |  |  | *Obsolete* |
+| Hitachi L7100 |  |  | *Obsolete* |
 | Mk3 Chopper |  |  | MK3CHOPR |
 | Jasco 4180 |  |  | JSCO4180 |
 | Julabo (several models) |  |  | JULABO |
