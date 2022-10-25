@@ -46,8 +46,8 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | inter galil dio |  |  | Digital i/o already covered in GALIL ioc |
 | surf galil dio|  |  | Digital i/o already covered in GALIL ioc |
 | `delft_dc_mc - front panel.vi` |  |  | DELFTDCMAG |
-| delft/eltromatdriver | all | - | CHECK |
-| delft/hfcontroldriver | DELFT, NIMA, "Single Config" | 2011/2012 | CHECK |
+| `delft/eltromatdriver` | all | - | CHECK |
+| `delft/hfcontroldriver` | DELFT, NIMA, "Single Config" | 2011/2012 | CHECK |
 | hydrocell |  |  | CHECK |
 | ISIS sample environment (digital i/o) |  |  | https://github.com/ISISComputingGroup/IBEX/issues/7436 |
 | Linkam |  |  | LINKAM95 |
