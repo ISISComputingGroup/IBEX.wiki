@@ -4,7 +4,22 @@ There are two main Release Groups. Group A will have a January IBEX deploy as st
 
 If there are items that need to be added to instruments at other times, or if there is a fix that an instrument needs then these can be deployed to with the group they are not normally in, or between main deployments as agreed between instrument scientists and the experiment controls group. Smaller changes or additions will be more easily patched in this scenario as well.
 
-Release Groups (Including those not yet migrated)
+## Release Groups - Summary
+Group A (January)
+- Engineering and Imaging
+- Reflectometry
+- SANS
+- Crystallography
+
+Group B (August)
+- Industrial and Business
+- Muons
+- Molecular Spectroscopy
+- Excitations
+- Disordered Materials
+- Support Systems (e.g. sample environment systems)
+
+## Release Groups - Detailed (Including those not yet migrated)
 
 | Group A | Group B |
 | -- | -- |
