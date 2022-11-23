@@ -23,7 +23,7 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | `delft/coldasever.vi` | `OFFSPEC-DELFT-MAIN.conf` | 18/05/2022 | https://github.com/ISISComputingGroup/IBEX/issues/7437 |
 | eurotherm |  |  | EUROTHRM |
 | galil ToM |  |  | standard IBEX / GALIL |
-| Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | *Now redundant according to scientist, not needed in IBEX, could use SDTEST if needed* |
+| Glassman LV power supply | `OFFSPEC - no logging.conf` | 2019 | Obsolete, not required |
 | Hitachi L7100 |  |  | *Obsolete* |
 | Mk3 Chopper |  |  | MK3CHOPR |
 | Jasco 4180 |  |  | JSCO4180 |
@@ -45,15 +45,15 @@ The equipment listed below is used on OFFSPEC. Please add new information (e.g. 
 | WPI 2XX syringe pump |  |  | SP2XX |
 | inter galil dio |  |  | Digital i/o already covered in GALIL ioc |
 | surf galil dio|  |  | Digital i/o already covered in GALIL ioc |
-| `delft_dc_mc - front panel.vi` |  |  | DELFTDCMAG |
-| `delft/eltromatdriver` | all | - | CHECK |
-| `delft/hfcontroldriver` | DELFT, NIMA, "Single Config" | 2011/2012 | CHECK |
-| hydrocell |  |  | CHECK |
+| `delft_dc_mc - front panel.vi` |  |  | https://github.com/ISISComputingGroup/IBEX/issues/7492 |
+| `delft/eltromatdriver` | all | - | https://github.com/ISISComputingGroup/IBEX/issues/7494 |
+| `delft/hfcontroldriver` | DELFT, NIMA, "Single Config" | 2011/2012 | Deprecated, not required |
+| hydrocell |  |  | One-off user kit; not required |
 | ISIS sample environment (digital i/o) |  |  | https://github.com/ISISComputingGroup/IBEX/issues/7436 |
 | Linkam |  |  | LINKAM95 |
 | Newport motor |  |  | NEWPORT |
 | OFFSPEC BH |  |  | Functionality covered in IBEX by a combination of KEPCO, KHLY2400, and scans library. https://github.com/ISISComputingGroup/IBEX/issues/7435 to write equivalent scans script to existing VI |
-| OFFSPEC DELFT RF |  |  | CHECK |
+| OFFSPEC DELFT RF |  |  | https://github.com/ISISComputingGroup/IBEX/issues/7493 |
 | OFFSPEC high level |  |  | REFL |
 | PI motion stage |  |  | PIMOT |
 | Danfysik |  |  | DFKPS |
