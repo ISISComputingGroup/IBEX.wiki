@@ -24,26 +24,86 @@ Group B (August)
 | Group A | Group B |
 | -- | -- |
 | IMAT | CHIPIR |
-| ENGINX | ARGUS |
-| ENGINX_SETUP | CHRONUS |
-| CRISP | EMU |
-| INTER | HIFI |
-| OFFSPEC | MUSR |
-| POLREF | MUONFE |
-| SURF | RIKENFE |
-| LARMOR | HIFI_CRYOMAG |
-| LOQ | OSIRIS |
-| SANS2D | IRIS |
-| ZOOM | IRIS_SETUP |
-| GEM | TOSCA |
-| HRPD | VESUVIO |
-| HRPD_SETUP | ALF |
-| INES | LET |
-| PEARL | MAPS |
-| PEARL_SETUP | MARI |
-| POLARIS | MERLIN |
-| SXD | NIMROD |
-| WISH | SANDALS |
-| WISH_SETUP | SELAB |
-| EMMA | SOFTMAT |
-| DETMON | DCLAB |
+| IMAT-UCBDETECT (32-bit) | ARGUS |
+| ENGINX | CHRONUS |
+| ENGINX_SETUP | EMU |
+| ENGINX-STRESS1 (32 bit) | HIFI |
+| CRISP | MUSR |
+| INTER | MUONFE |
+| OFFSPEC | RIKENFE |
+| POLREF | HIFI_CRYOMAG |
+| SURF | OSIRIS |
+| LARMOR | IRIS |
+| LOQ | IRIS_SETUP |
+| SANS2D | TOSCA |
+| ZOOM | VESUVIO |
+| GEM | ALF |
+| HRPD | LET |
+| HRPD_SETUP | MAPS |
+| INES | MARI |
+| PEARL | MERLIN |
+| PEARL_SETUP | NIMROD |
+| POLARIS | SANDALS |
+| SXD | SELAB |
+| WISH | SOFTMAT |
+| WISH_SETUP | DCLAB |
+| EMMA | DETMON |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
