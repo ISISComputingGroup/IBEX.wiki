@@ -40,7 +40,7 @@ The [[Instrument Network Summary|Instrument-Network Summary]] page summarises in
 ## Instrument Information / Hotfixes
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instruments described below.
 
-Live version numbers can be found [here](http://beamlog.nd.rl.ac.uk/inst_summary.xml)
+**Live version numbers can be found [here](http://beamlog.nd.rl.ac.uk/inst_summary.xml)**
 
 [Release Group](Release-Group) | Instrument Details | Notes / hotfixes
 ----- | ------------------ | -----------------------
