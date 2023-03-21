@@ -72,7 +72,7 @@ B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/O
 ? | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | |
 A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
-B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [5876 - Kicker & Separator OPI](https://github.com/ISISComputingGroup/IBEX/issues/5876), [5878 - Vacuum OPI & PLC Changes](https://github.com/ISISComputingGroup/IBEX/issues/5878), [7556 - RB2 PSU Support](https://github.com/ISISComputingGroup/IBEX/issues/7556) |
+B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [5876 - Kicker & Separator OPI](https://github.com/ISISComputingGroup/IBEX/issues/5876), [5878 - Vacuum OPI & PLC Changes](https://github.com/ISISComputingGroup/IBEX/issues/5878), [7556 - RB2 PSU Support](https://github.com/ISISComputingGroup/IBEX/issues/7556), [Reduce archive logging rate](https://github.com/ISISComputingGroup/EPICS-ioc/pull/778) |
 B | [SANDALS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANDALS-Instrument-Details) |  |
 A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Instrument-Details) | https://github.com/ISISComputingGroup/EPICS-motorExtensions/pull/51/files |
 B | SELAB |  |  
