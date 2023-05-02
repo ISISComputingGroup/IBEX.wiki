@@ -80,7 +80,7 @@ B | SOFTMAT |   |
 B | [TOSCA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/TOSCA-Instrument-Details) | |
 B | [VESUVIO](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/VESUVIO-Instrument-Details)  | |
 A | [WISH](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/WISH-Instrument-Details) | [IPS-controlled cryomagnet non-persistent mode fix](https://github.com/ISISComputingGroup/IBEX/issues/6891) |
-A | WISH_SETUP |  | 
+A | WISH_SETUP | [strain cell equipment](https://github.com/ISISComputingGroup/IBEX/issues/7717) | 
 A | [ZOOM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ZOOM-Instrument-Details) | |
 B | DCLAB |  |
 **TEST** |||
