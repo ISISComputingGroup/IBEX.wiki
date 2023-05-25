@@ -72,14 +72,14 @@ B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/O
 ? | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | |
 A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
-B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [5876 - Kicker & Separator OPI](https://github.com/ISISComputingGroup/IBEX/issues/5876), [5878 - Vacuum OPI & PLC Changes](https://github.com/ISISComputingGroup/IBEX/issues/5878), [7556 - RB2 PSU Support](https://github.com/ISISComputingGroup/IBEX/issues/7556), [Reduce archive logging rate](https://github.com/ISISComputingGroup/EPICS-ioc/pull/778) [Summary OPI updates](https://github.com/ISISComputingGroup/ibex_gui/tree/Riken_niggles) [Transtechnik PSU alarm updates](https://github.com/ISISComputingGroup/EPICS-transtechnik/tree/riken_niggles) |
+B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [5876 - Kicker & Separator OPI](https://github.com/ISISComputingGroup/IBEX/issues/5876) ; [5878 - Vacuum OPI & PLC Changes](https://github.com/ISISComputingGroup/IBEX/issues/5878) ; [7556 - RB2 PSU Support](https://github.com/ISISComputingGroup/IBEX/issues/7556) ; [Reduce archive logging rate](https://github.com/ISISComputingGroup/EPICS-ioc/pull/778) ; [Summary OPI updates](https://github.com/ISISComputingGroup/ibex_gui/tree/Riken_niggles) ;[Transtechnik PSU alarm updates](https://github.com/ISISComputingGroup/EPICS-transtechnik/tree/riken_niggles) |
 B | [SANDALS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANDALS-Instrument-Details) |  |
 A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Instrument-Details) | https://github.com/ISISComputingGroup/EPICS-motorExtensions/pull/51/files |
 B | SELAB |  |  
 B | SOFTMAT |   |
 B | [TOSCA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/TOSCA-Instrument-Details) | |
 B | [VESUVIO](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/VESUVIO-Instrument-Details)  | |
-A | [WISH](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/WISH-Instrument-Details) | [IPS-controlled cryomagnet non-persistent mode fix](https://github.com/ISISComputingGroup/IBEX/issues/6891) |
+A | [WISH](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/WISH-Instrument-Details) | [IPS-controlled cryomagnet non-persistent mode fix](https://github.com/ISISComputingGroup/IBEX/issues/6891) ; [strain cell equipment](https://github.com/ISISComputingGroup/IBEX/issues/7717) |
 A | WISH_SETUP | [strain cell equipment](https://github.com/ISISComputingGroup/IBEX/issues/7717) | 
 A | [ZOOM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ZOOM-Instrument-Details) | |
 B | DCLAB |  |
