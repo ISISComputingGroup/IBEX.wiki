@@ -48,7 +48,7 @@ B | [ALF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ALF-
 A | [CRISP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CRISP-Instrument-Details) | Reflectometry Perspective unhidden in client |
 A | [DETMON](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DETMON-Instrument-Details) | |
 A | [EMMA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMMA-Instrument-Details) |  |
-B | [EMU](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMU-Instrument-Details) | [#7415](https://github.com/ISISComputingGroup/IBEX/issues/7415) [#6947](https://github.com/ISISComputingGroup/IBEX/issues/6947) |
+B | [EMU](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMU-Instrument-Details) |  |
 A | [ENGINX](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details) | |
 A | [ENGINX_SETUP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details) | |
 A | [GEM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/GEM-Instrument-Details) |  |
