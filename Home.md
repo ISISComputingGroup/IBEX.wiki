@@ -54,7 +54,7 @@ A | [ENGINX_SETUP](https://github.com/ISISComputingGroup/ibex_developers_manual/
 A | [GEM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/GEM-Instrument-Details) |  |
 A | [HRPD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HRPD-Instrument-Details) | |
 A | HRPD_SETUP |  |
-A | [IMAT](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IMAT-Instrument-Details) | [axes.cmd fix](https://github.com/ISISComputingGroup/IBEX/issues/6997) [TCIOC scan rate fix](https://github.com/ISISComputingGroup/EPICS-ioc/pull/672) |
+A | [IMAT](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IMAT-Instrument-Details) | |
 A | [INES](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INES-Instrument-Details) | |
 A | [INTER](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INTER-Instrument-Details) |  |
 B | [IRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IRIS-Instrument-Details) | | 
