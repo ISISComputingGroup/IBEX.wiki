@@ -34,7 +34,7 @@ LakeShore | 336| Temperature Controller | RS-232 | [EPICS](http://www.aps.anl.go
 Sorensen | High-PT | PSU |  |  | [see Sorensen note](#note-sorensen)
 Pace | 5000 | Pressure Controller | RS-232 |  | [see Pace note](#note-pace)
 ISIS | PEARL | Pressure Cell Controller |  |  | [see Pressure Cell Controller note](#note-pressure-cell-controller)
-ISIS | PEARL | MMP ~200~ or 210 Pressure Transducer |  |  | [see PEARL Pressure Transducer note](#note-pearl-pressure-transducer)
+ISIS | PEARL | MEAS M905 Pressure Transducer | RS485 |  | [see PEARL Pressure Transducer note](#note-pearl-pressure-transducer)
 ISIS | PEARL | Temperature Controller |  |  | [see PEARL Temperature Controller note](#note-pearl-temperature-controller)
 ISIS | ??? | Cold Valve| | | [see Cold Valve note](#note-cold-valve)
 
