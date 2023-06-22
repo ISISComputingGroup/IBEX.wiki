@@ -84,9 +84,9 @@ PACE appear to have been taken over by [Baker Hughes Digital Solutions](https://
 1. VI for Pace 5000 is located here: `C:\LabVIEW Modules\Drivers\PACE 5000`
 
 ##### Note: PEARL Pressure Transducer #####
-Document information about PEARL Pressure Transducer (MMP 200 or 210) device in use on PEARL here.
+Document information about PEARL Pressure Transducer (MEAS M905) device in use on PEARL here.
 1. VI for PEARL Pressure Transducer is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Transducer`
-1. MMP 200 device may no longer used on PEARL.
+1. MMP 200 & MMP 210 transducers have now been superseded by the [MEAS M905](https://www.te.com/usa-en/product-CAT-FLS0041.html) which communicates via RS485.
 
 ##### Note: Pressure Cell Controller #####
 1. VI for PEARL Pressure Cell Controller is here: `C:\LabVIEW Modules\Instruments\PEARL\PEARL Pressure Cell Controller`
