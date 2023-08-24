@@ -1,35 +1,27 @@
 > [Wiki](Home) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
 
-## February 2022 Timetable
+## Group A Timetable - January 2023 (omitted)
 
-Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Link to Feedback
--------------------------- | --------------------- | ---------------------|--------------
-**SANS**                   |                       |                      ||
-LARMOR/ZOOM/SANS2D  | Lilith + Jack H | 16/02 14:30 |  |
-**Reflectometry**          |                       |                      ||
-POLREF/INTER     | Thomas + Jack A | 07/03 16:00 | https://github.com/ISISComputingGroup/IBEX/discussions/7071 |
-**Crystallography, Excitations, and Molecular Spectroscopy**        |                       |                      ||
-IMAT/NIMROD/LET/WISH | David + Sam | 25/02 13:00|  | 
+Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
+--------------------- | --------------------- | ---------------------|--------------
+**Engineering and Imaging**<br>ENGIN-X/IMAT     |                       |                      ||
+**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |                       |                      ||
+**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |                       |                      ||
+**Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH     |                       |                      ||
+**Group A Misc**<br>EMMA     |                       |                      ||
+**Group A Extras**<br>     |                       |                      ||
 
-## Timetable
+## Group B Timetable - August 2023
 
-Instrument Scientists Team | IBEX Demo Team        | Date/Time            | Feedback
--------------------------- | --------------------- | ---------------------|--------------
-**Crystallography**        |                       |                      ||
-ENGIN-X/IMAT/HRPD          | |    || 
-GEM/POLARIS/SANDALS/INES/NIMROD |  |     |  | 
-**Excitations**            |                       |                      ||
-MAPS/MERLIN/ALF/MARI/LET   |  |   | | 
-**SANS**                   |                       |                      ||
-LARMOR/ZOOM/LOQ/(SANS2D)   |  |  | |
-**Reflectometry**          |                       |                      ||
-CRISP/SURF/(POLREF?)/(INTER?)                 |  | | |
-**Molecular Spectroscopy** |                       |                      ||
-IRIS/VESUVIO/TOSCA/OSIRIS  |  | |  |
-**Muons**                  |                       |                      | |
-MUONFE/RIKENFE/EMU        |  |       |  | 
-**Support groups**         |                       |                      ||
-Cryogenics/SELAB/SOFTMAT/<br>PSU support/Motion Control + EMMA   |  |        | |
+Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
+--------------------- | --------------------- | ---------------------|--------------
+**Industrial and Business**<br>CHIPIR(not yet on IBEX)    |   N/A                    |                      ||
+**Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    |  FA + SC                     |                      ||
+**Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     |   LC + WS                    |                      ||
+**Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     |    KB + ZK + IH                 |                      ||
+**Disordered Materials**<br>NIMROD/SANDALS     |   DK + ES                   |                      ||
+**Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     |   TL + DM                   |                      ||
+**Group B Extras**<br>PEARL/INTER     |    With Disordered Materials                   |                      ||
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
