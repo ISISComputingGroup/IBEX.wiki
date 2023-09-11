@@ -74,7 +74,7 @@ B | PEARL_SETUP | |
 A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
 B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | |
-B | [SANDALS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANDALS-Instrument-Details) | |
+B | [SANDALS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANDALS-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8000 |
 A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Instrument-Details) | https://github.com/ISISComputingGroup/EPICS-motorExtensions/pull/51/files, also latest ibex GUI from master for wiring table performance, and updated `Lib/site-packages/genie_python/matplotlib_backend/ibex_websocket_backend.py` for plotting |
 B | SELAB |  |  
 B | SOFTMAT |   |
