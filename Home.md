@@ -70,7 +70,7 @@ B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUS
 B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/NIMROD-Instrument-Details) | |
 B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OSIRIS-Instrument-Details) | |
 B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | |
-B | PEARL_SETUP | |
+B | PEARL_SETUP | https://github.com/ISISComputingGroup/IBEX/issues/7966 |
 A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
 B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [Separator Tuning Trace Update OPI](https://github.com/ISISComputingGroup/IBEX/issues/8002) |
