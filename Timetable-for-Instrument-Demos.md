@@ -18,7 +18,7 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **Industrial and Business**<br>CHIPIR(not yet on IBEX)    |   N/A                    |                      ||
 **Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    |  FA + SC                     |                      ||
 **Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     |   LC + WS                    |                      ||
-**Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     |    KB + ZK + IH                 |                      ||
+**Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     |    KB + ZK + IH                 |    Thu 21/9/2023 10:30                  ||
 **Disordered Materials**<br>NIMROD/SANDALS     |   DK + ES                   |                      ||
 **Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     |   TL + DM                   |                      ||
 **Group B Extras**<br>PEARL/INTER     |    With Disordered Materials                   |                      ||
