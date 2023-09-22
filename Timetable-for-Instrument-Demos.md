@@ -19,9 +19,9 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    |  FA + SC                     |                      ||
 **Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     |   LC + WS                    |    Mon 18/9/23 15:00    | None |
 **Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     |    KB + ZK + IH                 | Thu 21/9/2023 10:30   | None - no one was able to attend other than the IBEX team on the day |
-**Disordered Materials**<br>NIMROD/SANDALS     |   DK + ES                   | CR11 @ Thu 21/9/2023 11:00  ||
+**Disordered Materials**<br>NIMROD/SANDALS     |   DK + ES                   | CR11 @ Thu 21/9/2023 11:00  | Lots. Notes elsewhere. |
 **Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     |   TL + DM                   | Thu 21/9/2023 15:00 ||
-**Group B Extras**<br>PEARL/INTER     |    With Disordered Materials                   | CR11 @ Thu 21/9/2023 11:00    ||
+**Group B Extras**<br>PEARL/INTER     |    With Disordered Materials                   | CR11 @ Thu 21/9/2023 11:00    | Lots. Notes elsewhere. |
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
