@@ -10,6 +10,7 @@ Group A (January)
 - Reflectometry
 - SANS
 - Crystallography
+- CRYOLAB Systems
 
 Group B (August)
 - Industrial and Business
@@ -45,9 +46,11 @@ Group B (August)
 | PEARL_SETUP | NIMROD |
 | POLARIS | SANDALS |
 | SXD | SELAB |
-| WISH | SOFTMAT |
-| WISH_SETUP | DCLAB |
-| EMMA | DETMON |
+| WISH | SELAB2 |
+| WISH_SETUP | SOFTMAT |
+| EMMA | DCLAB |
+| CRYOLAB_R55 | DETMON |
+| CRYOLAB_R80 | |
 
 
 
