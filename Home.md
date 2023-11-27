@@ -69,7 +69,7 @@ B | [MUONFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/M
 B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUSR-Instrument-Details) | |
 B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/NIMROD-Instrument-Details) | |
 B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OSIRIS-Instrument-Details) | |
-B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/EPICS-Dhp30330/pull/3 https://github.com/ISISComputingGroup/IBEX/issues/8078 https://github.com/ISISComputingGroup/IBEX/issues/8030 https://github.com/ISISComputingGroup/IBEX/issues/8070 https://github.com/ISISComputingGroup/IBEX/issues/6048 |
+B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/EPICS-Dhp30330/pull/3 https://github.com/ISISComputingGroup/IBEX/issues/8078 https://github.com/ISISComputingGroup/IBEX/issues/8030 https://github.com/ISISComputingGroup/IBEX/issues/8070 https://github.com/ISISComputingGroup/IBEX/issues/6048 https://github.com/ISISComputingGroup/EPICS-galil/commit/2c4a1101993b8d52bbf147ca85377710477cddff |
 B | PEARL_SETUP | https://github.com/ISISComputingGroup/IBEX/issues/7966 |
 A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
