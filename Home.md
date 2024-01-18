@@ -90,6 +90,7 @@ B | DCLAB |  |
 . | SCIDEMO                  ||  
 . | NDXTEST1                  | config not pushed to git |
 . | NDXTEST2                  | config not pushed to git |
+. | MOTION                   ||
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HIFI_CRYOMAG-Instrument-Details) | |
 A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01.  [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720). When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
