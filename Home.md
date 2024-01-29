@@ -75,7 +75,7 @@ A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
 B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [Separator Tuning Trace Update OPI (might be in release 13.0.1)](https://github.com/ISISComputingGroup/IBEX/issues/8002) <br/> RKNMNTR IOC and OPI for calibrated magnet temperatures [#7975](https://github.com/ISISComputingGroup/IBEX/issues/7975) [#8060](https://github.com/ISISComputingGroup/IBEX/issues/8060) <br/> genie_python load error fixed [#8098](https://github.com/ISISComputingGroup/IBEX/issues/8098) status of proper fix: [#8099](https://github.com/ISISComputingGroup/IBEX/issues/8099) |
 B | [SANDALS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANDALS-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8000 https://github.com/ISISComputingGroup/IBEX/issues/8052 https://github.com/ISISComputingGroup/IBEX/issues/8050 https://github.com/ISISComputingGroup/IBEX/issues/8039 https://github.com/ISISComputingGroup/IBEX/issues/8037 |
-A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Instrument-Details) | https://github.com/ISISComputingGroup/EPICS-motorExtensions/pull/51/files, also latest ibex GUI from master for wiring table performance, and updated `Lib/site-packages/genie_python/matplotlib_backend/ibex_websocket_backend.py` for plotting |
+A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Instrument-Details) | |
 B | SELAB |  |  
 B | SELAB2 |  |  
 B | SOFTMAT |   |
