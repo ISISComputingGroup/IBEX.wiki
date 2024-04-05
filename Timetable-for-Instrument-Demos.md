@@ -4,12 +4,12 @@
 
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
-**Engineering and Imaging**<br>ENGIN-X/IMAT     |                       |                      ||
-**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |                       |                      ||
-**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |                       |                      ||
-**Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH     |                       |                      ||
-**Group A Misc**<br>EMMA     | With Engineering, Cryolab_R80, SELAB2 |                      ||
-**Group A Extras**<br>     | With Engineering, DETMON |                      ||
+**Engineering and Imaging**<br>ENGIN-X/IMAT     | David, Evan |                      ||
+**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     | Freddie, Sudeepta |                      ||
+**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     | Kathryn, Isaac |                      ||
+**Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH | Lowri, Zsolt |                      ||
+**Group A Misc**<br>EMMA     | N/A | With Engineering, Cryolab_R80, SELAB2 ||
+**Group A Extras**<br>     | N/A | DETMON ||
 
 ## Group B Timetable - August 2024
 
