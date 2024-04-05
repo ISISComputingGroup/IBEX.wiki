@@ -8,8 +8,8 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |                       |                      ||
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |                       |                      ||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH     |                       |                      ||
-**Group A Misc**<br>EMMA     |                       |                      ||
-**Group A Extras**<br>     |                       |                      ||
+**Group A Misc**<br>EMMA     | With Engineering, Cryolab_R80, SELAB2 |                      ||
+**Group A Extras**<br>     | With Engineering, DETMON |                      ||
 
 ## Group B Timetable - August 2024
 
