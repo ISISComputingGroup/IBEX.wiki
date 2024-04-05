@@ -1,10 +1,9 @@
 ## Previous sprints/releases
 
-### Version 5.1.0, November/December 2018
+### Version 13.0.1, Augustus 2023
 
 ## Enhancements since the last release
-
-None all in [release v5.1.0](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v5.1.0.md)
+[release v13.0.1](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v13.0.1.md)
 
 ### Specific questions
 * What do you think is the best thing about IBEX?
@@ -15,6 +14,19 @@ None all in [release v5.1.0](https://github.com/ISISComputingGroup/IBEX/blob/mas
 * Do you pay attention to the flashing alarms or log messages? How can we make these more useful? Are there specific alarms that are always on that we need to sort out?
 
 ## Older sprint/release demos
+
+## Group B Timetable - August 2023
+
+Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
+--------------------- | --------------------- | ---------------------|--------------
+**Industrial and Business**<br>CHIPIR(not yet on IBEX)    |   N/A                    |                      ||
+**Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    |  FA + SC                     |                      ||
+**Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     |   LC + WS                    |    Mon 18/9/23 15:00    | None |
+**Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     |    KB + ZK + IH                 | Thu 21/9/2023 10:30   | None - no one was able to attend other than the IBEX team on the day |
+**Disordered Materials**<br>NIMROD/SANDALS     |   DK + ES                   | CR11 @ Thu 21/9/2023 11:00  | Lots. Notes elsewhere. |
+**Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     |   TL + DM                   | Thu 21/9/2023 15:00 ||
+**Group B Extras**<br>PEARL/INTER     |    With Disordered Materials                   | CR11 @ Thu 21/9/2023 11:00    | Lots. Notes elsewhere. |
+
 
 ### March 2020
 
