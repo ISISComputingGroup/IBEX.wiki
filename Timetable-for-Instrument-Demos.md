@@ -4,10 +4,10 @@
 
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
-**Engineering and Imaging**<br>ENGIN-X/IMAT     | David, Evan |                      ||
+**Engineering and Imaging**<br>ENGIN-X/IMAT     | DK, ES |                      ||
 **Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     | Freddie, Sudeepta |                      ||
-**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     | Kathryn, Isaac | Friday 19 April 11:30 ||
-**Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH | Lowri, Zsolt |                      ||
+**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     | KB, IH | Friday 19 April 11:30 ||
+**Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH | LJ, ZK |                      ||
 **Group A Misc**<br>EMMA     | N/A | With Engineering, Cryolab_R80, SELAB2 ||
 **Group A Extras**<br>     | N/A | DETMON ||
 
