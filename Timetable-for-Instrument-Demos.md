@@ -4,12 +4,12 @@
 
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
-**Engineering and Imaging**<br>ENGIN-X/IMAT     | DK, ES |                      ||
+**Engineering and Imaging**<br>ENGIN-X/IMAT     | DK, ES | Friday 19 April 11:30 ||
 **Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     | FA, SC |                      ||
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     | KB, IH | Friday 19 April 11:30 ||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH | LJ, DM |                      ||
-**Group A Misc**<br>EMMA     | N/A | With Engineering, Cryolab_R80, SELAB2 ||
-**Group A Extras**<br>     | N/A | DETMON ||
+**Group A Misc**<br>EMMA     | DK, ES | Friday 19 April 11:30 <br> With Engineering, Cryolab_R80, SELAB2 ||
+**Group A Extras**<br>DETMON | DK, ES | Friday 19 April 11:30 ||
 
 ## Group B Timetable - August 2024
 
