@@ -6,7 +6,7 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
 **Engineering and Imaging**<br>ENGIN-X/IMAT     | DK, ES | Friday 19 April 11:30 | JK, RR, WK, SB present<br>Multiple spectra plots: WK said very useful, JK asked if it could show combined plots<br>MOXA perspective: all said very useful to see which ports are connected/free<br>JK asked how to bring up code-completion box in script console window without '.'<br>PEARL PC disabled tab: JK said could be used in some other OPIs on ENGINX<br>WK & SB interested in script generator and server.  Will wait for further development and training |
 **Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     | FA, SC |                      ||
-**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     | KB, IH | Friday 19 April 11:30 || [Link](Feedback-from-release-demo-LARMOR-LOQ-SANS2D-ZOOM-19-04-24)
+**SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     | KB, IH | Friday 19 April 11:30 | [Link](Feedback-from-release-demo-LARMOR-LOQ-SANS2D-ZOOM-19-04-24) |
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD(not yet on IBEX)/WISH | LJ, DM |                      ||
 **Group A Misc**<br>EMMA     | DK, ES | Friday 19 April 11:30 <br> With Engineering, Cryolab_R80, SELAB2 | No Show |
 **Group A Extras**<br>DETMON | DK, ES | Friday 19 April 11:30 | No Show |
