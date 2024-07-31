@@ -69,6 +69,7 @@ B | [MERLIN](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/M
 B | [MUONFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUON-Front-End-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8222 |
 B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUSR-Instrument-Details) | zero field https://github.com/ISISComputingGroup/IBEX/issues/7778 |
 B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/NIMROD-Instrument-Details) | |
+A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/IBEX/issues/8227 |
 B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OSIRIS-Instrument-Details) | |
 B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8218 https://github.com/ISISComputingGroup/IBEX/issues/8244 |
 B | PEARL_SETUP | https://github.com/ISISComputingGroup/IBEX/issues/7966 |
@@ -80,6 +81,7 @@ A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SA
 B | SELAB |  |  
 B | SELAB2 |  |  
 B | SOFTMAT |   |
+A | [SURF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SURF-Instrument-Details) |  |
 B | [TOSCA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/TOSCA-Instrument-Details) | |
 B | [VESUVIO](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/VESUVIO-Instrument-Details)  | |
 A | [WISH](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/WISH-Instrument-Details) | |
@@ -94,8 +96,6 @@ B | DCLAB |  |
 . | MOTION                   ||
 **Part Running (Mini-inst)** |||
 1 | [HIFI_CRYOMAG](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HIFI_CRYOMAG-Instrument-Details) | |
-A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  (mini-inst) running ISISDAE, SECI2IBEX, JSCO4180_01.  [#4720](https://github.com/ISISComputingGroup/IBEX/issues/4720). When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
-. | [SURF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SURF-Instrument-Details) |  |
 . | [SXD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SXD-Instrument-Details) |  (mini-inst) running ATTOCUBE.  When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 A | [ENGINX_STRESS1](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details#noteStressRig)     |  |
 **Part Running (Just small parts)** |||
