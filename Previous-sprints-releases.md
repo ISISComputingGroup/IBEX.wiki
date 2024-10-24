@@ -1,9 +1,9 @@
 ## Previous sprints/releases
 
-### Version 13.0.1, Augustus 2023
+### Version 14.0.1, January 2024
 
 ## Enhancements since the last release
-[release v13.0.1](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v13.0.1.md)
+[release v14.0.](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v14.0.0.md)
 
 ### Specific questions
 * What do you think is the best thing about IBEX?
