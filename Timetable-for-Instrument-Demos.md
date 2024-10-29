@@ -1,6 +1,6 @@
 > [Wiki](Home) > [Timetable for Instrument Demos](Timetable-for-Instrument-Demos)
 
-## Group A Timetable - January 2024
+## Group A Timetable - January
 
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
@@ -9,19 +9,17 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     ||||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD/WISH ||||
 **Group A Misc**<br>EMMA     ||||
-**Group A Extras**<br>DETMON ||||
 
-## Group B Timetable - August 2024
+## Group B Timetable - August 2024 Release
 
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
 **Industrial and Business**<br>CHIPIR(not yet on IBEX)    | N/A |||
 **Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    ||||
-**Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     ||||
+**Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     | KB & JD | 12/11/2024 15:30 ||
 **Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     ||||
 **Disordered Materials**<br>NIMROD/SANDALS     ||||
 **Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     ||||
-**Group B Extras**<br>PEARL/INTER     | With Disordered Materials |||
 
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
