@@ -18,7 +18,7 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    ||||
 **Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     | KB & JD | 12/11/2024 15:30 ||
 **Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     ||||
-**Disordered Materials**<br>NIMROD/SANDALS     ||||
+**Disordered Materials**<br>NIMROD/SANDALS     | DK & IG| 14/11/2024 09:00 ||
 **Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     ||||
 
 
