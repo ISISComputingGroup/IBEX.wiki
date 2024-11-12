@@ -16,7 +16,7 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
 **Industrial and Business**<br>CHIPIR(not yet on IBEX)    | N/A |||
 **Muons**<br>ARGUS/CHRONUS/EMU/<br>HIFI(not yet on IBEX)/MUSR/<br>MUONFE/RIKENFE    ||||
-**Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     | KB & JD | 12/11/2024 15:30 ||
+**Molecular Spectroscopy**<br>OSIRIS/IRIS/TOSCA/VESUVIO     | KB & JD | 12/11/2024 15:30 |4 members of the science group present. Asked for the link to the training slidse (will send when sourced). Potential for potentiostats in the future, but TBC. Using and liking synoptics, apart from when the block and the synoptic values are out of step with each other. Added a re-requested label, and added to the items for the next PI.|
 **Excitations**<br>ALF/LET/MAPS/MARI/MERLIN     ||||
 **Disordered Materials**<br>NIMROD/SANDALS     | DK & IG| 14/11/2024 09:00 ||
 **Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     ||||
