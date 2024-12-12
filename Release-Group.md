@@ -10,7 +10,7 @@ Group A (January / Winter)
 - Reflectometry
 - SANS
 - Crystallography
-- CRYOLAB Systems
+- CRYOLAB and other laboratory Systems
 
 Group B (August / Summer)
 - Industrial and Business
@@ -51,6 +51,7 @@ Group B (August / Summer)
 | EMMA |SOFTMAT  |
 | CRYOLAB_R55 |DCLAB  |
 | CRYOLAB_R80 |DETMON  |
+| R79 Lab | |
 
 
 
