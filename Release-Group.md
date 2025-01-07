@@ -49,9 +49,9 @@ Group B (August / Summer)
 | WISH | SELAB |
 | WISH_SETUP | SELAB2 |
 | EMMA |SOFTMAT  |
-| CRYOLAB_R55 |DCLAB  |
-| CRYOLAB_R80 |DETMON  |
-| R79 Lab | |
+| CRYOLAB_R80 |DCLAB  |
+| R79 Lab A |DETMON  |
+| R79 Lab B | |
 
 
 
