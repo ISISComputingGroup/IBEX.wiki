@@ -73,7 +73,7 @@ B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/N
 A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/IBEX/issues/8227 |
 B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OSIRIS-Instrument-Details) | |
 B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8218 https://github.com/ISISComputingGroup/IBEX/issues/8244 |
-B | PEARL_SETUP | https://github.com/ISISComputingGroup/IBEX/issues/7966 |
+B | PEARL_SETUP | https://github.com/ISISComputingGroup/IBEX/issues/8638 |
 A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
 A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
 B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [Separator Tuning Trace Update OPI (might be in release 13.0.1)](https://github.com/ISISComputingGroup/IBEX/issues/8002) <br/> RKNMNTR IOC and OPI for calibrated magnet temperatures [#7975](https://github.com/ISISComputingGroup/IBEX/issues/7975) [#8060](https://github.com/ISISComputingGroup/IBEX/issues/8060) <br/> genie_python load error fixed [#8098](https://github.com/ISISComputingGroup/IBEX/issues/8098) status of proper fix: [#8099](https://github.com/ISISComputingGroup/IBEX/issues/8099) |
