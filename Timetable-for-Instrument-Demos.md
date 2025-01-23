@@ -8,7 +8,7 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |JH&JD|||
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |FA&SC|||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD/WISH |LJ&TW|||
-**Group A Misc**<br>EMMA/CRYOLAB R80/HYDROGEN1/HYDROGEN2     |With Engineering and Imaging|||
+**Group A Misc**<br>EMMA/CRYOLAB R80     |With Engineering and Imaging|||
 **Muon catch up**<br>All Muon Instruments | KB&GR | 31/1/25 14:30 | |
 
 ## Group B Timetable - August 2024 Release
