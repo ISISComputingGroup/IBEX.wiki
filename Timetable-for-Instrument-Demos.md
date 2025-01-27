@@ -5,7 +5,7 @@
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
 **Engineering and Imaging**<br>ENGIN-X/IMAT     |DK&DM| 13/2/25 11:00 ||
-**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |JH&JD|||
+**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |JH&JD|12/2/25 13:30||
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |FA&SC|||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD/WISH |LJ&TW|||
 **Group A Misc**<br>EMMA/CRYOLAB R80     |With Engineering and Imaging| 13/2/25 11:00 ||
