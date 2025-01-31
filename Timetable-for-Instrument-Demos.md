@@ -9,7 +9,14 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |FA&SC|10/2/25 14:00||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD/WISH |LJ&TW| 11/2/25 11:00 ||
 **Group A Misc**<br>EMMA/CRYOLAB R80     |With Engineering and Imaging| 13/2/25 11:00 ||
-**Muon catch up**<br>All Muon Instruments | KB&GR | 31/1/25 14:30 | |
+**Muon catch up**<br>All Muon Instruments | KB&GR | 31/1/25 14:30 | With the ease of editing the tpar files concerns relating to using known good files and reverting to specific versions was raised.
+There are some historic tickets, https://github.com/ISISComputingGroup/IBEX/issues/6669 and https://github.com/ISISComputingGroup/IBEX/issues/5081 KB will add these to lists of things to look between now and the next deploy.
+
+EMU and HIFI would both like to start using the HVCAEN system, KB will create a task for this to be looked at in a future shutdown.
+
+Script generator changing things on the fly was also brought up as something that is in a confused state.
+https://github.com/ISISComputingGroup/IBEX/issues/6841 is the ticket detailing what KB thought had been added to allow this to happen and has some instructions for using the system within it. Whilst the layout has changed since this ticket, the Run, Pause, and Stop buttons do all still exist. As KB understands the requirement, this is correct, feedback of what should be different has been requested.
+|
 
 ## Group B Timetable - August 2024 Release
 
