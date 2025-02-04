@@ -25,7 +25,7 @@ Group B (August / Summer)
 | Group A | Group B |
 | -- | -- |
 | IMAT | CHIPIR |
-| IMAT-UCBDETECT (32-bit) | ARGUS |
+| IMAT-UCB (32-bit) | ARGUS |
 | ENGINX | CHRONUS |
 | ENGINX_SETUP | EMU |
 | ENGINX-STRESS1 (32 bit) | HIFI |
