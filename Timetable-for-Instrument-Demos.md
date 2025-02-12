@@ -5,7 +5,7 @@
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
 **Engineering and Imaging**<br>ENGIN-X/IMAT     |DK&DM| 13/2/25 11:00 ||
-**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |JH&JD|12/2/25 13:30||
+**Reflectometry**<br>CRISP/INTER/OFFSPEC/POLREF/SURF     |JH&JD|12/2/25 13:30|https://github.com/ISISComputingGroup/IBEX/issues/8668 https://github.com/ISISComputingGroup/IBEX/issues/8669 |
 **SANS**<br>LARMOR/LOQ/SANS2D/ZOOM     |FA&SC|10/2/25 14:00||
 **Crystallography**<br>GEM/HRPD/INES/PEARL/POLARIS/<br>SXD/WISH |LJ&TW| 11/2/25 11:00 | Blocks/OPIs taking a long time to reconnect: pointed out refresh PVs button and right-click refresh in OPI. Longstanding issue. <br /> <br />Mentioned they wanted ability to order blocks. Showed scientists how to use the existing options to order groups by size, and how to move blocks within a group live during the demo. This seemed to mostly satisfy the request, they will come back to us if there are further improvements they would like. <br /><br />Beam status view showing "flat lines" - fixes itself if you swap to 1h and back to 24h. [Issue](https://github.com/ISISComputingGroup/IBEX/issues/8667).<br /><br />SXD would like to use Raman Spectrometer. Same as HRPD's, entirely different from TOSCA's. Raised with KB/GR as this is a bigger task - will get prioritised via usual route involving group leader etc.<br /><br />GEM Biologic potentiostat. May already be supported (variant of a model IBEX already supports). Inst. scientist is going to check whether the existing driver works and report back if not. |
 **Group A Misc**<br>EMMA/CRYOLAB R80     |With Engineering and Imaging| 13/2/25 11:00 ||
