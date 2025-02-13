@@ -70,7 +70,7 @@ B | [MUONFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/M
 B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUSR-Instrument-Details) | zero field https://github.com/ISISComputingGroup/IBEX/issues/7778 |
 B | [MUX](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUX-Instrument-Details) | |
 B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/NIMROD-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8504 |
-A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/IBEX/issues/8227 |
+A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/EPICS-refl/pull/60 |
 B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OSIRIS-Instrument-Details) | |
 B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8218 https://github.com/ISISComputingGroup/IBEX/issues/8244 |
 B | PEARL_SETUP | |
