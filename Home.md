@@ -57,7 +57,7 @@ A | [HRPD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HRP
 A | HRPD_SETUP |  |
 A | [IMAT](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IMAT-Instrument-Details) | |
 A | [INES](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INES-Instrument-Details) | |
-A | [INTER](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INTER-Instrument-Details) | [#8061](https://github.com/ISISComputingGroup/IBEX/issues/8061)<br>[#8063](https://github.com/ISISComputingGroup/IBEX/issues/8063) https://github.com/ISISComputingGroup/IBEX/issues/8091 https://github.com/ISISComputingGroup/IBEX/issues/8039 https://github.com/ISISComputingGroup/EPICS-motorExtensions/pull/61 https://github.com/ISISComputingGroup/IBEX/issues/8227 |
+A | [INTER](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INTER-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8673 |
 B | [IRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IRIS-Instrument-Details) | | 
 B | IRIS_SETUP | | 
 A | [LARMOR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/LARMOR-Instrument-Details) | Python overlay from `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\Python_3.10.6_tk_overlay` |
