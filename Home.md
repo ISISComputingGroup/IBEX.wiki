@@ -45,7 +45,8 @@ IBEX is all about controlling instruments.  In this section we document informat
 [Release Group](Release-Group) | Instrument Details | Notes / hotfixes
 ----- | ------------------ | -----------------------
 B | [ALF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ALF-Instrument-Details) |  |
-B | [CHRONUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), |
+B | [CHRONUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
+B | [ARGUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ARGUS-Instrument-Details) |  https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
 A | [CRISP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CRISP-Instrument-Details) | |
 A | [DETMON](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DETMON-Instrument-Details) | |
 A | [EMMA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMMA-Instrument-Details) |  |
