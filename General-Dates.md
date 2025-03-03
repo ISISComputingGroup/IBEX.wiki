@@ -1,1 +1,0 @@
-General Dates are available if required on the ISIS Projects SharePoint
