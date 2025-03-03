@@ -1,1 +1,0 @@
-Not applicable, the installed software is available via a different method for developers - this page can be deleted.
