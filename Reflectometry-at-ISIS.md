@@ -48,18 +48,18 @@ Apart from the scan range / step size, each scan requires 3 elements: the axis t
 ### Slits
 The goal for the slits is: centred and at a 90° angle with regards to the beam
 1. To calibrate to the actual point 0 for the vertical gap (as the jaws can overlap): Scan along the slits `vgap` axis (opening it gradually) and look for the point where the graph for the intensity crosses the x axis (noise notwithstanding).
-1. To be centred vertically: with a small slit, scan the vertical position axis. This will produce a bell curve, the center point of which is the vertical center.
-1. To be perpendicular to the beam: As 2. but for the phi axis. At the center of the bell curve, the slit is at a 90° angle.
+1. To be centred vertically: with a small slit, scan the vertical position axis. This will produce a bell curve, the centre point of which is the vertical centre.
+1. To be perpendicular to the beam: As 2. but for the phi axis. At the centre of the bell curve, the slit is at a 90° angle.
 
 This is performed iteratively:
 - Per axis: first, a coarse scan will be performed to find the general shape of the graph, followed by a more precise scan of the area of interest
 - Per slit, as these parameters affect each other. For example, the `vgap` zero point of will be different if the slit was not at a 90° angle with regards to the beam initially, due to the slits being slightly offset.
 
 ### Polarisers / Sample
-The goal for these components is to find the position where they are level and in the center of the beam (cutting the bottom half out). This is done by 
-- Scanning along the vertical position of the component to find the beam center
+The goal for these components is to find the position where they are level and in the centre of the beam (cutting the bottom half out). This is done by 
+- Scanning along the vertical position of the component to find the beam centre
 - Scanning along the tilt axis. This will provide a parabolic intensity curve with an upwards bump in the bottom. The highest point of this bump is the level position.
-Again, this needs to be done iteratively. For example, if the vertical point in step 1 was found with a slightly tilted component, this point would be below the actual beam center
+Again, this needs to be done iteratively. For example, if the vertical point in step 1 was found with a slightly tilted component, this point would be below the actual beam centre
 
 ### Other tools
 - There is a display of binary LEDs in the instrument cabin that show a live count of neutrons reaching the detector. The scientists use this to quickly assess the level of beam that is reaching the detector during scans.
@@ -86,13 +86,13 @@ These are SECI features the scientists deem essential to control the beamline. _
 These are features the scientists expressed a desire for that would make their lives easier:
 
 - A generic scan command with multi-axis support. Some of the axes they scan are composite axes (such as the `vgap` being a composite of `jaws_north` and `jaws_south`). This needs to account for peculiarities of the axes, for example the values of the south jaws axis are inverted. Their current solution are custom VIs that convert between a composite axis and the underlying single axes. 
-- A better way to pick values from the graphs. Currently this requires switching between multiple windows, for example to pick out the center of a scan from a bell curve the scientists have to:
+- A better way to pick values from the graphs. Currently this requires switching between multiple windows, for example to pick out the centre of a scan from a bell curve the scientists have to:
     1. Run the scan from the scripting window
     1. Switch to the graph window.
     1. Hover with their mouse over the starting point of the curve and press "x" to add a label with the x-position on top of the graph (note that this may be illegible e.g. if the graph goes across it)
     1. Do the same for the end point of the curve
-    1. Switch to a calculator window, manually enter the values, calculate the difference etc. to find the center point
-    1. Switch back to the scripting window and set the result as a new center point.
+    1. Switch to a calculator window, manually enter the values, calculate the difference etc. to find the centre point
+    1. Switch back to the scripting window and set the result as a new centre point.
 - The scientists envision a solution where in the graphing window, they can just pick the value they want or drag across it to select a range, so that the values are automatically fed back into the scripting window.
 - The scientists suggested that there is a lot of scope for speeding up the scanning itself, citing for example arbitrary wait times in the `waitfor_move` command
 - Some sort of live view for the neutrons coming in provided by the DAE. They said they don't need anything fancy, just the raw pixel data would do.
