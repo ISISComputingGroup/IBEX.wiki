@@ -54,7 +54,7 @@ The following functions have been moved into `g.adv`:
 - `get_instrument` (use `g.adv.get_instrument` instead) 
 - `set_messages_verbosity` (use `g.adv.set_messages_verbosity` instead) 
 
-`send_tcpip` has been moved into the shared InstrumentScripts repository.
+`send_tcpip` has been moved into the shared `InstrumentScripts` repository.
 
 ### Linter performance
 
