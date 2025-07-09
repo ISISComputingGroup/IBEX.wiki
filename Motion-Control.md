@@ -36,6 +36,3 @@ Putting to the PV `SAMPCHNG:RECALC` will cause these files to be read and a new 
 
 ### Limiting an axis range of travel
 Please see the following page for guidance: [Limits](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control-Limits)
-
-### Defining a Home Position for an axis
-Please see the following page for guidance: [Home](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control-Home)
