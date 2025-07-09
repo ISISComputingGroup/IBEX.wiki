@@ -31,11 +31,6 @@ The [[Future Ideas|Future-Ideas]] page collects ideas, suggestions and discussio
 This is available on the internal ISIS Projects SharePoint site for the Instrument Control Project.<br>
 [Return to Contents](#tocContents)
 
-<a name="tocNetworkSummary"></a>
-## Instrument Network Summary
-The [[Instrument Network Summary|Instrument-Network Summary]] page summarises information about the network on each instrument (e.g. is the network private).<br>
-[Return to Contents](#tocContents)
-
 <a name="tocInstrumentInfo"></a>
 ## Instrument Information / Hotfixes
 IBEX is all about controlling instruments.  In this section we document information about individual instruments.  IBEX is expected to provide support for the instruments described below.
