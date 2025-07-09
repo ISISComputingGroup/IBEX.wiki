@@ -1,1 +1,0 @@
-The usefulness of drop-in sessions was considered with the Science Advisory Group, and it was agreed that they were no longer relevant. The communication methods in place for support and interactions which have grown since provide enough opportunities.
