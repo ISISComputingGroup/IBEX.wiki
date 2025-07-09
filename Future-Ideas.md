@@ -15,7 +15,6 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [Changing logging framework](#tocLoggingFramework)
 1. [Parallel building with `make`](#tocParallelBuild)
 1. [Deploying individual IOCs](#tocDeployIndividualIOCs)
-1. [Visual Studio 2015/2017](#tocVS2015)
 1. [Blockserver Protocol](#tocBlockserverProtocol)
 1. [Mantid-IBEX Interactions](#tocMantidIBEX)
 1. [Configs trump Globals.txt](#tocGlobalsTrump)
@@ -23,7 +22,6 @@ Please add your contributions to the relevant sections below.  If you add a new 
 1. [Location of SE Equipment](#toSELoc)
 1. [[Script Generator|Script-Generator]]
 1. [Build Synoptics from modules](#tocSynoptics)
-1. [Web Dashboard improvements](#tocWebdashboard)
 1. [Better integration with scheduler](#tocScheduler)
 
 
@@ -48,12 +46,6 @@ Updating dependencies to allowing parallel building with `make`.
 <a name="tocDeployIndividualIOCs"></a>
 ## Deploying and updating individual IOCs ##
 Deploying and updating individual IOCs (so static building of all of EPICS, copying support db files -> ioc)
-
-<br>[Return to Contents](#tocContents)
-
-<a name="tocVS2015"></a>
-## Moving to Visual Studio 2015 (or 2017) ##
-As Visual Studio evolves, we need to keep up with new editions.  We should consider moving to Visual Studio 2015, perhaps directly to Visual Studio 2017.
 
 <br>[Return to Contents](#tocContents)
 
@@ -125,16 +117,6 @@ One possibility might be to associate a _synoptic_ component with a _configurati
 A suggestion is to have beamline/base equipment on one tab in the synoptic perspective, and SE equipment specific to the loaded configuration on another.  Or both tabs or sections could be shown next to each other if space allows and is appropriate to the instrument layout.
 
 <br>[Return to Contents](#tocContents)
-
-<a name="tocWebdashboard"></a>
-## Improve web dashboard
-There is much scope for improvement in the web dashboard in terms of functionality and presentation. This work could include:<br>
-- Using bootstrap to make the dashboard prettier & responsive to different screen sizes with little effort
-- Using [WebEpics](https://github.com/klemenv/WebEPICS) to monitor PVs
-- Providing data visualisation (e.g. using [Grafana](https://grafana.com/) or [nivo](https://nivo.rocks)) 
-- There is a number of tickets related to the web dashboard in the backlog.
-
-Since performance is an essential requirement, it should be ensured that a low-bandwidth version of the web dashboard remains available.
 
 <a name="tocScheduler"></a>
 ## Integrate with the scheduler
