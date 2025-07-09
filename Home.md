@@ -115,10 +115,6 @@ Which is also linked from readme.md
 
 <a name="tocSpecificDevices"></a>
 ## Information about Specific Instrument Devices ##
-In this section we document information about specific devices attached to individual instruments.
-
-1. [Two Tier Sample Changer](https://github.com/ISISComputingGroup/IBEX/wiki/TwoTierSampleChanger)
-1. [Motion Control: Set Points & Limits](https://github.com/ISISComputingGroup/IBEX/wiki/Motion-Control)
-1. [ALF Goniometer Axes](https://github.com/ISISComputingGroup/IBEX/wiki/ALF-Goniometer-Axes)
+We document information about specific devices attached to individual instruments [in the developer's manual](https://isiscomputinggroup.github.io/ibex_developers_manual/Specific-IOCs.html)
 
 [Return to Contents](#tocContents)
