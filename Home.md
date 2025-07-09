@@ -14,7 +14,6 @@ These pages are used to document information about the IBEX project (formerly kn
 1. [Instrument Control Drop in Session](Instrument-Control-Drop-in-Session)
 1. [Information about Specific Instrument Devices](#tocSpecificDevices)
 1. [Short Description of IBEX (for inclusion in papers)](Short-Description-of-IBEX-(for-inclusion-in-papers))
-1. [Pending Tasks](Pending-Tasks)
 
 <a name="tocVision"></a>
 ## Project Vision ##
