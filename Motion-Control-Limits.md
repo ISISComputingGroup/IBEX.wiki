@@ -19,5 +19,3 @@ If for any reason the current position ends up being outside this newly defined 
 
 **N.B.** The direction of rotation of the motor(s) may not relate to the direction of the motion stage in question.
 E.g. in the case of a jaws set, a single jaw may move in a negative direction whereas the motor itself may move in a positive one.  This is because Cartesian coordinates are used for the whole system and its individual axes usually have their maximum limits set furthest from the centre of the jaws set. i.e. at the lowest level, all the jaws move in a positive direction away from the centre.
-
-These instructions are also present in the following file: `C:\Instrument\Docs\motion_control\Setting_Soft_Limits.pdf`
