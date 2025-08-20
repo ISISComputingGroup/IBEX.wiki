@@ -4,8 +4,14 @@
 ## Group B Timetable - August 2025 Deploy
 Feedback from this demos is collated below, along with links to relevant tickets.
 
-Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
---------------------- | --------------------- | ---------------------|--------------
+Group and Instruments                                                | IBEX Demo Team | Date/Time            | Feedback
+---------------------------------------------------------------------------- | ------ | ---------------------|--------------
+Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | | |    
+Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | | |       
+Industry and Irradiation: CHIPIR                                             | JH/GR  | | |
+Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | | | 
+Muons: ARGUS, CHRONUS, EMU, HIFI*, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX  | FA/SC  |
+Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON                       | LJ/CMS |
 
 
 
