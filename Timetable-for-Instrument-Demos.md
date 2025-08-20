@@ -33,7 +33,7 @@ Sprint demos will:
 - Get feedback on these changes 
 - Encourage instrument scientists to share experiences with IBEX, positive and negative, with the IBEX team
 
-There should be two people on each team. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/Regular-Demos-of-IBEX-to-Scientists) for more details)
+There should be two people on each team. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/meetings_with_scientists/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
 ### Draft email/meeting invitation
 > 
