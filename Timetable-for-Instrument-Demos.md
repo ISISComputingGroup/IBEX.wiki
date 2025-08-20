@@ -31,7 +31,8 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 > 
 Dear all,
 
-We would like to schedule a quick meeting to demonstrate the new features of IBEX to you and to gather some feedback. These features are outlined in the release notes as specified here. **ADD LINK**
+Following the deploy of the latest version of IBEX to your instruments, we would like to schedule a quick meeting to demonstrate the new features of IBEX to you and to gather some feedback. These features are outlined in the release notes here:
+ - Insert links to relevant release notes (likely last two)
 
 In particular, this is an opportunity:
 -    For us to demonstrate the latest changes in IBEX
