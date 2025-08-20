@@ -6,12 +6,12 @@ Feedback from this demos is collated below, along with links to relevant tickets
 
 Group and Instruments                                                | IBEX Demo Team | Date/Time            | Feedback
 ---------------------------------------------------------------------------- | ------ | ---------------------|--------------
-Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | | |    
-Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | | |       
-Industry and Irradiation: CHIPIR                                             | JH/GR  | | |
-Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | | | 
-Muons: ARGUS, CHRONUS, EMU, HIFI*, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX  | FA/SC  |
-Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON                       | LJ/CMS |
+Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | 10/9 - 1500| |   
+Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | 2/9 - 1045 | |       
+Industry and Irradiation: CHIPIR                                             | JH/GR  | 1/9 - 0930 | |
+Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | 1/9 - 1100 | | 
+Muons: ARGUS, CHRONUS, EMU, HIFI*, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX  | FA/SC  | 5/9 - 1500 | | 
+Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON                       | LJ/CMS | 3/9 - 1600 | |
 
 
 
