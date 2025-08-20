@@ -55,4 +55,4 @@ Thanks in advance,
 **_Insert Hostname(s) here_**
 
 ## [Previous sprints/releases](Previous-sprints-releases)
-After demos are complete update previous releases page to reference this as the most recent release and add the demo timetable to it.
+After demos are complete update the [the previous releases page](Previous-sprints-releases) to reference this as the most recent release and add the demo timetable to it.
