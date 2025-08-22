@@ -81,6 +81,7 @@ B | SELAB |  |
 B | SELAB2 |  |  
 B | SOFTMAT |   |
 A | [SURF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SURF-Instrument-Details) |  |
+A | [SXD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SXD-Instrument-Details) |  (mini-inst) running ATTOCUBE.  When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 B | [TOSCA](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/TOSCA-Instrument-Details) | |
 B | [VESUVIO](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/VESUVIO-Instrument-Details)  | |
 A | [WISH](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/WISH-Instrument-Details) | |
@@ -95,7 +96,6 @@ B | DCLAB |  |
 . | MOTION                   ||
 **Part Running (Mini-inst)** |||
 B | [HIFI_CRYOMAG](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HIFI_CRYOMAG-Instrument-Details) | |
-. | [SXD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SXD-Instrument-Details) |  (mini-inst) running ATTOCUBE.  When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 A | [ENGINX_STRESS1](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details#noteStressRig)     |  |
 **Part Running (Just small parts)** |||
 . | IMAT-UCB |  running pixelman |    
