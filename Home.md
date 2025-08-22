@@ -94,7 +94,7 @@ B | DCLAB |  |
 . | NDXTEST2                  | config not pushed to git |
 . | MOTION                   ||
 **Part Running (Mini-inst)** |||
-1 | [HIFI_CRYOMAG](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HIFI_CRYOMAG-Instrument-Details) | |
+B | [HIFI_CRYOMAG](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HIFI_CRYOMAG-Instrument-Details) | |
 . | [SXD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SXD-Instrument-Details) |  (mini-inst) running ATTOCUBE.  When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 A | [ENGINX_STRESS1](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details#noteStressRig)     |  |
 **Part Running (Just small parts)** |||
