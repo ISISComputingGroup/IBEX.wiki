@@ -47,6 +47,7 @@ B | [EMU](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/
 A | [ENGINX](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details) | |
 A | [ENGINX_SETUP](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details) | |
 A | [GEM](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/GEM-Instrument-Details) |  |
+B | [HIFI](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HIFI-Instrument-Details) | |
 A | [HRPD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HRPD-Instrument-Details) | |
 A | HRPD_SETUP |  |
 A | [IMAT](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/IMAT-Instrument-Details) | |
