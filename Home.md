@@ -40,6 +40,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 B | [ALF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ALF-Instrument-Details) |  |
 B | [CHRONUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
 B | [ARGUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ARGUS-Instrument-Details) | |
+B | [CHIPIR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHIPIR-Instrument-Details) | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 A | [CRISP](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CRISP-Instrument-Details) | |
 A | [DETMON](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/DETMON-Instrument-Details) | |
 A | [EMMA](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/EMMA-Instrument-Details) |  |
@@ -98,8 +99,7 @@ B | DCLAB |  |
 A | [ENGINX_STRESS1](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details#noteStressRig)     |  |
 **Part Running (Just small parts)** |||
 . | IMAT-UCB |  running pixelman |    
-**Not Running** |||
-. | [CHIPIR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHIPIR-Instrument-Details) | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
+
 
 [Return to Contents](#tocContents)
 
