@@ -37,53 +37,53 @@ IBEX is all about controlling instruments.  In this section we document informat
 
 [Release Group](Release-Group) | Instrument Details | Notes / hotfixes
 ----- | ------------------ | -----------------------
-B | [ALF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ALF-Instrument-Details) |  |
-B | [CHRONUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
-B | [ARGUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ARGUS-Instrument-Details) | |
-A | [CRISP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CRISP-Instrument-Details) | |
-A | [DETMON](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DETMON-Instrument-Details) | |
-A | [EMMA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMMA-Instrument-Details) |  |
-B | [EMU](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMU-Instrument-Details) | |
-A | [ENGINX](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details) | |
-A | [ENGINX_SETUP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details) | |
-A | [GEM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/GEM-Instrument-Details) |  |
-A | [HRPD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HRPD-Instrument-Details) | |
+B | [ALF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ALF-Instrument-Details) |  |
+B | [CHRONUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
+B | [ARGUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ARGUS-Instrument-Details) | |
+A | [CRISP](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CRISP-Instrument-Details) | |
+A | [DETMON](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/DETMON-Instrument-Details) | |
+A | [EMMA](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/EMMA-Instrument-Details) |  |
+B | [EMU](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/EMU-Instrument-Details) | |
+A | [ENGINX](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details) | |
+A | [ENGINX_SETUP](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details) | |
+A | [GEM](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/GEM-Instrument-Details) |  |
+A | [HRPD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HRPD-Instrument-Details) | |
 A | HRPD_SETUP |  |
-A | [IMAT](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IMAT-Instrument-Details) | |
-A | [INES](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INES-Instrument-Details) | |
-A | [INTER](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/INTER-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8673 |
-B | [IRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/IRIS-Instrument-Details) | | 
+A | [IMAT](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/IMAT-Instrument-Details) | |
+A | [INES](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/INES-Instrument-Details) | |
+A | [INTER](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/INTER-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8673 |
+B | [IRIS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/IRIS-Instrument-Details) | | 
 B | IRIS_SETUP | | 
-A | [LARMOR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/LARMOR-Instrument-Details) | Python overlay from `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\Python_3.10.6_tk_overlay` |
-B | [LET](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/LET-Instrument-Details) | [CRYOSMS opi fixes](https://github.com/ISISComputingGroup/ibex_gui/pull/1438) & CRYOSMS IOC reverted to previous version on LET (from backup). Cryosms backups also available at `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\LET_cryosms_backup`.|
-A | [LOQ](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/LOQ-Instrument-Details) | `uk.ac.stfc.isis.ibex.preferences/show_values_of_invalid_blocks=true` in GUI `plugins\uk.ac.stfc.isis.ibex.e4.client_12.0.2\plugin_customization.ini` |
-B | [MAPS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MAPS-Instrument-Details) | |
-B | [MARI](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MARI-Instrument-Details) | |
-B | [MERLIN](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MERLIN-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/7820 https://github.com/ISISComputingGroup/ibex_gui/pull/1599 |
-B | [MUONFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUON-Front-End-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8222 |
-B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUSR-Instrument-Details) | |
-B | [MUX](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUX-Instrument-Details) | |
-B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/NIMROD-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8504 |
+A | [LARMOR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LARMOR-Instrument-Details) | Python overlay from `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\Python_3.10.6_tk_overlay` |
+B | [LET](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LET-Instrument-Details) | [CRYOSMS opi fixes](https://github.com/ISISComputingGroup/ibex_gui/pull/1438) & CRYOSMS IOC reverted to previous version on LET (from backup). Cryosms backups also available at `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\LET_cryosms_backup`.|
+A | [LOQ](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LOQ-Instrument-Details) | `uk.ac.stfc.isis.ibex.preferences/show_values_of_invalid_blocks=true` in GUI `plugins\uk.ac.stfc.isis.ibex.e4.client_12.0.2\plugin_customization.ini` |
+B | [MAPS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MAPS-Instrument-Details) | |
+B | [MARI](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MARI-Instrument-Details) | |
+B | [MERLIN](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MERLIN-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/7820 https://github.com/ISISComputingGroup/ibex_gui/pull/1599 |
+B | [MUONFE](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MUON-Front-End-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8222 |
+B | [MUSR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MUSR-Instrument-Details) | |
+B | [MUX](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MUX-Instrument-Details) | |
+B | [NIMROD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/NIMROD-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8504 |
 A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/EPICS-refl/pull/60 |
-B | [OSIRIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/OSIRIS-Instrument-Details) | |
-B | [PEARL](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8218 https://github.com/ISISComputingGroup/IBEX/issues/8244 |
+B | [OSIRIS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/OSIRIS-Instrument-Details) | |
+B | [PEARL](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8218 https://github.com/ISISComputingGroup/IBEX/issues/8244 |
 B | PEARL_SETUP | |
-A | [POLARIS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLARIS-Instrument-Details) | |
-A | [POLREF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/POLREF-Instrument-Details) | |
-B | [RIKENFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/RIKEN-Front-End-Instrument-Details) | [Separator Tuning Trace Update OPI (might be in release 13.0.1)](https://github.com/ISISComputingGroup/IBEX/issues/8002) <br/> RKNMNTR IOC and OPI for calibrated magnet temperatures [#7975](https://github.com/ISISComputingGroup/IBEX/issues/7975) [#8060](https://github.com/ISISComputingGroup/IBEX/issues/8060) <br/> genie_python load error fixed [#8098](https://github.com/ISISComputingGroup/IBEX/issues/8098) status of proper fix: [#8099](https://github.com/ISISComputingGroup/IBEX/issues/8099) |
+A | [POLARIS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/POLARIS-Instrument-Details) | |
+A | [POLREF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/POLREF-Instrument-Details) | |
+B | [RIKENFE](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/RIKEN-Front-End-Instrument-Details) | [Separator Tuning Trace Update OPI (might be in release 13.0.1)](https://github.com/ISISComputingGroup/IBEX/issues/8002) <br/> RKNMNTR IOC and OPI for calibrated magnet temperatures [#7975](https://github.com/ISISComputingGroup/IBEX/issues/7975) [#8060](https://github.com/ISISComputingGroup/IBEX/issues/8060) <br/> genie_python load error fixed [#8098](https://github.com/ISISComputingGroup/IBEX/issues/8098) status of proper fix: [#8099](https://github.com/ISISComputingGroup/IBEX/issues/8099) |
 A | R79 Lab A | |
 A | R79 Lab B | |
-B | [SANDALS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANDALS-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8000 https://github.com/ISISComputingGroup/IBEX/issues/8052 https://github.com/ISISComputingGroup/IBEX/issues/8050 https://github.com/ISISComputingGroup/IBEX/issues/8039 https://github.com/ISISComputingGroup/IBEX/issues/8037 |
-A |[SANS2D](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SANS2D-Instrument-Details) | |
+B | [SANDALS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SANDALS-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8000 https://github.com/ISISComputingGroup/IBEX/issues/8052 https://github.com/ISISComputingGroup/IBEX/issues/8050 https://github.com/ISISComputingGroup/IBEX/issues/8039 https://github.com/ISISComputingGroup/IBEX/issues/8037 |
+A |[SANS2D](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SANS2D-Instrument-Details) | |
 B | SELAB |  |  
 B | SELAB2 |  |  
 B | SOFTMAT |   |
-A | [SURF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SURF-Instrument-Details) |  |
-B | [TOSCA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/TOSCA-Instrument-Details) | |
-B | [VESUVIO](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/VESUVIO-Instrument-Details)  | |
-A | [WISH](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/WISH-Instrument-Details) | |
+A | [SURF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SURF-Instrument-Details) |  |
+B | [TOSCA](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/TOSCA-Instrument-Details) | |
+B | [VESUVIO](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/VESUVIO-Instrument-Details)  | |
+A | [WISH](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/WISH-Instrument-Details) | |
 A | WISH_SETUP | | 
-A | [ZOOM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ZOOM-Instrument-Details) | |
+A | [ZOOM](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ZOOM-Instrument-Details) | |
 B | DCLAB |  |
 **TEST** |||
 . | DEMO                     || 
@@ -92,13 +92,13 @@ B | DCLAB |  |
 . | NDXTEST2                  | config not pushed to git |
 . | MOTION                   ||
 **Part Running (Mini-inst)** |||
-1 | [HIFI_CRYOMAG](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/HIFI_CRYOMAG-Instrument-Details) | |
-. | [SXD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/SXD-Instrument-Details) |  (mini-inst) running ATTOCUBE.  When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
-A | [ENGINX_STRESS1](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details#noteStressRig)     |  |
+1 | [HIFI_CRYOMAG](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/HIFI_CRYOMAG-Instrument-Details) | |
+. | [SXD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SXD-Instrument-Details) |  (mini-inst) running ATTOCUBE.  When migrating check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
+A | [ENGINX_STRESS1](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ENGIN-X-Instrument-Details#noteStressRig)     |  |
 **Part Running (Just small parts)** |||
 . | IMAT-UCB |  running pixelman |    
 **Not Running** |||
-. | [CHIPIR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CHIPIR-Instrument-Details) | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
+. | [CHIPIR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHIPIR-Instrument-Details) | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 
 [Return to Contents](#tocContents)
 
