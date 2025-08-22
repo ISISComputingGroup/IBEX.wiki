@@ -39,11 +39,11 @@ IBEX is all about controlling instruments.  In this section we document informat
 ----- | ------------------ | -----------------------
 B | [ALF](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ALF-Instrument-Details) |  |
 B | [CHRONUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
-B | [ARGUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ARGUS-Instrument-Details) |  https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
+B | [ARGUS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ARGUS-Instrument-Details) | |
 A | [CRISP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/CRISP-Instrument-Details) | |
 A | [DETMON](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DETMON-Instrument-Details) | |
 A | [EMMA](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMMA-Instrument-Details) |  |
-B | [EMU](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMU-Instrument-Details) |  https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/16 |
+B | [EMU](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/EMU-Instrument-Details) | |
 A | [ENGINX](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details) | |
 A | [ENGINX_SETUP](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/ENGIN-X-Instrument-Details) | |
 A | [GEM](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/GEM-Instrument-Details) |  |
@@ -61,7 +61,7 @@ B | [MAPS](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MAP
 B | [MARI](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MARI-Instrument-Details) | |
 B | [MERLIN](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MERLIN-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/7820 https://github.com/ISISComputingGroup/ibex_gui/pull/1599 |
 B | [MUONFE](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUON-Front-End-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8222 |
-B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUSR-Instrument-Details) | zero field https://github.com/ISISComputingGroup/IBEX/issues/7778 |
+B | [MUSR](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUSR-Instrument-Details) | |
 B | [MUX](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/MUX-Instrument-Details) | |
 B | [NIMROD](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/NIMROD-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8504 |
 A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/EPICS-refl/pull/60 |
