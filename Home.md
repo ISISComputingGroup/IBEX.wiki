@@ -57,7 +57,7 @@ A | [INTER](https://isiscomputinggroup.github.io/ibex_developers_manual/processe
 B | [IRIS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/IRIS-Instrument-Details) | | 
 B | IRIS_SETUP | | 
 A | [LARMOR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LARMOR-Instrument-Details) | Python overlay from `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\Python_3.10.6_tk_overlay` |
-B | [LET](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LET-Instrument-Details) | [CRYOSMS opi fixes](https://github.com/ISISComputingGroup/ibex_gui/pull/1438) & CRYOSMS IOC reverted to previous version on LET (from backup). Cryosms backups also available at `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\LET_cryosms_backup`.|
+B | [LET](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LET-Instrument-Details) | [CRYOSMS opi fixes](https://github.com/ISISComputingGroup/ibex_gui/pull/1438) & CRYOSMS IOC reverted to previous version on LET (from backup). Cryosms backups also available at `\\isis\inst$\Kits$\CompGroup\ICP\TomWillemsen\FilesMovedFromInstruments\ndxLET\LET_cryosms_backup`.|
 A | [LOQ](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/LOQ-Instrument-Details) | `uk.ac.stfc.isis.ibex.preferences/show_values_of_invalid_blocks=true` in GUI `plugins\uk.ac.stfc.isis.ibex.e4.client_12.0.2\plugin_customization.ini` |
 B | [MAPS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MAPS-Instrument-Details) | |
 B | [MARI](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/MARI-Instrument-Details) | |
