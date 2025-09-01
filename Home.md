@@ -75,7 +75,7 @@ A | [POLREF](https://isiscomputinggroup.github.io/ibex_developers_manual/process
 B | [RIKENFE](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/RIKEN-Front-End-Instrument-Details) | [Separator Tuning Trace Update OPI (might be in release 13.0.1)](https://github.com/ISISComputingGroup/IBEX/issues/8002) <br/> RKNMNTR IOC and OPI for calibrated magnet temperatures [#7975](https://github.com/ISISComputingGroup/IBEX/issues/7975) [#8060](https://github.com/ISISComputingGroup/IBEX/issues/8060) <br/> genie_python load error fixed [#8098](https://github.com/ISISComputingGroup/IBEX/issues/8098) status of proper fix: [#8099](https://github.com/ISISComputingGroup/IBEX/issues/8099) |
 A | R79 Lab A | |
 A | R79 Lab B | |
-B | [SANDALS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SANDALS-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8000 https://github.com/ISISComputingGroup/IBEX/issues/8052 https://github.com/ISISComputingGroup/IBEX/issues/8050 https://github.com/ISISComputingGroup/IBEX/issues/8039 https://github.com/ISISComputingGroup/IBEX/issues/8037 |
+B | [SANDALS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SANDALS-Instrument-Details) | |
 A |[SANS2D](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/SANS2D-Instrument-Details) | |
 B | SELAB |  |  
 B | SELAB2 |  |  
