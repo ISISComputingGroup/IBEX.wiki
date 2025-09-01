@@ -27,6 +27,13 @@ Sprint demos will:
 
 There should be two people on each team. Everybody who is part of the IBEX project should always be involved in at least one demo. (See [Dev Wiki](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/meetings_with_scientists/Regular-Demos-of-IBEX-to-Scientists) for more details)
 
+### Feedback
+
+#### Industry and Irradiation
+- CHIPIR would like to know about when their Galils go down. We did https://github.com/ISISComputingGroup/IBEX/issues/8524 for exactly this issue, but could add the power check to their dashboard to tell them (https://github.com/orgs/ISISComputingGroup/projects/17/views/4?pane=issue&itemId=126785103)
+- CHIPIR may want to be able to get a few bits of information out as a string or similar so they can log from another machine. They will get back to us with concrete requirements but we may be able to add a REST API call to the web dashboard to show block values as JSON or something. 
+
+
 ### Draft email/meeting invitation
 > 
 Dear all,
