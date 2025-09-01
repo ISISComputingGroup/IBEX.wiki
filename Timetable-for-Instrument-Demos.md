@@ -35,8 +35,8 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 
 #### Molecular Spectroscopy
 - Motion Controls: Motion controls are interlocked and cannot run until they’re released – TW suggests to make sure the scripts are loaded, and it should pass pyright.
-- Start-up quicker: Reduce worry (talking about the loading time for server and change in configurations). TW notes that this should be a once a cycle thing. One scientist pointed out it is taking around a minute for the synoptic to update.
-- IBEX close window: a pop up was requested to prevent users from exiting IBEX during a run, this pop up should be clear and state that the run will end if they close the application.
+- Start-up Speed: Reduce worry (talking about the loading time for server and change in configurations). TW notes that this should be a once a cycle thing. One scientist pointed out it is taking around a minute for the synoptic to update.
+- IBEX Close Window: a pop up was requested to prevent users from exiting IBEX during a run, this pop up should be clear and state that the run will end if they close the application.
 - IBEX Crashing: While loading the graph in logplotter, IBEX crashed but was okay after a reboot. TW suggests that if this was to occur again, please report this issue to Experiment Controls as it would be easier to diagnose the issue.
 - LOGPLOTTER: Changing time scale will give you an approximation, but after a refresh is required. (Scaling can be misleading).
 - Separate Detector (VESUVIO): An additional detector had been purchased and they would like it to be added to IBEX, GR will speak with the department head regarding prioritising.
