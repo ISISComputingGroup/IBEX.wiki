@@ -9,7 +9,7 @@ Group and Instruments                                                | IBEX Demo
 Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | 10/9 - 1500| |   
 Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | 2/9 - 1045 | |       
 Industry and Irradiation: CHIPIR                                             | JH/GR  | 1/9 - 0930 | [Link](#industry-and-irradiation) |
-Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | 1/9 - 1100 | | 
+Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | 1/9 - 1100 | [Link](#molecular-spectroscopy) | 
 Muons: ARGUS, CHRONUS, EMU, HIFI*, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX  | FA/SC  | 5/9 - 1500 | | 
 Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON                       | LJ/CMS | 3/9 - 1600 | |
 
@@ -33,6 +33,13 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 - CHIPIR would like to know about when their Galils go down. We did https://github.com/ISISComputingGroup/IBEX/issues/8524 for exactly this issue, but could add the power check to their dashboard to tell them (https://github.com/orgs/ISISComputingGroup/projects/17/views/4?pane=issue&itemId=126785103)
 - CHIPIR may want to be able to get a few bits of information out as a string or similar so they can log from another machine. They will get back to us with concrete requirements but we may be able to add a REST API call to the web dashboard to show block values as JSON or something. 
 
+#### Molecular Spectroscopy
+- Motion Controls: Motion controls are interlocked and cannot run until they’re released – TW suggests to make sure the scripts are loaded, and it should pass pyright.
+- Start-up quicker: Reduce worry (talking about the loading time for server and change in configurations). TW notes that this should be a once a cycle thing. One scientist pointed out it is taking around a minute for the synoptic to update.
+- IBEX close window: a pop up was requested to prevent users from exiting IBEX during a run, this pop up should be clear and state that the run will end if they close the application.
+- IBEX Crashing: While loading the graph in logplotter, IBEX crashed but was okay after a reboot. TW suggests that if this was to occur again, please report this issue to Experiment Controls as it would be easier to diagnose the issue.
+- LOGPLOTTER: Changing time scale will give you an approximation, but after a refresh is required. (Scaling can be misleading).
+- Separate Detector (VESUVIO): An additional detector had been purchased and they would like it to be added to IBEX, GR will speak with the department head regarding prioritising.
 
 ### Draft email/meeting invitation
 > 
