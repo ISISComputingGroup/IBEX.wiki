@@ -11,7 +11,7 @@ Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | K
 Industry and Irradiation: CHIPIR                                             | JH/GR  | 1/9 - 0930 | [Link](#industry-and-irradiation) |
 Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | 1/9 - 1045 | [Link](#molecular-spectroscopy) | 
 Muons: ARGUS, CHRONUS, EMU, HIFI*, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX  | FA/SC  | 5/9 - 1500 | | 
-Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON                       | LJ/CMS | 3/9 - 1600 | |
+Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON                       | LJ/CMS | 3/9 - 1600 | No Attendees |
 
 
 
