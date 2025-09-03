@@ -38,7 +38,7 @@ IBEX is all about controlling instruments.  In this section we document informat
 [Release Group](Release-Group) | Instrument Details | Notes / hotfixes
 ----- | ------------------ | -----------------------
 B | [ALF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ALF-Instrument-Details) |  |
-B | [CHRONUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHRONUS-Instrument-Details) | [#8357](https://github.com/ISISComputingGroup/IBEX/issues/8357), https://github.com/ISISComputingGroup/EPICS-HVCAENx527/pull/17 |
+B | [CHRONUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHRONUS-Instrument-Details) |  |
 B | [ARGUS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ARGUS-Instrument-Details) | |
 B | [CHIPIR](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CHIPIR-Instrument-Details) | Check isisicp doesn't [take lots of memory](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki/DAE-Trouble-Shooting#isisicpexe-keeps-allocating-4gb-of-memory-and-then-releasing-it) |
 A | [CRISP](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/CRISP-Instrument-Details) | |
