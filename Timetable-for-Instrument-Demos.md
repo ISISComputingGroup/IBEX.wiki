@@ -7,7 +7,7 @@ Feedback from this demos is collated below, along with links to relevant tickets
 Group and Instruments                                                | IBEX Demo Team | Date/Time            | Feedback
 ---------------------------------------------------------------------------- | ------ | ---------------------|--------------
 Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | 10/9 - 1500| |   
-Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | 2/9 - 1045 | |       
+Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | 2/9 - 1045 | [Link](#excitations) |       
 Industry and Irradiation: CHIPIR                                             | JH/GR  | 1/9 - 0930 | [Link](#industry-and-irradiation) |
 Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | 1/9 - 1045 | [Link](#molecular-spectroscopy) | 
 Muons: ARGUS, CHRONUS, EMU, HIFI*, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX  | FA/SC  | 5/9 - 1500 | | 
@@ -40,6 +40,13 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 - IBEX Crashing: While loading the graph in logplotter, IBEX crashed but was okay after a reboot. TW suggests that if this was to occur again, please report this issue to Experiment Controls as it would be easier to diagnose the issue.
 - LOGPLOTTER: Changing time scale will give you an approximation, but after a refresh is required. (Scaling can be misleading).
 - Separate Detector (VESUVIO): An additional detector had been purchased and they would like it to be added to IBEX, GR will speak with the department head regarding prioritising.
+
+#### Excitations
+- Hadn't been aware of the existence of the Moxa View, but had come across and liked it
+- There was mention of a camera on ALF, that the GL will discuss with GR
+- The other items mentioned (MAPS Jaws, FERMI Lift, SKF Chopper) are already on our list
+- There was mention of the rotation stage which can get itself wound up, it was noted that the alarms latching work should mitigate this
+- They are introducting a new mode of working, where they continuously rotate a crystal and want to measure the events, but they were finding the time it takes, especially with a cget() were a little long and they asked if anything could be done to mitigate that. We suggested that they get added to the bluesky list (as the use case sounded like a scan to those present), but that the improvements made to cget should help mitigate things in the short term.
 
 ### Draft email/meeting invitation
 > 
