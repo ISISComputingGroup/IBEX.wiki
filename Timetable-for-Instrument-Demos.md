@@ -54,7 +54,7 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 - SANDALS: would like chopper temperatures from condition monitoring system to be made available in IBEX.  DK aware and will follow up.
 - New instrument WebDashboard: blocks expand to full width which makes it difficult to read on large monitors.  Would rather have fixed maximum width.  Existing ticket [here](https://github.com/ISISComputingGroup/WebDashboard/issues/181)
 - Group has no awkward SE equipment, so no future requests.
-- NIMROD: Would like detector environment monitors to be installed, or if they are already, read by IBEX.  JD in DSG is contact, device models are 'DEMON'.
+- NIMROD: Would like detector environment monitors to be installed, or if they are already, read by IBEX.  JD in DSG is contact, device models are 'DAEMON'.
 - NIMROD: Request to integrate new neutron camera.  Existing ticket [here](https://github.com/ISISComputingGroup/IBEX/issues/6095)
 
 ### Draft email/meeting invitation
