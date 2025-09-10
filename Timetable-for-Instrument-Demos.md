@@ -6,7 +6,7 @@ Feedback from this demos is collated below, along with links to relevant tickets
 
 Group and Instruments                                                | IBEX Demo Team | Date/Time            | Feedback
 ---------------------------------------------------------------------------- | ------ | ---------------------|--------------
-Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | 10/9 - 1500| |   
+Disordered Materials: NIMROD, SANDALS                                        | DK/IG  | 10/9 - 1500| [Link](#disordered-materials) |   
 Excitations: ALF, LET, MAPS, MARI, MERLIN                                    | KB/LC  | 2/9 - 1045 | [Link](#excitations) |       
 Industry and Irradiation: CHIPIR                                             | JH/GR  | 1/9 - 0930 | [Link](#industry-and-irradiation) |
 Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO             | TW/DM  | 1/9 - 1045 | [Link](#molecular-spectroscopy) | 
@@ -47,6 +47,15 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 - The other items mentioned (MAPS Jaws, FERMI Lift, SKF Chopper) are already on our list
 - There was mention of the rotation stage which can get itself wound up, it was noted that the alarms latching work should mitigate this
 - They are introducting a new mode of working, where they continuously rotate a crystal and want to measure the events, but they were finding the time it takes, especially with a cget() were a little long and they asked if anything could be done to mitigate that. We suggested that they get added to the bluesky list (as the use case sounded like a scan to those present), but that the improvements made to cget should help mitigate things in the short term.
+
+#### Disordered Materials
+- Script checking is now slower, or appears so.  Mentioned twice in meeting.
+- DAE test clock warning is much appreciated as OA has made that mistake previously.
+- SANDALS: would like chopper temperatures from condition monitoring system to be made available in IBEX.  DK aware and will follow up.
+- New instrument WebDashboard: blocks expand to full width which makes it difficult to read on large monitors.  Would rather have fixed maximum width.  Existing ticket [here](https://github.com/ISISComputingGroup/WebDashboard/issues/181)
+- Group has no awkward SE equipment, so no future requests.
+- NIMROD: Would like detector environment monitors to be installed, or if they are already, read by IBEX.  JD in DSG is contact, device models are 'DEMON'.
+- NIMROD: Request to integrate new neutron camera.  Existing ticket [here](https://github.com/ISISComputingGroup/IBEX/issues/6095)
 
 ### Draft email/meeting invitation
 > 
