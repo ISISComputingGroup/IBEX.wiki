@@ -58,7 +58,24 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 - NIMROD: Request to integrate new neutron camera.  Existing ticket [here](https://github.com/ISISComputingGroup/IBEX/issues/6095)
 
 ### Muons
--  
+- Delay on loading scripts with load_script due to type checking;
+  - FA will check with Tom W about caching
+  - they want to disable it for script generator generated scrips  - they can have a separate load_script command that check for a header and then disabled checking?
+- Question on muon tpar editor.  ticket [5081](https://github.com/ISISComputingGroup/IBEX/issues/5081) in review to allow marking as "good" and restore can patch and test on muons
+  - they want some way to know if using a non good tpar 
+  - maybe show last modification date on gui
+  - confirm is it version controlled
+  - GR to arrange a meeting on tpar files to reach a final set of agreed requirements we can meet and then call this done
+- Riken kicker - Discussion of [8808](https://github.com/ISISComputingGroup/IBEX/issues/8808)
+- script server 
+  – created [ticket 8826](https://github.com/ISISComputingGroup/IBEX/issues/8826) (bug with buttons being small/overlap on screen for certain sized displays)
+  - stop button on script server stops current but not all scripts, does script generator keep sending scripts? Behaviour different to stop on script generator
+  - There was a question about loops and unrolling – FA thinks this is that each line is an action and the actions may have loops?
+  - From script generator not clear if script server (nicos) not running
+  - Issue with multiple scripts running - can loadscript warn if script server running/script in progress?
+  - follow up meeting to be arranged by GR for script generator
+- HV Caen: FA will install simple view on all muon beam lines. They would be happy with MuSR one for an advanced view, but it needs bit of rework as it uses some horrible db record fanouts
+
 
 ### Draft email/meeting invitation
 > 
