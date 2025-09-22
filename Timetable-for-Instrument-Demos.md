@@ -39,7 +39,7 @@ There should be two people on each team. Everybody who is part of the IBEX proje
 - IBEX Close Window: a pop up was requested to prevent users from exiting IBEX during a run, this pop up should be clear and state that the run will end if they close the application.
 - IBEX Crashing: While loading the graph in logplotter, IBEX crashed but was okay after a reboot. TW suggests that if this was to occur again, please report this issue to Experiment Controls as it would be easier to diagnose the issue.
 - LOGPLOTTER: Changing time scale will give you an approximation, but after a refresh is required. (Scaling can be misleading).
-- Separate Detector (VESUVIO): An additional detector had been purchased and they would like it to be added to IBEX, GR will speak with the department head regarding prioritising.
+- Separate Detector (VESUVIO): An additional detector had been purchased and they would like it to be added to IBEX, GR will speak with the group leader regarding prioritising. Captured as [ticket](https://github.com/ISISComputingGroup/IBEX/issues/8852). 
 
 #### Excitations
 - Hadn't been aware of the existence of the Moxa View, but had come across and liked it
