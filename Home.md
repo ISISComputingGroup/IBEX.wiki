@@ -1,6 +1,6 @@
 Welcome to the IBEX _(ˈaɪbɛks)_ wiki!  
 
-These pages are used to document information about the IBEX project (formerly known as the Instrument Control Project) at ISIS.  If you are looking for information about developing for or with IBEX, please consult the [IBEX Developer's Manual](https://github.com/ISISComputingGroup/ibex_developers_manual/wiki).  If you are looking for the IBEX user manual or related end-user documentation, please consult the [IBEX User Manual](https://github.com/ISISComputingGroup/ibex_user_manual/wiki).
+These pages are used to document information about the IBEX project (formerly known as the Instrument Control Project) at ISIS.  If you are looking for information about developing for or with IBEX, please consult the [IBEX Developer's Manual](https://isiscomputinggroup.github.io/ibex_developers_manual/).  If you are looking for the IBEX user manual or related end-user documentation, please consult the [IBEX User Manual](https://isiscomputinggroup.github.io/ibex_user_manual/).
 
 <a name="tocContents"></a>
 ## Contents and Links
