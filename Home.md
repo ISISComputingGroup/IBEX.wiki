@@ -68,7 +68,7 @@ B | [MUX](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/
 B | [NIMROD](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/NIMROD-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8504 |
 A | [OFFSPEC](OFFSPEC-Instrument-Details)            |  https://github.com/ISISComputingGroup/EPICS-refl/pull/60 |
 B | [OSIRIS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/OSIRIS-Instrument-Details) | |
-B | [PEARL](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/PEARL-Instrument-Details) | https://github.com/ISISComputingGroup/IBEX/issues/8218 https://github.com/ISISComputingGroup/IBEX/issues/8244 |
+B | [PEARL](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/PEARL-Instrument-Details) |  |
 B | PEARL_SETUP | |
 A | [POLARIS](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/POLARIS-Instrument-Details) | |
 A | [POLREF](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/POLREF-Instrument-Details) | |
