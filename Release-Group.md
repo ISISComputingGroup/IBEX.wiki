@@ -20,7 +20,7 @@ Group B (August / Summer)
 - Disordered Materials
 - Support Systems (e.g. sample environment systems)
 
-## Release Groups - Detailed (Including those instruments not yet migrated)
+## Release Groups - Detailed
 
 | Group A | Group B |
 | -- | -- |
