@@ -1,7 +1,7 @@
 # Previous sprints/releases
 
 ## Group B - Summer 2025
-## Group B Timetable - August 2025 Deploy
+### Group B Timetable - August 2025 Deploy
 Feedback from this demos is collated below, along with links to relevant tickets.
 
 Group and Instruments                                                | IBEX Demo Team | Date/Time            | Feedback
