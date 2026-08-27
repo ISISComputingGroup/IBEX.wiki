@@ -14,7 +14,7 @@ Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON, ?CRYOLAB_R80?        | D
 
 Rather than inviting all scientists to the end of sprint demo, a couple of developers will now be demonstrating IBEX to each instrument group separately at a time convenient to them. Such demos will occur in the weeks following an end of sprint and can be tailored for particular instrument interests.
 
-Instrument scientist details for the various groups can be found [here](https://www.facilities.rl.ac.uk/isis/computing/instruments/Instrument%20Documents/Instrument%20Demo%20Contacts.xlsx) if they are not listed then look them up [here](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx) and support groups [here](https://stfc365.sharepoint.com/:w:/r/sites/IBEX/_layouts/15/Doc.aspx?sourcedoc=%7B1EC5059B-C1CB-46E2-A420-C96707E4C2B4%7D&file=Support%20Contacts.docx&action=default&mobileredirect=true).
+Instrument scientist details for the various groups can be found [on Sparrohawk](https://sparrowhawk.nd.rl.ac.uk/footprints/contacts.html) and [the ISIS website](https://www.isis.stfc.ac.uk/Pages/Instrument-Scientists.aspx).
   
 Sprint demos will:
 
