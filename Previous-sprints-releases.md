@@ -1,19 +1,4 @@
-## Previous sprints/releases
-
-### Version 14.0.1, January 2024
-
-## Enhancements since the last release
-[release v14.0.](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v14.0.0.md)
-
-### Specific questions
-* What do you think is the best thing about IBEX?
-* What would you most like to change about IBEX?
-* Have you been using the script server?
-   - If no, why? Highlights of features are in the presentation at https://github.com/ISISComputingGroup/ibex_user_manual/wiki/nicos_changes.ppt, show these to users and ask if they would find these things useful. If so encourage to play with the script server
-   - If yes, ask for any feedback
-* Do you pay attention to the flashing alarms or log messages? How can we make these more useful? Are there specific alarms that are always on that we need to sort out?
-
-## Older sprint/release demos
+# Previous sprints/releases
 
 ## Group A Timetable - January 2025
 
@@ -38,7 +23,21 @@ Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 **Group B Misc**<br>SELAB/SOFTMAT/DCLAB/DETMON     |LJ & GR| 27/11/2024 16:00| <ul><li> Zoom in/Zoom out functionality on spectra plots lacks clarity (possibly size of icons or location of them?)</li><li>[#8583](https://github.com/ISISComputingGroup/IBEX/issues/8583).</li></ul>|
 
 
-## Group A Timetable - January 2024
+## Version 14.0.1, January 2024
+
+### Enhancements since the last release
+[release v14.0.](https://github.com/ISISComputingGroup/IBEX/blob/master/release_notes/Release-Notes-v14.0.0.md)
+
+### Specific questions
+* What do you think is the best thing about IBEX?
+* What would you most like to change about IBEX?
+* Have you been using the script server?
+   - If no, why? Highlights of features are in the presentation at https://github.com/ISISComputingGroup/ibex_user_manual/wiki/nicos_changes.ppt, show these to users and ask if they would find these things useful. If so encourage to play with the script server
+   - If yes, ask for any feedback
+* Do you pay attention to the flashing alarms or log messages? How can we make these more useful? Are there specific alarms that are always on that we need to sort out?
+
+
+### Group A Timetable - January 2024
 
 Group and Instruments | IBEX Demo Team        | Date/Time            | Feedback
 --------------------- | --------------------- | ---------------------|--------------
