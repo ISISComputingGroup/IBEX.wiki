@@ -39,7 +39,7 @@ Sprint demos will:
 > 
 Dear all,
 
-Following the deploy of the latest version of IBEX to your instruments, we would like to schedule a quick meeting to demonstrate the new features of IBEX to you and to gather some feedback. These features are outlined in the release notes here:
+Following the deploy of the latest version of IBEX to your instruments, we would like to schedule a quick meeting to tell you about new features and functionality of IBEX and to offer you the opportunity to provide feedback on IBEX.  In most cases the latest version of IBEX will be two versions ahead of the one previously used with your instrument. The changes are outlined in the release notes, even if you can’t make the meeting, we encourage you to read the release notes here:
  - Insert links to relevant release notes (likely last two)
 
 In particular, this is an opportunity:
