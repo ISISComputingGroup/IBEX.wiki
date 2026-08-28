@@ -6,9 +6,9 @@ Feedback from this demos is collated below, along with links to relevant tickets
 
 Group and Instruments                                                | IBEX Demo Team | Date/Time            | Feedback
 ---------------------------------------------------------------------------- | ------ | ---------------------|--------------
-Muons: ARGUS, CHRONUS, EMU, HIFI, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX   | LJ/GR  | ??/09 - ???0 | [Link](#muons)| 
-Remaining instruments (Industry and Irradiation: CHIPIR; Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO; Excitations: ALF, LET, MAPS, MARI, MERLIN; Disordered Materials: NIMROD, SANDALS)                         | DM/GR  | ??/09 - ???0 | [Link](#neutron-instruments-in-release-group-b)| 
-Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON, ?CRYOLAB_R80?        | DK/GR  | ??/09 - ???0 | [Link](#support-systems)|
+Muons: ARGUS, CHRONUS, EMU, HIFI, MUSR, MUONFE, RIKENFE, HIFI_CRYOMAG, MUX   | LJ/GR  | 08/09 - 1500 | [Link](#muons)| 
+Remaining instruments (Industry and Irradiation: CHIPIR; Molecular Spectroscopy: OSIRIS, IRIS, IRIS_SETUP, TOSCA, VESUVIO; Excitations: ALF, LET, MAPS, MARI, MERLIN; Disordered Materials: NIMROD, SANDALS)                         | DM/GR  | 08/09 - 1000 | [Link](#neutron-instruments-in-release-group-b)| 
+Support Systems: SELAB, SELAB2, SOFTMAT, DCLAB, DETMON, ?CRYOLAB_R80?        | DK/GR  | 09/09 - 16000 | [Link](#support-systems)|
 
 
 
