@@ -30,7 +30,7 @@ Sprint demos will:
 - tbc
 
 #### Support Systems
-- tbc
+- small turnout. Some discussions of ongoing work and timetable for deploy to NDXSELAB. Mentioned something relating to some kit that was captured into [a link](https://github.com/ISISComputingGroup/ibex_developers_manual/pull/252) for the developers manual. 
 
 #### Neutron Instruments in Release Group B
 - tbc
