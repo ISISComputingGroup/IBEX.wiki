@@ -89,6 +89,7 @@ A | WISH_SETUP | |
 A | [ZOOM](https://isiscomputinggroup.github.io/ibex_developers_manual/processes/instrument_details/ZOOM-Instrument-Details) | |
 B | DCLAB |  |
 B | DETMON |  |
+B | DETECT2|  |
 **TEST** |||
 . | DEMO                     || 
 . | SCIDEMO                  ||  
