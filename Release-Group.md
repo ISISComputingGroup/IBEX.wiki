@@ -51,7 +51,7 @@ Group B (August / Summer)
 | EMMA |SOFTMAT  |
 | CRYOLAB_R80 |DCLAB  |
 | R79 Lab A |DETMON  |
-| R79 Lab B | |
+| R79 Lab B |DETECT2 |
 
 
 
